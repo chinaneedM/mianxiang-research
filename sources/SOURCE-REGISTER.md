@@ -1127,3 +1127,82 @@
 - 用途：区分第一印象共识与人格预测准确性。
 - 证据等级：V2同行评审实验研究。
 - 限制：研究人格推断，不等于直接检验传统相术的具体人生结果预测。
+
+
+## S-113｜Xing Wang博士论文《Fortune and the Body: Physiognomy in Ming China》
+
+- 作者：Xing Wang（王兴）。
+- 学位：牛津大学东方学DPhil，2017。
+- 论文记录：https://ora.ox.ac.uk/objects/uuid:b6da1b53-e50d-425e-97b3-4f77eb071580
+- DOI／永久标识：https://doi.org/10.5287/ora-amv4apxr8
+- 论文PDF：https://ora.ox.ac.uk/objects/uuid:b6da1b53-e50d-425e-97b3-4f77eb071580/files/m2ab478943086409a3d722e1311338112
+- 主要观点：研究明代相书与相士实践，分析身体、社会和宇宙的关系；指出明代相术文本将家庭关系、性别关系、职业、社会地位、财富等社会关系纳入身体表征。
+- 用途：研究古代贵、富、贫、贱等社会概念如何进入相术身体观。
+- 证据等级：V2历史学博士论文。
+- 限制：属于思想史与社会史解释，不是传统贵相、富相预测准确率的现代统计验证。
+
+## S-114｜Xing Wang《Physiognomy in Ming China: Fortune and the Body》
+
+- 作者：Xing Wang。
+- 出版：Brill，2020，Sinica Leidensia第149卷。
+- 出版信息：https://www.degruyterbrill.com/document/isbn/9789004429550/html
+- ISBN：9789004429550。
+- 主要内容：研究明代相术知识形成、身体观、宇宙论与社会实践，讨论相术身体如何被理解为社会关系和宇宙秩序的体现。
+- 用途：作为S-113博士论文的专著出版成果，提供明代相术历史思想框架。
+- 证据等级：V2学术专著。
+- 限制：与S-113为同一研究者相关成果，不是独立实证复制；不能证明古代相术预测有效。
+
+## S-115｜The Visibility of Social Class from Facial Cues
+
+- 作者：R. Thora Bjornsdottir、Nicholas O. Rule。
+- 期刊：*Journal of Personality and Social Psychology*. 2017;113(4):530–546。
+- DOI：https://doi.org/10.1037/pspa0000091
+- PubMed：https://pubmed.ncbi.nlm.nih.gov/28557470/
+- 主要结果：四组参与者、两组面部刺激材料中，观察者仅凭面部图像判断高低收入群体的表现高于随机水平；线索包括积极情绪表现、吸引力及与财富相关的刻板印象。阶层印象还影响观察者对目标人物就业能力的评价。
+- 用途：研究现代社会阶层的面部可见线索和观察者身份判断。
+- 证据等级：V2同行评审实验研究。
+- 限制：不能证明面部骨骼决定财富；观察者印象不等于真实资产或未来财运；不验证传统富相。
+
+## S-116｜The Face of Leadership: Inferences, Impressions, and Behavioral Consequences
+
+- 作者：Brett H. Neely Jr., Nathan Eva, Karryna Madison, Mark van Vugt。
+- 期刊：*The Leadership Quarterly*. 2025;36(6):101925。
+- DOI：https://doi.org/10.1016/j.leaqua.2025.101925
+- 机构开放PDF：https://research.vu.nl/ws/portalfiles/portal/463198372/The_face_of_leadership-inferences_impressions_and_behavioral_consequences.pdf
+- 研究范围：系统综述131篇心理学、管理学、政治学等领域实证研究。
+- 主要结果：观察者经常从领导者面孔推断能力、支配性、可信度和温暖感；感知和选拔类结果证据较稳定，实际领导行为和绩效证据较不一致；文化、性别、年龄、情境和因果识别仍存在明显研究缺口。
+- 用途：区分领导者原型、社会感知、领导选拔和实际绩效。
+- 证据等级：V2系统性跨学科综述。
+- 限制：不证明所有领导者具有统一面貌，也不证明面貌能够准确预测真实领导能力或传统贵相。
+
+## S-117｜The Facial Appearance of CEOs: Faces Signal Selection but Not Performance
+
+- 作者：Janka I. Stoker、Harry Garretsen、Luuk J. Spreeuwers。
+- 期刊：*PLOS ONE*. 2016;11(7):e0159950。
+- DOI：https://doi.org/10.1371/journal.pone.0159950
+- 全文：https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0159950
+- 样本：674名美国《财富》500强CEO；比较组为229名普通男性和252名大学教授。样本限白人男性。
+- 主要结果：CEO群体面部图像与普通男性、教授群体存在可识别差异；模型不能可靠区分表现最好与表现较差企业的CEO面孔。
+- 用途：研究领导者选拔外观与实际组织绩效之间的区别。
+- 证据等级：V2同行评审实证研究。
+- 限制：美国白人男性CEO样本不可直接推广至中国、女性、公共机构或其他行业；群体分类不等于个体能力判断。
+
+## S-118｜How Static Facial Cues Relate to Real-World Leaders’ Success: A Review and Meta-Analysis
+
+- 作者：Miranda Giacomin、Nicholas O. Rule。
+- 期刊：*European Review of Social Psychology*. 2020;31(1):120–148。
+- DOI：https://doi.org/10.1080/10463283.2020.1771935
+- 主要结果：元分析报告面貌线索与领导者感知／选拔及相关成功指标总体存在关联（随机效应汇总MZ-r约0.26）；感知类结果强于客观绩效类结果。
+- 用途：作为领导者外观研究的量化综述。
+- 证据等级：V2元分析。
+- 限制：汇总关联不是个体预测准确率，也不是因果效应；不同研究的面部变量和领导结果定义不完全一致。
+
+## S-119｜Looking Leadership in the Face
+
+- 作者：John Antonakis、Dawn L. Eubanks。
+- 期刊：*Current Directions in Psychological Science*. 2017;26(3)。
+- DOI：https://doi.org/10.1177/0963721417705888
+- 主要观点：面貌在观察者缺少其他信息、与领导者距离较远时，更容易被用于推断领导者性格和能力；外貌对领导者选择的影响不应被误认为对领导能力的准确测量。
+- 用途：补充领导者面孔印象和选择偏差的理论背景。
+- 证据等级：V2学术综述。
+- 限制：综述不证明传统相术或领导者面貌对实际绩效具有稳定预测效度。
