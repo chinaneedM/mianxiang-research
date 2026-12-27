@@ -43,18 +43,19 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-003.3 《公笃相法》基础传统部位教学图层",
-    "summary": "男、女正面、侧面和3/4视图教学示意底板及现代标志点候选层已建立；依据《公笃相法》卷一第11页新增五官教学标注层，并完成五官、十二宫、三停、六府、五星、六曜原典区域索引。当前继续校准十二宫与三停的区域边界，之后分层绘制其他传统部位系统。",
-    "next_work_package": "WP-003.3 完成基础部位层后建立十二宫和三停专题图"
+    "active_work_package": "WP-003.2R2 男女R2候选底板统一身份锁定与三视图一致性审查",
+    "summary": "新生成的男性M-R2-A、女性F-R2-A三视图黑白石墨肖像视觉连续性较好，已建立身份锁定规范和视觉审查记录。R2候选比旧SVG更适合写实教学表达，但还不是严格三维配准图或人体测量标准。下一步逐项建立正面／3/4／侧面的关键标志点映射和比例检查，确认后再以R2作为传统部位图层的视觉底板；旧SVG继续保留为可编辑结构底稿。",
+    "next_work_package": "WP-003.3 依据锁定后的R2身份底板建立五官、十二宫、三停、六府等传统部位教学图层"
   },
   "p0": [
-    "审查男、女五官教学层的部位定位和文字可读性",
-    "建立十二宫男女正面区域标注图，保留区域重叠和边界不确定性",
-    "核对三停、六府、三才原图边界后再制作独立图层",
-    "建立五星、六曜传统象征层，与现代解剖标志点分离",
-    "后续建立99流年、45气色、24考正、27疾厄、12危险等独立区域图层",
-    "34式骨相和11图纹相另设专题图层",
-    "对全部SVG文件运行CI并人工复核图示可读性"
+    "逐项核对M-R2-A与F-R2-A三视图中的颅面轮廓、眉眼、鼻、口、颏颌、耳位和发际身份锚点",
+    "建立正面、3/4面、侧面的现代软组织标志点可见性映射表",
+    "制定三视图共同头顶、眼线、鼻下点、口裂线、颏点等垂直参考锚点；区分投影变化与身份漂移",
+    "明确3/4面用于空间关系说明，不用于精确线性测量",
+    "核对R2候选图像的视觉身份一致性，若出现局部漂移则仅作局部修订，不重设计整张脸",
+    "确定R2是否达到教学底板候选验收条件，未达到则保留R1与R2并继续迭代",
+    "R2视觉身份锁定后再建立五官、十二宫、三停、六府、五星、六曜图层",
+    "后续将传统99流年、45气色、24考正、27疾厄、12危险、34骨相、11纹相系统分别叠加"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -64,7 +65,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "建立卷一五官、十二宫、三停、六府、五星、六曜基础区域索引，并新增男、女五官教学标注层",
+  "last_completed_work_unit": "WP-003.2R2 首轮完成：生成男女各一张黑白写实三视图候选板；建立身份锚点、三视图标准和R2视觉审查记录。R2为身份锁定候选，尚未完成几何配准或人体测量验证。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -121,7 +122,9 @@
     "docs/FACE-BASEPLATE-LAYER-ARCHITECTURE-R1.md",
     "docs/FACE-LANDMARK-CALIBRATION-R1.md",
     "research/GONGDU-VOLUME-1-TRADITIONAL-FACE-REGION-REGISTER-R1.md",
-    "research/GONGDU-VOLUME-1-TRADITIONAL-FACE-REGION-REGISTER-R1.md"
+    "research/GONGDU-VOLUME-1-TRADITIONAL-FACE-REGION-REGISTER-R1.md",
+    "docs/FACE-BASEPLATE-R2-IDENTITY-LOCK-SPEC.md",
+    "research/FACE-BASEPLATE-R2-VISUAL-REVIEW.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -143,6 +146,7 @@
     "WP-002M": "completed_first_pass_volume_twelve",
     "WP-002N": "completed_first_pass_volume_thirteen",
     "WP-002O": "completed_initial_cross_volume_synthesis",
-    "WP-003.3": "active_traditional_five_features_twelve_palaces_and_three_stops_layers"
+    "WP-003.3": "queued_traditional_region_layers_after_R2_lock",
+    "WP-003.2R2": "active_identity_lock_and_cross_view_consistency_review"
   }
 }
