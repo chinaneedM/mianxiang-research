@@ -104,3 +104,6 @@
 - 细分山林、日月角、辅角、边城／驿马、福堂、丘陵、塿墓、勾陈、三阳三阴、中府、兰台廷尉、井灶、人中、仙库、食禄二仓、法令、寿带、滕蛇、陂池、金缕、虎耳、归来、承浆、颂阁、地阁、地库、奴仆宫等区域。
 - 将《灵台秘诀》《钦定古今图书集成》艺术典卷632等通行六府三停定义作为独立比较层，不覆盖公笃原文。
 - 研究札记：`research/RESEARCH-NOTE-009-GONGDU-REGION-PROOF-METHOD-AND-CLASSICAL-COMPARISON.md`。
+
+
+- WP-002P卷三直接原页锚点：PDF第63页已出现玉环骨、圆光骨、日月角骨、慕道／墓道骨、神佑骨、玉枕骨、文曲骨、品字骨、金骨、天柱骨、玉梁骨、驿马外驰骨、富贵骨等。篇界和逐字校勘见 `research/RESEARCH-NOTE-026-1925-NLC-VOLUME-III-BONE-CHAPTER-PAGE63-TRANSCRIPTION-ANCHOR.md`。

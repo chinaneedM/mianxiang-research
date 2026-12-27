@@ -118,3 +118,5 @@
 《公笃相法》是首要研究底本，不是最终裁判标准。陈公笃对前代相书的纠正也必须逐条核验。当前首例GCA-001“山林位置”尚未找到作者所指的两个俗本具体版本，结论保持未决，见 `research/GONGDU-CORRECTION-AUDIT-REGISTER-R1.md`。
 
 此前制作的五官、十二宫、三停、六府及侧面／3/4面图均重新定位为内部研究工作台草稿，不是正式教材或已验证地图；保留文件，不继续以扩充教学图作为当前主要工作。
+
+- 1925年NLC本卷三第63页骨名正文与第61—69页篇界初步映射见 `research/RESEARCH-NOTE-026-1925-NLC-VOLUME-III-BONE-CHAPTER-PAGE63-TRANSCRIPTION-ANCHOR.md`。
