@@ -945,8 +945,8 @@
 - 哈佛目录：https://id.lib.harvard.edu/alma/990077598360203941/catalog
 - IIIF Manifest：https://iiif.lib.harvard.edu/manifests/view/drs:53261098
 - 第一册卷首、卷一（49页）：https://commons.wikimedia.org/wiki/File:Harvard_drs_53261098_新刊京本風鑑相法人相編_v.1一卷.pdf
-- 第二册卷二（53页）：https://commons.wikimedia.org/wiki/File:Harvard_drs_53261099_新刊京本風鑑相法人相編_v.2二卷.pdf
-- 第三册卷三（50页）：https://commons.wikimedia.org/wiki/File:Harvard_drs_53261100_新刊京本風鑑相法人相編_v.3三卷.pdf
+- 第二册卷二（53页）：https://commons.wikimedia.org/wiki/File:Harvard_drs_53261098_新刋京本風鑑相法人相編_v.2二卷.pdf
+- 第三册卷三（50页）：https://commons.wikimedia.org/wiki/File:Harvard_drs_53261098_新刋京本風鑑相法人相編_v.3三卷.pdf
 - 第一册原始扫描PDF第4页：面部部位图，图题末段可辨“部位总图”，结合卷一十三部位总图歌，暂对应十三部位图；第5页可见男性面相图与“流年运气部位图”。
 - 用途：与1587年NCL-06591十卷本十三部位图、流年图进行直接图版对校；核对卷二“辅骨—辅角”释义及外郊、山林文本。
 - 证据等级：V1原书扫描图版见证；书目元数据为V2-A；数字转录为V4。
@@ -957,7 +957,7 @@
 - 卷一：https://www.shidianguji.com/book/SDZJ0632/chapter/1lctta4h6v0un
 - 卷二：https://www.shidianguji.com/book/SDZJ0632/chapter/1lcttaqlxsoi7
 - 卷一十三部位歌数字转录：“军门捕角边地足”“重眉山林看圣贤”“虎角牛角、辅骨游”等；“捕角／辅角”“虎角／虎眉”需回原页核字。
-- 卷二相关文字：“边地四起”“辅骨隆高”“辅骨，即两辅角方骨是也”；另见“外郊插额，利处山材”（疑为“山林”的OCR）及“外郊在山林之下，有骨按额者”等转录。
+- 卷二相关文字：“边地四起”“辅骨隆高”“辅骨，即两辅角方骨是也”；另见“边庭，在辅角发际之间，立额耸起，插边庭者，主武贵”“驲马连边地，兵权主一方”；另见“外郊插额，利处山材”（疑为“山林”的OCR）及“外郊在山林之下，有骨按额者”等转录。
 - 用途：建立关键词页码索引，回到哈佛原扫描逐字校勘。
 - 证据等级：V4数字文本见证。
 - 限制：数字文本不替代原书扫描；卷一图版、卷二释义须按子文本分层，不可先验视为统一术语系统。
