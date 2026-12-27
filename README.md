@@ -86,3 +86,10 @@
 - `/面相研究/标准脸部底板/女底板-用户最终选定-三视图.webp`
 
 旧的M-R2-A/F-R2-A代号已停用；早期候选已归档。教学图采用“全脸定位＋原图局部放大＋术语说明”。
+
+
+## 首批教学图与侧面局部放大
+
+- 卷一基础教学图v0.4（五官、十二宫、三停、六府）已保存在个人Library：`/面相研究/教学图/卷一基础图层-v0.4/`。
+- 侧面局部放大v0.1（鼻部、口唇与人中、颏部与下颌、耳廓）已保存在个人Library：`/面相研究/教学图/侧面局部放大-v0.1/`。
+- 对应原典、裁切坐标和限制见 `research/GONGDU-VOLUME-1-FIVE-FEATURES-TWELVE-PALACES-THREE-STOPS-TEACHING-MAP-R1.md` 与 `docs/FACE-SIDE-VIEW-LOCAL-ZOOM-DELIVERY-V0.1.md`。
