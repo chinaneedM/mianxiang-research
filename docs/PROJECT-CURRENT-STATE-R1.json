@@ -43,9 +43,9 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-003.2R2 男女R2候选底板统一身份锁定与三视图一致性审查",
-    "summary": "新生成的男性M-R2-A、女性F-R2-A三视图黑白石墨肖像视觉连续性较好，已建立身份锁定规范和视觉审查记录。R2候选比旧SVG更适合写实教学表达，但还不是严格三维配准图或人体测量标准。下一步逐项建立正面／3/4／侧面的关键标志点映射和比例检查，确认后再以R2作为传统部位图层的视觉底板；旧SVG继续保留为可编辑结构底稿。",
-    "next_work_package": "WP-003.3 依据锁定后的R2身份底板建立五官、十二宫、三停、六府等传统部位教学图层"
+    "active_work_package": "WP-003.3 在用户选定的R2男女视觉底板上建立传统部位教学图层",
+    "summary": "用户明确选择此前的男女黑白石墨三视图作为R2视觉基准，后续较不满意的替代图不采用。两张1774×887原始PNG已保存至个人Library的/面相研究/标准脸部底板/，资产清单和SHA-256已写入仓库。R2作为教学参照角色，不是汉族平均脸或审美理想；严格三维配准仍未验证。当前在这套视觉基准上推进五官、十二宫、三停、六府、五星、六曜等传统区域标注。黄金比例与医美交叉研究已建立初步文献计划，暂不将1.618设为审美或命运目标。",
+    "next_work_package": "WP-003.3 完成基础传统区域图层后，进入WP-004观察者一致性和WP-005黄金比例／医美交叉研究"
   },
   "p0": [
     "按M-R2-A与F-R2-A身份指纹逐项检查三视图身份锚点",
@@ -63,7 +63,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "R2图像工作包已建立：身份锁定规范、男女角色视觉指纹、跨视图标志点映射、视觉审查、QA清单和身份保持式图像生成提示模板均已提交。",
+  "last_completed_work_unit": "用户选定此前男女黑白石墨三视图作为R2视觉基准；两张原始PNG已保存到个人Library并建立SHA-256清单。完成黄金比例、面部审美、人群差异、医美和社会结果的初步文献审查与研究计划。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -80,7 +80,12 @@
     "99流年、45气色、24考正、27疾厄、12危险部位之间的完整映射尚未全部校勘",
     "不同卷测量权重并非单一公式，需按用途和版本分别复核",
     "十四种气色名称和部分传统骨名、纹名存在 OCR 疑字",
-    "作者的名人案例、地域归纳和疾病／寿夭断语缺乏独立验证"
+    "作者的名人案例、地域归纳和疾病／寿夭断语缺乏独立验证",
+    "R2男女三视图视觉上作为同一角色，但尚未进行真实三维几何配准和人体测量校准",
+    "R2图像是教学参照角色，不是汉族平均脸、所有民族通用脸或美学理想脸",
+    "黄金比例是否对特定面部比例或审美评价具有独立解释力仍有争议，不可预设为医美目标",
+    "黄金比例与传统三停、五官、五岳、十二宫及命运断语之间尚无可验证关系",
+    "外貌变化是否影响自我感受、社会评价和现实机会，需要控制混杂因素的纵向研究"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -126,7 +131,9 @@
     "docs/FACE-R2-CROSS-VIEW-LANDMARK-MAP-R1.md",
     "docs/FACE-R2-CHARACTER-IDENTITY-FINGERPRINTS.md",
     "docs/FACE-R2-VIEW-ALIGNMENT-QA-CHECKLIST.md",
-    "docs/FACE-R2-IMAGE-GENERATION-PROMPT-R1.md"
+    "docs/FACE-R2-IMAGE-GENERATION-PROMPT-R1.md",
+    "docs/FACE-R2-SELECTED-VISUAL-BASELINE-MANIFEST.md",
+    "research/FACE-GOLDEN-RATIO-AND-TRADITIONAL-PHYSIOGNOMY-PLAN-R1.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -148,7 +155,8 @@
     "WP-002M": "completed_first_pass_volume_twelve",
     "WP-002N": "completed_first_pass_volume_thirteen",
     "WP-002O": "completed_initial_cross_volume_synthesis",
-    "WP-003.3": "queued_traditional_region_layers_after_R2_lock",
-    "WP-003.2R2": "active_identity_lock_and_cross_view_consistency_review"
+    "WP-003.3": "active_traditional_region_layers_on_selected_R2",
+    "WP-003.2R2": "selected_user_preferred_R2_visual_baseplates; geometry_not_verified",
+    "WP-005.1": "initial_literature_screen_and_research_plan_created"
   }
 }
