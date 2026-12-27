@@ -126,3 +126,8 @@ Dclef卷三见：https://dclef.com/xuanxuedocs/神相铁关刀/003《神相铁�
 ## 八、1925年目录／正文一致性问题
 
 1925年NLC扫描PDF第5页可见目录与Commons文件说明页Summary转录不一致；PDF第61页正文直接见《相颧秘诀》。在目录续页第6—7页和正文第62—64页未取得前，不能确认《相骨秘诀》是否属于1925年本。详细证据矩阵见research/RESEARCH-NOTE-022-1925-NLC-TOC-AND-BODY-DISCREPANCY-AUDIT.md。
+
+
+## 九、1925年卷一静态部位直接原页
+
+PDF第22—25页（书内印刷页2—5）直接释山林、丘陵冢墓、边城、日月角、辅角等位置。山林原页读作“头角之鬓突处，耳上高一寸许”，骨高为山、发密为林；丘陵冢墓在山林下一寸许。辅角在日月角旁，形如角，辅乎日月。详见research/RESEARCH-NOTE-023-1925-NLC-VOLUME-I-STATIC-REGION-DEFINITIONS-AND-COORDINATE-RELATIONS.md。
