@@ -48,3 +48,14 @@
 ## 五、WP-003 验收判断
 
 v0.1 教学示意底板和标注规范已建立，达到“初始视觉资产可供讨论和叠加”的验收条件；不代表最终底板体系完成。后续迭代列为 WP-003.2，不阻断当前转入《公笃相法》逐卷学习与校勘。
+
+
+## 六、v0.2 现代标志点叠加稿
+
+新增：
+- `assets/baseplates/male-front-landmarks-v0.2.svg`
+- `assets/baseplates/female-front-landmarks-v0.2.svg`
+
+当前叠加点包括 tr、g、n、prn、sn、ls、sto、li、sl，以及双侧 en、ex、al、ch。标注坐标是基于示意绘图的近似锚点，不能作为实测值。
+
+不在正面图中强行定位 zygion、gonion、pogonion、menton、gnathion 等需要侧面、三维或触诊支持的点。完整定义和限制见 `docs/FACE-LANDMARK-CALIBRATION-R1.md`。
