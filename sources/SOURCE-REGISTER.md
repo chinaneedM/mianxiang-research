@@ -128,3 +128,61 @@
 - 样本：2379人，男性904、女性1475，年龄17—83岁，采自郑州、泰州、南宁。
 - 方法：26个软组织标志点；两次间隔两周的重复标注；78个坐标分量中55个标准差≤1mm，左侧Zygion的z坐标约4.09mm。
 - 使用边界：三个地区不代表全部汉族地区；群体分布有重叠；不同标志点重复性不同。未获原始数据授权前，不生成“汉族平均脸”。
+
+
+## S-013｜黄金比例与自然面部审美系统综述
+
+- Londono J, et al. *Assessment of the golden proportion in natural facial esthetics: A systematic review.*
+- DOI: https://doi.org/10.1016/j.prosdent.2022.04.026
+- PubMed: https://pubmed.ncbi.nlm.nih.gov/35738927/
+- 初步结论：未发现黄金比例与各族群面部评价评分之间显著关联；样本面部高度比例未遵循黄金比例。
+- 使用边界：研究异质性仍需阅读全文和原始研究，不能把单一综述解释为所有比例规律均不存在。
+
+## S-014｜黄金比例与面部审美的批判性综述
+
+- Naini FB. *The golden ratio—dispelling the myth.* Maxillofacial Plastic and Reconstructive Surgery, 2024.
+- DOI: https://doi.org/10.1186/s40902-024-00411-2
+- PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10792139/
+- 初步结论：作者认为没有令人信服的证据支持黄金比例与理想化人体比例或面部美貌有关，也没有证据支持将其用于正颌或面部美容／重建手术规划。
+- 使用边界：作为当前临床方法学反证来源；后续应与其他系统综述并列评估。
+
+## S-015｜跨族群面部测量与黄金比例系统原始数据分析
+
+- Khoshab N, Donnelly MR, Sayadi LR, Vyas RM, Banyard DA. *Historical Tools of Anthropometric Facial Assessment: A Systematic Raw Data Analysis on the Applicability of the Neoclassical Canons and Golden Ratio.*
+- Aesthetic Surgery Journal, 2022;42(1):NP1–NP10.
+- DOI: https://doi.org/10.1093/asj/sjab339
+- PubMed: https://pubmed.ncbi.nlm.nih.gov/34515761/
+- 初步结论：纳入27篇研究、六个族群；多项新古典比例和黄金比例在族群间存在差异，没有任何族群／性别组持续符合全部所谓理想比例。
+- 使用边界：支持人群分层和本地测量，不可直接将欧美常模移植到汉族。
+
+## S-016｜古代与当代面部审美中的神圣比例系统综述
+
+- Chaitanya ASK, et al. *Divine Proportions in the Assessment of Facial Esthetics—Antiquity vs Contemporary: A Systematic Review.*
+- Journal of Indian Orthodontic Society, 2022.
+- DOI: https://doi.org/10.1177/03015742221107218
+- 全文: https://journals.sagepub.com/doi/full/10.1177/03015742221107218
+- 初步结论：14项原始研究中4项报告正相关、10项报告负相关；作者认为神圣比例与面部审美仅存在较弱关联，不是绝对决定因素。
+
+## S-017｜面部审美“新黄金比例”实验研究
+
+- Pallett PM, Link S, Lee K. *New “Golden” Ratios for Facial Beauty.* Vision Research, 2010.
+- DOI: https://doi.org/10.1016/j.visres.2009.11.003
+- PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC2814183/
+- 初步内容：提出眼口垂直距离约占面长36%、双眼间距约占面宽46%等实验性假说，并研究个体面孔空间关系变化与吸引力评分。
+- 使用边界：不能将实验提出的36%／46%误称为经典黄金比例1.618，也不能直接作为临床标准。
+
+## S-018｜外貌与职业成功的近期元分析（工作论文）
+
+- Irsova Z, Havranek T, Bortnikova K, Luskova M, Bartoš F. *Meta-Analysis of Field Studies on Beauty and Professional Success.*
+- 版本日期：2026-12-04（工作论文／预印本状态，尚需核查后续出版情况）。
+- 公开稿：https://meta-analysis.cz/beauty/beauty_2026.pdf
+- 初步内容：汇集192项田野研究、2,958个估计；校正发表偏差后，报告的外貌溢价有所下降；控制测得的认知能力后，职业加权估计不再显示清晰的剩余溢价。
+- 使用边界：这是最新工作论文，不能当作最终共识；但提醒我们区分外貌、能力、教育、职业类型、社会偏见和收入结果。
+
+## S-019｜工作场所的吸引力优势跨学科综述
+
+- Nault KA, Pitesa M, Thau S. *The Attractiveness Advantage At Work: A Cross-Disciplinary Integrative Review.*
+- Academy of Management Annals, online 2020.
+- DOI: https://doi.org/10.5465/annals.2018.0134
+- 初步内容：综合讨论外貌如何影响能力印象、招聘和职业评价，并区分偏好歧视与基于外貌线索的统计性判断。
+- 使用边界：社会印象机制不等于真实能力差异，也不能推出黄金比例或命运因果关系。
