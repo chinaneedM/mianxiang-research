@@ -59,3 +59,14 @@ v0.1 教学示意底板和标注规范已建立，达到“初始视觉资产可
 当前叠加点包括 tr、g、n、prn、sn、ls、sto、li、sl，以及双侧 en、ex、al、ch。标注坐标是基于示意绘图的近似锚点，不能作为实测值。
 
 不在正面图中强行定位 zygion、gonion、pogonion、menton、gnathion 等需要侧面、三维或触诊支持的点。完整定义和限制见 `docs/FACE-LANDMARK-CALIBRATION-R1.md`。
+
+
+## 七、侧面示意稿 v0.1
+
+新增：
+- `assets/baseplates/male-side-landmarks-v0.1.svg`
+- `assets/baseplates/female-side-landmarks-v0.1.svg`
+
+侧面图增加候选 tr、g、n、prn、sn、ls、sto、li、sl、pg、me、t 点位。其坐标仅是示意图上的初始定位，不是人体测量数据。侧面图与正面图尚未完成三维配准，不能直接将两图坐标合并计算。
+
+3/4视图尚未完成；后续须明确其用途为展示空间关系和传统区域，不将其当作精确线性测量视图。
