@@ -1053,3 +1053,77 @@
 - 用途：核查数字文本中插图的类型及其与部位解释的关系，避免把人物场景图误作边庭面部定位图。
 - 证据等级：V4数字文本页面所嵌图像见证；不是已核定的哈佛原扫描页。
 - 限制：哈佛第二册PDF第9页已实际检查，与该Ctext p9图像不匹配；Ctext图像编号和哈佛PDF物理页码不一一对应。边庭段的哈佛原扫描准确页码尚未定位。
+
+
+## S-107｜面部可信度印象准确性的元分析
+
+- Foo Y.Z., Sutherland C.A.M., Burton N.S., Nakagawa S., Rhodes G.
+- “Accuracy in Facial Trustworthiness Impressions: Kernel of Truth or Modern Physiognomy? A Meta-Analysis.”
+- *Personality and Social Psychology Bulletin*. 2022;48(11):1580–1596.
+- DOI：https://doi.org/10.1177/01461672211048110
+- PubMed：https://pubmed.ncbi.nlm.nih.gov/34609231/
+- 主要结果：元分析报告面孔层面准确关联r=.14、观察者层面r=.27；作者认为总体准确度较小，实际应用价值有限，并指出研究的文化覆盖和报告规范问题。
+- 用途：区分观察者共识与判断准确性。
+- 证据等级：V2元分析。
+- 限制：测量可信度判断，不是传统相术吉相或人生结果预测；不能将其相关系数直接外推至其他判断领域。
+
+## S-108｜面孔社会归因的决定因素、后果、准确性与功能综述
+
+- Todorov A., Olivola C.Y., Dotsch R., Mende-Siedlecki P.
+- “Social Attributions from Faces: Determinants, Consequences, Accuracy, and Functional Significance.”
+- *Annual Review of Psychology*. 2015;66:519–545.
+- DOI：https://doi.org/10.1146/annurev-psych-113011-143831
+- PubMed：https://pubmed.ncbi.nlm.nih.gov/25196277/
+- 主要观点：面部社会印象可影响投资、领导者选择等结果；作者指出这些印象的诊断效度被明显夸大。
+- 用途：区分外貌导致的社会待遇与面部真实预测能力。
+- 证据等级：V2综述。
+- 限制：研究对象是现代面孔社会归因，不验证传统相术。
+
+## S-109｜青春期整体外貌吸引力与成年社会经济结果的20年队列研究
+
+- Benzeval M., Green M.J., Macintyre S.
+- “Does Perceived Physical Attractiveness in Adolescence Predict Better Socioeconomic Position in Adulthood? Evidence from 20 Years of Follow Up in a Population Cohort Study.”
+- *PLOS ONE*. 2013;8(5):e63975.
+- DOI：https://doi.org/10.1371/journal.pone.0063975
+- 全文：https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063975
+- 研究：苏格兰西部队列，约15岁时整体外貌吸引力评价与约36岁时的社会经济结果比较。
+- 主要结果：报告外貌评价与部分就业、住房、收入和婚姻指标存在关联；加入职业、婚姻、健康、IQ等变量后，部分关联减弱或不再显著。
+- 用途：为现代外貌社会反馈路径提供纵向队列证据。
+- 证据等级：V2同行评审纵向队列研究。
+- 限制：测量整体外貌而非传统吉相，也非单独面部结构；样本为苏格兰西部队列，不可直接推广到中国人群或传统相术；存在失访、观察者评价和残余混杂限制。
+
+## S-110｜面相判断与“读入面孔”的认知研究
+
+- Hassin R., Trope Y.
+- “Facing Faces: Studies on the Cognitive Aspects of Physiognomy.”
+- *Journal of Personality and Social Psychology*. 2000;78(5):837–852.
+- DOI：https://doi.org/10.1037//0022-3514.78.5.837
+- PubMed：https://pubmed.ncbi.nlm.nih.gov/10821193/
+- 主要发现：面部印象会影响人们对人物文字信息的解释和决策；既有信息也会反过来改变人们对面部特征的感知，并可能造成判断过度自信。
+- 用途：设计盲法，控制事后解释与确认偏差。
+- 证据等级：V2实验心理学研究。
+- 限制：研究认知过程，不直接检验传统相术预测效度。
+
+## S-111｜面部评价研究：发现、方法与挑战（2025综述）
+
+- Todorov A., Oh D., Uddenberg S., Albohn D.N.
+- “Face Evaluation: Findings, Methods, and Challenges.”
+- *Annals of the New York Academy of Sciences*. 2025;1545(1):28–37.
+- DOI：https://doi.org/10.1111/nyas.15293
+- 全文入口：https://nyaspubs.onlinelibrary.wiley.com/doi/10.1111/nyas.15293
+- 主要观点：面部评价存在跨观察者的共同性，但复杂判断中大量有意义变异来自观察者个人以及观察者与具体面孔之间的交互；只看群体平均判断会掩盖个人差异。
+- 用途：为观察者一致性、个人偏好和重复测量设计提供依据。
+- 证据等级：V2同行评审综述。
+- 限制：讨论现代面部评价，不验证传统相术吉凶。
+
+## S-112｜面部特征对第一印象与人格推断的实验研究
+
+- Wolffhechel K. et al.
+- “Interpretation of Appearance: The Effect of Facial Features on First Impressions and Personality.”
+- *PLOS ONE*. 2014;9(9):e107721.
+- DOI：https://doi.org/10.1371/journal.pone.0107721
+- 全文：https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0107721
+- 主要发现：观察者对第一印象有一定共识，但其模型未能可靠地从面部特征或第一印象推断人格特质。
+- 用途：区分第一印象共识与人格预测准确性。
+- 证据等级：V2同行评审实验研究。
+- 限制：研究人格推断，不等于直接检验传统相术的具体人生结果预测。
