@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+<title id="title">成年男性3/4面教学示意底板 v0.1</title>
+<desc id="desc">成年男性东亚语境的3/4面中性线描，用于空间关系教学，不用于精确线性测量，不代表群体平均脸。</desc>
+<rect width="900" height="1100" fill="#fff"/>
+<g id="reference-guides" fill="none" stroke="#8bb7cf" stroke-width="2" stroke-dasharray="10 10" opacity=".45">
+  <path d="M475 100V920"/>
+  <path d="M180 420H740"/>
+  <path d="M180 560H740"/>
+  <path d="M180 680H740"/>
+</g>
+<g id="neck-shoulders" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M370 745C370 825 350 875 305 910C255 940 200 955 145 985"/>
+  <path d="M555 720C555 805 575 870 625 910C675 950 725 965 770 990"/>
+  <path d="M145 985C260 1020 385 1030 505 1020C620 1010 715 1000 770 990"/>
+</g>
+<g id="head-outline" fill="#fff" stroke="#30343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M300 300C330 190 425 125 525 135C625 145 685 225 690 340C694 390 678 430 660 470C648 515 630 575 595 635C560 700 510 755 450 785C390 770 330 730 292 670C260 615 240 545 242 465C244 390 260 335 300 300Z"/>
+</g>
+<g id="hair" fill="#f7f7f7" stroke="#30343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M292 390C275 305 305 220 372 165C430 117 515 102 585 140C650 175 687 240 687 322C660 285 626 260 587 248C550 285 500 303 445 300C390 296 340 320 292 390Z"/>
+  <path d="M340 290C390 265 438 263 480 275C525 286 563 275 590 248" fill="none"/>
+</g>
+<g id="ear-near" fill="#fff" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M276 402C238 382 210 414 220 482C228 542 258 581 292 560C315 545 307 496 295 458C290 434 288 416 276 402Z"/>
+  <path d="M268 427C245 421 240 448 250 477C259 499 277 506 286 488C292 474 278 456 265 452"/>
+  <path d="M253 526C270 540 287 529 289 511"/>
+</g>
+<g id="brows" fill="none" stroke="#30343b" stroke-width="9" stroke-linecap="round">
+  <path d="M328 385C365 356 410 354 448 373"/>
+  <path d="M510 370C541 355 575 360 600 382"/>
+</g>
+<g id="eyes" fill="#fff" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M325 425C355 397 405 395 448 423C414 454 360 455 325 425Z"/>
+  <path d="M510 420C536 400 574 402 599 425C574 449 536 447 510 420Z"/>
+  <ellipse cx="390" cy="425" rx="14" ry="18" fill="#30343b"/>
+  <ellipse cx="556" cy="423" rx="10" ry="15" fill="#30343b"/>
+  <circle cx="394" cy="419" r="4" fill="#fff" stroke="none"/>
+  <circle cx="559" cy="418" r="3" fill="#fff" stroke="none"/>
+</g>
+<g id="nose" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M475 408C486 452 510 495 545 534C562 552 578 561 587 553C595 546 583 530 570 521"/>
+  <path d="M546 534C528 545 520 557 531 566C545 577 570 571 585 558"/>
+  <path d="M530 566C544 573 560 574 572 567"/>
+</g>
+<g id="mouth" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M480 592C502 578 529 580 554 593C538 614 510 621 487 610C478 606 474 599 480 592Z"/>
+  <path d="M480 592C504 601 530 602 554 593"/>
+  <path d="M487 610C507 625 532 626 549 615"/>
+</g>
+<g id="facial-structure" fill="none" stroke="#737982" stroke-width="3" stroke-linecap="round" opacity=".8">
+  <path d="M315 500C330 560 355 605 392 636"/>
+  <path d="M600 470C588 535 567 592 530 635"/>
+  <path d="M350 680C385 715 420 735 450 742C495 725 540 690 565 650"/>
+  <path d="M412 748C430 760 447 766 462 765"/>
+</g>
+<g id="view-note" fill="#5b6470" font-family="Arial, sans-serif" font-size="14">
+  <text x="28" y="1065">成年男性3/4面教学示意 v0.1｜空间关系参考</text>
+  <text x="28" y="1085">3/4视图不用于精确线性测量；非群体常模或审美标准。</text>
+</g>
+</svg>
