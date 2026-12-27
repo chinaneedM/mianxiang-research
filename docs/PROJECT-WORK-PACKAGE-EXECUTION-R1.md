@@ -125,7 +125,7 @@
 
 - 分类：命术中的出生时间分项加权法；不是相术，也不自动等同于四柱八字算法。
 - 本仓库仅保留发现来源、初步版本比较和交接索引；不再将其列为《面相》后续普通“继续”的活跃研究任务。
-- 现存档案：research/RESEARCH-NOTE-017-1946-CHENGGU-TABLE-VARIANT-COLLATION.md、research/RESEARCH-NOTE-019-YUXIAJI-CHENGGU-LINEAGE-LEADS.md、research/RESEARCH-NOTE-020-CHENGGU-CLASSIFICATION-AND-CROSS-PROJECT-HANDOFF.md；来源台账S-053至S-061。
+- 现存档案：research/RESEARCH-NOTE-017-1946-CHENGGU-TABLE-VARIANT-COLLATION.md、research/RESEARCH-NOTE-019-YUXIAJI-CHENGGU-LINEAGE-LEADS.md、research/RESEARCH-NOTE-020-CHENGGU-CLASSIFICATION-AND-CROSS-PROJECT-HANDOFF.md；来源台账S-053至S-055及S-058至S-061；S-056至S-057仍属《面相》GCA-001版本考据。
 - 未来接收项目须重新核验原扫描、版本与文本，不得仅复制本仓库摘要；如纳入《命运／天问》，须作为独立命术旁支，与八字规则并列而非并入八字算法。
 
 ## 六、执行原则
