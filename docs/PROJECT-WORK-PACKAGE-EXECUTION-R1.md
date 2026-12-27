@@ -53,8 +53,9 @@
 - WP-002N（已完成首轮）：卷十三年限限定、部位轻重、古今用神、相法成绩、天道、生机、补遗和五行生化
 - WP-002O（已完成首轮）：十三卷综合审计、传统部位图层总表、测量权重冲突登记、五行生化矩阵和版本／年代疑点台账
 - WP-003.2（首轮已完成）：正面标志点v0.2、男／女侧面标志点v0.1、3/4视图v0.1及现代标志点规范
-- WP-003.2R2（当前）：男女写实三视图身份锁定、视图一致性和标志点映射审查；身份规范见 `docs/FACE-BASEPLATE-R2-IDENTITY-LOCK-SPEC.md`，角色指纹见 `docs/FACE-R2-CHARACTER-IDENTITY-FINGERPRINTS.md`，视图映射见 `docs/FACE-R2-CROSS-VIEW-LANDMARK-MAP-R1.md`，验收清单见 `docs/FACE-R2-VIEW-ALIGNMENT-QA-CHECKLIST.md`，复用提示模板见 `docs/FACE-R2-IMAGE-GENERATION-PROMPT-R1.md`
-- WP-003.3（后续）：在锁定的视觉底板上叠加五官、十二宫、三停、六府、五星、六曜等传统部位层
+- WP-003.2R2（视觉选择完成）：用户选定此前生成的男女黑白石墨三视图作为R2基准；两张PNG已保存至个人Library，资产清单见 `docs/FACE-R2-SELECTED-VISUAL-BASELINE-MANIFEST.md`。R2视觉基准不代表三维几何配准或人体测量标准。
+- WP-003.3（当前）：在用户选定的R2男女底板上建立五官、十二宫、三停、六府、五星、六曜等传统部位层；各传统体系独立标注，不强行统一边界。
+- WP-005.1（初步研究计划已建立）：黄金比例、现代面部审美、医学美容与《公笃相法》传统比例／部位比较；文献和检验路线见 `research/FACE-GOLDEN-RATIO-AND-TRADITIONAL-PHYSIOGNOMY-PLAN-R1.md`。不得预设1.618是完美脸比例、临床目标或命好运势指标。
 - 建立书目版本台账；当前上传 PDF 的具体出版版本仍未确定
 - 对作者提出的风后、达摩、麻衣等历史源流主张独立考证
 
