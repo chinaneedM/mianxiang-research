@@ -43,17 +43,16 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-002K 《公笃相法》卷十相法解释、部位考正与疾厄分类",
-    "summary": "卷七至卷九首轮研读完成。卷七整理男女厄年法与中西／中国地域取法；卷八整理45个气色部位、气与色、十四种颜色、浮沉定色、五行四时及部位应验；卷九整理亲属、婚姻、子女、贵富寿、四维变通模型、卧相与十一图纹相。当前进入卷十，重点核对作者对相法的系统解释、部位考正、医家原有部位图和疾厄类别。",
-    "next_work_package": "WP-002K 完成后进入卷十一危险部位、危险气色、危险眼神与五形兼体"
+    "active_work_package": "WP-002L 《公笃相法》卷十一危险部位、危险气色与五形取法",
+    "summary": "卷十首轮研读完成。已梳理作者对衡真、水镜、希夷、柳庄、铁关刀、大清神鉴等相书的批评；建立形质、精神、气色、声音四大用神；整理医家原有部位图、六经脉络、24个新修考正部位，以及死亡11、流连12、暂时4共27个疾厄分类部位。当前进入卷十一，研究危险部位、危险气色、危险眼神、危险事实、危险死亡转机及五形纯一／兼体。",
+    "next_work_package": "WP-002L 完成后进入卷十二测量活法与部位统率"
   },
   "p0": [
-    "逐页校读卷十《相法解释说》与《部位考正法》",
-    "核对《医家原有部位图》及作者考正部位的定位依据",
-    "建立医家部位、传统运限部位、气色45部位三套图层对照",
-    "整理疾厄死亡类、疾厄流连类、疾厄暂时类的分类结构，明确不作个人医学判断",
-    "检查作者关于五脏六腑、面部区域和疾病对应的历史生理观念及现代证据边界",
-    "继续核对卷十图示和PDF页码"
+    "逐页校读卷十一危险部位详解、危险气色详解、危险眼神详解、危险事实详解和危险死亡转机详解",
+    "核对危险总图各部位名称、边界及其与卷八45气色部位、卷十27疾厄部位的差异",
+    "研读五形纯一取法、五形兼体取法及其权重／组合规则",
+    "区分作者的历史危险判断、可观察形态和医学诊断，不将传统断语用于个人健康或死亡预测",
+    "继续为标准底板建立运限、气色、考正、疾厄、危险等独立传统图层"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -63,7 +62,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "WP-002J 卷九首轮研读完成：整理父母、弟兄、妻妾、子女、贵富禄寿、形质精神声音气色四维变通模型、卧相法及十一图纹相",
+  "last_completed_work_unit": "WP-002K 卷十首轮研读完成：整理作者对前代相书的系统批评、四大用神、医家原有部位图、六经脉络、24考正部位及死亡11／流连12／暂时4共27个疾厄区域",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -96,7 +95,9 @@
     "research/GONGDU-VOLUME-7-STUDY-NOTE-002-RISK-YEARS-AND-REGIONAL-CLASSIFICATION.md",
     "research/GONGDU-VOLUME-8-STUDY-NOTE-001-COMPLEXION-FOURTEEN-COLORS.md",
     "research/GONGDU-COMPLEXION-14-COLOR-REGISTER-R1.md",
-    "research/GONGDU-VOLUME-9-STUDY-NOTE-001-FAMILY-WEALTH-AND-LINES.md"
+    "research/GONGDU-VOLUME-9-STUDY-NOTE-001-FAMILY-WEALTH-AND-LINES.md",
+    "research/GONGDU-VOLUME-10-STUDY-NOTE-001-PART-CORRECTION-AND-DISEASE-CATEGORIES.md",
+    "research/GONGDU-DISEASE-27-REGION-REGISTER-R1.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -113,6 +114,7 @@
     "WP-002H": "completed_first_pass_volume_seven",
     "WP-002I": "completed_first_pass_volume_eight",
     "WP-002J": "completed_first_pass_volume_nine",
-    "WP-002K": "active_volume_ten_explanation_parts_correction_and_disease_categories"
+    "WP-002K": "completed_first_pass_volume_ten",
+    "WP-002L": "active_volume_eleven_danger_regions_and_five_form_classification"
   }
 }
