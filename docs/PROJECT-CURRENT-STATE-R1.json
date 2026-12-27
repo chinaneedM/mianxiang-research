@@ -43,17 +43,17 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-002E 《公笃相法》卷四《达摩六役法》与五形体系",
-    "summary": "卷三首轮研读完成。已拆解达摩相法的相目之神七则、相目之形七则、全身及头面测量权重、五神五眼、时代与地域修订，以及目光三脱、神色三疑。当前进入卷四，研究达摩六役法、杂说、辨正、五形取义和五形变通。",
-    "next_work_package": "WP-002E 完成后进入卷五《骨相图说》"
+    "active_work_package": "WP-002F 《公笃相法》卷五《希夷心相篇》《柳庄诀》《骨相图说》",
+    "summary": "卷四首轮研读完成。已提取达摩六役、孔子三层识人法、心目关系、古今时代差异、内外相、作者对骨相学与中西传播的主张、十三类财富来源和五形变通规则。当前进入卷五，重点研究传统骨相名称、部位、形态描述及其与现代颅颌面解剖的候选对应。",
+    "next_work_package": "WP-002F 完成卷五后进入卷六眼形、目相、声音、神相等专题"
   },
   "p0": [
-    "研读卷四《达摩六役法》，拆解形、心、神、事之间的六种关系及作者解释",
-    "核对卷四杂说、辨正中作者对旧相书的批评与修订",
-    "整理五形取义、五形变通的分类规则，区分传统五行象征与实际形态描述",
-    "卷四完成后进入卷五《骨相图说》，重点建立传统骨名、部位描述与现代颅颌面结构候选映射",
-    "继续核对《公笃相法》版本来源和卷次异文",
-    "迭代男女教学底板的现代标志点、侧面和3/4视图配准"
+    "逐页校读卷五《希夷心相篇》《柳庄诀》《骨相图说》",
+    "建立传统骨名、位置描述、原书图示和现代颅颌面解剖候选结构的对照表",
+    "区分可见骨性轮廓、软组织投影、体态姿势和象征性骨名",
+    "核对陈公笃关于西方骨相学、鬼谷子和跨文化传播的历史说法",
+    "后续进入卷六目形、目相、声音、神相和性情调节等专题",
+    "继续完善男女教学底板的标志点、侧面和3/4视图配准"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -63,7 +63,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "WP-002D 卷三首轮研读完成：校读《麻衣银匙歌》与达摩相法，建立相目之神七则、相目之形七则、全身及头面测量权重、五神五眼、时代与地域修订、目光三脱和神色三疑研究札记",
+  "last_completed_work_unit": "WP-002E 卷四首轮研读完成：整理达摩六役、孔子三层识人法、心目与内外相、古今时代修订、作者对西方骨相学的历史主张、十三类财富来源及五形取义／变通规则",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -83,7 +83,8 @@
     "research/GONGDU-VOLUME-1-STUDY-NOTE-001-PREFACE-AND-PARTS.md",
     "research/GONGDU-VOLUME-1-STUDY-NOTE-002-GENDER-AND-HISTORICAL-STANDARDS.md",
     "research/GONGDU-VOLUME-2-STUDY-NOTE-001-SHISHIFU-AND-JINSUOFU.md",
-    "research/GONGDU-VOLUME-3-STUDY-NOTE-001-DA-MO-MEASUREMENT.md"
+    "research/GONGDU-VOLUME-3-STUDY-NOTE-001-DA-MO-MEASUREMENT.md",
+    "research/GONGDU-VOLUME-4-STUDY-NOTE-001-SIX-ROLES-AND-FIVE-FORMS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -94,6 +95,7 @@
     "WP-003.2": "planned_landmark_calibration_and_layer_overlay",
     "WP-002C": "completed_first_pass_volume_two",
     "WP-002D": "completed_first_pass_volume_three",
-    "WP-002E": "active_volume_four_Dharma_six_役_and_five_forms"
+    "WP-002E": "completed_first_pass_volume_four",
+    "WP-002F": "active_volume_five_Xiyi_Liuzhuang_and_bone_theory"
   }
 }
