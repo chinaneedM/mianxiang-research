@@ -44,15 +44,15 @@
   },
   "current_focus": {
     "active_work_package": "WP-002H 《公笃相法》卷七身体各部位专题",
-    "summary": "卷六首轮研读完成。已整理眼部结构、14类左右目相、目光四露、声音三类、相神、眉相、鼻相和耳相。作者将达摩眼部权重从50%修订至40%，并在同卷提供大量静态形态与动态表现分类。当前进入卷七，研究口、额、颧、发、人中、齿、髭、足、舌、项、脐、肩、乳、腋毛及身体其他部位。",
-    "next_work_package": "WP-002H 完成后进入卷八气色体系"
+    "summary": "卷七前半已研读并建立札记，涉及口、额、颧、发、人中、齿、足、项、脐、腋毛等。后半仍需继续校读肩、乳、玉茎、牝户、谷道、量寿要诀、男女厄年法及中西／地域取法，重点保留历史语境和隐私边界。",
+    "next_work_package": "WP-002H 完成卷七后半后进入卷八气色体系"
   },
   "p0": [
-    "逐页校读卷七口相、额相、颧相、发相、人中、齿相、髭相、足相、舌相、项相、脐相、肩相、乳相、腋毛等章节",
-    "将传统身体部位分类与现代可观察结构分层，不将传统生理解释直接等同现代医学",
-    "审查卷七男女格局和身体判断中的历史性别规范",
-    "完成卷七后进入卷八气色体系，重点研究气色五行四时、真伪和部位关系",
-    "继续完善标准底板的眼、眉、鼻、耳、口等可视化标注层"
+    "完成卷七后半肩、乳、玉茎、牝户、谷道等身体部位章节的文本与隐私审查",
+    "校读量寿要诀及男女厄年法，形式化规则但不用于个人寿命预测",
+    "研读西人各地重要取义法与中国各地重要取法，核查跨文化和地域差异主张",
+    "卷七完成后进入卷八气色体系，建立气色术语、颜色、光泽、部位、四时和干扰因素索引",
+    "继续完善标准底板与传统部位图层映射"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -62,7 +62,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "WP-002G 卷六首轮研读完成：研究目形、目相、目光四露、声音、相神、眉、鼻、耳；确认陈公笃将达摩眼部权重从50%修订为40%，并建立现代候选标志点对照框架",
+  "last_completed_work_unit": "WP-002H 卷七前半首轮研读完成：完成口相、额相、颧相、发相、人中、齿相、髭相、足相、项相、脐相、腋毛等章节的初步分类和时代／隐私审查；卷七后半仍在进行",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -86,7 +86,8 @@
     "research/GONGDU-VOLUME-4-STUDY-NOTE-001-SIX-ROLES-AND-FIVE-FORMS.md",
     "research/GONGDU-BONE-TERM-REGISTER-R1.md",
     "research/GONGDU-VOLUME-5-STUDY-NOTE-001-XIYI-LIUZHUANG-AND-BONE-TYPOLOGY.md",
-    "research/GONGDU-VOLUME-6-STUDY-NOTE-001-EYES-BROWS-NOSE-EARS-VOICE.md"
+    "research/GONGDU-VOLUME-6-STUDY-NOTE-001-EYES-BROWS-NOSE-EARS-VOICE.md",
+    "research/GONGDU-VOLUME-7-STUDY-NOTE-001-MOUTH-FOREHEAD-AND-BODY-PARTS.md"
   ],
   "research_status": {
     "WP-001": "completed",
