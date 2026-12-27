@@ -43,17 +43,17 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-002J 《公笃相法》卷九亲属、婚姻、子女、贵富寿与纹相专题",
-    "summary": "卷七全卷首轮研读完成：除前半身体部位外，已整理男女厄年算法及作者关于欧美国家、中国不同区域的历史性相法分类。卷八首轮研读完成：作者将旧365气色部位删改为45部位，定义气与色、十四种颜色、浮沉定色、五行四时及气色专司区域。当前进入卷九，重点审查亲属、婚姻、子女、贵富寿与纹相判断的历史语境和可验证边界。",
-    "next_work_package": "WP-002J 完成后进入卷十相法解释、部位考正、医家部位图与疾厄分类"
+    "active_work_package": "WP-002K 《公笃相法》卷十相法解释、部位考正与疾厄分类",
+    "summary": "卷七至卷九首轮研读完成。卷七整理男女厄年法与中西／中国地域取法；卷八整理45个气色部位、气与色、十四种颜色、浮沉定色、五行四时及部位应验；卷九整理亲属、婚姻、子女、贵富寿、四维变通模型、卧相与十一图纹相。当前进入卷十，重点核对作者对相法的系统解释、部位考正、医家原有部位图和疾厄类别。",
+    "next_work_package": "WP-002K 完成后进入卷十一危险部位、危险气色、危险眼神与五形兼体"
   },
   "p0": [
-    "逐页校读卷九父母、弟兄、妻妾、子女、断贵、断富、断禄、断寿、变通秘诀、卧相和纹相图说",
-    "拆分亲属与婚姻判断中的传统家庭制度和性别规范，建立现代变量层",
-    "检查作者对财富来源、职位、寿夭等结果的操作性定义和证据缺口",
-    "对纹相图建立独立的面部线条与皮肤纹理标注层，不混入骨相和气色",
-    "继续校勘卷八十四种颜色的疑字及45个气色部位图的具体名称与边界",
-    "继续核查当前 PDF 版本、卷次和目录异文"
+    "逐页校读卷十《相法解释说》与《部位考正法》",
+    "核对《医家原有部位图》及作者考正部位的定位依据",
+    "建立医家部位、传统运限部位、气色45部位三套图层对照",
+    "整理疾厄死亡类、疾厄流连类、疾厄暂时类的分类结构，明确不作个人医学判断",
+    "检查作者关于五脏六腑、面部区域和疾病对应的历史生理观念及现代证据边界",
+    "继续核对卷十图示和PDF页码"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -63,7 +63,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "WP-002H 卷七首轮研读完成（PDF155—176：男女厄年法、中西与中国地域取法）；WP-002I 卷八首轮研读完成（PDF177—193：45个气色部位、气与色、十四色、浮沉定色、五行四时和部位应验）",
+  "last_completed_work_unit": "WP-002J 卷九首轮研读完成：整理父母、弟兄、妻妾、子女、贵富禄寿、形质精神声音气色四维变通模型、卧相法及十一图纹相",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -95,7 +95,8 @@
     "research/GONGDU-VOLUME-7-STUDY-NOTE-001-MOUTH-FOREHEAD-AND-BODY-PARTS.md",
     "research/GONGDU-VOLUME-7-STUDY-NOTE-002-RISK-YEARS-AND-REGIONAL-CLASSIFICATION.md",
     "research/GONGDU-VOLUME-8-STUDY-NOTE-001-COMPLEXION-FOURTEEN-COLORS.md",
-    "research/GONGDU-COMPLEXION-14-COLOR-REGISTER-R1.md"
+    "research/GONGDU-COMPLEXION-14-COLOR-REGISTER-R1.md",
+    "research/GONGDU-VOLUME-9-STUDY-NOTE-001-FAMILY-WEALTH-AND-LINES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -111,6 +112,7 @@
     "WP-002G": "completed_first_pass_volume_six",
     "WP-002H": "completed_first_pass_volume_seven",
     "WP-002I": "completed_first_pass_volume_eight",
-    "WP-002J": "active_volume_nine_family_marriage_children_wealth_longevity_and_lines"
+    "WP-002J": "completed_first_pass_volume_nine",
+    "WP-002K": "active_volume_ten_explanation_parts_correction_and_disease_categories"
   }
 }
