@@ -51,8 +51,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "当前主线仍为WP-002P。GCA-001的版本审计已将1925年国家图书馆本列为唯一直接扫描见证；清代及1913年记录仍为目录线索，责任者、册数和分类存在冲突。继续跨章节核对发现，1925年NLC扫描本PDF第5页目录已辨认出卷三相颧、相面、行动、言语、前生因果、富贵福寿、仙佛鬼神、寿夭、妻财子禄、僧道异相、安逸劳碌、命宫等篇，未列独立《相骨秘诀》；数字转录的《相骨秘诀》属于尚未识别版次的另一文本见证；卷三《相骨秘诀》及卷二《相头秘诀》《相气秘诀》的数字转录把山林、边城、辅角分别用于静态部位、骨相路径、局部骨性隆起、头部形态起势和气色理论。相气篇又提出“气从骨来，色从肉现”；相头篇又称“山林位起”“边城位起”。这些文本层级不能与卷一静态山林点位混并。公笃所称两种俗本仍未识别，GCA-001继续未决。 并行专题WP-007取得新进展：国家图书馆复合扫描含1883年《训真辨妄》序文及“相面、摸骨”第五十二篇目录；1936年黄伯禄编本直接写有“摇骨推命者，谓之摸骨相”及“扪人骨节，决其穷通”，但因早期文本曾大幅删改增补，不能把该段直接上推至1883年。另取得1946年《大杂字不求人》《大杂字万事不求人》两份直接扫描，均收袁天罡题署的年月日时秤骨表及秤骨歌，且存在表格异文。",
-    "next_work_package": "WP-002P继续优先完成1925年《神相铁关刀》PDF第5页目录高清逐栏转录及卷三PDF第61—78页篇名—页码索引，确认是否有独立《相骨秘诀》篇，再追查清代版本；WP-007并行完成两份1946年称骨表的逐项异文校勘（已发现十二月、丑时及多项日期重量不同），拆分《训真辨妄》1883年序文、复合扫描中的重印标记与1936年增补文本，并追查1946年前的称骨实体版本。"
+    "summary": "当前主线仍为WP-002P。GCA-001版本审计已将1925年国家图书馆本列为直接扫描见证；清代及1913年记录仍为目录线索，责任者、册数和分类存在冲突。1925年NLC扫描本卷三目录（PDF第5页）经Commons文件说明页转录确认列有独立《相骨秘诀》，次序在《相颈秘诀》之后、《相身秘诀》之前；PDF第61页为卷三《相颧秘诀》起始，PDF第89页开始卷四，卷三PDF物理页范围为第61—88页。《相骨秘诀》正文精确页码仍待定位；数字转录中的骨名、路径和字形异文须逐字回到1925年原页校勘。当前继续区分静态部位、骨线路径、局部骨性隆起、头部形态起势与气色理论，避免同名混层。公笃所称两种俗本仍未识别，GCA-001结论保持未决。并行WP-007继续摸骨／称骨的历史文献与版本异文研究。",
+    "next_work_package": "WP-002P继续定位1925年NLC本卷三《相骨秘诀》的正文页，获取PDF第62—64页替代影像，逐字对校数字转录与原扫描，并核对Commons目录转录“相观／相颧”异文；随后对照清代1877、1884、1891、1894、1907及1913年绘图本目录和原页，追查公笃所称两种俗本。WP-007并行完成两份1946年称骨表的年干支全表、月日时参数和歌诀异文校勘，追查1946年前的实体版本。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -76,7 +76,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "完成《神相铁关刀》版本目录首轮分级，并扩展至1925年本卷三目录与骨相术语。1925年国家图书馆扫描目录（PDF第5页）卷三篇名尚未高清逐栏确认；对PDF第61—78页卷三正文抽查未找到数字转录《相骨秘诀》骨名清单的明确锚点，故该篇是否属于1925年本暂列未确认；维基文库／Ctext目录另将《相头秘诀》《相气秘诀》列于卷二。维基文库、Ctext、Dclef和VR-D数字转录显示《相骨秘诀》区分驿马骨（辅角横入丘陵冢墓）、金阙玉山骨（从天中顶际分插左右山林）、慕道骨（山林冢墓丰满）、金城骨（边城有骨起）、隐逸骨（山林骨起）；《相头秘诀》又有“山林位起”“边城位起”及“边城起为祖德所司、山林起为风水所发”。这些是骨线、区域隆起和头形状态等不同层级，具体字词仍待1925年扫描原页逐项核验。",
+  "last_completed_work_unit": "重新核验1925年NLC扫描：卷三目录层面确认列有《相骨秘诀》，次序在《相颈秘诀》之后、《相身秘诀》之前；PDF第61页为卷三《相颧秘诀》起始，PDF第89页开始卷四，故卷三PDF物理页范围为第61—88页。此前误判“1925年卷三未列《相骨秘诀》”已撤回。该篇正文精确页码及数字转录逐字对应仍待原页校勘。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -145,10 +145,11 @@
     "1936年《训真辨妄》直接扫描明确记载“摇骨推命者，谓之摸骨相”及“扪人骨节，决其穷通”；因早期版本有大量删改增补，不能将此段无证据地上推到1883年。",
     "1946年两份《大杂字》直接扫描均收年月日时四项加权的秤骨表及秤骨歌；它们存在重量与歌诀异文，算法早于1946年的来源尚未查明。",
     "当前可确认1946年“袁天罡先师神数秤骨”题署已流通，但题署不是袁天罡唐代著作的作者学证据。",
-    "1925年NLC本PDF第5页目录的卷三篇名尚未完成高清逐栏转录；卷三PDF第61—78页正文抽查未找到数字转录《相骨秘诀》骨名清单的明确锚点，不能再称该篇已由1925年本直接确认。",
     "1946年两份《大杂字》称骨表已确认多个重量异文：十二月、丑时及十九、二十、廿一、廿二、廿七、廿九日均存在不同著录；歌诀部分还有重复／跳号待校。",
-    "1925年NLC本卷三目录未列独立《相骨秘诀》；数字转录中的《相骨秘诀》与该版存在编排差异，底本和版本来源尚待识别。",
-    "数字转录《神相铁关刀》卷三《相骨秘诀》可能属于不同版次或后续编排；不能将其骨名清单当作1925年国家图书馆本的直接正文。"
+    "1925年NLC本卷三目录列有《相骨秘诀》，但正文精确PDF页码尚未定位；PDF第62—64页当前读取渠道图像访问失败，需获取替代影像。",
+    "Commons目录转录将卷三首篇记作“相观秘诀”，而PDF第61页正文篇题可辨作“相颧秘诀”；需回到高清目录原页核定字形。",
+    "1925年NLC本卷三目录转录与维基文库数字文本的子篇标题数量／名称存在差异；需判断是目录省略、篇内分节、OCR差异还是不同文本层次。",
+    "1925年NLC本卷三PDF物理页范围为第61—88页，卷四从第89页开始；PDF物理页码与书内印刷页码必须分别记录。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -212,7 +213,8 @@
     "research/RESEARCH-NOTE-013-SHENXIANG-TIEGUANDAO-EDITION-RECORDS-AND-EVIDENCE-GRADES.md",
     "research/RESEARCH-NOTE-014-TIEGUANDAO-BONE-TERMS-AND-HEAD-MORPHOLOGY.md",
     "research/RESEARCH-NOTE-016-MOGU-CHENGGU-REPUBLICAN-ERA-PRINT-WITNESSES.md",
-    "research/RESEARCH-NOTE-017-1946-CHENGGU-TABLE-VARIANT-COLLATION.md"
+    "research/RESEARCH-NOTE-017-1946-CHENGGU-TABLE-VARIANT-COLLATION.md",
+    "research/RESEARCH-NOTE-018-1925-NLC-VOLUME-III-TOC-AND-PAGE-MAP.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -240,7 +242,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "GCA-001 historical edition audit active; 1925 NLC TOC and volume III page mapping under direct scan re-audit; bone-section attribution to this edition not confirmed",
+    "WP-002P": "GCA-001 active; 1925 NLC volume III TOC confirms standalone 相骨秘诀; volume III PDF pages 61-88, volume IV starts page 89; exact bone chapter body page and wording still pending",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_application_and_cross_disciplinary_studies_after_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
