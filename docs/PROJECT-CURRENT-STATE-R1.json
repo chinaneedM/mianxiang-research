@@ -8,9 +8,11 @@
     {
       "title": "公笃相法",
       "format": "user_uploaded_pdf",
-      "status": "available_in_conversation",
-      "priority": "primary_initial_text",
-      "repository_copy": false
+      "status": "active_primary_study_text",
+      "priority": "first_core_learning_text",
+      "repository_copy": false,
+      "study_protocol": "docs/GONGDU-STUDY-PROTOCOL-R1.md",
+      "initial_study_note": "research/GONGDU-VOLUME-1-STUDY-NOTE-001-PREFACE-AND-PARTS.md"
     }
   ],
   "execution_policy": {
@@ -41,17 +43,18 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-003 标准脸部底板规范与首版设计",
-    "summary": "《公笃相法》目录和十三卷结构已建立；卷一部位证明法、卷三测量分数、卷五骨相、卷八气色、卷十部位考正、卷十二测量、卷十三古今用神已列为重点研究模块。上传PDF具体版本尚未识别。当前开始制定现代男女教学底板的标志点、视角、分层标注与人群适用规范。",
-    "next_work_package": "WP-002B《公笃相法》逐卷页码索引与版本异文持续校勘"
+    "active_work_package": "WP-002B 《公笃相法》卷一系统研读与逐章索引",
+    "summary": "《公笃相法》确立为第一本核心学习底本。已完成序言、相法有益引证、流年运限与起运口诀、部位证明法、五官、四渎、十二宫、六府三才三停、五星六曜等目录和前段内容的首轮结构研读；已交付男女正面 SVG 教学底板 v0.1。当前继续卷一逐章校读，特别是作者对前代相书的批评、部位定位依据和男女格局中的时代性判断。",
+    "next_work_package": "WP-002B 后续：完成卷一剩余章节及卷二《麻衣石室赋批注》"
   },
   "p0": [
-    "完成现代男女教学底板第一版（明确为示意图而非汉族平均脸）",
-    "建立正面、侧面、3/4视图和现代标志点标注层",
-    "将《公笃相法》三停、五官、十二宫、六府、五星、六曜等原典图层逐项叠加",
-    "继续建立《公笃相法》逐卷章节页码索引与版本异文",
-    "重点校勘卷三达摩测量权重、卷五骨相图说、卷八气色、卷十部位考正、卷十二测量活法",
-    "追溯风后、达摩、麻衣、希夷等历史源流主张"
+    "逐项校读《公笃相法》卷一剩余章节并建立 PDF 页码索引",
+    "核对作者对达摩、麻衣、希夷、水镜、柳庄及清代相书的批评依据",
+    "完成《部位证明法》14条定位规则的原文、图示和术语对照",
+    "分析五官、四渎、十二宫、六府、三才、三停、五星、六曜各自的历史含义与内部逻辑",
+    "对男格、女格、婚姻、子女、贵贱等判断进行历史语境审查和现代变量拆解",
+    "持续校勘《公笃相法》当前 PDF 版本来源和异文",
+    "迭代男女底板的标志点、侧面和3/4视图配准与图层规范"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -61,21 +64,31 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "WP-002A《公笃相法》结构与版本初审完成：确认上下篇十三卷、目录主题、1922年自序署款、部位证明法、卷三测量权重和版本未定状态；新增底板标志点规范",
+  "last_completed_work_unit": "WP-003.1 完成：男、女正面 SVG 教学示意底板、三视图视觉草稿及底板说明；完成《公笃相法》卷一序言、部位证明法和基础部位体系首轮研读札记",
   "unresolved": [
-    "完成《公笃相法》全书目录与实际页序核对",
-    "查明当前 PDF 版本、底本和出版／影印信息",
-    "逐项整理传统骨相／骨格术语，区分古籍解释与现代颅颌面解剖",
-    "审查汉族内部及中国不同人群的面部形态学研究方法和样本代表性",
-    "制定底板第一版的参考范围、标志点与图层标准"
+    "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
+    "卷一部分 OCR 字词需按高清原页逐项校对",
+    "作者关于风后、达摩等相术源流的叙述尚未独立证实",
+    "部位证明法的14条定位规则尚未完成全表校勘与观察者一致性检验",
+    "男女教学底板 v0.1 尚未完成现代标志点专家校准",
+    "需要获取有授权的中国汉族三维面部数据，才能讨论群体常模"
   ],
   "recent_research_notes": [
-    "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md"
+    "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
+    "research/RESEARCH-NOTE-002-APPEARANCE-FIRST-IMPRESSION-BONE-COMPLEXION.md",
+    "research/RESEARCH-NOTE-003-PHYSIOGNOMY-PERSON-PERCEPTION-AND-ACCURACY.md",
+    "research/RESEARCH-NOTE-004-HISTORICAL-CONTEXT-AND-PUBLIC-FIGURE-CASES.md",
+    "research/RESEARCH-NOTE-005-CROSS-METHOD-PERSON-CASE-STUDY.md",
+    "research/RESEARCH-NOTE-006-GONGDU-MEASUREMENT-AND-BASEPLATE-RELEVANCE.md",
+    "research/RESEARCH-NOTE-007-BASEPLATE-V0.1-DELIVERY.md",
+    "research/GONGDU-VOLUME-1-STUDY-NOTE-001-PREFACE-AND-PARTS.md"
   ],
   "research_status": {
     "WP-001": "completed",
     "WP-002A": "completed_initial_structure_and_edition_audit",
-    "WP-002B": "ongoing_chapter_page_index_and_variant_collation",
-    "WP-003": "active"
+    "WP-002B": "active_volume_one_chapter_study_and_page_index",
+    "WP-003": "active",
+    "WP-003.1": "completed_initial_male_female_teaching_baseplate_draft",
+    "WP-003.2": "planned_landmark_calibration_and_layer_overlay"
   }
 }
