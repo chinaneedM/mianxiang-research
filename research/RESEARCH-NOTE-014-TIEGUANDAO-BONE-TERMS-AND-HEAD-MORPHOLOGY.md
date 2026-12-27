@@ -130,4 +130,4 @@ Dclef卷三见：https://dclef.com/xuanxuedocs/神相铁关刀/003《神相铁�
 
 ## 九、1925年卷一静态部位直接原页
 
-PDF第22—25页（书内印刷页2—5）直接释山林、丘陵冢墓、边城、日月角、辅角等位置。山林原页读作“头角之鬓突处，耳上高一寸许”，骨高为山、发密为林；丘陵冢墓在山林下一寸许。辅角在日月角旁，形如角，辅乎日月。详见research/RESEARCH-NOTE-023-1925-NLC-VOLUME-I-STATIC-REGION-DEFINITIONS-AND-COORDINATE-RELATIONS.md。
+PDF第22—25页（书内印刷页2—5）直接释山林、丘陵冢墓、边城、日月角、辅角等位置。山林原页读作“头角之耸突处，从耳上高二寸许”，骨高为山、发密为林；丘陵冢墓在山林下一寸许。辅角在日月角旁，形如角，辅乎日月。详见research/RESEARCH-NOTE-023-1925-NLC-VOLUME-I-STATIC-REGION-DEFINITIONS-AND-COORDINATE-RELATIONS.md。

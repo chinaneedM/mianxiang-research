@@ -73,7 +73,7 @@
 - 《公笃相法》十三卷首轮研读、结构提取和综合审计均已完成首轮；不等于完整校勘、理论理解或预测效验。
 - 1925年NLC本目录／正文不一致审计见 `research/RESEARCH-NOTE-022-1925-NLC-TOC-AND-BODY-DISCREPANCY-AUDIT.md`；《相骨秘诀》是否属于该版暂列未确认。页码锚点见 `research/RESEARCH-NOTE-018-1925-NLC-VOLUME-III-TOC-AND-PAGE-MAP.md`。
 - GCA-001跨卷对照见 `research/RESEARCH-NOTE-024-GCA-001-SHANLIN-CROSS-VOLUME-COORDINATE-COMPARISON.md`：卷一静态山林定位与卷五骨相路径分开核对。
-- 1925年本卷一PDF第22—25页的山林、丘陵冢墓、边城、日月角、辅角直接定义见 `research/RESEARCH-NOTE-023-1925-NLC-VOLUME-I-STATIC-REGION-DEFINITIONS-AND-COORDINATE-RELATIONS.md`；已更正“耳上高一寸许”。
+- 1925年本卷一PDF第22—25页的山林、丘陵冢墓、边城、日月角、辅角直接定义见 `research/RESEARCH-NOTE-023-1925-NLC-VOLUME-I-STATIC-REGION-DEFINITIONS-AND-COORDINATE-RELATIONS.md`；已将山林高度读数恢复为“从耳上高二寸许”；其后丘陵冢墓“在山林下一寸许”是另一项相对距离，详见研究札记025。
 - 《贩书偶记》卷十原书扫描已直接著录1877年大经堂巾箱本；这是书目来源见证，原书尚待追查，详见 `research/RESEARCH-NOTE-013-SHENXIANG-TIEGUANDAO-EDITION-RECORDS-AND-EVIDENCE-GRADES.md`。
 - WP-007A新增《吴越备史》摸骨叙事及《太平广记》多条操作见证，见 `research/RESEARCH-NOTE-021-TACTILE-BONE-READING-HISTORICAL-OPERATIONS-AND-TEXTUAL-WITNESSES.md`。
 - 已有男女三视图、五官／十二宫／三停／六府及局部放大图，统一保留为内部研究工作台草稿，不是正式教材、标准脸常模或已验证面相地图。
