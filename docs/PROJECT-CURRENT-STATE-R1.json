@@ -43,17 +43,17 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-002C 《公笃相法》卷二《麻衣石室赋批注》逐条研读",
-    "summary": "已完成卷一首轮研读和页码锚点。卷一最重要发现包括：作者明确批评旧相书部位混乱；尝试用医学、数学等资料考正部位；承认时代变化会改变男女格局标准，并在女格推论中明确提及女性求学、从政、实业、独立不嫁等新社会角色；同时保留旧式刑克、寿夭、贵贱判断，需历史语境审查与独立验证。现转入卷二，重点分析陈公笃如何逐条批注《麻衣石室赋》、指出旧法错误并提出自己的修订。",
-    "next_work_package": "WP-002C 完成卷二后进入卷三《麻衣银匙歌》与达摩相法测量体系"
+    "active_work_package": "WP-002D 《公笃相法》卷三《麻衣银匙歌》与达摩相法",
+    "summary": "卷一首轮研读完成，确认陈公笃明确讨论古今女性社会角色变化并尝试修订旧法；卷二《麻衣石室赋批注》《麻衣金锁赋》首轮研读完成，梳理骨格、气色、精神、声音、形格、筋骨、纹络六维体系及作者多处“不验”“不确”批注。当前进入卷三，重点重建达摩相法的测量分数、五来、五神五眼及形神音气关系。",
+    "next_work_package": "WP-002D 完成卷三测量体系后进入卷四五形、卷五骨相图说"
   },
   "p0": [
-    "逐条研读卷二《麻衣石室赋批注》，建立原文、陈公笃批注、作者自订规则和现代审查四栏对照",
-    "核查作者批评旧说的证据与历史来源，区分文献依据和个人经验",
-    "提取卷二骨格、气色、精神、声音、形格、筋骨等综合判断结构",
-    "卷二完成后进入卷三，重点重建达摩相法测量分数和起运口诀",
-    "继续核对当前 PDF 版本来源和异文",
-    "迭代男女底板的现代标志点、侧面和3/4视图配准"
+    "逐页校读卷三《麻衣银匙歌》与达摩相法，建立完整页码索引",
+    "重建卷三全身测量分数、头面测量分数及五来规则",
+    "分析五神、五眼与形神音气等术语，区分原典概念与现代心理学变量",
+    "将传统测量权重与现代人体测量学区分，检查其内部一致性和可复算性",
+    "继续校核《公笃相法》版本来源和卷次异文",
+    "后续研读卷四五形、卷五骨相图说，建立传统骨相术语表"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -63,7 +63,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "WP-002B 卷一首轮研读完成：PDF第5—24页建立页码锚点，完成序言、部位证明法、五官四渎十二宫、六府三才三停、男女格局、时代修订与富贵乘法首轮分析；WP-003.1 男女底板 v0.1 已完成",
+  "last_completed_work_unit": "WP-002C 卷二首轮研读完成：逐页研读《麻衣石室赋批注》与《麻衣金锁赋》，提取骨格气色、六维观察体系、作者对旧说的修订、时代适用性与原文异议",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -81,7 +81,8 @@
     "research/RESEARCH-NOTE-006-GONGDU-MEASUREMENT-AND-BASEPLATE-RELEVANCE.md",
     "research/RESEARCH-NOTE-007-BASEPLATE-V0.1-DELIVERY.md",
     "research/GONGDU-VOLUME-1-STUDY-NOTE-001-PREFACE-AND-PARTS.md",
-    "research/GONGDU-VOLUME-1-STUDY-NOTE-002-GENDER-AND-HISTORICAL-STANDARDS.md"
+    "research/GONGDU-VOLUME-1-STUDY-NOTE-002-GENDER-AND-HISTORICAL-STANDARDS.md",
+    "research/GONGDU-VOLUME-2-STUDY-NOTE-001-SHISHIFU-AND-JINSUOFU.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -90,6 +91,7 @@
     "WP-003": "active",
     "WP-003.1": "completed_initial_male_female_teaching_baseplate_draft",
     "WP-003.2": "planned_landmark_calibration_and_layer_overlay",
-    "WP-002C": "active_volume_two_Mayi_ShiShiFu_annotations"
+    "WP-002C": "completed_first_pass_volume_two",
+    "WP-002D": "active_volume_three_Mayi_Yinshi_and_Dharma_method"
   }
 }
