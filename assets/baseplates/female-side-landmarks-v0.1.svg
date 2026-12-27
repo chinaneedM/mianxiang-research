@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+<title id="title">成年女性侧面教学示意底板 v0.1</title>
+<desc id="desc">成年女性东亚语境的侧面中性线描示意，包含独立现代软组织标志点组。非汉族群体平均脸、非测量常模。</desc>
+<rect width="900" height="1100" fill="#fff"/>
+<g id="reference-guides" fill="none" stroke="#8bb7cf" stroke-width="2" stroke-dasharray="10 10" opacity=".55">
+  <path d="M590 110V900"/>
+  <path d="M250 420H720"/>
+  <path d="M250 500H720"/>
+  <path d="M250 550H720"/>
+  <path d="M250 610H720"/>
+</g>
+<g id="neck-shoulders" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M410 620C420 715 412 805 365 855C325 895 260 920 180 960"/>
+  <path d="M570 640C560 730 568 815 615 865C655 910 715 935 770 970"/>
+  <path d="M180 960C300 1015 445 1030 585 1015C665 1005 730 988 770 970"/>
+</g>
+<g id="head-outline" fill="#fff" stroke="#30343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M545 248C579 294 590 350 590 390C590 412 602 439 620 466C633 486 646 499 642 512C638 522 624 527 612 530C628 539 638 550 632 562C627 573 613 578 602 581C610 598 612 615 600 630C583 650 556 661 526 667C497 672 472 665 451 650C428 633 411 610 400 580C367 570 337 548 315 512C290 473 281 421 285 365C290 292 324 220 380 174C426 139 486 131 526 157C541 177 549 209 545 248Z"/>
+</g>
+<g id="hair" fill="#f7f7f7" stroke="#30343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M545 248C559 200 541 157 506 132C461 100 393 116 348 158C304 200 282 267 285 352C301 307 322 272 349 246C393 262 445 272 493 260C516 255 533 251 545 248Z"/>
+  <path d="M349 246C393 262 445 272 493 260" fill="none"/>
+</g>
+<g id="ear" fill="#fff" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M412 394C385 367 354 389 353 432C352 476 373 515 404 517C430 518 443 490 437 456C433 431 428 409 412 394Z"/>
+  <path d="M400 414C381 404 372 427 379 451C385 471 400 482 414 470C424 460 416 442 404 436"/>
+  <path d="M394 489C404 497 417 492 420 480"/>
+</g>
+<g id="brow-eye" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M548 395C565 384 584 384 597 393"/>
+  <path d="M548 426C565 412 587 413 599 427C585 440 563 441 548 426Z" fill="#fff"/>
+  <ellipse cx="577" cy="427" rx="8" ry="12" fill="#30343b"/>
+  <circle cx="580" cy="422" r="3" fill="#fff" stroke="none"/>
+</g>
+<g id="nose-mouth" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M590 407C602 432 611 458 630 485C640 498 645 507 635 515C625 521 613 519 605 513"/>
+  <path d="M605 513C613 509 620 509 628 512"/>
+  <path d="M612 530C623 526 634 531 638 539"/>
+  <path d="M613 547C625 543 636 548 634 557C627 563 617 562 610 557"/>
+  <path d="M610 557C620 569 622 581 617 593"/>
+</g>
+<g id="facial-structure" fill="none" stroke="#737982" stroke-width="3" stroke-linecap="round" opacity=".8">
+  <path d="M470 595C492 614 520 620 545 611"/>
+  <path d="M462 634C485 645 511 646 535 637"/>
+  <path d="M405 547C423 566 442 578 464 583"/>
+</g>
+<g id="modern-landmarks" font-family="Arial, sans-serif">
+  <g fill="#16718a" stroke="#fff" stroke-width="2">
+    <circle id="lm-tr" cx="545" cy="248" r="7"/>
+    <circle id="lm-g" cx="590" cy="393" r="7"/>
+    <circle id="lm-n" cx="590" cy="407" r="7"/>
+    <circle id="lm-prn" cx="642" cy="499" r="7"/>
+    <circle id="lm-sn" cx="605" cy="513" r="7"/>
+    <circle id="lm-ls" cx="612" cy="530" r="7"/>
+    <circle id="lm-sto" cx="613" cy="547" r="7"/>
+    <circle id="lm-li" cx="613" cy="557" r="7"/>
+    <circle id="lm-sl" cx="617" cy="580" r="7"/>
+    <circle id="lm-pg" cx="600" cy="630" r="7"/>
+    <circle id="lm-me" cx="526" cy="667" r="7"/>
+    <circle id="lm-t" cx="353" cy="432" r="7"/>
+  </g>
+  <g fill="#14566b" font-size="15" font-weight="bold">
+    <text x="555" y="240">tr*</text><text x="600" y="388">g</text><text x="600" y="412">n</text>
+    <text x="652" y="499">prn</text><text x="614" y="506">sn</text><text x="622" y="528">ls</text>
+    <text x="623" y="547">sto</text><text x="623" y="561">li</text><text x="627" y="584">sl</text>
+    <text x="610" y="632">pg</text><text x="536" y="680">me</text><text x="341" y="422">t</text>
+  </g>
+  <g fill="#5b6470" font-size="13">
+    <text x="28" y="1065">现代软组织标志点示意层 v0.1｜成年女性侧面</text>
+    <text x="28" y="1085">点位为线稿定位草案，未经人体测量校准；非群体常模。</text>
+  </g>
+</g>
+</svg>
