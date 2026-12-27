@@ -44,8 +44,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "项目重新确立研究优先：先把面相学的历史源流、核心概念、主要典籍、流派差异和理论结构搞清楚，再进入正式教学、论文、医美应用。十三卷首轮研读仅是初步结构提取，不等于理解完成。用户选定男女底板和已制作的正面／侧面／3/4面图均保留为内部研究工作台，不作为正式教学材料。当前首个审计案例GCA-001为陈公笃对“山林”位置的纠正；现有《神相全编》《柳庄相法》转录只能提供部分对照，尚未找到他所指两个俗本的具体版本和图版，故结论保持未决。",
-    "next_work_package": "完成GCA-001版本与图版取证，再按同一模板审计三停、六府、五官、十二宫及陈公笃对麻衣／达摩／希夷／柳庄等人的其他修订"
+    "summary": "当前主线为WP-002P。GCA-001已取得《神相铁关刀》民国十四年（1925）国家图书馆藏扫描本：书目记秦慎安校勘、文明书局发行；数字扫描122页，侧面图与卷一《辨相面刻误秘旨》分别标注山林、边城、辅角。该本证明1925年文本状态，不等于清代早期版本，也未识别公笃所说两种俗本。早期书目出现1877、1884、1891、1894、1907等不同刻本线索，须取得实物或可靠影印后逐本比对。GCA-001保持未决。",
+    "next_work_package": "继续完成GCA-001：优先获取1877／1884／1891／1894等清代刻本的扫描或馆藏书目影像，核对山林、边城、辅角原文与图版，识别公笃所指两种俗本；其后按同一模板审计三停、六府、五官、十二宫及陈公笃对麻衣／达摩／希夷／柳庄等规则的修订。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -65,7 +65,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "GCA-001“山林位置”审计发现《神相铁关刀》卷一《辨相面刻误秘旨》提供具体定义：头角耸突处、耳上约二寸，另将边城和辅角分别定位；其正面／侧面图也分别标注三者。这部分支持三者应区分，但公笃“鬓发曲处”与铁关刀具体位置是否完全重合、公笃所指两种俗本究竟是哪两本，仍未解决。",
+  "last_completed_work_unit": "GCA-001取得首个可直接检查的历史扫描见证：国家图书馆藏《神相铁关刀》民国十四年（1925）本（秦慎安校勘、文明书局发行；数字扫描122页，馆藏号MG/B992.3/25）。PDF第22页（书内印刷第2页）《辨相面刻误秘旨》载山林“头角之耸突处、从耳上高二寸许”，并另释边城在额角发际旁、辅角在日月角旁；PDF第9页（书内印刷第3页）侧面图分别标注三者。此为1925版本的直接证据；与公笃“鬓发曲处”是否同一边界、清代早期版本是否一致及两种俗本身份仍未解决。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -77,7 +77,7 @@
     "卷七中西与中国地域取法是作者基于照片和人物事迹的历史归纳，缺乏代表性样本与盲法验证",
     "卷八十四种颜色中的黄类别种、黑类别种及第十四种颜色名称仍需高清原页和异本复核",
     "卷八45个气色部位图的全部标签和边界尚未完成逐项索引",
-    "《公笃相法》具体出版版本及当前338页PDF所据底本尚未确认",
+    "当前可访问的Library同名《公笃相法》PDF为178个PDF页；旧项目记录曾称338个物理页，两者是否同一文件、不同扫描或分页口径尚未确认，需先建立文件版本对应关系。",
     "自序署民国十一年与补遗“丙子之春”可能存在年代差异，需核查后期增补或版本拼合",
     "99流年、45气色、24考正、27疾厄、12危险部位之间的完整映射尚未全部校勘",
     "不同卷测量权重并非单一公式，需按用途和版本分别复核",
@@ -95,9 +95,10 @@
     "《神相全编》现有数字文本把山林置于额部语境，但未明确给出山林与辅角的精确边界",
     "《柳庄相法》现有数字转录不足以证明山林的精确位置，需查可靠版本和图版",
     "所有已制作教学图均重新定位为内部研究工作台草稿，不代表已验证的面相地图",
-    "GCA-001已找到《神相铁关刀》一条部分支持的对照，但其清代具体版本和原刻图版仍待核验",
-    "《神相铁关刀》“头角耸突处、耳上约二寸”与《公笃相法》“鬓发曲处”是否同一范围尚未通过图版定位",
-    "公笃所说的两种将山林置于辅角之侧或边城之上的俗本尚未明确识别"
+    "GCA-001已找到1925年国家图书馆藏《神相铁关刀》扫描本；清代早期刻本原页和版本异文仍待核验。",
+    "1925年《神相铁关刀》侧面图已标注山林、边城、辅角；其“头角耸突处、耳上约二寸”与《公笃相法》“鬓发曲处”是否同一范围仍未通过对照图版定位。",
+    "公笃所说的两种将山林置于辅角之侧或边城之上的俗本尚未明确识别",
+    "《神相铁关刀》已有1925年国家图书馆扫描本，但清代早期刻本（目录线索含1877、1884、1891、1894、1907）尚未取得原页，不能据1925本回推清代各版本完全相同。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -153,13 +154,14 @@
     "docs/FACE-THREEQUARTER-VIEW-LOCAL-ZOOM-DELIVERY-V0.1.md",
     "research/RESEARCH-NOTE-009-GONGDU-REGION-PROOF-METHOD-AND-CLASSICAL-COMPARISON.md",
     "docs/FACE-RESEARCH-FIRST-ROADMAP-R1.md",
-    "research/GONGDU-CORRECTION-AUDIT-REGISTER-R1.md"
+    "research/GONGDU-CORRECTION-AUDIT-REGISTER-R1.md",
+    "research/RESEARCH-NOTE-010-GCA-001-1925-NLC-WITNESS-AND-EDITION-LEADS.md"
   ],
   "research_status": {
     "WP-001": "completed",
     "WP-002A": "completed_initial_structure_and_edition_audit",
     "WP-002B": "completed_first_pass_volume_one",
-    "WP-003": "active",
+    "WP-003": "deferred_after_initial_internal_visual_workbench_assets",
     "WP-003.1": "completed_initial_male_female_teaching_baseplate_draft",
     "WP-003.2": "completed_first_pass_front_side_threequarter_and_landmark_drafts",
     "WP-002C": "completed_first_pass_volume_two",
@@ -175,12 +177,12 @@
     "WP-002M": "completed_first_pass_volume_twelve",
     "WP-002N": "completed_first_pass_volume_thirteen",
     "WP-002O": "completed_initial_cross_volume_synthesis",
-    "WP-003.3": "active_full_face_overview_and_zoomed_detail_layer_workflow",
+    "WP-003.3": "deferred_pending_WP-002P_textual_and_theoretical_audit",
     "WP-003.2R2": "user_selected_exact_webp_baseplates_locked; retired_aliases_archived",
     "WP-005.1": "initial_literature_screen_and_research_plan_created",
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
-    "WP-003.3C": "deferred_until_core_textual_and_theoretical_audit",
+    "WP-003.3C": "deferred_until_WP-002P_audit_complete",
     "WP-002P": "active_Gongdu_correction_claims_evidence_audit",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_application_and_cross_disciplinary_studies_after_foundation"
