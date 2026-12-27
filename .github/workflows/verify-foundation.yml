@@ -33,6 +33,8 @@ jobs:
           paths = [
               "assets/baseplates/male-front-schematic-v0.1.svg",
               "assets/baseplates/female-front-schematic-v0.1.svg",
+              "assets/baseplates/male-front-landmarks-v0.2.svg",
+              "assets/baseplates/female-front-landmarks-v0.2.svg",
           ]
           for path in paths:
               root = ET.parse(path).getroot()
