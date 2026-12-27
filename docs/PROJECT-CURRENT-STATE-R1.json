@@ -37,7 +37,12 @@
       "年龄",
       "性别及相关生物形态差异",
       "个体差异",
-      "测量与成像条件"
+      "测量与成像条件",
+      "父母／家族来源",
+      "出生地与成长地",
+      "长期居住地与迁徙经历",
+      "世代与年龄阶段",
+      "拍摄与成像条件"
     ],
     "future_expansion": "中国其他民族及不同国家／地区人群，按数据和研究问题逐步扩展",
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
@@ -98,7 +103,11 @@
     "GCA-001已找到1925年国家图书馆藏《神相铁关刀》扫描本；清代早期刻本原页和版本异文仍待核验。",
     "1925年《神相铁关刀》侧面图已标注山林、边城、辅角；其“头角耸突处、耳上约二寸”与《公笃相法》“鬓发曲处”是否同一范围仍未通过对照图版定位。",
     "公笃所说的两种将山林置于辅角之侧或边城之上的俗本尚未明确识别",
-    "《神相铁关刀》已有1925年国家图书馆扫描本，但清代早期刻本（目录线索含1877、1884、1891、1894、1907）尚未取得原页，不能据1925本回推清代各版本完全相同。"
+    "《神相铁关刀》已有1925年国家图书馆扫描本，但清代早期刻本（目录线索含1877、1884、1891、1894、1907）尚未取得原页，不能据1925本回推清代各版本完全相同。",
+    "尚未建立真实人物照片样本框；需先确定研究问题、目标人群、地区操作定义和纳入标准，再开始筛选。",
+    "公众人物照片的出生地、家族来源、成长地和长期居住地必须分开核实；资料不足者不得被归入南方／北方或具体族群比较组。",
+    "中国南北面部差异不能由秦岭—淮河线或少数名人照片直接定义；需使用具体地区样本并报告组内变异与分布重叠。",
+    "国际比较必须使用来源明确的具体人群样本，不使用笼统“外国人脸”作为研究组。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -155,7 +164,9 @@
     "research/RESEARCH-NOTE-009-GONGDU-REGION-PROOF-METHOD-AND-CLASSICAL-COMPARISON.md",
     "docs/FACE-RESEARCH-FIRST-ROADMAP-R1.md",
     "research/GONGDU-CORRECTION-AUDIT-REGISTER-R1.md",
-    "research/RESEARCH-NOTE-010-GCA-001-1925-NLC-WITNESS-AND-EDITION-LEADS.md"
+    "research/RESEARCH-NOTE-010-GCA-001-1925-NLC-WITNESS-AND-EDITION-LEADS.md",
+    "真人照片来源、地域分层与筛选规范已建立：docs/FACE-REAL-PHOTO-SAMPLING-AND-CURATION-PROTOCOL-R1.md",
+    "research/FACE-REAL-PHOTO-SAMPLE-REGISTER-TEMPLATE-R1.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -185,6 +196,30 @@
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
     "WP-002P": "active_Gongdu_correction_claims_evidence_audit",
     "WP-004": "planned_observer_reliability_methodology",
-    "WP-005": "deferred_application_and_cross_disciplinary_studies_after_foundation"
+    "WP-005": "deferred_application_and_cross_disciplinary_studies_after_foundation",
+    "WP-004A": "protocol_created_pending_sample_frame_and_source_review"
+  },
+  "image_sample_curation": {
+    "responsibility": "助手负责真人照片候选的来源核验、地域元数据审查、图像质量评级、版权与许可审查及纳入／排除判断",
+    "protocol": "docs/FACE-REAL-PHOTO-SAMPLING-AND-CURATION-PROTOCOL-R1.md",
+    "register_template": "research/FACE-REAL-PHOTO-SAMPLE-REGISTER-TEMPLATE-R1.md",
+    "status": "protocol_created_no_real_photo_samples_admitted_yet",
+    "initial_population": "中国汉族成年群体作为首阶段研究入口，但不视为单一脸型；具体地区组须由可核验样本和预先定义的研究问题决定",
+    "required_geographic_fields": [
+      "出生地",
+      "父母／家族来源",
+      "成长地及年龄段",
+      "长期居住地及时间段",
+      "拍摄时所在地",
+      "迁徙经历"
+    ],
+    "rules": [
+      "不得从面貌推断民族、祖源、国籍或地域",
+      "不得把外国人或南北人群当作单一脸型",
+      "南北划分仅为明确操作定义下的探索性分层，不是天然生物边界",
+      "公众人物照片仅作教学／探索示例，不作群体常模",
+      "群体形态结论优先依赖有授权、采样与测量协议清楚的科学数据",
+      "公开仓库不保存未经授权的可识别原图"
+    ]
   }
 }

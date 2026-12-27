@@ -72,6 +72,9 @@
 
 
 ### WP-004｜观察主观性与识人偏差
+
+- WP-004A（方法规范已建立，尚未纳入真人样本）：真人照片来源、地域背景分层、图像质量、版权与纳入／排除审核；助手负责筛选把关。规范见 docs/FACE-REAL-PHOTO-SAMPLING-AND-CURATION-PROTOCOL-R1.md，登记模板见 research/FACE-REAL-PHOTO-SAMPLE-REGISTER-TEMPLATE-R1.md。
+- WP-004B（待开展）：建立观察者间一致性、重复测量、盲法标注和分歧记录。
 - 区分客观形态记录、观察者印象和传统相法判断
 - 设计观察者间一致性、重复测量和盲法比较
 
