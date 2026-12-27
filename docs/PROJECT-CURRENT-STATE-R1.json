@@ -43,19 +43,19 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-003.3C 《部位证明法》14组细分区域与传统异说比较图层",
-    "summary": "正面v0.4、侧面v0.1、3/4面v0.1三套教学图已完成并保存至个人Library。进一步核对《公笃相法》卷一《部位证明法》数字转录，发现作者明确将山林定位在鬓发曲处，区分日月角、辅角、边城，并将边城／驿马按运限与气色用途区分；另有福堂、勾陈、三阳三阴、中府、兰台廷尉、井灶、人中、仙库、食禄二仓、承浆、颂阁、地阁、地库、虎耳等细分。现转入14组细分区域局部图，并将《灵台秘诀》《古今图书集成》等通行六府三停说作为独立比较层。",
-    "next_work_package": "WP-003.3C完成14组细分区域定位后，进入观察者一致性测试与现代标志点对应"
+    "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
+    "summary": "项目重新确立研究优先：先把面相学的历史源流、核心概念、主要典籍、流派差异和理论结构搞清楚，再进入正式教学、论文、医美应用。十三卷首轮研读仅是初步结构提取，不等于理解完成。用户选定男女底板和已制作的正面／侧面／3/4面图均保留为内部研究工作台，不作为正式教学材料。当前首个审计案例GCA-001为陈公笃对“山林”位置的纠正；现有《神相全编》《柳庄相法》转录只能提供部分对照，尚未找到他所指两个俗本的具体版本和图版，故结论保持未决。",
+    "next_work_package": "完成GCA-001版本与图版取证，再按同一模板审计三停、六府、五官、十二宫及陈公笃对麻衣／达摩／希夷／柳庄等人的其他修订"
   },
   "p0": [
-    "先对用户PDF中《部位证明法》相关扫描页进行高清复核，确认数字转录的关键字和疑字",
-    "在正式母板上建立额部六部、山林、日月角、辅角、边城的局部放大图",
-    "建立眉部凌云紫炁、繁彩二霞、福堂、丘陵、塿墓及上中下勾陈图层",
-    "建立鼻部山根、年上、寿上、准头五段，以及兰台、廷尉、井灶图层",
-    "建立人中、仙库、食禄二仓、法令、滕蛇、陂池、金缕、虎耳、归来、承浆、颂阁、地阁、地库、奴仆宫图层",
-    "将边城／驿马、三阳／三阴的用途差异分别记录，不合并成同一方向规则",
-    "将公笃卷一六府三停图与《灵台秘诀》通行定义并列比较，保留流派差异",
-    "所有区域图继续采用全脸定位＋原图局部裁切放大，记录坐标、原典来源与不确定性"
+    "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
+    "GCA-001：找到陈公笃所称将山林放在辅角之侧、边城之上的具体俗本，取得原文和图版",
+    "对照《神相全编》《柳庄相法》《麻衣相法》《水镜集》等可核验版本，区分同源转录与独立版本",
+    "逐项审查陈公笃的文本校勘、历史归属、区域定位、理论逻辑和经验效验，五个维度分开结论",
+    "将《公笃相法》十三卷首轮札记重新定位为待深审的初步结构提取，不视为研究完成",
+    "整理面相主要概念体系：形质、骨格、五官、气色、神态、声音、动态、身体相、部位、运限、权重和组合规则",
+    "设计观察者间一致性、重复测量、盲法和预注册方法；暂不把图示草稿转成正式教学",
+    "教学、论文、医美和跨项目应用全部以后续研究阶段门槛为准"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -65,7 +65,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "完成《部位证明法》14组细分定位的数字转录辅助核对，发现山林、日月角、辅角、边城、福堂、勾陈、三阳三阴、中府、兰台廷尉、井灶、人中、仙库、食禄二仓、承浆、颂阁、地阁、地库、虎耳等细分区域；建立与《灵台秘诀》《古今图书集成》等通行六府三停异说的独立比较台账。",
+  "last_completed_work_unit": "用户纠正项目节奏：正式教学、论文和医美应用必须后置；《公笃相法》仅为首要研究底本而非裁判标准。已建立研究优先路线与阶段门槛，并对陈公笃纠正前人首例“山林位置”建立逐条证据审计，当前结论为未决。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -91,7 +91,11 @@
     "R2母板是教学插画，不是三维扫描；所有图示坐标仅用于视觉定位",
     "《公笃相法》卷一数字转录不是独立版本，关键字必须回到用户PDF扫描页核对",
     "六府与三停在不同相书中的定义存在差异，公笃卷一第15页的边界不能被通行定义替代",
-    "《部位证明法》中中府、额骨等字样需对照原页高分辨率图版确认，避免转录误字"
+    "《部位证明法》中中府、额骨等字样需对照原页高分辨率图版确认，避免转录误字",
+    "陈公笃所说的两种将山林定位于辅角之侧或边城之上的“俗本”尚未找到具体版本和原图",
+    "《神相全编》现有数字文本把山林置于额部语境，但未明确给出山林与辅角的精确边界",
+    "《柳庄相法》现有数字转录不足以证明山林的精确位置，需查可靠版本和图版",
+    "所有已制作教学图均重新定位为内部研究工作台草稿，不代表已验证的面相地图"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -145,7 +149,9 @@
     "docs/FACE-TEACHING-IMAGE-DELIVERY-REGISTER-V0.4.md",
     "docs/FACE-SIDE-VIEW-LOCAL-ZOOM-DELIVERY-V0.1.md",
     "docs/FACE-THREEQUARTER-VIEW-LOCAL-ZOOM-DELIVERY-V0.1.md",
-    "research/RESEARCH-NOTE-009-GONGDU-REGION-PROOF-METHOD-AND-CLASSICAL-COMPARISON.md"
+    "research/RESEARCH-NOTE-009-GONGDU-REGION-PROOF-METHOD-AND-CLASSICAL-COMPARISON.md",
+    "docs/FACE-RESEARCH-FIRST-ROADMAP-R1.md",
+    "research/GONGDU-CORRECTION-AUDIT-REGISTER-R1.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -170,8 +176,11 @@
     "WP-003.3": "active_full_face_overview_and_zoomed_detail_layer_workflow",
     "WP-003.2R2": "user_selected_exact_webp_baseplates_locked; retired_aliases_archived",
     "WP-005.1": "initial_literature_screen_and_research_plan_created",
-    "WP-003.3A": "completed_first_teaching_set_v0.4",
-    "WP-003.3B": "completed_front_side_threequarter_zoom_sets_v0.1",
-    "WP-003.3C": "active_fourteen_region_proof_method_and_classical_variant_mapping"
+    "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
+    "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
+    "WP-003.3C": "deferred_until_core_textual_and_theoretical_audit",
+    "WP-002P": "active_Gongdu_correction_claims_evidence_audit",
+    "WP-004": "planned_observer_reliability_methodology",
+    "WP-005": "deferred_application_and_cross_disciplinary_studies_after_foundation"
   }
 }
