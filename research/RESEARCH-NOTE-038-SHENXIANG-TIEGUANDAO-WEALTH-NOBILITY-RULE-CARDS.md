@@ -215,7 +215,7 @@ Wikisource、Ctext、Dclef与VR-D现代整理本之间已发现多项影响观�
 - 大富：“金木贴弓／贴兮”“六府隆耸／隆箕”仍待高清核字。
 - 大福：1925年NLC原页及Wikisource／Ctext／Dclef作“行动瑞庄大聚足”；VR-D作“行动端庄力聚足”。
 - 大寿：1925年NLC原页及Wikisource／Ctext／Dclef作“头骨峥嵘腰直透……颈条……顶骨奏”；VR-D作“颧骨峥嵘腰直秀……颈缘……顶骨秀”。
-- 酒气财色：1925年NLC原页及Wikisource／Ctext／Dclef作“颈上骨粗”；VR-D作“额上骨粗”。
+- 酒气财色：1925年NLC原页篇名第一读为《相酒色财气秘诀》，Wikisource目录作《相酒气财色秘诀》；正文“颈上骨粗”与VR-D“额上骨粗”亦有位置异文。
 - 一生穷：1925年NLC原页及Wikisource／Ctext／Dclef第一读为“肉背尸行”；VR-D有“肉背户行”等异读。
 
 这些异文不能静默归一。尤其“眼／腹”“头／颧”“颈／额”会直接改变未来操作化变量。具体逐字表见 research/RESEARCH-NOTE-045-DIGITAL-WITNESS-COLLATION-WEALTH-AND-POVERTY-RULES.md。
