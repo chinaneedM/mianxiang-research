@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+  <title id="title">成年女性面部教学示意底板 v0.1</title>
+  <desc id="desc">正面中性线描，附可单独隐藏的比例参考线。仅为绘图示意，不代表汉族群体平均脸或人体测量常模。</desc>
+  <rect width="900" height="1100" fill="#fff"/>
+  <g id="reference-guides" fill="none" stroke="#8bb7cf" stroke-width="2" stroke-dasharray="10 10" opacity=".55">
+    <path d="M450 90V925"/>
+    <path d="M210 270H690"/>
+    <path d="M190 395H710"/>
+    <path d="M205 545H695"/>
+    <path d="M235 665H665"/>
+    <path d="M260 795H640"/>
+  </g>
+  <g id="neck-shoulders" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M365 760C365 825 350 870 315 900C270 925 205 930 145 970"/>
+    <path d="M535 760C535 825 550 870 585 900C630 925 695 930 755 970"/>
+    <path d="M145 970C220 1010 330 1030 450 1030C570 1030 680 1010 755 970"/>
+  </g>
+  <g id="ears" fill="#fff" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M250 395C212 365 180 390 184 460C187 528 215 570 252 560"/>
+    <path d="M650 395C688 365 720 390 716 460C713 528 685 570 648 560"/>
+    <path d="M232 423C215 420 211 445 219 473C226 493 238 508 249 501"/>
+    <path d="M668 423C685 420 689 445 681 473C674 493 662 508 651 501"/>
+  </g>
+  <g id="head-outline" fill="#fff" stroke="#30343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M250 285C263 190 332 135 450 135C568 135 637 190 650 285C663 365 652 500 620 615C594 710 531 775 450 790C369 775 306 710 280 615C248 500 237 365 250 285Z"/>
+  </g>
+  <g id="hair" fill="#f7f7f7" stroke="#30343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M238 365C218 292 230 220 273 170C314 122 374 100 450 100C526 100 586 122 627 170C670 220 682 292 662 365C646 323 628 288 604 260C564 283 510 294 450 292C390 294 336 283 296 260C272 288 254 323 238 365Z"/>
+    <path d="M296 260C336 283 390 294 450 292C510 294 564 283 604 260" fill="none"/>
+  </g>
+  <g id="brows" fill="none" stroke="#30343b" stroke-width="8" stroke-linecap="round">
+    <path d="M296 382C330 358 373 358 405 374"/>
+    <path d="M495 374C527 358 570 358 604 382"/>
+  </g>
+  <g id="eyes" fill="#fff" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M296 427C324 402 372 402 405 427C375 451 327 452 296 427Z"/>
+    <path d="M495 427C528 402 576 402 604 427C573 452 525 451 495 427Z"/>
+    <ellipse cx="350" cy="428" rx="13" ry="17" fill="#30343b"/>
+    <ellipse cx="550" cy="428" rx="13" ry="17" fill="#30343b"/>
+    <circle cx="354" cy="422" r="4" fill="#fff" stroke="none"/>
+    <circle cx="554" cy="422" r="4" fill="#fff" stroke="none"/>
+  </g>
+  <g id="nose" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M450 432C445 470 435 510 428 542C425 557 437 567 450 567C463 567 475 557 472 542C465 510 455 470 450 432Z"/>
+    <path d="M420 550C404 553 395 565 402 575C411 584 426 583 439 576"/>
+    <path d="M461 576C474 583 489 584 498 575C505 565 496 553 480 550"/>
+    <path d="M436 588C445 594 455 594 464 588"/>
+  </g>
+  <g id="mouth" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M450 606C435 595 418 596 402 604C416 620 433 626 450 624C467 626 484 620 498 604C482 596 465 595 450 606Z"/>
+    <path d="M402 604C417 612 434 614 450 610C466 614 483 612 498 604"/>
+    <path d="M450 624C440 639 426 642 412 638"/>
+    <path d="M450 624C460 639 474 642 488 638"/>
+  </g>
+  <g id="facial-structure" fill="none" stroke="#737982" stroke-width="3" stroke-linecap="round" opacity=".8">
+    <path d="M290 493C305 535 322 565 346 584"/>
+    <path d="M610 493C595 535 578 565 554 584"/>
+    <path d="M330 665C365 700 405 715 450 715C495 715 535 700 570 665"/>
+    <path d="M390 742C410 755 430 762 450 762C470 762 490 755 510 742"/>
+    <path d="M433 584C441 590 459 590 467 584"/>
+  </g>
+  <g id="landmark-dots" fill="#2b80a5" stroke="#fff" stroke-width="2">
+    <circle cx="450" cy="270" r="7"/><circle cx="450" cy="374" r="7"/>
+    <circle cx="450" cy="432" r="7"/><circle cx="450" cy="567" r="7"/>
+    <circle cx="450" cy="606" r="7"/><circle cx="450" cy="624" r="7"/>
+    <circle cx="450" cy="790" r="7"/>
+    <circle cx="296" cy="427" r="6"/><circle cx="604" cy="427" r="6"/>
+    <circle cx="402" cy="575" r="6"/><circle cx="498" cy="575" r="6"/>
+    <circle cx="402" cy="604" r="6"/><circle cx="498" cy="604" r="6"/>
+  </g>
+</svg>
