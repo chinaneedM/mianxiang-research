@@ -114,7 +114,7 @@
 - 与现代颅面触诊和人体测量学作概念比较，但不把古代相术操作等同临床检查。
 - “称骨算命”另列：按出生年、月、日、时折算象征性重量；不等同人体骨骼实测重量。1946年《大杂字不求人》《大杂字万事不求人》已有直接扫描见证；已发现十二月、丑时及多项日期重量异文，须继续完成逐项表格和歌诀校勘，并追查1946年前的实体版本。题署“袁天罡先师”不等于作者归属已证。
 - 《训真辨妄》需拆分1883年序文、复合扫描中的重印标记与1936年119篇本；1936年本明确记“摇骨推命者，谓之摸骨相”“扪人骨节，决其穷通”，但不得把后出增补直接上推至1883年。
-- 研究札记：research/RESEARCH-NOTE-015-MOGU-GUFA-CHENGGU-DISTINCTION-AND-HISTORICAL-SOURCES.md。
+- 研究札记：research/RESEARCH-NOTE-015-MOGU-GUFA-CHENGGU-DISTINCTION-AND-HISTORICAL-SOURCES.md；《玉匣记》称骨版本支线见 research/RESEARCH-NOTE-019-YUXIAJI-CHENGGU-LINEAGE-LEADS.md。
 
 ## 六、执行原则
 

@@ -142,3 +142,9 @@ research/RESEARCH-NOTE-017-1946-CHENGGU-TABLE-VARIANT-COLLATION.md
 
 本轮《神相铁关刀》1925年NLC本卷三目录与页码复核另见：
 research/RESEARCH-NOTE-018-1925-NLC-VOLUME-III-TOC-AND-PAGE-MAP.md
+
+
+## 十、称骨算法在《玉匣记》中的版本支线
+
+本轮发现称骨内容并非只见于《大杂字》，部分《玉匣记》版本也收有袁天罡秤骨条目。版本线索、1880年扫叶山房本、1947年春明书店本及瑞成／龙文书局版本差异，详见：
+research/RESEARCH-NOTE-019-YUXIAJI-CHENGGU-LINEAGE-LEADS.md
