@@ -51,8 +51,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "当前主线仍为WP-002P。GCA-001版本审计已确认Commons文件说明页Summary称1925年国家图书馆本卷三列有《相骨秘诀》，但原始PDF第5页可见目录列出相齿／相鬓、相头、相眼、相面、相额等篇，与Summary不一致；PDF第61页正文直接见《相颧秘诀》。故1925年本是否含独立《相骨秘诀》暂列未确认，须获取目录续页PDF第6—7页和正文PDF第62—64页替代影像；PDF第61页为卷三《相颧秘诀》起始，PDF第89页开始卷四，卷三PDF物理页范围为第61—88页。PDF第62—64页目前无法从当前扫描读取渠道显示，正文精确页码仍待替代影像。新增VR-D现代整理本目录线索：其自身页码将《相骨秘诀》列在63页、《相身秘诀》65页、《相掌秘诀》67页；此分页不能移植为1925年本。现代转录之间的“金阙／金阂、慕道／墓道、颧骨／额骨”等疑字已建立异文表。WP-007A摸骨史新增《吴越备史》卷一独立见证，并将扪摸人体、捏头骨、引臂、揣骨听声与捻笏物件占验分开；仍未发现统一、可复核的历史操作规范。称骨命术WP-007B已退出《面相》活跃范围。 清代版本线索新增实质证据：已取得《贩书偶记》卷十原书扫描，直接著录《神相鐵關刀四卷》，山阴梧冈山人订，光绪丁丑大经堂刊巾箱本（1877）。该证据升级为V2-B书目来源扫描见证，不是1877年原书扫描；原书正文和图版仍未取得。另发现铸记书局民国袖珍石印卷三、卷四市场目录线索，但平台默认日期1912-01-01，出版年份不可信，暂列V3。 另取得1925年NLC本卷一PDF第22—25页直接原页，确认山林在头角鬓突处、耳上高一寸许，骨高为山、发密为林；丘陵冢墓在山林下一寸许；边城在额角鬓际旁；辅角在日月角旁、形如角。此前“耳上高二寸许”旧读法已更正为“一寸许”。",
-    "next_work_package": "WP-002P：先对1925年NLC本PDF第22—25页山林、丘陵冢墓、边城、日月角、辅角等静态定义与《公笃相法》逐句对校；重点比较山林“一寸许”与公笃“鬓发曲处”的边界，区分静态辅角与“辅角插天骨”路径。随后追查1877年大经堂本原书、1884年湖南图书馆本、1891/1894/1907年本；并取得1925年PDF第6—7页目录续页和第62—64页正文替代影像，解决卷三目录／正文冲突。WP-007A继续摸骨历史文本审计。"
+    "summary": "当前主线仍为WP-002P。GCA-001版本审计已确认Commons文件说明页Summary称1925年国家图书馆本卷三列有《相骨秘诀》，但原始PDF第5页可见目录列出相齿／相鬓、相头、相眼、相面、相额等篇，与Summary不一致；PDF第61页正文直接见《相颧秘诀》。故1925年本是否含独立《相骨秘诀》暂列未确认，须获取目录续页PDF第6—7页和正文PDF第62—64页替代影像；PDF第61页为卷三《相颧秘诀》起始，PDF第89页开始卷四，卷三PDF物理页范围为第61—88页。PDF第62—64页目前无法从当前扫描读取渠道显示，正文精确页码仍待替代影像。新增VR-D现代整理本目录线索：其自身页码将《相骨秘诀》列在63页、《相身秘诀》65页、《相掌秘诀》67页；此分页不能移植为1925年本。现代转录之间的“金阙／金阂、慕道／墓道、颧骨／额骨”等疑字已建立异文表。WP-007A摸骨史新增《吴越备史》卷一独立见证，并将扪摸人体、捏头骨、引臂、揣骨听声与捻笏物件占验分开；仍未发现统一、可复核的历史操作规范。称骨命术WP-007B已退出《面相》活跃范围。 清代版本线索新增实质证据：已取得《贩书偶记》卷十原书扫描，直接著录《神相鐵關刀四卷》，山阴梧冈山人订，光绪丁丑大经堂刊巾箱本（1877）。该证据升级为V2-B书目来源扫描见证，不是1877年原书扫描；原书正文和图版仍未取得。另发现铸记书局民国袖珍石印卷三、卷四市场目录线索，但平台默认日期1912-01-01，出版年份不可信，暂列V3。 另取得1925年NLC本卷一PDF第22—25页直接原页，确认山林在头角鬓突处、耳上高一寸许，骨高为山、发密为林；丘陵冢墓在山林下一寸许；边城在额角鬓际旁；辅角在日月角旁、形如角。此前“耳上高二寸许”旧读法已更正为“一寸许”。 本轮完成GCA-001跨卷对照：用户《公笃相法》卷一PDF第9—10页称山林在“鬓发曲处”，并批评两种俗本分别置于辅角之侧、边城之上；卷五PDF第105页第七式“辅角插天骨／山林骨”则是由眉尾三棱骨起，经福堂、边城、山林、鬓曲上方至百会的骨相路径。1925年NLC本卷一“头角之鬓突处、耳上高一寸许”与公笃“鬓发曲处”处于相近头侧区域，但曲处与突处、发际曲线与骨性隆起不是同一变量，现只能判为可能部分重合，不能互换。",
+    "next_work_package": "WP-002P：继续寻找公笃所称两种“俗本”的实际版本，优先1877年大经堂、1884年湖南图书馆本，取得卷一《部位证明法》及侧面图原页；逐项核对其山林、辅角、边城定义。并继续取得1925年NLC PDF第6—7页目录续页和第62—64页正文替代影像，解决卷三篇目冲突。静态部位与卷五“辅角插天骨／山林骨”路径已分层，暂不制作正式图层。WP-007A继续摸骨历史文本审计。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -77,7 +77,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "重新审计1925年NLC本目录／正文：PDF第5页可见目录的卷三分栏列相齿／相鬓、相头、相眼、相面、相额等篇，未见《相骨秘诀》；Commons文件说明页Summary却转录卷三有《相骨秘诀》，形成目录证据冲突。PDF第61页正文直接见《相颧秘诀》，PDF第89页进入卷四。故1925年本是否含独立《相骨秘诀》暂列未确认，等待PDF第6—7页目录续页和第62—64页正文替代影像。另已取得《贩书偶记》卷十原书扫描，直接著录1877年大经堂巾箱本（V2-B书目来源见证），原书尚未取得。WP-007A摸骨史新增《吴越备史》“善摸骨相”“引臂久之”见证，并区分扪人、捏头骨、引臂、听声揣骨和捻笏。 WP-002P：新增1925年NLC本卷一PDF第22—25页直接原页校读，确认山林“耳上高一寸许”、丘陵冢墓在山林下一寸许、边城在额角鬓际旁、辅角在日月角旁，并修正此前误读的“二寸许”。详见研究札记023。",
+  "last_completed_work_unit": "重新审计1925年NLC本目录／正文：PDF第5页可见目录的卷三分栏列相齿／相鬓、相头、相眼、相面、相额等篇，未见《相骨秘诀》；Commons文件说明页Summary却转录卷三有《相骨秘诀》，形成目录证据冲突。PDF第61页正文直接见《相颧秘诀》，PDF第89页进入卷四。故1925年本是否含独立《相骨秘诀》暂列未确认，等待PDF第6—7页目录续页和第62—64页正文替代影像。另已取得《贩书偶记》卷十原书扫描，直接著录1877年大经堂巾箱本（V2-B书目来源见证），原书尚未取得。WP-007A摸骨史新增《吴越备史》“善摸骨相”“引臂久之”见证，并区分扪人、捏头骨、引臂、听声揣骨和捻笏。 WP-002P：新增1925年NLC本卷一PDF第22—25页直接原页校读，确认山林“耳上高一寸许”、丘陵冢墓在山林下一寸许、边城在额角鬓际旁、辅角在日月角旁，并修正此前误读的“二寸许”。详见研究札记023。 GCA-001跨卷对照：核对用户《公笃相法》卷一PDF第9—10页“鬓发曲处”与卷五PDF第105页第七式“辅角插天骨／山林骨”，确认后者是眉尾三棱骨起，经福堂、边城、山林、鬓曲上方至百会的骨相路径；与卷一静态辅角、山林、边城分层。与1925年NLC本“头角之鬓突处、耳上高一寸许”比较后，判为头侧区域可能部分重合，但边界未证明相同。详见研究札记024。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -240,7 +240,8 @@
     "research/RESEARCH-NOTE-020-CHENGGU-CLASSIFICATION-AND-CROSS-PROJECT-HANDOFF.md",
     "research/RESEARCH-NOTE-021-TACTILE-BONE-READING-HISTORICAL-OPERATIONS-AND-TEXTUAL-WITNESSES.md",
     "research/RESEARCH-NOTE-022-1925-NLC-TOC-AND-BODY-DISCREPANCY-AUDIT.md",
-    "research/RESEARCH-NOTE-023-1925-NLC-VOLUME-I-STATIC-REGION-DEFINITIONS-AND-COORDINATE-RELATIONS.md"
+    "research/RESEARCH-NOTE-023-1925-NLC-VOLUME-I-STATIC-REGION-DEFINITIONS-AND-COORDINATE-RELATIONS.md",
+    "research/RESEARCH-NOTE-024-GCA-001-SHANLIN-CROSS-VOLUME-COORDINATE-COMPARISON.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -268,7 +269,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "GCA-001 active; 1925 NLC PDF p5 visible TOC conflicts with Commons Summary transcription; volume III body PDF p61 directly begins 相颧秘诀; volume III PDF pages 61-88, volume IV starts p89; 相骨秘诀 attribution to 1925 NLC not confirmed pending TOC continuation p6-7 and body p62-64 alternate images; 1877 大经堂 巾箱本 confirmed only by scanned bibliography (V2-B), original copy not located",
+    "WP-002P": "GCA-001 active; direct 1925 NLC pages 9 (side profile) and 22-23 (text) confirm separate labels/definitions for 山林、边城、辅角; Shanlin at 头角之鬓突处、耳上高一寸许, bone high=山, dense hair=林; 丘陵冢墓下一寸许. User Gongdu PDF vol.1 pp.9-10 defines 山林 at 鬓发曲处 and rejects two unnamed 俗本 placements; vol.5 p.105 seventh bone form 辅角插天骨/山林骨 is a path from brow-tail three-ridge bone through 福堂、边城、山林 to sideburn curve and 百会. Static regions and bone path are distinct. Spatial overlap between 鬓发曲处 and 鬓突处 plausible but boundaries not equivalent; two criticized editions unidentified; 1877 大经堂 only V2-B bibliography witness.",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_application_and_cross_disciplinary_studies_after_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

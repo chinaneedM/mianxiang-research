@@ -72,6 +72,7 @@
 - 已取得国家图书馆藏《神相铁关刀》民国十四年（1925）扫描本，可直接核验部分文本和侧面图；PDF第5页可见目录与Commons Summary转录不一致，PDF第61页正文直接见《相颧秘诀》，卷三PDF物理页为61—88页，卷四从PDF第89页开始。1925年本是否含独立《相骨秘诀》尚未确认；目录续页第6—7页和正文第62—64页待替代影像。该本证明1925年版本状态，不等于清代早期版本，也未识别公笃所说的两种俗本。
 - 《公笃相法》十三卷首轮研读、结构提取和综合审计均已完成首轮；不等于完整校勘、理论理解或预测效验。
 - 1925年NLC本目录／正文不一致审计见 `research/RESEARCH-NOTE-022-1925-NLC-TOC-AND-BODY-DISCREPANCY-AUDIT.md`；《相骨秘诀》是否属于该版暂列未确认。页码锚点见 `research/RESEARCH-NOTE-018-1925-NLC-VOLUME-III-TOC-AND-PAGE-MAP.md`。
+- GCA-001跨卷对照见 `research/RESEARCH-NOTE-024-GCA-001-SHANLIN-CROSS-VOLUME-COORDINATE-COMPARISON.md`：卷一静态山林定位与卷五骨相路径分开核对。
 - 1925年本卷一PDF第22—25页的山林、丘陵冢墓、边城、日月角、辅角直接定义见 `research/RESEARCH-NOTE-023-1925-NLC-VOLUME-I-STATIC-REGION-DEFINITIONS-AND-COORDINATE-RELATIONS.md`；已更正“耳上高一寸许”。
 - 《贩书偶记》卷十原书扫描已直接著录1877年大经堂巾箱本；这是书目来源见证，原书尚待追查，详见 `research/RESEARCH-NOTE-013-SHENXIANG-TIEGUANDAO-EDITION-RECORDS-AND-EVIDENCE-GRADES.md`。
 - WP-007A新增《吴越备史》摸骨叙事及《太平广记》多条操作见证，见 `research/RESEARCH-NOTE-021-TACTILE-BONE-READING-HISTORICAL-OPERATIONS-AND-TEXTUAL-WITNESSES.md`。

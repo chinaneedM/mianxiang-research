@@ -256,3 +256,8 @@ PDF第22—25页（书内印刷页2—5）已取得可读截图。直接文本�
 - 仙辅、食禄仓、地库、奴仆、金缕等亦有相对位置定义。
 
 此前札记把“耳上高一寸许”转述为“二寸许”，现依原页改正为“一寸许”。详见research/RESEARCH-NOTE-023-1925-NLC-VOLUME-I-STATIC-REGION-DEFINITIONS-AND-COORDINATE-RELATIONS.md。
+
+
+## 九、与《公笃相法》卷五骨相路径的分层
+
+用户上传《公笃相法》PDF第105页卷五《骨相图说》第七式，称“辅角插天骨”，其路径由眉尾三棱骨起，经福堂、边城、山林，入鬓曲上方并上插百会；又称“山林骨”。此为骨相路径，不是卷一静态辅角或山林位置。GCA-001跨卷坐标对照见research/RESEARCH-NOTE-024-GCA-001-SHANLIN-CROSS-VOLUME-COORDINATE-COMPARISON.md。
