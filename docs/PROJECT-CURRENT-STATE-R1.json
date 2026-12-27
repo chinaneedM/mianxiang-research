@@ -43,17 +43,19 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-003.3 在用户选定的R2男女视觉底板上建立传统部位教学图层",
-    "summary": "用户明确选择此前的男女黑白石墨三视图作为R2视觉基准，后续较不满意的替代图不采用。两张1774×887原始PNG已保存至个人Library的/面相研究/标准脸部底板/，资产清单和SHA-256已写入仓库。R2作为教学参照角色，不是汉族平均脸或审美理想；严格三维配准仍未验证。当前在这套视觉基准上推进五官、十二宫、三停、六府、五星、六曜等传统区域标注。黄金比例与医美交叉研究已建立初步文献计划，暂不将1.618设为审美或命运目标。",
-    "next_work_package": "WP-003.3 完成基础传统区域图层后，进入WP-004观察者一致性和WP-005黄金比例／医美交叉研究"
+    "active_work_package": "WP-003.3 基于用户最终选定男女母板建立全脸定位与局部放大式传统部位教学图",
+    "summary": "正式母板已纠正：只使用用户最新上传的男性和女性黑白三视图WebP，文件名与SHA-256见FACE-R2-SELECTED-VISUAL-BASELINE-MANIFEST。旧M-R2-A/F-R2-A代号停用，早先PNG候选已归档。教学图采用“全脸定位＋同一原图局部裁切放大＋术语解释”，所有裁切保持比例、不重绘、不美化；传统各部位系统继续独立分层。",
+    "next_work_package": "WP-003.3 完成五官、十二宫、三停基础放大图后，继续六府、五岳、四渎及其他传统部位图层"
   },
   "p0": [
-    "按M-R2-A与F-R2-A身份指纹逐项检查三视图身份锚点",
-    "检查三视图的头顶、眼线、鼻下点、口裂线、颏点等共同垂直参考锚点",
-    "统一画幅和头部视觉尺度，记录视角投影造成的正常变化",
-    "必要时按R2图像生成规范只修订发生漂移的局部，保留原始候选",
-    "形成R2视觉身份锁定结论；视觉验收与三维几何配准、人体测量验收分开",
-    "R2视觉身份锁定后启动WP-003.3，绘制五官、十二宫、三停、六府等传统部位教学图层"
+    "只以Library中男底板-用户最终选定-三视图.webp和女底板-用户最终选定-三视图.webp作为正式母板",
+    "基于两张原图建立全脸定位图和局部放大裁切模板，保存原图坐标和裁切框",
+    "先完成五官与十二宫的全脸定位＋局部放大教学图",
+    "按《公笃相法》原文和页码校准三停区域，另建现代三庭对照，不预设相同",
+    "继续建立六府、三才、五星、六曜独立图层",
+    "不同传统区域重叠或边界不明时，分别标示来源和不确定性，不强行统一",
+    "检查局部放大是否等比例、清晰、未重绘，且人物身份与母板一致",
+    "之后逐步建立99流年、45气色、24考正、27疾厄、12危险、34骨相、11纹相等专题图层"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -63,7 +65,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "用户选定此前男女黑白石墨三视图作为R2视觉基准；两张原始PNG已保存到个人Library并建立SHA-256清单。完成黄金比例、面部审美、人群差异、医美和社会结果的初步文献审查与研究计划。",
+  "last_completed_work_unit": "已确认并锁定用户本轮最新上传的男女两张黑白三视图为唯一正式母板；精确WebP附件已保存至个人Library，旧R2候选已归档；新增全脸定位＋局部裁切放大教学图规范。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -85,7 +87,8 @@
     "R2图像是教学参照角色，不是汉族平均脸、所有民族通用脸或美学理想脸",
     "黄金比例是否对特定面部比例或审美评价具有独立解释力仍有争议，不可预设为医美目标",
     "黄金比例与传统三停、五官、五岳、十二宫及命运断语之间尚无可验证关系",
-    "外貌变化是否影响自我感受、社会评价和现实机会，需要控制混杂因素的纵向研究"
+    "外貌变化是否影响自我感受、社会评价和现实机会，需要控制混杂因素的纵向研究",
+    "用户最终选定母板为二维三视图插画，未进行真实三维几何配准；局部图只用于教学，不作为人体测量数据"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -133,7 +136,8 @@
     "docs/FACE-R2-VIEW-ALIGNMENT-QA-CHECKLIST.md",
     "docs/FACE-R2-IMAGE-GENERATION-PROMPT-R1.md",
     "docs/FACE-R2-SELECTED-VISUAL-BASELINE-MANIFEST.md",
-    "research/FACE-GOLDEN-RATIO-AND-TRADITIONAL-PHYSIOGNOMY-PLAN-R1.md"
+    "research/FACE-GOLDEN-RATIO-AND-TRADITIONAL-PHYSIOGNOMY-PLAN-R1.md",
+    "docs/FACE-TEACHING-IMAGE-ZOOM-AND-CALLOUT-STANDARD-R1.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -155,8 +159,8 @@
     "WP-002M": "completed_first_pass_volume_twelve",
     "WP-002N": "completed_first_pass_volume_thirteen",
     "WP-002O": "completed_initial_cross_volume_synthesis",
-    "WP-003.3": "active_traditional_region_layers_on_selected_R2",
-    "WP-003.2R2": "selected_user_preferred_R2_visual_baseplates; geometry_not_verified",
+    "WP-003.3": "active_full_face_overview_and_zoomed_detail_layer_workflow",
+    "WP-003.2R2": "superseded_aliases_retired_user_uploaded_baseplates_locked",
     "WP-005.1": "initial_literature_screen_and_research_plan_created"
   }
 }
