@@ -79,3 +79,12 @@ v0.1 教学示意底板和标注规范已建立，达到“初始视觉资产可
 - `assets/baseplates/female-threequarter-schematic-v0.1.svg`
 
 该视图用于视觉解释，不作为精确线性测量图。当前三种视图（正面、侧面、3/4）均为教学示意；侧面和3/4图尚未完成基于真实三维数据的配准。
+
+
+## 九、传统五官教学层 v0.1
+
+新增：
+- `assets/baseplates/male-front-five-officers-v0.1.svg`
+- `assets/baseplates/female-front-five-officers-v0.1.svg`
+
+该层按《公笃相法》卷一第11页，标出眉、目、鼻、口、耳及作者的传统官名。当前仅作部位识别教学，不显示吉凶断语，也不将传统官名等同现代器官功能。
