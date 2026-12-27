@@ -88,3 +88,12 @@ v0.1 教学示意底板和标注规范已建立，达到“初始视觉资产可
 - `assets/baseplates/female-front-five-officers-v0.1.svg`
 
 该层按《公笃相法》卷一第11页，标出眉、目、鼻、口、耳及作者的传统官名。当前仅作部位识别教学，不显示吉凶断语，也不将传统官名等同现代器官功能。
+
+
+## 十、R2 写实三视图候选
+
+2026-12-27 新生成男性 M-R2-A 与女性 F-R2-A 黑白石墨写实三视图候选。视觉审查和身份锁定规范：
+- `docs/FACE-BASEPLATE-R2-IDENTITY-LOCK-SPEC.md`
+- `research/FACE-BASEPLATE-R2-VISUAL-REVIEW.md`
+
+R2目前为身份锁定候选，三视图视觉连续性较好，但未完成严格三维几何配准。图像已保存在本项目对话文件上下文；尚未作为二进制文件提交GitHub。R1 SVG继续作为可编辑结构底稿，不覆盖。
