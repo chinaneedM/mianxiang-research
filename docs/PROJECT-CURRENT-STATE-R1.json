@@ -28,7 +28,8 @@
     "面部形态与人群分层标准底板",
     "案例、效验与反证",
     "面相与社会心理",
-    "面相与医学美容交叉研究"
+    "面相与医学美容交叉研究",
+    "传统面相预测目标与历史经验知识生产"
   ],
   "population_scope": {
     "initial_reference": "中国汉族成年群体，作为首阶段研究对象而非单一普遍标准",
@@ -60,7 +61,8 @@
     "将《公笃相法》十三卷首轮札记重新定位为待深审的初步结构提取，不视为研究完成",
     "整理面相主要概念体系：形质、骨格、五官、气色、神态、声音、动态、身体相、部位、运限、权重和组合规则",
     "设计观察者间一致性、重复测量、盲法和预注册方法；暂不把图示草稿转成正式教学",
-    "教学、论文、医美和跨项目应用全部以后续研究阶段门槛为准"
+    "教学、论文、医美和跨项目应用全部以后续研究阶段门槛为准",
+    "明确传统相术的预测目标、经验归纳来源、社会因果路径与现代预测效度之间的区别；建立代表性历史相书语料和规则抽取表"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -107,7 +109,11 @@
     "尚未建立真实人物照片样本框；需先确定研究问题、目标人群、地区操作定义和纳入标准，再开始筛选。",
     "公众人物照片的出生地、家族来源、成长地和长期居住地必须分开核实；资料不足者不得被归入南方／北方或具体族群比较组。",
     "中国南北面部差异不能由秦岭—淮河线或少数名人照片直接定义；需使用具体地区样本并报告组内变异与分布重叠。",
-    "国际比较必须使用来源明确的具体人群样本，不使用笼统“外国人脸”作为研究组。"
+    "国际比较必须使用来源明确的具体人群样本，不使用笼统“外国人脸”作为研究组。",
+    "传统面相规则在历史上究竟有多少来自长期经验归纳、多少来自阴阳五行等理论推演、经典权威和后世编纂，尚未建立可追溯的来源分类。",
+    "尚无充分证据证明古代相师普遍使用系统化、包含失败样本和明确基准率的案例数据库；“古代大数据”目前只能作为知识生产假说。",
+    "传统面相预测与外貌引发的社会待遇变化、共同原因混杂及自我实现反馈之间的相对贡献尚未区分。",
+    "需要将传统断语转化为征候X、适用条件C、结果Y、时间范围H的可检验规则，并评估其独立样本预测效度。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -166,7 +172,8 @@
     "research/GONGDU-CORRECTION-AUDIT-REGISTER-R1.md",
     "research/RESEARCH-NOTE-010-GCA-001-1925-NLC-WITNESS-AND-EDITION-LEADS.md",
     "真人照片来源、地域分层与筛选规范已建立：docs/FACE-REAL-PHOTO-SAMPLING-AND-CURATION-PROTOCOL-R1.md",
-    "research/FACE-REAL-PHOTO-SAMPLE-REGISTER-TEMPLATE-R1.md"
+    "research/FACE-REAL-PHOTO-SAMPLE-REGISTER-TEMPLATE-R1.md",
+    "research/RESEARCH-NOTE-012-PHYSIOGNOMY-PREDICTION-MODEL-AND-HISTORICAL-EMPIRICAL-HYPOTHESIS.md"
   ],
   "research_status": {
     "WP-001": "completed",
