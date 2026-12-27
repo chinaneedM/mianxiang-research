@@ -43,18 +43,19 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-003.3B 原典边界复核与跨视图局部教学图层",
-    "summary": "已完成三套视觉交付：正面v0.4（五官、十二宫、三停六府）、侧面v0.1（鼻部、口唇人中、颏颌、耳廓）、3/4面v0.1（颧部、鼻颧关系、下颌颏部、眼眶颞部）。全部从用户最终选定的同一男女母板直接裁切，等比例放大，分别保存于个人Library。当前转入十二宫原图第13页标签、三停和六府边界的进一步校勘，并准备五岳、四渎图层。",
-    "next_work_package": "WP-003.3B完成原典边界校勘后，进入五岳、四渎、五星、六曜和观察者一致性方法验证"
+    "active_work_package": "WP-003.3C 《部位证明法》14组细分区域与传统异说比较图层",
+    "summary": "正面v0.4、侧面v0.1、3/4面v0.1三套教学图已完成并保存至个人Library。进一步核对《公笃相法》卷一《部位证明法》数字转录，发现作者明确将山林定位在鬓发曲处，区分日月角、辅角、边城，并将边城／驿马按运限与气色用途区分；另有福堂、勾陈、三阳三阴、中府、兰台廷尉、井灶、人中、仙库、食禄二仓、承浆、颂阁、地阁、地库、虎耳等细分。现转入14组细分区域局部图，并将《灵台秘诀》《古今图书集成》等通行六府三停说作为独立比较层。",
+    "next_work_package": "WP-003.3C完成14组细分区域定位后，进入观察者一致性测试与现代标志点对应"
   },
   "p0": [
-    "复核卷一PDF第13页十二宫原图模糊标签，逐项对照第12—14页文字和可用异本",
-    "核对三停分界与六府上、中、下府的具体区域，特别是卷十三相关位置术语",
-    "建立正面、侧面、3/4面局部图之间的传统术语与现代候选观察点映射，不把不同视图像素坐标合并为三维测量",
-    "为五岳、四渎建立原典定义、原图区域、现代可观察变量和不确定性台账",
-    "根据用户反馈迭代各视图教学图，保留版本，不覆盖正式母板",
-    "设计观察者间一致性测试：同一术语定位、独立标注、重复标注和分歧记录",
-    "黄金比例／医美研究保持独立支线，不预设1.618为完美脸或命好运势"
+    "先对用户PDF中《部位证明法》相关扫描页进行高清复核，确认数字转录的关键字和疑字",
+    "在正式母板上建立额部六部、山林、日月角、辅角、边城的局部放大图",
+    "建立眉部凌云紫炁、繁彩二霞、福堂、丘陵、塿墓及上中下勾陈图层",
+    "建立鼻部山根、年上、寿上、准头五段，以及兰台、廷尉、井灶图层",
+    "建立人中、仙库、食禄二仓、法令、滕蛇、陂池、金缕、虎耳、归来、承浆、颂阁、地阁、地库、奴仆宫图层",
+    "将边城／驿马、三阳／三阴的用途差异分别记录，不合并成同一方向规则",
+    "将公笃卷一六府三停图与《灵台秘诀》通行定义并列比较，保留流派差异",
+    "所有区域图继续采用全脸定位＋原图局部裁切放大，记录坐标、原典来源与不确定性"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -64,7 +65,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "在卷一正面基础教学图v0.4与侧面局部放大v0.1之后，继续完成男、女3/4视图局部放大v0.1，覆盖颧部、鼻颧关系、下颌颏部、眼眶颞部；所有图像已保存至个人Library。",
+  "last_completed_work_unit": "完成《部位证明法》14组细分定位的数字转录辅助核对，发现山林、日月角、辅角、边城、福堂、勾陈、三阳三阴、中府、兰台廷尉、井灶、人中、仙库、食禄二仓、承浆、颂阁、地阁、地库、虎耳等细分区域；建立与《灵台秘诀》《古今图书集成》等通行六府三停异说的独立比较台账。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -87,9 +88,10 @@
     "外貌变化是否影响自我感受、社会评价和现实机会，需要控制混杂因素的纵向研究",
     "用户最终选定母板为二维三视图插画，未进行真实三维几何配准；局部图只用于教学，不作为人体测量数据",
     "十二宫图第13页扫描标签部分模糊，需异本或更高质量底本复核",
-    "三停边界在卷一第15页主要由图示表达，文字未提供可复测坐标",
-    "六府上、中、下府的精确边界仍需与卷十三相关说明及异本交叉核对",
-    "R2母板是教学插画，不是三维扫描；所有图示坐标仅用于视觉定位"
+    "R2母板是教学插画，不是三维扫描；所有图示坐标仅用于视觉定位",
+    "《公笃相法》卷一数字转录不是独立版本，关键字必须回到用户PDF扫描页核对",
+    "六府与三停在不同相书中的定义存在差异，公笃卷一第15页的边界不能被通行定义替代",
+    "《部位证明法》中中府、额骨等字样需对照原页高分辨率图版确认，避免转录误字"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -142,7 +144,8 @@
     "research/GONGDU-VOLUME-1-FIVE-FEATURES-TWELVE-PALACES-THREE-STOPS-TEACHING-MAP-R1.md",
     "docs/FACE-TEACHING-IMAGE-DELIVERY-REGISTER-V0.4.md",
     "docs/FACE-SIDE-VIEW-LOCAL-ZOOM-DELIVERY-V0.1.md",
-    "docs/FACE-THREEQUARTER-VIEW-LOCAL-ZOOM-DELIVERY-V0.1.md"
+    "docs/FACE-THREEQUARTER-VIEW-LOCAL-ZOOM-DELIVERY-V0.1.md",
+    "research/RESEARCH-NOTE-009-GONGDU-REGION-PROOF-METHOD-AND-CLASSICAL-COMPARISON.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -167,7 +170,8 @@
     "WP-003.3": "active_full_face_overview_and_zoomed_detail_layer_workflow",
     "WP-003.2R2": "user_selected_exact_webp_baseplates_locked; retired_aliases_archived",
     "WP-005.1": "initial_literature_screen_and_research_plan_created",
-    "WP-003.3A": "completed_first_teaching_set_v0.4_five_features_twelve_palaces_three_stops_six_fu",
-    "WP-003.3B": "active_source_boundary_review_and_second_layer_refinement"
+    "WP-003.3A": "completed_first_teaching_set_v0.4",
+    "WP-003.3B": "completed_front_side_threequarter_zoom_sets_v0.1",
+    "WP-003.3C": "active_fourteen_region_proof_method_and_classical_variant_mapping"
   }
 }
