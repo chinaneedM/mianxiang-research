@@ -110,3 +110,21 @@
   - https://www.diancangwang.cn/renwu/33f2b3c64b2c.html
 - 研究文件：`research/GONGDU-EDITION-IDENTIFICATION-AND-CHRONOLOGY-NOTE-R1.md`
 - 使用边界：自序署款不等于全书所有内容的完成时间；补遗年代未核实前，不推断作者晚年增补或后人篡改。
+
+
+## S-011｜FaceBase 3D Facial Norms 技术说明
+
+- URL: https://www.facebase.org/resources/human/facial_norms/notes/
+- 内容：3D面部成像、头位、表情控制、24个软组织标志点定义及标注质量控制。
+- 重要限制：部分点需触诊；Nasion在3D表面上也可能难定位；Gonion缺乏稳定视觉线索。
+- 使用边界：仅参考方法与定义，不直接移植其人群常模到汉族。
+
+## S-012｜2379名汉族个体三维面部形态研究
+
+- 题名：*De Novo Dissecting the Three-Dimensional Facial Morphology of 2379 Han Chinese Individuals*
+- DOI: https://doi.org/10.1007/s43657-023-00109-x
+- PMID: https://pubmed.ncbi.nlm.nih.gov/38605903/
+- 全文：https://pmc.ncbi.nlm.nih.gov/articles/PMC11003940/
+- 样本：2379人，男性904、女性1475，年龄17—83岁，采自郑州、泰州、南宁。
+- 方法：26个软组织标志点；两次间隔两周的重复标注；78个坐标分量中55个标准差≤1mm，左侧Zygion的z坐标约4.09mm。
+- 使用边界：三个地区不代表全部汉族地区；群体分布有重叠；不同标志点重复性不同。未获原始数据授权前，不生成“汉族平均脸”。
