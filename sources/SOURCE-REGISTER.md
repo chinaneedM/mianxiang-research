@@ -83,3 +83,30 @@
 - URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC3485457/
 - 内容线索：内眦、外眦、鼻翼点、口角点、鼻根点、鼻下点、颏点等标志点定义。
 - 使用边界：具体测量规范和人群适用性需进一步核验，不将任何单一人群的“美学标准”当作普遍审美或相法标准。
+
+
+## S-009｜《公笃相法》版本与年代线索（待复核）
+
+- 1982年台湾集文书局影印本：书商记录1128页、上下册，ISBN 9789570325775。
+  - https://www.xinyi.hk/goods-5903.html
+- 台湾武陵出版社现代重排本：书商记录1997年初版、533页，ISBN 9789573512455。
+  - https://www.xinyi.hk/goods.php?id=873
+- 豆瓣书目记录武陵出版社2014年4月版，533页，同ISBN。
+  - https://book.douban.com/subject/26594333/
+- YesAsia记录武陵新版2003-12-15推出，ISBN 9573512459。
+  - https://www.yesasia.com/us/1003120216-0-0-0-zh_CN/info.html
+- 孔夫子旧书网记录中州古籍出版社2004年11月版。
+  - https://book.kongfz.com/15529/6307652609/
+- 另一书商列出16开329页版本，出版社及版次待核。
+  - https://wyjpsw.com/Product/detail/classid/45/id/1479.html
+- 中国哲学书电子化计划作品条目将作者列为陈公笃，但成书年代和电子版底本均暂缺。
+  - https://ctext.org/wiki.pl?if=gb&remap=gb&res=503120
+
+## S-010｜作者年代与补遗“丙子之春”
+
+- 用户 PDF 自序末署民国十一年孟冬月上浣（1922年）。
+- 卷十三补遗第三出现“丙子之春”人物案例。丙子为六十干支，1936是民国时期的一个候选年份，但尚未证实。
+- 公开人物资料称陈公笃为四川资中人、民国相学家，生卒年月不详。
+  - https://www.diancangwang.cn/renwu/33f2b3c64b2c.html
+- 研究文件：`research/GONGDU-EDITION-IDENTIFICATION-AND-CHRONOLOGY-NOTE-R1.md`
+- 使用边界：自序署款不等于全书所有内容的完成时间；补遗年代未核实前，不推断作者晚年增补或后人篡改。
