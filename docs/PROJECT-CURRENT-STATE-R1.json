@@ -2,7 +2,7 @@
   "project_name": "面相研究",
   "repository": "chinaneedM/mianxiang-research",
   "branch": "main",
-  "status": "startup",
+  "status": "active_research",
   "project_type": "long_term_technical_and_historical_research",
   "core_reference_texts": [
     {
@@ -41,15 +41,16 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-001 项目启动与框架落地",
-    "summary": "建立项目章程、连续性机制、研究框架、资料规范与标准脸部底板设计原则。",
-    "next_work_package": "WP-002 《公笃相法》底本结构核对"
+    "active_work_package": "WP-002 《公笃相法》底本结构核对",
+    "summary": "WP-001 项目章程、连续性协议、工作包规范、标准底板原则、医美交叉研究章程和来源台账已建立并远端验证。当前转入《公笃相法》目录、卷次、图示和版本信息核对。",
+    "next_work_package": "WP-003 标准脸部底板规范细化与首版设计"
   },
   "p0": [
-    "核对《公笃相法》目录、卷次、章节和图示",
-    "建立面相研究整体框架与证据分层",
-    "制定人群分层的标准脸部底板规范",
-    "建立观察主观性与隐私管理规范"
+    "核对《公笃相法》目录、卷次、章节和图示与PDF实际页序的对应关系",
+    "查明当前PDF版本、底本和出版／影印信息",
+    "整理传统骨相／骨格相关章节及其原文术语，区分现代解剖学概念",
+    "完善标准脸部底板的人群分层、观测变量和标志点规范",
+    "建立观察主观性与案例隐私管理规范"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -59,7 +60,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "初始项目章程与工作规则建立",
+  "last_completed_work_unit": "WP-001 项目启动与框架落地：项目文件已提交并完成远端读取核验",
   "unresolved": [
     "完成《公笃相法》全书目录与实际页序核对",
     "查明当前 PDF 版本、底本和出版／影印信息",
