@@ -1,0 +1,27 @@
+name: Verify foundation records
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate current state JSON
+        run: python -m json.tool docs/PROJECT-CURRENT-STATE-R1.json > /dev/null
+      - name: Check required project files
+        run: |
+          test -s README.md
+          test -s docs/PROJECT-CONTINUITY-PROTOCOL-R1.md
+          test -s docs/PROJECT-WORK-PACKAGE-EXECUTION-R1.md
+          test -s docs/FACE-BASEPLATE-DESIGN-PRINCIPLES-R1.md
+          test -s docs/FACE-SOCIAL-OUTCOMES-AND-AESTHETIC-MEDICINE-CHARTER-R1.md
+          test -s sources/SOURCE-REGISTER.md
