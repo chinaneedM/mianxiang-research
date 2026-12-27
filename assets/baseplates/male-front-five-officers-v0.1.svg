@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+  <title id="title">成年男性面部教学示意底板 v0.1</title>
+  <desc id="desc">正面中性线描，附可单独隐藏的比例参考线。仅为绘图示意，不代表汉族群体平均脸或人体测量常模。</desc>
+  <rect width="900" height="1100" fill="#fff"/>
+  <g id="reference-guides" fill="none" stroke="#8bb7cf" stroke-width="2" stroke-dasharray="10 10" opacity=".55">
+    <path d="M450 90V925"/>
+    <path d="M210 270H690"/>
+    <path d="M190 395H710"/>
+    <path d="M205 545H695"/>
+    <path d="M235 665H665"/>
+    <path d="M260 795H640"/>
+  </g>
+  <g id="neck-shoulders" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M355 760C355 825 340 870 300 900C255 925 195 930 145 970"/>
+    <path d="M545 760C545 825 560 870 600 900C645 925 705 930 755 970"/>
+    <path d="M145 970C220 1010 330 1030 450 1030C570 1030 680 1010 755 970"/>
+  </g>
+  <g id="ears" fill="#fff" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M244 390C205 355 170 380 174 455C177 530 208 578 248 566"/>
+    <path d="M656 390C695 355 730 380 726 455C723 530 692 578 652 566"/>
+    <path d="M225 420C207 416 202 444 211 474C218 496 231 512 243 505"/>
+    <path d="M675 420C693 416 698 444 689 474C682 496 669 512 657 505"/>
+  </g>
+  <g id="head-outline" fill="#fff" stroke="#30343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M245 285C260 190 330 135 450 135C570 135 640 190 655 285C669 365 657 500 625 620C601 711 538 775 450 790C362 775 299 711 275 620C243 500 231 365 245 285Z"/>
+  </g>
+  <g id="hair" fill="#f7f7f7" stroke="#30343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M238 360C215 290 225 220 267 170C306 123 368 100 450 100C532 100 594 123 633 170C675 220 685 290 662 360C643 318 626 286 603 258C563 282 510 294 450 292C390 294 337 282 297 258C274 286 257 318 238 360Z"/>
+    <path d="M297 258C337 282 390 294 450 292C510 294 563 282 603 258" fill="none"/>
+  </g>
+  <g id="brows" fill="none" stroke="#30343b" stroke-width="10" stroke-linecap="round">
+    <path d="M292 380C326 354 372 352 405 370"/>
+    <path d="M495 370C528 352 574 354 608 380"/>
+  </g>
+  <g id="eyes" fill="#fff" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M292 425C319 397 371 397 405 425C374 453 324 454 292 425Z"/>
+    <path d="M495 425C529 397 581 397 608 425C576 454 526 453 495 425Z"/>
+    <ellipse cx="350" cy="426" rx="14" ry="18" fill="#30343b"/>
+    <ellipse cx="550" cy="426" rx="14" ry="18" fill="#30343b"/>
+    <circle cx="354" cy="420" r="4" fill="#fff" stroke="none"/>
+    <circle cx="554" cy="420" r="4" fill="#fff" stroke="none"/>
+  </g>
+  <g id="nose" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M450 430C444 470 432 510 425 542C422 558 435 568 450 568C465 568 478 558 475 542C468 510 456 470 450 430Z"/>
+    <path d="M418 550C400 552 391 565 398 576C407 586 424 585 438 577"/>
+    <path d="M462 577C476 585 493 586 502 576C509 565 500 552 482 550"/>
+    <path d="M435 590C444 596 456 596 465 590"/>
+  </g>
+  <g id="mouth" fill="none" stroke="#30343b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M450 606C435 594 418 594 399 603C415 620 432 626 450 625C468 626 485 620 501 603C482 594 465 594 450 606Z"/>
+    <path d="M399 603C415 613 433 614 450 610C467 614 485 613 501 603"/>
+    <path d="M450 625C440 640 425 643 411 638"/>
+    <path d="M450 625C460 640 475 643 489 638"/>
+  </g>
+  <g id="facial-structure" fill="none" stroke="#737982" stroke-width="3" stroke-linecap="round" opacity=".8">
+    <path d="M286 492C302 535 319 565 344 585"/>
+    <path d="M614 492C598 535 581 565 556 585"/>
+    <path d="M330 665C365 700 405 715 450 715C495 715 535 700 570 665"/>
+    <path d="M390 742C410 755 430 762 450 762C470 762 490 755 510 742"/>
+    <path d="M432 585C440 590 460 590 468 585"/>
+  </g>
+  <g id="landmark-dots" fill="#2b80a5" stroke="#fff" stroke-width="2">
+    <circle cx="450" cy="270" r="7"/><circle cx="450" cy="370" r="7"/>
+    <circle cx="450" cy="430" r="7"/><circle cx="450" cy="568" r="7"/>
+    <circle cx="450" cy="606" r="7"/><circle cx="450" cy="625" r="7"/>
+    <circle cx="450" cy="790" r="7"/>
+    <circle cx="292" cy="425" r="6"/><circle cx="608" cy="425" r="6"/>
+    <circle cx="398" cy="576" r="6"/><circle cx="502" cy="576" r="6"/>
+    <circle cx="399" cy="603" r="6"/><circle cx="501" cy="603" r="6"/>
+  </g>
+
+  <g id="traditional-five-officers-overlay-v0.1" font-family="Arial, sans-serif">
+    <g fill="none" stroke-width="5" opacity=".82">
+      <path d="M292 380C326 354 372 352 405 370" stroke="#267a8a"/>
+      <path d="M495 370C528 352 574 354 608 380" stroke="#267a8a"/>
+      <ellipse cx="350" cy="425" rx="63" ry="35" stroke="#5b8f63"/>
+      <ellipse cx="550" cy="425" rx="63" ry="35" stroke="#5b8f63"/>
+      <path d="M450 430C444 470 432 510 425 542C422 558 435 568 450 568C465 568 478 558 475 542C468 510 456 470 450 430Z" stroke="#c18a36"/>
+      <path d="M399 603C415 594 432 596 450 606C468 596 485 594 501 603C485 620 468 626 450 625C432 626 415 620 399 603Z" stroke="#9a6da8"/>
+      <ellipse cx="211" cy="455" rx="34" ry="82" stroke="#6e7885"/>
+      <ellipse cx="689" cy="455" rx="34" ry="82" stroke="#6e7885"/>
+    </g>
+    <g stroke-width="2.5" fill="none" opacity=".8">
+      <path d="M150 355H265L305 375" stroke="#267a8a"/>
+      <path d="M150 430H260L292 425" stroke="#5b8f63"/>
+      <path d="M150 545H365L420 545" stroke="#c18a36"/>
+      <path d="M150 630H345L400 610" stroke="#9a6da8"/>
+      <path d="M740 455H725" stroke="#6e7885"/>
+    </g>
+    <g font-size="17" font-weight="bold">
+      <text x="30" y="350" fill="#267a8a">眉｜保寿官</text>
+      <text x="30" y="425" fill="#5b8f63">目｜监察官</text>
+      <text x="30" y="540" fill="#c18a36">鼻｜审辨官</text>
+      <text x="30" y="625" fill="#9a6da8">口｜出纳官</text>
+      <text x="748" y="460" fill="#6e7885">耳</text>
+    </g>
+    <g font-size="13" fill="#5b6470">
+      <text x="30" y="1065">传统五官教学标注层 v0.1｜成年男性</text>
+      <text x="30" y="1085">只标示原典所称部位名称，不附加吉凶判断；非解剖或测量标准。</text>
+    </g>
+  </g>
+
+</svg>
