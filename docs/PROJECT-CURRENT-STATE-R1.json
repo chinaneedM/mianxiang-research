@@ -43,16 +43,17 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-002H 《公笃相法》卷七身体各部位专题",
-    "summary": "卷七前半已研读并建立札记，涉及口、额、颧、发、人中、齿、足、项、脐、腋毛等。后半仍需继续校读肩、乳、玉茎、牝户、谷道、量寿要诀、男女厄年法及中西／地域取法，重点保留历史语境和隐私边界。",
-    "next_work_package": "WP-002H 完成卷七后半后进入卷八气色体系"
+    "active_work_package": "WP-002J 《公笃相法》卷九亲属、婚姻、子女、贵富寿与纹相专题",
+    "summary": "卷七全卷首轮研读完成：除前半身体部位外，已整理男女厄年算法及作者关于欧美国家、中国不同区域的历史性相法分类。卷八首轮研读完成：作者将旧365气色部位删改为45部位，定义气与色、十四种颜色、浮沉定色、五行四时及气色专司区域。当前进入卷九，重点审查亲属、婚姻、子女、贵富寿与纹相判断的历史语境和可验证边界。",
+    "next_work_package": "WP-002J 完成后进入卷十相法解释、部位考正、医家部位图与疾厄分类"
   },
   "p0": [
-    "完成卷七后半肩、乳、玉茎、牝户、谷道等身体部位章节的文本与隐私审查",
-    "校读量寿要诀及男女厄年法，形式化规则但不用于个人寿命预测",
-    "研读西人各地重要取义法与中国各地重要取法，核查跨文化和地域差异主张",
-    "卷七完成后进入卷八气色体系，建立气色术语、颜色、光泽、部位、四时和干扰因素索引",
-    "继续完善标准底板与传统部位图层映射"
+    "逐页校读卷九父母、弟兄、妻妾、子女、断贵、断富、断禄、断寿、变通秘诀、卧相和纹相图说",
+    "拆分亲属与婚姻判断中的传统家庭制度和性别规范，建立现代变量层",
+    "检查作者对财富来源、职位、寿夭等结果的操作性定义和证据缺口",
+    "对纹相图建立独立的面部线条与皮肤纹理标注层，不混入骨相和气色",
+    "继续校勘卷八十四种颜色的疑字及45个气色部位图的具体名称与边界",
+    "继续核查当前 PDF 版本、卷次和目录异文"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -62,14 +63,18 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "WP-002H 卷七前半首轮研读完成：完成口相、额相、颧相、发相、人中、齿相、髭相、足相、项相、脐相、腋毛等章节的初步分类和时代／隐私审查；卷七后半仍在进行",
+  "last_completed_work_unit": "WP-002H 卷七首轮研读完成（PDF155—176：男女厄年法、中西与中国地域取法）；WP-002I 卷八首轮研读完成（PDF177—193：45个气色部位、气与色、十四色、浮沉定色、五行四时和部位应验）",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
     "作者关于风后、达摩等相术源流的叙述尚未独立证实",
     "部位证明法的14条定位规则尚未完成全表校勘与观察者一致性检验",
     "男女教学底板 v0.1 尚未完成现代标志点专家校准",
-    "需要获取有授权的中国汉族三维面部数据，才能讨论群体常模"
+    "需要获取有授权的中国汉族三维面部数据，才能讨论群体常模",
+    "卷七男女厄年法的原文规则存在复杂分支，尚未完成逐条复算和版本对校",
+    "卷七中西与中国地域取法是作者基于照片和人物事迹的历史归纳，缺乏代表性样本与盲法验证",
+    "卷八十四种颜色中的黄类别种、黑类别种及第十四种颜色名称仍需高清原页和异本复核",
+    "卷八45个气色部位图的全部标签和边界尚未完成逐项索引"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -87,7 +92,10 @@
     "research/GONGDU-BONE-TERM-REGISTER-R1.md",
     "research/GONGDU-VOLUME-5-STUDY-NOTE-001-XIYI-LIUZHUANG-AND-BONE-TYPOLOGY.md",
     "research/GONGDU-VOLUME-6-STUDY-NOTE-001-EYES-BROWS-NOSE-EARS-VOICE.md",
-    "research/GONGDU-VOLUME-7-STUDY-NOTE-001-MOUTH-FOREHEAD-AND-BODY-PARTS.md"
+    "research/GONGDU-VOLUME-7-STUDY-NOTE-001-MOUTH-FOREHEAD-AND-BODY-PARTS.md",
+    "research/GONGDU-VOLUME-7-STUDY-NOTE-002-RISK-YEARS-AND-REGIONAL-CLASSIFICATION.md",
+    "research/GONGDU-VOLUME-8-STUDY-NOTE-001-COMPLEXION-FOURTEEN-COLORS.md",
+    "research/GONGDU-COMPLEXION-14-COLOR-REGISTER-R1.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -101,6 +109,8 @@
     "WP-002E": "completed_first_pass_volume_four",
     "WP-002F": "completed_first_pass_volume_five_and_34_bone_terms_indexed",
     "WP-002G": "completed_first_pass_volume_six",
-    "WP-002H": "active_volume_seven_body_parts"
+    "WP-002H": "completed_first_pass_volume_seven",
+    "WP-002I": "completed_first_pass_volume_eight",
+    "WP-002J": "active_volume_nine_family_marriage_children_wealth_longevity_and_lines"
   }
 }
