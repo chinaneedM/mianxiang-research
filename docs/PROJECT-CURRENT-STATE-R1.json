@@ -48,11 +48,11 @@
     "next_work_package": "WP-003.3 依据锁定后的R2身份底板建立五官、十二宫、三停、六府等传统部位教学图层"
   },
   "p0": [
-    "逐项核对M-R2-A与F-R2-A三视图中的颅面轮廓、眉眼、鼻、口、颏颌、耳位和发际身份锚点",
-    "按R2视图验收清单检查头顶、眼线、鼻下点、口裂线、颏点等垂直参考锚点",
-    "统一三视图画幅与头部视觉尺度，记录视角投影造成的正常变化",
-    "必要时只修改出现漂移的局部，保留原始R2候选和版本差异",
-    "形成R2视觉身份锁定结论；明确其不等于三维几何配准或人体测量标准",
+    "按M-R2-A与F-R2-A身份指纹逐项检查三视图身份锚点",
+    "检查三视图的头顶、眼线、鼻下点、口裂线、颏点等共同垂直参考锚点",
+    "统一画幅和头部视觉尺度，记录视角投影造成的正常变化",
+    "必要时按R2图像生成规范只修订发生漂移的局部，保留原始候选",
+    "形成R2视觉身份锁定结论；视觉验收与三维几何配准、人体测量验收分开",
     "R2视觉身份锁定后启动WP-003.3，绘制五官、十二宫、三停、六府等传统部位教学图层"
   ],
   "project_constraints": [
@@ -63,7 +63,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "完成R2角色身份指纹和三视图一致性验收清单；当前视觉一致性初步通过，几何配准和人体测量仍未验证。",
+  "last_completed_work_unit": "R2图像工作包已建立：身份锁定规范、男女角色视觉指纹、跨视图标志点映射、视觉审查、QA清单和身份保持式图像生成提示模板均已提交。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -125,7 +125,8 @@
     "research/FACE-BASEPLATE-R2-VISUAL-REVIEW.md",
     "docs/FACE-R2-CROSS-VIEW-LANDMARK-MAP-R1.md",
     "docs/FACE-R2-CHARACTER-IDENTITY-FINGERPRINTS.md",
-    "docs/FACE-R2-VIEW-ALIGNMENT-QA-CHECKLIST.md"
+    "docs/FACE-R2-VIEW-ALIGNMENT-QA-CHECKLIST.md",
+    "docs/FACE-R2-IMAGE-GENERATION-PROMPT-R1.md"
   ],
   "research_status": {
     "WP-001": "completed",
