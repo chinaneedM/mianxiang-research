@@ -105,3 +105,12 @@ R2目前为身份锁定候选，三视图视觉连续性较好，但未完成严
 `docs/FACE-R2-CROSS-VIEW-LANDMARK-MAP-R1.md`。
 
 该映射明确同名点在不同视图中保持同一解剖定义，但不能把AI生成的二维图像像素坐标直接合并为三维坐标。
+
+
+## 十二、用户最终选定的正式视觉母板
+
+正式母板现以用户最新上传的两张WebP为准，文件名、尺寸、SHA-256和Library路径见 `docs/FACE-R2-SELECTED-VISUAL-BASELINE-MANIFEST.md`。旧M-R2-A/F-R2-A代号及早先PNG候选均不再作为正式母板。
+
+## 十三、全脸定位与局部放大
+
+所有教学图使用“全脸定位＋从同一母板直接裁切的局部放大＋术语说明”。禁止重新生成相似人脸替代裁切，禁止非等比例拉伸、磨皮或生成式补画。详细规范见 `docs/FACE-TEACHING-IMAGE-ZOOM-AND-CALLOUT-STANDARD-R1.md`。
