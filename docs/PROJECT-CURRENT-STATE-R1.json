@@ -43,18 +43,19 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-002N 《公笃相法》卷十三年限限定、部位轻重与古今用神",
-    "summary": "卷十一首轮研读完成：12危险部位、6危险气色、5危险眼神、危险事实／转机和五形兼体。卷十二首轮研读完成：四大柱权重、十五形质品级、气色三停45/35/20、声音十类、六种测量活法及年龄—部位统率映射。当前进入卷十三，重点研究年限限定、部位轻重、古今用神、作者对本书成绩的自评、天道、生机、补遗和五行生化。",
-    "next_work_package": "WP-002N 完成后进行十三卷全书结构复核、版本异文和综合模型审计"
+    "active_work_package": "WP-002O 《公笃相法》十三卷全书综合审计",
+    "summary": "《公笃相法》上下篇十三卷、PDF第1—338页已完成首轮结构研读。已形成卷一至卷十三研究札记、34式骨相术语台账、14种气色分类、27个疾厄区域、危险判断结构、测量权重算法、十五形质品级、五形—五色—四时生化矩阵。当前进行全书综合审计：统一页码、术语和部位图层，比较跨卷权重差异，追查版本与补遗年代，检查规则冲突和可证伪性。",
+    "next_work_package": "WP-003.2 现代男女底板标志点校准与传统部位分层叠加"
   },
   "p0": [
-    "逐页校读卷十三年限限定法要诀、部位轻重法要诀和古今用神要诀",
-    "核对正受、傍受、应证厄及提前／推后规则与卷七、卷十二之间的关系",
-    "审查作者关于古今社会、地理、时势和人群适用性的最终原则",
-    "分析相法成绩说、天道、生机、补遗和五行生化诀的理论结构",
-    "完成十三卷全书目录、页码、图示和关键术语的交叉复核",
-    "对卷三、卷六、卷十二测量权重的不同版本建立统一比较表，保留方案差异",
-    "继续完善传统部位、气色、危险、运限和现代测量的独立图层"
+    "完成十三卷总目录、章节、页码和图示的交叉复核",
+    "建立99流年部位、45气色部位、24考正部位、27疾厄部位、12危险部位的分层总表",
+    "对34式骨相、11图纹相、五官和各卷部位建立统一索引",
+    "比较卷三、卷六、卷十二不同测量权重，记录方法目的与内部冲突",
+    "形式化五形—五色—四时生化矩阵，检查五行关系与各季节规则",
+    "查证自序民国十一年与补遗“丙子之春”的年代关系，核对版本和后期增补",
+    "逐条审查作者对前代相书的批评与引文来源",
+    "迭代男女底板的正面、侧面、3/4视图和现代标志点层"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -64,7 +65,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "WP-002M 卷十二首轮研读完成：整理四大柱权重、十五形质品级、气色三停45/35/20、声音十类、六种测量活法、多个互不相同的权重方案及年龄—部位统率映射",
+  "last_completed_work_unit": "WP-002N 卷十三首轮研读完成；《公笃相法》上下篇十三卷全部完成首轮结构研读（PDF第1—338页），新增全书综合审计初稿和五形—五色—四时生化矩阵",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -75,7 +76,13 @@
     "卷七男女厄年法的原文规则存在复杂分支，尚未完成逐条复算和版本对校",
     "卷七中西与中国地域取法是作者基于照片和人物事迹的历史归纳，缺乏代表性样本与盲法验证",
     "卷八十四种颜色中的黄类别种、黑类别种及第十四种颜色名称仍需高清原页和异本复核",
-    "卷八45个气色部位图的全部标签和边界尚未完成逐项索引"
+    "卷八45个气色部位图的全部标签和边界尚未完成逐项索引",
+    "《公笃相法》具体出版版本及当前338页PDF所据底本尚未确认",
+    "自序署民国十一年与补遗“丙子之春”可能存在年代差异，需核查后期增补或版本拼合",
+    "99流年、45气色、24考正、27疾厄、12危险部位之间的完整映射尚未全部校勘",
+    "不同卷测量权重并非单一公式，需按用途和版本分别复核",
+    "十四种气色名称和部分传统骨名、纹名存在 OCR 疑字",
+    "作者的名人案例、地域归纳和疾病／寿夭断语缺乏独立验证"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -104,7 +111,10 @@
     "research/GONGDU-DANGER-STRUCTURE-REGISTER-R1.md",
     "research/GONGDU-VOLUME-12-STUDY-NOTE-001-MEASUREMENT-AND-REGION-PRIORITY.md",
     "research/GONGDU-MEASUREMENT-ALGORITHM-REGISTER-R1.md",
-    "research/GONGDU-15-FORM-QUALITY-REGISTER-R1.md"
+    "research/GONGDU-15-FORM-QUALITY-REGISTER-R1.md",
+    "research/GONGDU-VOLUME-13-STUDY-NOTE-001-HISTORICAL-USE-AND-FIVE-ELEMENT-TRANSFORMATION.md",
+    "research/GONGDU-FIVE-ELEMENT-COMPLEXION-TRANSFORMATION-TABLE-R1.md",
+    "research/GONGDU-THIRTEEN-VOLUME-SYNTHESIS-AUDIT-R1.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -124,6 +134,7 @@
     "WP-002K": "completed_first_pass_volume_ten",
     "WP-002L": "completed_first_pass_volume_eleven",
     "WP-002M": "completed_first_pass_volume_twelve",
-    "WP-002N": "active_volume_thirteen_year_limits_part_weights_historical_applicability"
+    "WP-002N": "completed_first_pass_volume_thirteen",
+    "WP-002O": "active_whole_book_synthesis_and_consistency_audit"
   }
 }
