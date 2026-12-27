@@ -1,0 +1,68 @@
+{
+  "project_name": "面相研究",
+  "repository": "chinaneedM/mianxiang-research",
+  "branch": "main",
+  "status": "startup",
+  "project_type": "long_term_technical_and_historical_research",
+  "core_reference_texts": [
+    {
+      "title": "公笃相法",
+      "format": "user_uploaded_pdf",
+      "status": "available_in_conversation",
+      "priority": "primary_initial_text",
+      "repository_copy": false
+    }
+  ],
+  "execution_policy": {
+    "continuity_protocol": "docs/PROJECT-CONTINUITY-PROTOCOL-R1.md",
+    "work_package_execution": "docs/PROJECT-WORK-PACKAGE-EXECUTION-R1.md",
+    "default_continue_meaning": "complete_current_authorized_work_package"
+  },
+  "research_axes": [
+    "历史源流考",
+    "核心文献与版本校勘",
+    "传统理论体系",
+    "观察方法与主观性控制",
+    "面部形态与人群分层标准底板",
+    "案例、效验与反证",
+    "面相与社会心理",
+    "面相与医学美容交叉研究"
+  ],
+  "population_scope": {
+    "initial_reference": "中国汉族成年群体，作为首阶段研究对象而非单一普遍标准",
+    "variation_dimensions": [
+      "地区与地理来源",
+      "年龄",
+      "性别及相关生物形态差异",
+      "个体差异",
+      "测量与成像条件"
+    ],
+    "future_expansion": "中国其他民族及不同国家／地区人群，按数据和研究问题逐步扩展",
+    "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
+  },
+  "current_focus": {
+    "active_work_package": "WP-001 项目启动与框架落地",
+    "summary": "建立项目章程、连续性机制、研究框架、资料规范与标准脸部底板设计原则。",
+    "next_work_package": "WP-002 《公笃相法》底本结构核对"
+  },
+  "p0": [
+    "核对《公笃相法》目录、卷次、章节和图示",
+    "建立面相研究整体框架与证据分层",
+    "制定人群分层的标准脸部底板规范",
+    "建立观察主观性与隐私管理规范"
+  ],
+  "project_constraints": [
+    "不将传统相法直接视为已验证事实",
+    "不将传统骨相术语直接等同于现代解剖学概念",
+    "不将外貌评价等同于人格、道德、智力、健康或命运事实",
+    "公开仓库不存未经授权的人脸敏感图像",
+    "医美研究不替代临床判断或提供个体治疗方案",
+    "古籍原图、忠实摹绘与现代标准底板必须明确区分"
+  ],
+  "last_completed_work_unit": "初始项目章程与工作规则建立",
+  "unresolved": [
+    "完成《公笃相法》全书目录与实际页序核对",
+    "查明当前 PDF 版本、底本和出版／影印信息",
+    "制定底板第一版的具体参考样本与标志点"
+  ]
+}
