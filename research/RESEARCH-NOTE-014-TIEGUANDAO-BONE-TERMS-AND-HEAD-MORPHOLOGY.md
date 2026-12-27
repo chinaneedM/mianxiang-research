@@ -11,9 +11,9 @@
 
 原始扫描：https://commons.wikimedia.org/wiki/File:NLC416-13jh001256-42701_神相鐵關刀.pdf
 
-## 二、数字转录中的《相骨秘诀》内容（1925年版次归属未确认）
+## 二、数字转录中的《相骨秘诀》内容（1925年本目录已确认，正文逐字对应待校）
 
-维基文库、Ctext、Dclef和VR-D现代整理文本的《相骨秘诀》有如下骨名和路径描述：
+1925年NLC本卷三目录已列《相骨秘诀》；维基文库、Ctext、Dclef和VR-D现代整理文本可作为该篇正文的校对辅助。以下骨名和路径描述尚未逐字回到1925年NLC原页核定：
 
 | 名称 | 数字转录中的描述 | 初步对象类型 |
 |---|---|---|
@@ -39,7 +39,7 @@
 - Dclef卷三：https://dclef.com/xuanxuedocs/神相铁关刀/003《神相铁关刀》卷三.html
 - VR-D现代整理PDF卷三《相骨秘诀》页段：https://www.vr-d.com/pdf-file/相术/神相铁关刀-足本全译.pdf#page=78
 
-**文本校勘警告：** 不同转录中出现“金阙／金阂”等字形差异，且部分罕见骨名有OCR／录入疑误。当前保留异文，不静默统一；以上表格是术语结构初分，不是最终校勘。
+**文本校勘警告：** 不同转录中出现“金阙／金阂”等字形差异，且部分罕见骨名有OCR／录入疑误。当前保留异文，不静默统一；以上表格是术语结构初分，不是最终校勘。1925年NLC本目录已确认该篇存在，但骨名清单的原页定位尚未完成。
 
 ## 三、数字转录中的《相头秘诀》（维基文库／Ctext目录列于卷二）：山林位起与边城位起
 
@@ -119,7 +119,7 @@
 - 骨气：古籍所称通过视觉观察的气之征象；
 - 称骨算命：按出生年月日时折算象征性重量。
 
-详见 research/RESEARCH-NOTE-015-MOGU-GUFA-CHENGGU-DISTINCTION-AND-HISTORICAL-SOURCES.md。
+详见 research/RESEARCH-NOTE-015-MOGU-GUFA-CHENGGU-DISTINCTION-AND-HISTORICAL-SOURCES.md；1925年NLC本卷三目录与页码映射见 research/RESEARCH-NOTE-018-1925-NLC-VOLUME-III-TOC-AND-PAGE-MAP.md。
 
 
 ## 十、1925年NLC扫描本的卷三篇目与数字转录差异

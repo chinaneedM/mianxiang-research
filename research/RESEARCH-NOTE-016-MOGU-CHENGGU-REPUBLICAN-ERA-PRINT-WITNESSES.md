@@ -133,3 +133,12 @@ PDF第17页同样有“袁天罡先师神数秤骨分量照年月日時推算”
 数据来源：
 - NTU本月表、日表、时表：https://upload.wikimedia.org/wikipedia/commons/6/6e/NTUL-9900007270_%E5%A4%A7%E9%9B%9C%E5%AD%97%E4%B8%8D求人.pdf
 - NCL本月表、日表、时表及歌诀：https://upload.wikimedia.org/wikipedia/commons/b/b5/NCL-002849029_%E5%A4%A7%E9%9B%9C%E5%AD%97%E8%90%AC%E4%BA%8B不求人.pdf#page=17
+
+
+## 九、后续校勘文件
+
+1946年两种《大杂字》称骨表的逐项异文另见：
+research/RESEARCH-NOTE-017-1946-CHENGGU-TABLE-VARIANT-COLLATION.md
+
+本轮《神相铁关刀》1925年NLC本卷三目录与页码复核另见：
+research/RESEARCH-NOTE-018-1925-NLC-VOLUME-III-TOC-AND-PAGE-MAP.md
