@@ -43,19 +43,18 @@
     "rule": "不以单一平均脸代表全部人群；底板是标准化标注参照，不是民族脸谱或审美模板"
   },
   "current_focus": {
-    "active_work_package": "WP-003.2 三视图标志点审查与传统部位教学图层v0.3",
-    "summary": "男、女正面、侧面和3/4视图教学示意初稿均已建立。正面有现代软组织标志点候选层，侧面有鼻、唇、颏、耳部候选点，3/4视图用于空间关系表达。所有图均为示意，不是汉族平均脸或测量常模；三视图尚未完成真实三维几何配准。当前转向图层可读性审查和《公笃相法》传统部位图层叠加。",
-    "next_work_package": "WP-003.3 建立三停、五官、十二宫、六府等基础传统教学图层"
+    "active_work_package": "WP-003.3 《公笃相法》基础传统部位教学图层",
+    "summary": "男女正面、侧面、3/4视图示意底板及正面现代标志点叠加稿已建立；新增男、女五官教学标注层，按卷一原文标出眉、目、鼻、口、耳。卷一五官、十二宫、三停、六府、五星、六曜的文字索引已建立。当前继续校准五官标注与传统部位边界，并逐步建立十二宫、三停和六府的独立叠加层。",
+    "next_work_package": "WP-003.3 完成基础部位层后建立十二宫和三停专题图"
   },
   "p0": [
-    "检查男／女正面、侧面和3/4视图的视觉比例与标注可读性",
-    "核对正面标志点的定义、位置和左右命名",
-    "区分侧面pg、gn、me及耳屏点的定义，不把近似示意点当实测",
-    "制作三停、五官、四渎、六府、十二宫等基础传统图层",
-    "根据《公笃相法》原图，分别建立运限、气色、考正、疾厄、危险图层",
-    "建立34式骨相和11图纹相的独立示意图层",
-    "检查全部SVG文件通过CI，确保可编辑、可打印和可恢复",
-    "保留后续获取合法三维汉族数据后进行真实测量配准的接口"
+    "审查男、女五官教学层的部位定位和文字可读性",
+    "建立十二宫男女正面区域标注图，保留区域重叠和边界不确定性",
+    "核对三停、六府、三才原图边界后再制作独立图层",
+    "建立五星、六曜传统象征层，与现代解剖标志点分离",
+    "后续建立99流年、45气色、24考正、27疾厄、12危险等独立区域图层",
+    "34式骨相和11图纹相另设专题图层",
+    "对全部SVG文件运行CI并人工复核图示可读性"
   ],
   "project_constraints": [
     "不将传统相法直接视为已验证事实",
@@ -65,7 +64,7 @@
     "医美研究不替代临床判断或提供个体治疗方案",
     "古籍原图、忠实摹绘与现代标准底板必须明确区分"
   ],
-  "last_completed_work_unit": "WP-003.2 三视图初稿完成：男／女正面v0.1与标志点v0.2、侧面标志点v0.1、3/4视图示意v0.1均已提交；CI已扩展验证全部SVG资产",
+  "last_completed_work_unit": "WP-003.3 初始传统图层完成：依据《公笃相法》卷一第11页建立男女五官教学标注层，并建立五官、十二宫、三停、六府、五星、六曜的原典区域索引",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -120,7 +119,8 @@
     "research/GONGDU-FIVE-ELEMENT-COMPLEXION-TRANSFORMATION-TABLE-R1.md",
     "docs/FACE-TRADITIONAL-MAP-LAYERS-R1.md",
     "docs/FACE-BASEPLATE-LAYER-ARCHITECTURE-R1.md",
-    "docs/FACE-LANDMARK-CALIBRATION-R1.md"
+    "docs/FACE-LANDMARK-CALIBRATION-R1.md",
+    "research/GONGDU-VOLUME-1-TRADITIONAL-FACE-REGION-REGISTER-R1.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -128,7 +128,7 @@
     "WP-002B": "completed_first_pass_volume_one",
     "WP-003": "active",
     "WP-003.1": "completed_initial_male_female_teaching_baseplate_draft",
-    "WP-003.2": "active_landmark_calibration_views_and_traditional_layers",
+    "WP-003.2": "completed_first_pass_front_side_threequarter_and_landmark_drafts",
     "WP-002C": "completed_first_pass_volume_two",
     "WP-002D": "completed_first_pass_volume_three",
     "WP-002E": "completed_first_pass_volume_four",
@@ -141,6 +141,7 @@
     "WP-002L": "completed_first_pass_volume_eleven",
     "WP-002M": "completed_first_pass_volume_twelve",
     "WP-002N": "completed_first_pass_volume_thirteen",
-    "WP-002O": "completed_initial_cross_volume_synthesis"
+    "WP-002O": "completed_initial_cross_volume_synthesis",
+    "WP-003.3": "active_traditional_five_features_twelve_palaces_and_three_stops_layers"
   }
 }
