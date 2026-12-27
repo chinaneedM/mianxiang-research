@@ -51,8 +51,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "当前主线仍为WP-002P。GCA-001的版本审计已将1925年国家图书馆本列为唯一直接扫描见证；清代及1913年记录仍为目录线索，责任者、册数和分类存在冲突。继续跨章节核对发现，1925年本目录可直接确认卷三列有《相骨秘诀》；维基文库／Ctext数字目录将《相头秘诀》列于卷二，1925本该节的分卷位置仍待高清复核；卷三《相骨秘诀》及卷二《相头秘诀》《相气秘诀》的数字转录把山林、边城、辅角分别用于静态部位、骨相路径、局部骨性隆起、头部形态起势和气色理论。相骨篇列出金阙玉山骨、驿马骨、慕道骨、金城骨、隐逸骨等；相气篇又提出“气从骨来，色从肉现”；相头篇又称“山林位起”“边城位起”。这些文本层级不能与卷一静态山林点位混并。公笃所称两种俗本仍未识别，GCA-001继续未决。 并行专题WP-007取得新进展：国家图书馆复合扫描含1883年《训真辨妄》序文及“相面、摸骨”第五十二篇目录；1936年黄伯禄编本直接写有“摇骨推命者，谓之摸骨相”及“扪人骨节，决其穷通”，但因早期文本曾大幅删改增补，不能把该段直接上推至1883年。另取得1946年《大杂字不求人》《大杂字万事不求人》两份直接扫描，均收袁天罡题署的年月日时秤骨表及秤骨歌，且存在表格异文。",
-    "next_work_package": "WP-002P继续优先核对1925年《神相铁关刀》卷三《相骨秘诀》原扫描和清代版本；WP-007并行完成两份1946年称骨表的逐项异文校勘，拆分《训真辨妄》1883年序文、复合扫描中的重印标记与1936年增补文本，并追查1946年前的称骨实体版本。"
+    "summary": "当前主线仍为WP-002P。GCA-001的版本审计已将1925年国家图书馆本列为唯一直接扫描见证；清代及1913年记录仍为目录线索，责任者、册数和分类存在冲突。继续跨章节核对发现，1925年NLC扫描本PDF第5页目录的卷三篇名尚未高清逐栏确认；对PDF第61—78页卷三正文抽查尚未找到数字转录《相骨秘诀》骨名清单的直接锚点，故该篇是否存在于1925年本暂列未确认；卷三《相骨秘诀》及卷二《相头秘诀》《相气秘诀》的数字转录把山林、边城、辅角分别用于静态部位、骨相路径、局部骨性隆起、头部形态起势和气色理论。相骨篇列出金阙玉山骨、驿马骨、慕道骨、金城骨、隐逸骨等；相气篇又提出“气从骨来，色从肉现”；相头篇又称“山林位起”“边城位起”。这些文本层级不能与卷一静态山林点位混并。公笃所称两种俗本仍未识别，GCA-001继续未决。 并行专题WP-007取得新进展：国家图书馆复合扫描含1883年《训真辨妄》序文及“相面、摸骨”第五十二篇目录；1936年黄伯禄编本直接写有“摇骨推命者，谓之摸骨相”及“扪人骨节，决其穷通”，但因早期文本曾大幅删改增补，不能把该段直接上推至1883年。另取得1946年《大杂字不求人》《大杂字万事不求人》两份直接扫描，均收袁天罡题署的年月日时秤骨表及秤骨歌，且存在表格异文。",
+    "next_work_package": "WP-002P继续优先核对1925年《神相铁关刀》卷三《相骨秘诀》原扫描和清代版本；WP-007并行完成两份1946年称骨表的逐项异文校勘（已发现十二月、丑时及多项日期重量不同），拆分《训真辨妄》1883年序文、复合扫描中的重印标记与1936年增补文本，并追查1946年前的称骨实体版本。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -144,7 +144,9 @@
     "《训真辨妄》复合扫描中有1883年黄伯禄序文及“相面、摸骨”第五十二篇目录；同卷1914年重印封面题名为《三民主義》，日期归属尚未拆清。",
     "1936年《训真辨妄》直接扫描明确记载“摇骨推命者，谓之摸骨相”及“扪人骨节，决其穷通”；因早期版本有大量删改增补，不能将此段无证据地上推到1883年。",
     "1946年两份《大杂字》直接扫描均收年月日时四项加权的秤骨表及秤骨歌；它们存在重量与歌诀异文，算法早于1946年的来源尚未查明。",
-    "当前可确认1946年“袁天罡先师神数秤骨”题署已流通，但题署不是袁天罡唐代著作的作者学证据。"
+    "当前可确认1946年“袁天罡先师神数秤骨”题署已流通，但题署不是袁天罡唐代著作的作者学证据。",
+    "1925年NLC本PDF第5页目录的卷三篇名尚未完成高清逐栏转录；卷三PDF第61—78页正文抽查未找到数字转录《相骨秘诀》骨名清单的明确锚点，不能再称该篇已由1925年本直接确认。",
+    "1946年两份《大杂字》称骨表已确认多个重量异文：十二月、丑时及十九、二十、廿一、廿二、廿七、廿九日均存在不同著录；歌诀部分还有重复／跳号待校。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -207,7 +209,8 @@
     "research/RESEARCH-NOTE-012-PHYSIOGNOMY-PREDICTION-MODEL-AND-HISTORICAL-EMPIRICAL-HYPOTHESIS.md",
     "research/RESEARCH-NOTE-013-SHENXIANG-TIEGUANDAO-EDITION-RECORDS-AND-EVIDENCE-GRADES.md",
     "research/RESEARCH-NOTE-014-TIEGUANDAO-BONE-TERMS-AND-HEAD-MORPHOLOGY.md",
-    "research/RESEARCH-NOTE-016-MOGU-CHENGGU-REPUBLICAN-ERA-PRINT-WITNESSES.md"
+    "research/RESEARCH-NOTE-016-MOGU-CHENGGU-REPUBLICAN-ERA-PRINT-WITNESSES.md",
+    "research/RESEARCH-NOTE-017-1946-CHENGGU-TABLE-VARIANT-COLLATION.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -235,11 +238,11 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "active_Gongdu_correction_claims_evidence_audit",
+    "WP-002P": "GCA-001 historical edition audit active; 1925 NLC TOC and volume III page mapping under direct scan re-audit; bone-section attribution to this edition not confirmed",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_application_and_cross_disciplinary_studies_after_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
-    "WP-007": "direct_primary_scan_mapping_completed_for_1883_preface_and_1936_mogu_text; two_1946_chenggu_witnesses_verified; early_genealogy_and_variant_collation_pending"
+    "WP-007": "direct primary witnesses located; exact 1946 table variants identified; full collation and pre-1946 genealogy pending"
   },
   "image_sample_curation": {
     "responsibility": "助手负责真人照片候选的来源核验、地域元数据审查、图像质量评级、版权与许可审查及纳入／排除判断",
