@@ -95,3 +95,8 @@
 
 图像分级、来源与版权审核、纳入／排除规则和样本字段统一执行：
 docs/FACE-REAL-PHOTO-SAMPLING-AND-CURATION-PROTOCOL-R1.md。
+
+
+## 十二、古籍图像与现代教学表达分离
+
+古籍中的程式化脸型、密集贴字和模糊边界，必须作为历史图像特征研究，不能直接复制为现代教学图。今后正式教学图使用用户最终选定的男女三视图母板，保持脸部主体清洁，采用编号、图外引线、图例和局部放大说明区域；实线、虚线、争议线分别表达边界证据状态。男／女分版是教学参照，不代表已建立性别统计常模。古籍是否以男性面孔为默认模板、女性图像是否缺席，按具体版本逐图审计，不作全称判断。具体编辑规范见 docs/FACE-TEACHING-IMAGE-EDITORIAL-STANDARD-R2.md，图像性别与可读性审计见 research/RESEARCH-NOTE-031-CLASSICAL-FACE-IMAGE-GENDER-AND-LEGIBILITY-AUDIT.md。
