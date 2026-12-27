@@ -51,8 +51,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "当前主线仍为WP-002P。GCA-001版本审计已确认1925年国家图书馆本卷三目录列有独立《相骨秘诀》，次序在《相颈秘诀》之后、《相身秘诀》之前；PDF第61页为卷三《相颧秘诀》起始，PDF第89页开始卷四，卷三PDF物理页范围为第61—88页。PDF第62—64页目前无法从当前扫描读取渠道显示，正文精确页码仍待替代影像。新增VR-D现代整理本目录线索：其自身页码将《相骨秘诀》列在63页、《相身秘诀》65页、《相掌秘诀》67页；此分页不能移植为1925年本。现代转录之间的“金阙／金阂、慕道／墓道、颧骨／额骨”等疑字已建立异文表。WP-007A摸骨史新增《吴越备史》卷一独立见证，并将扪摸人体、捏头骨、引臂、揣骨听声与捻笏物件占验分开；仍未发现统一、可复核的历史操作规范。称骨命术WP-007B已退出《面相》活跃范围。",
-    "next_work_package": "WP-002P：继续获取1925年NLC本PDF第62—64页替代影像，定位《相颈秘诀》《相骨秘诀》《相身秘诀》篇界；以Commons目录、PDF第61/65/89页锚点和VR-D现代整理本页码分别登记，不混用；随后追查清代1877、1884、1891、1894、1907及1913年目录与原页，识别公笃所称两种俗本。WP-007A：继续核对《太平广记》卷76、222、224、《吴越备史》卷一、《剧谈录》及《通俗编》的版本关系，尤其“嘉话录／嘉语录”和“合是三品／五品”异文；追查“摇骨”是否另有可核验操作手册。WP-007B称骨算命不再作为《面相》活跃任务。"
+    "summary": "当前主线仍为WP-002P。GCA-001版本审计已确认1925年国家图书馆本卷三目录列有独立《相骨秘诀》，次序在《相颈秘诀》之后、《相身秘诀》之前；PDF第61页为卷三《相颧秘诀》起始，PDF第89页开始卷四，卷三PDF物理页范围为第61—88页。PDF第62—64页目前无法从当前扫描读取渠道显示，正文精确页码仍待替代影像。新增VR-D现代整理本目录线索：其自身页码将《相骨秘诀》列在63页、《相身秘诀》65页、《相掌秘诀》67页；此分页不能移植为1925年本。现代转录之间的“金阙／金阂、慕道／墓道、颧骨／额骨”等疑字已建立异文表。WP-007A摸骨史新增《吴越备史》卷一独立见证，并将扪摸人体、捏头骨、引臂、揣骨听声与捻笏物件占验分开；仍未发现统一、可复核的历史操作规范。称骨命术WP-007B已退出《面相》活跃范围。 清代版本线索新增实质证据：已取得《贩书偶记》卷十原书扫描，直接著录《神相鐵關刀四卷》，山阴梧冈山人订，光绪丁丑大经堂刊巾箱本（1877）。该证据升级为V2-B书目来源扫描见证，不是1877年原书扫描；原书正文和图版仍未取得。另发现铸记书局民国袖珍石印卷三、卷四市场目录线索，但平台默认日期1912-01-01，出版年份不可信，暂列V3。",
+    "next_work_package": "WP-002P：优先追查1877年大经堂巾箱本的原书馆藏、题名页、序和《辨相面刻误秘旨》原页；其次取得1925年NLC本PDF第62—64页替代影像，定位《相骨秘诀》正文；随后查1884、1891、1894、1907、1913记录。对1912平台默认日期的铸记书局石印本仅作为市场线索，须先取得题名页和牌记。WP-007A：继续核对《太平广记》卷76、222、224、《吴越备史》卷一、《剧谈录》及《通俗编》的版本关系，追查“摇骨”操作手册。WP-007B称骨算命不再作为《面相》活跃任务。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -167,7 +167,10 @@
     "《太平广记》卷222《马生》数字文本出现“合是三品／五品”异文，需回到各版本底本核验。",
     "《吴越备史》卷一记“善摸骨相”及“引臂久之”，但没有说明具体骨点、力度或触摸顺序。",
     "《太平广记》卷224／《剧谈录》龙复本故事同时包含听声揣骨与捻竹笏；人体触骨和物件占验必须分开。",
-    "目前历史材料未提供可复核的固定摸骨点位、顺序、力度、体位或判断量表；不能据故事编造标准流程。"
+    "目前历史材料未提供可复核的固定摸骨点位、顺序、力度、体位或判断量表；不能据故事编造标准流程。",
+    "《贩书偶记》卷十原书扫描直接著录1877年大经堂巾箱本，但这只是书目来源见证，不是1877年《神相铁关刀》原书扫描；原书馆藏与正文仍未找到。",
+    "旧书交易平台将铸记书局石印卷三、卷四袖珍本默认标注1912-01-01，作者和出版社字段不详；该日期不可作为1912或1913年版次证据。",
+    "1877年大经堂本与1925年文明书局本之间的篇目、图版和《辨相面刻误秘旨》文字是否一致，尚未取得两版原页比较。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -262,7 +265,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "GCA-001 active; 1925 NLC volume III TOC confirms standalone 相骨秘诀; volume III PDF pages 61-88, volume IV starts page 89; exact bone chapter body page pending; modern VR-D edition independently paginates 相骨秘诀 at its own page 63, not transferable to 1925 scan; digital text variants mapped for future collation",
+    "WP-002P": "GCA-001 active; 1925 NLC volume III TOC confirms standalone 相骨秘诀; volume III PDF pages 61-88; exact bone chapter body page pending missing pages 62-64; modern VR-D pagination is separate; Qing edition audit now has direct bibliographic source scan confirming 1877 大经堂 巾箱本 (V2-B), but original copy not located",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_application_and_cross_disciplinary_studies_after_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

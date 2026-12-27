@@ -72,6 +72,7 @@
 - 已取得国家图书馆藏《神相铁关刀》民国十四年（1925）扫描本，可直接核验文本和侧面图；卷三目录列有独立《相骨秘诀》，卷三PDF物理页为61—88页，卷四从PDF第89页开始；《相骨秘诀》正文精确页码仍待定位。该本证明1925年版本状态，不等于清代早期版本，也未识别公笃所说的两种俗本。
 - 《公笃相法》十三卷首轮研读、结构提取和综合审计均已完成首轮；不等于完整校勘、理论理解或预测效验。
 - 1925年本卷三目录与页码校正见 `research/RESEARCH-NOTE-018-1925-NLC-VOLUME-III-TOC-AND-PAGE-MAP.md`；此前误判“未列《相骨秘诀》”已撤回。
+- 《贩书偶记》卷十原书扫描已直接著录1877年大经堂巾箱本；这是书目来源见证，原书尚待追查，详见 `research/RESEARCH-NOTE-013-SHENXIANG-TIEGUANDAO-EDITION-RECORDS-AND-EVIDENCE-GRADES.md`。
 - WP-007A新增《吴越备史》摸骨叙事及《太平广记》多条操作见证，见 `research/RESEARCH-NOTE-021-TACTILE-BONE-READING-HISTORICAL-OPERATIONS-AND-TEXTUAL-WITNESSES.md`。
 - 已有男女三视图、五官／十二宫／三停／六府及局部放大图，统一保留为内部研究工作台草稿，不是正式教材、标准脸常模或已验证面相地图。
 - WP-003.3C细分区域图层制作暂缓，等待WP-002P的历史文本与理论审计；仅在争议需要时制作最小必要的内部对照图。
