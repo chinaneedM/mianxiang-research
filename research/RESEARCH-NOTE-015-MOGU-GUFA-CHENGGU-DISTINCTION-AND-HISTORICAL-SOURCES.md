@@ -2,7 +2,7 @@
 
 日期：2026-12-27
 状态：首轮历史史料映射完成；触骨操作规范、早期文本版本与技术传承仍待考。
-关联工作包：WP-007（并行专题）；不替代当前WP-002P。
+关联档案：WP-007A（仅摸骨／揣骨／触骨相术部分仍属《面相》活跃研究）；称骨算命部分已转为WP-007B命术移交档案，不再属于《面相》活跃范围。
 
 ## 一、核心结论
 
@@ -209,3 +209,8 @@
 原扫描：https://upload.wikimedia.org/wikipedia/commons/b/b5/NCL-002849029_%E5%A4%A7%E9%9B%9C%E5%AD%97%E8 萬事不求人.pdf#page=17
 
 两份印本算法结构相同，但月份、部分时辰重量和歌诀有异文，不能合并成唯一标准表。它们证明该算法至迟在1946年以“袁天罡先师神数”名义流通，不能证明唐代袁天罡创作。
+
+
+## 十二、学科归属与本档案范围修订
+
+称骨算命以出生年月日时分项加权，不属于相术；其历史发现、1946年印本及《玉匣记》版本线索已划为WP-007B命术移交档案。该部分在本文件中保留仅为记录发现路径和来源，不再作为《面相》研究任务。WP-007A只继续研究人体触骨、揣骨、扪骨节、摇骨等相人方法。详细门类边界与移交规则见research/RESEARCH-NOTE-020-CHENGGU-CLASSIFICATION-AND-CROSS-PROJECT-HANDOFF.md；WP-007A操作史新证据见research/RESEARCH-NOTE-021-TACTILE-BONE-READING-HISTORICAL-OPERATIONS-AND-TEXTUAL-WITNESSES.md。

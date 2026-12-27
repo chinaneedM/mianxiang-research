@@ -51,8 +51,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "当前主线仍为WP-002P。GCA-001版本审计已将1925年国家图书馆本列为直接扫描见证；清代及1913年记录仍为目录线索，责任者、册数和分类存在冲突。1925年NLC扫描本卷三目录（PDF第5页）经Commons文件说明页转录确认列有独立《相骨秘诀》，次序在《相颈秘诀》之后、《相身秘诀》之前；PDF第61页为卷三《相颧秘诀》起始，PDF第89页开始卷四，卷三PDF物理页范围为第61—88页。《相骨秘诀》正文精确页码仍待定位；数字转录中的骨名、路径和字形异文须逐字回到1925年原页校勘。当前继续区分静态部位、骨线路径、局部骨性隆起、头部形态起势与气色理论，避免同名混层。公笃所称两种俗本仍未识别，GCA-001结论保持未决。并行WP-007已分流：WP-007A摸骨／揣骨／触骨相术史继续留在《面相》；WP-007B称骨算命按出生年月日时加权，明确归入命术，已退出《面相》活跃研究范围。本仓库仅保留称骨发现来源和版本线索，待命术项目正式接收。",
-    "next_work_package": "WP-002P继续定位1925年NLC本卷三《相骨秘诀》正文页，获取PDF第62—64页替代影像，逐字对校数字转录与原扫描，并核对Commons目录转录“相观／相颧”异文；随后对照清代1877、1884、1891、1894、1907及1913年绘图本目录和原页，追查公笃所称两种俗本。WP-007A继续考证摸骨／揣骨／扣骨触骨相术的原始文献、版本层累与操作描述。称骨命术WP-007B已退出《面相》活跃范围；1946年称骨表及《玉匣记》版本线索保留为跨项目移交档案，待命术项目正式接收后再继续。"
+    "summary": "当前主线仍为WP-002P。GCA-001版本审计已确认1925年国家图书馆本卷三目录列有独立《相骨秘诀》，次序在《相颈秘诀》之后、《相身秘诀》之前；PDF第61页为卷三《相颧秘诀》起始，PDF第89页开始卷四，卷三PDF物理页范围为第61—88页。PDF第62—64页目前无法从当前扫描读取渠道显示，正文精确页码仍待替代影像。新增VR-D现代整理本目录线索：其自身页码将《相骨秘诀》列在63页、《相身秘诀》65页、《相掌秘诀》67页；此分页不能移植为1925年本。现代转录之间的“金阙／金阂、慕道／墓道、颧骨／额骨”等疑字已建立异文表。WP-007A摸骨史新增《吴越备史》卷一独立见证，并将扪摸人体、捏头骨、引臂、揣骨听声与捻笏物件占验分开；仍未发现统一、可复核的历史操作规范。称骨命术WP-007B已退出《面相》活跃范围。",
+    "next_work_package": "WP-002P：继续获取1925年NLC本PDF第62—64页替代影像，定位《相颈秘诀》《相骨秘诀》《相身秘诀》篇界；以Commons目录、PDF第61/65/89页锚点和VR-D现代整理本页码分别登记，不混用；随后追查清代1877、1884、1891、1894、1907及1913年目录与原页，识别公笃所称两种俗本。WP-007A：继续核对《太平广记》卷76、222、224、《吴越备史》卷一、《剧谈录》及《通俗编》的版本关系，尤其“嘉话录／嘉语录”和“合是三品／五品”异文；追查“摇骨”是否另有可核验操作手册。WP-007B称骨算命不再作为《面相》活跃任务。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -77,7 +77,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "重新核验1925年NLC扫描：卷三目录层面确认列有《相骨秘诀》，次序在《相颈秘诀》之后、《相身秘诀》之前；PDF第61页为卷三《相颧秘诀》起始，PDF第89页开始卷四，故卷三PDF物理页范围为第61—88页。此前误判“1925年卷三未列《相骨秘诀》”已撤回。该篇正文精确页码及数字转录逐字对应仍待原页校勘。 WP-007新增《玉匣记》版本线索：现代版本学研究指出瑞成书局本收袁天罡秤骨与《秤骨歌》，上海龙文书局石印本少去该段；取得1880年扫叶山房本馆藏记录及1947年春明书店本NCL扫描，均待正文核验。已建立研究札记019与来源S-058至S-061。 分类修正：称骨算命按出生年月日时分项加权，归命术而非相术；与八字共享出生时间输入但不是八字子算法。WP-007拆为WP-007A摸骨触骨相术（留在面相）与WP-007B称骨命术（转出面相活跃范围）。",
+  "last_completed_work_unit": "重新核验1925年NLC扫描：卷三目录层面确认列有《相骨秘诀》，次序在《相颈秘诀》之后、《相身秘诀》之前；PDF第61页为卷三《相颧秘诀》起始，PDF第89页开始卷四，故卷三PDF物理页范围为第61—88页。此前误判“1925年卷三未列《相骨秘诀》”已撤回。该篇正文精确页码及数字转录逐字对应仍待原页校勘。 WP-007新增《玉匣记》版本线索：现代版本学研究指出瑞成书局本收袁天罡秤骨与《秤骨歌》，上海龙文书局石印本少去该段；取得1880年扫叶山房本馆藏记录及1947年春明书店本NCL扫描，均待正文核验。已建立研究札记019与来源S-058至S-061。 分类修正：称骨算命按出生年月日时分项加权，归命术而非相术；与八字共享出生时间输入但不是八字子算法。WP-007拆为WP-007A摸骨触骨相术（留在面相）与WP-007B称骨命术（转出面相活跃范围）。 WP-002P：取得VR-D现代整理本卷三目录页码线索（其自身页码《相骨秘诀》63、《相身秘诀》65、《相掌秘诀》67），并核对其原文与Wikisource／Dclef数字文本存在多项异文；明确现代整理本页码不可移植为1925年NLC页码。WP-007A：新增《吴越备史》卷一“善摸骨相”“引臂久之”见证；对照《太平广记》卷76、222、224、《剧谈录》及《通俗编》，区分扪人、捏头骨、引臂、听声揣骨、捻笏；发现《马生》“合是三品／五品”异文。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -159,7 +159,15 @@
     "（WP-007B转出至命术；《面相》仅保留移交档案）瑞成书局《玉匣记》收称骨、上海龙文书局石印本删去称骨的差异仍待两版原书复核。",
     "（WP-007B转出至命术；《面相》仅保留移交档案）1880年扫叶山房《增广玉匣记通书》是否包含称骨条目尚未查明。",
     "（WP-007B转出至命术；《面相》仅保留移交档案）1947年春明书店《增广玉匣记》第六版的称骨条目是否存在尚未定位。",
-    "（WP-007B转出至命术；《面相》仅保留移交档案）称骨算法进入《玉匣记》的最早可证版本及“袁天罡”题署形成时间仍未确定。"
+    "（WP-007B转出至命术；《面相》仅保留移交档案）称骨算法进入《玉匣记》的最早可证版本及“袁天罡”题署形成时间仍未确定。",
+    "1925年NLC本《相骨秘诀》正文精确PDF页码仍待第62—64页替代影像；PDF第63页只是候选位置。",
+    "VR-D现代整理本把《相骨秘诀》列于其自身页码63、《相身秘诀》65、《相掌秘诀》67；该分页不等于1925年NLC本页码。",
+    "Wikisource／Dclef与VR-D《相骨秘诀》数字文本存在多项字词差异；当前不能断定均为古本版本异文，部分可能是OCR或现代编辑校改。",
+    "《太平广记》卷76《相骨人》篇末来源出现《嘉话录／嘉语录》异文；原始来源本尚未取得。",
+    "《太平广记》卷222《马生》数字文本出现“合是三品／五品”异文，需回到各版本底本核验。",
+    "《吴越备史》卷一记“善摸骨相”及“引臂久之”，但没有说明具体骨点、力度或触摸顺序。",
+    "《太平广记》卷224／《剧谈录》龙复本故事同时包含听声揣骨与捻竹笏；人体触骨和物件占验必须分开。",
+    "目前历史材料未提供可复核的固定摸骨点位、顺序、力度、体位或判断量表；不能据故事编造标准流程。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -225,7 +233,8 @@
     "research/RESEARCH-NOTE-016-MOGU-CHENGGU-REPUBLICAN-ERA-PRINT-WITNESSES.md",
     "research/RESEARCH-NOTE-017-1946-CHENGGU-TABLE-VARIANT-COLLATION.md",
     "research/RESEARCH-NOTE-018-1925-NLC-VOLUME-III-TOC-AND-PAGE-MAP.md",
-    "research/RESEARCH-NOTE-020-CHENGGU-CLASSIFICATION-AND-CROSS-PROJECT-HANDOFF.md"
+    "research/RESEARCH-NOTE-020-CHENGGU-CLASSIFICATION-AND-CROSS-PROJECT-HANDOFF.md",
+    "research/RESEARCH-NOTE-021-TACTILE-BONE-READING-HISTORICAL-OPERATIONS-AND-TEXTUAL-WITNESSES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -253,12 +262,12 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "GCA-001 active; 1925 NLC volume III TOC confirms standalone 相骨秘诀; volume III PDF pages 61-88, volume IV starts page 89; exact bone chapter body page and wording still pending",
+    "WP-002P": "GCA-001 active; 1925 NLC volume III TOC confirms standalone 相骨秘诀; volume III PDF pages 61-88, volume IV starts page 89; exact bone chapter body page pending; modern VR-D edition independently paginates 相骨秘诀 at its own page 63, not transferable to 1925 scan; digital text variants mapped for future collation",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_application_and_cross_disciplinary_studies_after_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
     "WP-007": "split: WP-007A tactile bone-reading as physiognomy remains active in mianxiang; WP-007B chenggu birth-time weighting classified as a separate 命术 branch and removed from active mianxiang scope; discovery evidence retained for handoff",
-    "WP-007A": "active_in_mianxiang: historical sources and operation study of tactile bone-reading / mogu / chuangu / kougu",
+    "WP-007A": "active_in_mianxiang: primary narrative witnesses compared across Taiping Guangji 76/222/224, Wuyue Beishi juan 1, Jutanlu, Tongsubian and Xunzhen Biewang; operations distinguished (body touching, skull pinching, arm holding, listening+palpation, object touching); no standardized historical procedure established",
     "WP-007B": "classified_as_mingshu_not_xiangshu; discovery dossier retained in mianxiang for provenance only; primary research handoff pending explicit receiving project scope"
   },
   "image_sample_curation": {
