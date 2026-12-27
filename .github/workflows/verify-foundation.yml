@@ -25,3 +25,16 @@ jobs:
           test -s docs/FACE-BASEPLATE-DESIGN-PRINCIPLES-R1.md
           test -s docs/FACE-SOCIAL-OUTCOMES-AND-AESTHETIC-MEDICINE-CHARTER-R1.md
           test -s sources/SOURCE-REGISTER.md
+
+      - name: Validate SVG baseplates
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          paths = [
+              "assets/baseplates/male-front-schematic-v0.1.svg",
+              "assets/baseplates/female-front-schematic-v0.1.svg",
+          ]
+          for path in paths:
+              root = ET.parse(path).getroot()
+              assert root.tag.endswith("svg"), f"Not an SVG root: {path}"
+          PY
