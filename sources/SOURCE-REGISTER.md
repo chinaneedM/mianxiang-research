@@ -979,6 +979,8 @@
 - 证据等级：V1原书扫描直接见证。
 - 限制：1925年本是晚期见证，不能单独证明明代原文或公笃所批评俗本的身份；OCR“按额／接额”等字词需核。
 
+- 2026-12-29 [第468页](<https://upload.wikimedia.org/wikipedia/commons/2/22/NLC416-13jh001662-59167_%E7%A5%9E%E7%9B%B8%E5%85%A8%E7%B7%A8.pdf#page=468>)搜索文字层见又论四时气色及五色发于五脏，466、468截图失败；非新原页。详096。
+
 ## S-100｜1602年《新刊京本风鉴相法人相编》卷一图版页
 
 - 底本：哈佛燕京图书馆藏T1745 0903，明万历三十年（1602）刘氏明德堂刊本。
@@ -1466,6 +1468,8 @@
 
 - 2026-12-29 第62幅[图像](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng%2C_Volume_473_%281700-1725%29.djvu/page62-1920px-Gujin_Tushu_Jicheng%2C_Volume_473_%281700-1725%29.djvu.jpg>)可见亲戚、雞，配页转录未校，动词待高清；见090。
 
+- 2026-12-29 [第108幅配页](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/108>)及[艺术典642卷](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第642卷>)数字正文定位又论四时气色；配页未校对、图像读取失败，未核版面字形。详096。
+
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
 - [影印件](https://upload.wikimedia.org/wikipedia/commons/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf#page=20)，Tianyige-330000-1705-0001055，49 页。著录清陆心源编、光绪刻本。PDF 5 右题金张行简撰、元薛延年注。
@@ -1513,6 +1517,8 @@
 - [第二册](https://upload.wikimedia.org/wikipedia/commons/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf#page=47) 65 页，47 左卷三。另查[第五册](https://upload.wikimedia.org/wikipedia/commons/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf#page=2) 69 页开头，从齿注接入，不能以此定山林注有无。与 53261098 分开。
 
 - 另核[第四册卷五](https://upload.wikimedia.org/wikipedia/commons/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf#page=22)，65 页。22 左注明鬚多，见 067。
+
+- 2026-12-29 [第八册卷十](<https://commons.wikimedia.org/wiki/File:Harvard_drs_53262204_%E7%A5%9E%E7%9B%B8%E5%85%A8%E7%B7%A8_v.8%E5%8D%B7%E4%B9%8B%E5%8D%81.pdf>)著录44页，明刊范围1465–1620；直链PDF访问失败，未定位又论四时气色原页。详096。
 
 ## S-161｜宝翰楼《神相全編》卷三、五
 
@@ -1752,6 +1758,30 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 ## S-208｜《灵枢经》商务印书馆影印本提取层
 
 [NLC416-01jh006295-78935 第73页](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=73>)，网页提取见阙上、阙中、下极三项；首页提取说明商务印书馆印明赵府居敬堂本。截图失败，未直接校字，不作明刻原图见证。见093。
+
+## S-209｜《公笃相法》卷十及《神相全编》卷十五色平行数字正文
+
+[陈本Ctext卷十第12条](<https://ctext.org/wiki.pl?chapter=289094&if=en>)、[另一转录](<https://www.nangwol.com/post/2891>)；[神相全编又论四时气色](<https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfy20xhra>)、[目录](<https://www.shidianguji.com/book/SDZJ0174/chapter/1k2ktfcez3jfq>)。前者所引五色发于五脏、王叔和难经；后者明确同类配属且卷十定位可核。数字见证，非独立原本图像；详096–097。
+
+## S-210｜刘学诚辑《太乙照神经》数字正文及北大CADAL扫描著录
+
+[卷三](<https://www.shidianguji.com/book/CADAL02119798/chapter/1lmcq93rk2q0j>)第253–254、296–309行，五色配属、红紫赤细分及条件；[CADAL02119798第一册影印文件说明](<https://commons.wikimedia.org/wiki/File:CADAL02119798_%E5%A4%AA%E4%B9%99%E7%85%A7%E7%A5%9E%E7%B6%93%EF%BC%88%E4%B8%80%EF%BC%89.djvu>)著录117幅，未核目标页，不据同号推断卷三物理页或刊年。详096。
+
+## S-211｜《太乙照神经》1879年早刻目录候选
+
+[台湾国家图书馆古籍联合目录](<https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=70f1215eb3d44ab0b49d1f63ba704e7afDgxMzE2Mw2._jw95X4p79r_cvRr0B4oekKfyvOE6CK9ugHzGVCmbJQ_&page=76454&sourceWhereString=&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_>)书号0922016，光绪五年刊，《太乙照神经》三卷及《神相证验百条》二卷，现藏日本京都大学人文科学研究所，述古丛钞第四集。另[金陵图书馆第三方线索](https://www.guoxuedashi.com/shumu/gj-681060eu.html)著录1879藏修书屋刻本3册；两者与S-210的版次关系未证。
+
+## S-212｜《素问》五色与鼻窍数字原文
+
+[五藏生成](<https://ctext.org/huangdi-neijing/wu-cang-sheng-cheng/zhs>)（Ctext据四部丛刊初编数字底本）；[金匮真言论第3段](<https://ctext.org/text.pl?if=gb&node=82251&show=parallel>)。文本含五色配属、外荣譬喻及肺与鼻窍关系，不以古籍当现代诊断；原页待校。见096–097。
+
+## S-213｜《难经》与《脉经》传统题署书目
+
+[CiNii BA51667757](<https://ge.nii.ac.jp/ncid/BA51667757>)1979台四版难经集注五卷题秦越人撰、王九思等集注；[国家图书馆古籍联合目录](<https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=9d14905b961c4b5fb5fb2c56c0c09218fDI2MTg4OA2.35FdkNp_GJmqJBqMFmEALXHYyEVvMjrlIcQ7qNO_BsI_&page=11&sourceWhereString=&whereString=IChDcmVhdGVyX05hbWUgbGlrZSAnJeeOi-WPlOWSjCUnIG9yIERvY3VtZW50X1dyaXRlciBsaWtlICcl546L5Y-U5ZKMJScgb3IgSm91cm5hbF9Xcml0ZXIgbGlrZSAnJeeOi-WPlOWSjCUnICkg0.W3UImpUdaoIRtxeLZ4G7bN_R101OEQ8LrRxGfgw81ew_>) rarecatx0445453，1624刻脉经十卷题晋王叔和撰，现藏中国国家图书馆；[四库未收书提要卷三](<https://www.shidianguji.com/zh/book/CADAL02091227/chapter/1lmrqz9t66fwp>)数字正文并列两书题署。仅书目与数字正文，不视真实成书作者为已证。见097。
+
+## S-214｜《难经》三十四、四十、六十一难正文及注释数字见证
+
+[难经本义卷下Ctext](<https://ctext.org/wiki.pl?chapter=897212&if=gb&remap=gb>)、[八十一难经维基文库](<https://zh.wikisource.org/zh-hant/八十一難經>)、[识典四十难](<https://www.shidianguji.com/zh/book/NA07823/chapter/1l3xazawexglb>)，核传统五色分类、鼻肺金命题以及四诊文句；经注分录，未核原书书影。见097。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
