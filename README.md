@@ -65,13 +65,17 @@
 首轮卷一札记：`research/GONGDU-VOLUME-1-STUDY-NOTE-001-PREFACE-AND-PARTS.md`。
 
 
-## 当前研究阶段（2026-12-27）
+## 当前研究阶段（2026-12-28）
+
+[048 明本图歌与十二宫](research/RESEARCH-NOTE-048-1587-CHARTS-AGE-AND-PALACES.md) · [049 山林定位](research/RESEARCH-NOTE-049-SHANLIN-1602-MARGINAL-GLOSSES-AND-1925-MAYI.md) · [050 铁关刀卷三逐栏表](research/RESEARCH-NOTE-050-1925-TIEGUANDAO-VOL3-COLUMN-AUDIT.md) · [051 神异赋异文](research/RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)
+
+明刻本分别用郊外发际解释山林、用辅角发际解释边庭。原文足以区分两条小注，仍不足以指认陈公笃所批两种俗本。
 
 - 当前主线：WP-002P《公笃相法》修订前代规则的逐条证据审计；首例 GCA-001“山林位置”仍未决。
 - 当前可访问的个人 Library 同名 PDF 为178个PDF页；旧项目记录曾称338个物理页。两者是否同一文件、不同扫描件或不同分页口径尚未确认，禁止混用页码或据页数推定版本。
-- 已取得国家图书馆藏《神相铁关刀》民国十四年（1925）扫描本，可直接核验部分文本和侧面图；PDF第6页目录续页直接列有《相骨秘诀》，位于《相颈秘诀》之后、《相身秘诀》之前；PDF第63页有玉环骨、圆光骨、日月角骨等正文锚点。PDF第61页正文篇题可辨作《相颧秘诀》，卷三PDF物理页为61—88页，卷四从PDF第89页开始。完整篇界和逐字校勘仍待完成。该本证明1925年版本状态，不等于清代早期版本，也未识别公笃所说的两种俗本。
+- 已取得国家图书馆藏《神相铁关刀》民国十四年（1925）扫描本，可直接核验部分文本和侧面图；PDF第6页目录续页直接列有《相骨秘诀》，位于《相颈秘诀》之后、《相身秘诀》之前；PDF第63页有玉环骨、寿星骨、慕道骨等正文锚点。PDF第61页正文篇题可辨作《相颧秘诀》，卷三PDF物理页为61—88页，卷四从PDF第89页开始。篇界见札记050，逐字定本仍待完成。该本证明1925年版本状态，不等于清代早期版本，也未识别公笃所说的两种俗本。
 - 《公笃相法》十三卷首轮研读、结构提取和综合审计均已完成首轮；不等于完整校勘、理论理解或预测效验。
-- 1925年NLC本目录续页与卷三正文锚点复核见 `research/RESEARCH-NOTE-022-1925-NLC-TOC-AND-BODY-DISCREPANCY-AUDIT.md`；《相骨秘诀》目录归属已确认，完整篇界仍待校。页码锚点见 `research/RESEARCH-NOTE-018-1925-NLC-VOLUME-III-TOC-AND-PAGE-MAP.md`。
+- 1925年NLC本目录续页与卷三正文锚点复核见 `research/RESEARCH-NOTE-022-1925-NLC-TOC-AND-BODY-DISCREPANCY-AUDIT.md`；《相骨秘诀》目录归属已确认，起于第62页右8，第63页右11转相身。页码锚点见 `research/RESEARCH-NOTE-018-1925-NLC-VOLUME-III-TOC-AND-PAGE-MAP.md`。
 - GCA-001跨卷对照见 `research/RESEARCH-NOTE-024-GCA-001-SHANLIN-CROSS-VOLUME-COORDINATE-COMPARISON.md`：卷一静态山林定位与卷五骨相路径分开核对。
 - 1925年本卷一PDF第22—25页的山林、丘陵冢墓、边城、日月角、辅角直接定义见 `research/RESEARCH-NOTE-023-1925-NLC-VOLUME-I-STATIC-REGION-DEFINITIONS-AND-COORDINATE-RELATIONS.md`；已将山林高度读数恢复为“耳上高二寸许”；其后丘陵冢墓“在山林下一寸许”是另一项相对距离，详见研究札记025。
 - 《贩书偶记》卷十原书扫描已直接著录1877年大经堂巾箱本；这是书目来源见证，原书尚待追查，详见 `research/RESEARCH-NOTE-013-SHENXIANG-TIEGUANDAO-EDITION-RECORDS-AND-EVIDENCE-GRADES.md`。

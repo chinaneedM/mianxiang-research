@@ -1,5 +1,7 @@
 # 研究札记 030｜1602年哈佛燕京藏《新刊京本风鉴相法人相编》图版与山林、外郊、辅骨文本校勘
 
+> 2026-12-28 校订　下文保留初查记录。原页核验以[札记 048](RESEARCH-NOTE-048-1587-CHARTS-AGE-AND-PALACES.md)、[049](RESEARCH-NOTE-049-SHANLIN-1602-MARGINAL-GLOSSES-AND-1925-MAYI.md)及[051](RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)为准。1587 年图题含「要」。1602 年本第二册第 17、18、23、27、35 页已有夹注实证，方骨未定，正文山材。1925 年《神相全编》第 248 页应读接额。
+
 日期：2026-12-27
 关联工作包：WP-002P / GCA-001
 状态：取得1602年刘氏明德堂刊本三册原始扫描；直接检查卷一PDF第4页面部部位图、第5页流年运气部位图；卷二数字转录发现“辅骨，即两辅角方骨是也”的明确术语解释；并将1602年数字转录“外郊插额，利处山材”（疑为“山林”）与NCL 18793二卷本、1925年NLC《神相全编》及《古今图书集成》建立文本对读。图版逐标签校勘和卷二相关句的原页定位仍未完成。
@@ -20,7 +22,7 @@
 
 ### 1.2 三册原始扫描
 
-- 第一册卷首、卷一：https://commons.wikimedia.org/wiki/File:Harvard_drs_53261098_新刊京本風鑑相法人相編_v.1一卷.pdf
+- 第一册卷首、卷一：https://commons.wikimedia.org/wiki/File:Harvard_drs_53261098_新刋京本風鑑相法人相編_v.1一卷.pdf
 - 第二册卷二：https://commons.wikimedia.org/wiki/File:Harvard_drs_53261098_新刋京本風鑑相法人相編_v.2二卷.pdf
 - 第三册卷三：https://commons.wikimedia.org/wiki/File:Harvard_drs_53261098_新刋京本風鑑相法人相編_v.3三卷.pdf
 
