@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "《柳庄》三本同条已有两个生，公笃列诀略去，批语再现。血改面是明言拟改，面黑身白的贵贱有反向异文，改者未定。",
-    "next_work_package": "WP-002P 继续对读旧赋与图注。\n\n1. 从 070 接田宅、福德及外库，分图、定位、主星及兼属。\n2. 鸡目蛇行、正面命门、青遮口角到湿灰各本对勘。续做一生穷及颈项规则。\n3. 卷八 177 图与 191–193 逐项回查，区分题签次数和条号。逐阶段验收。真人预测、教学成图及医美仍缓。"
+    "summary": "两宫定位、主属和兼属分开。光绪本卷上署袁忠復、下署忠徹，三本卷上有血白如粉和血内色外之解，另校少汗、少年。",
+    "next_work_package": "WP-002P 继续旧赋与气色图。\n\n1. 鸡目蛇行、正面命门、青遮口角到湿灰八本对勘，区分大字、小注、眉批和陈批。\n2. 回查卷八 177 图与 191–193。计题签、编号和作者所称部位数，核印堂、命宫、元武等。\n3. 复核一生穷及颈项规则。逐阶段验收，真人预测、教学成图及医美仍缓。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "077–078 三本《秘傳口訣》及公笃卷五，校 S-102 年月、S-103 卷题、S-189，补 074 与 GCA-006、007。",
+  "last_completed_work_unit": "079–080 校田宅福德及三本卷上、中相关 13 幅，更新 GCA-004、006 和 070、077、078。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -208,7 +208,7 @@
     "古籍相图是否普遍采用程式化圆脸、男性化人物及密集贴字尚未完成版本级统计，不能由少数图版概括全部古籍。",
     "图版边界审计已有048检视框与052–053的图目、题签。缺损和模糊处须对原图与转录分别记录。",
     "S-102 第 75 页已核 1935 年五月大达本，官方藏号及 8 页图内细字待核。",
-    "S-103 题页和卷下内题已核，内题袁忠徹与文件著录袁忠復不合，藏所及合订史待馆目。",
+    "S-103 内署袁忠復、袁忠徹之异已在卷上下实见，藏所及合订史待馆目。",
     "1602年哈佛本卷三PDF第38页出现女性人物插图和女相歌诀，但图种和篇界尚未核定，不能作为完整女性面部区域地图证据。",
     "18794 卷六的妇女场景不能当作完整女性脸图。男女区域图、痣图仍须按同版存佚和可读性统计。",
     "识典卷二的三人物场景图已定位于哈佛第二册第27页右上，尚待原刻版心和数字本来源比对。p9 属主机名。",
@@ -267,7 +267,7 @@
     "大富眼／腹、大寿头／颧、酒气颧／颈／额均影响观察变量。原件分别读腹、头、颧，其他读法的印本依据待查。",
     "第71页端庄力聚足、第73页肉背尸行已核，瑞庄大聚足与户行等数字本来源仍待定。",
     "1925年卷三第72页题相酒色财气秘诀，酒气财色数字目录的版本来源未定。",
-    "山林在第82页田宅和87页福德中重复使用，其他宫位多对多映射待核。",
+    "田宅、福德重用见 079，眉棱外库旧文直证与地库同义证未见。",
     "中华文库“殆知阁本”数字文本的具体底本、刊年和影印来源尚未识别；其卷三“相酒气财色”标题词序与1925年NLC原页不同，需继续追查。",
     "第82、83页原嵌图1623×2696。仍可查中国国家图书馆馆方是否另有更清原页。",
     "第75页题奸，第76页题役，数字目录设字所据版本待核。",
@@ -285,7 +285,7 @@
     "GCA-003 厄、危的底本关系及辛苦入正文时间未定。004 独起参照、孤刑释义和福堂量法未定。005 恐无儿与主劳碌的传变未定。",
     "金形二岁疑三，天城二疑三，地阁七十与七十一、颂阁及图上七十末字待早印本。兼形试算不代替定根加推实人例证。",
     "306 交爻图未见，307 古法与前页自命是否同形未定。江案步态叙事未得事前原件。16、101 天与夭、48 不忠和三九四九待早本。",
-    "《柳庄诀》所据本、血白词义、贵贱异读的改订层次未定。旧诀与陈批须分录，见 077–078。"
+    "柳庄卷上实见血白如粉，少汗与少年异文、口诀所据本及贵贱反转层次未定。见 077、078、080。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -405,7 +405,9 @@
     "research/RESEARCH-NOTE-075-COMPLEXION-DISTANCE-AND-COLOR-NAMES.md",
     "research/RESEARCH-NOTE-076-REPEATED-OBSERVATION-AND-MISSING-DATA.md",
     "research/RESEARCH-NOTE-077-LIUZHUANG-BLACK-SPOTS-ONSET-AND-ORDER.md",
-    "research/RESEARCH-NOTE-078-GCA-006-007-XUEBAI-AND-GUIJIAN.md"
+    "research/RESEARCH-NOTE-078-GCA-006-007-XUEBAI-AND-GUIJIAN.md",
+    "research/RESEARCH-NOTE-079-TIANZHAI-FUDE-AND-MULTIPLE-ASSIGNMENTS.md",
+    "research/RESEARCH-NOTE-080-LIUZHUANG-XUEBAI-AND-PARALLEL-GLOSSES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -433,7 +435,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。柳庄 077–078 及 GCA-006、007 首核。续田宅、鸡目及气色图。GCA-001 未决。",
+    "WP-002P": "进行中。079–080 田宅与福德、柳庄血白与斑点已核。续旧赋、气色图、贫贱规则。GCA-001 未决。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
