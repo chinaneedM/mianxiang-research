@@ -1584,6 +1584,34 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 
 哈佛燕京 53261115，[书目](https://commons.wikimedia.org/wiki/File:Harvard_drs_53261115_新刻麻衣相神異賦_v.1.pdf)著录胡文焕文会堂，明万历间，未定确年。[第一册](https://upload.wikimedia.org/wikipedia/commons/3/3a/Harvard_drs_53261115_新刻麻衣相神異賦_v.1.pdf#page=17) 31 页，3、17–18、29–30。[第二册](https://upload.wikimedia.org/wikipedia/commons/e/e9/Harvard_drs_53261115_新刻麻衣相神異賦_v.2.pdf#page=9) 30 页，9–10、15。篇名、图签、山林重注、辅角发际与邻文见 [067 旧注](../research/RESEARCH-NOTE-067-GCA-002-SHANLIN-ZHONG-OR-XIAN.md) 及 [068 篇名](../research/RESEARCH-NOTE-068-SHISHI-AND-SHENYI-ALIGNED-PASSAGES.md)。只核相关册，不据两文件断全套册数。
 
+## S-179｜《清文宗显皇帝实录》卷一一六
+
+[识典古籍](https://www.shidianguji.com/book/LS0027/chapter/1kenvknrjfwab)。咸丰三年十二月甲午，据舒兴阿奏，失守之夜、官职、阵亡报告。见 073，核至数字正文，未核刻本原页。
+
+## S-180｜《续修庐州府志》卷一〇二
+
+[补遗·皇言](https://www.shidianguji.com/book/NLG312001066003/chapter/1l812zl5nefck)。咸丰三年九月辛酉、十二月甲午两谕。转录谕旨不另计一手见证。见 073，核至数字正文，未核刻本原页。
+
+## S-181｜曾国藩《江忠烈公神道碑》
+
+[识典古籍](https://www.shidianguji.com/book/SBCK299/chapter/SBCK299_258)。京师交游、安徽巡抚之命、城陷及卒日。纪念文字，未见目击死亡声明。见 073，核至数字正文，未核刻本原页。
+
+## S-182｜《清史稿》本纪与列传
+
+[卷二十](https://www.shidianguji.com/book/LS0025/chapter/1kt95cw74ajau)。另见[卷四〇七江忠源传](https://zh.wikisource.org/zh-hant/清史稿/卷407#江忠源)。本纪任命、赴皖与庐州失守分录。传记另述初谒及死事。见 073，核至数字正文，未核刻本原页。
+
+## S-183｜《新世说》
+
+[第三部分](https://zh.wikisource.org/zh-hans/新世說/03)。页内「曾国藩先知江忠源为名将」。核「目送」叙事。见 073，核至数字正文，未核刻本原页。
+
+## S-184｜《太平野史》卷十三
+
+[李秀成条](https://www.shidianguji.com/book/CADAL02018305/chapter/1lm2yki9hzcp2)。对照同段两人及动词，不以野史代战报。见 073，核至数字正文，未核刻本原页。
+
+## S-185｜《公笃相法》数字读法对照组
+
+[Dclef 卷一](https://dclef.com/xuanxuedocs/公笃相法/001《公笃相法》卷一.html)。与 S-020 同见忠土。另见[劝学网补遗](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html)交爻、[法海经藏卷五](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/7/)夭亡。未证独立底本。见 073、074，核至数字正文，未核刻本原页。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

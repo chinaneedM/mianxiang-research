@@ -66,6 +66,8 @@
 
 同页三案续见 [069 GCA-003](../research/RESEARCH-NOTE-069-GCA-003-JIN-RUO-YINPAN-AND-DUOE.md) 和 [070 GCA-004、005](../research/RESEARCH-NOTE-070-GCA-004-005-BROW-THROAT-AND-OBSERVATION-SCOPE.md)。多劳留在批语。独起与骨起、他州与路毙、无儿与劳碌均分列。第 31、35 页另有喉齿合说。
 
+47 的久看、48 的忽然须分录。48 所谓三九、四九若按九的倍数试读，年差才合「尚不足十年」。见[074 两种读法](../research/RESEARCH-NOTE-074-ONSET-CHANGES-AND-SINGLE-IMAGES.md)。
+
 ## 四、时代差异：卷二也明确提出古今不可机械套用（PDF 第28—32、35、39页）
 
 本卷反复出现时代适用性问题：

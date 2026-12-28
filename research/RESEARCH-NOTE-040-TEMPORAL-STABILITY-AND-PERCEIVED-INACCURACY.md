@@ -126,6 +126,10 @@ F_{mathrm{obs}}(i,t)=f(T_i(t),S_i(t),C_i(t))+arepsilon_i(t)
 
 **时间变化既不能被忽略，也不能被用来为失败结果无限辩护。**
 
+## 2026-12-28 文本对照
+
+[071 起运与实龄](../research/RESEARCH-NOTE-071-GONGDU-AGE-SHIFT-AND-OBSERVATION-TIMES.md)、[072 岁次与分组](../research/RESEARCH-NOTE-072-GONGDU-99-AGE-INDEX-AND-RANK-GROUPS.md)、[073 回问及史实](../research/RESEARCH-NOTE-073-OBSERVATION-EVENT-AND-RECALL.md)、[074 初现和变化](../research/RESEARCH-NOTE-074-ONSET-CHANGES-AND-SINGLE-IMAGES.md)。所核两例未能同时给出同人、同项、两次可比观察；史料能校任职，不能证明步态推断事先留档。
+
 ## 九、下一步
 
 1. 对《公笃相法》及前代相书的贵、富、贫、贱、寿夭和气色规则逐条标注其时间性质；
