@@ -32,3 +32,5 @@
 - “子贤／子肾”及“相通／通过”等原字、作者实际定义、适用条件与各卷术语变体待原件核字。
 
 本轮完成24条限定窗口的文字词索引和计数校验，未宣称已穷尽全部正文的所有同义或近义关系。后续对照卷十第三图式及卷十二测量体系，查有无明确判据；仍需真实书影。
+
+[105 六经末句与角色语境](RESEARCH-NOTE-105-SIX-CHANNELS-RELATION-CLAUSES-AND-WEIGHT-BOUNDARY.md)补证两种组合，且前文与末句名称不能混写；[106](RESEARCH-NOTE-106-MEASUREMENT-TOTALS-VARIANTS-AND-UNDERDETERMINATION.md)未核得四系映射权重，不改变104的限定窗口统计。

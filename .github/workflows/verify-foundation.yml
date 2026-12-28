@@ -49,3 +49,6 @@ jobs:
 
       - name: Verify textual region crosswalk integrity
         run: python research/verify_gongdu_region_crosswalk.py
+
+      - name: Verify historical measurement transcription and relation clauses
+        run: python research/verify_gongdu_measurement_records.py

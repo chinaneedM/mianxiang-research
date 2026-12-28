@@ -1863,6 +1863,14 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 
 [医经精义数字正文](<https://zh.wikisource.org/zh-hans/%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)搜索段落见命门、三焦及膜油关系。与S-205、220属同书多处内容，非独立版本；用于比较陈氏少阳改名的历史候选，不视为现代生理。见103。
 
+## S-234｜《公笃相法》卷十二测量活法数字文字复核
+
+[劝学网卷十二上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf25.html)、[卷十二下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf26.html)，下卷第7、9、20–57、72–77行；[2014繁体转录](https://www.nangwol.com/post/2893)搜索文字；既有S-187公开数字PDF文字层。第五法两颧8、第四及第五法发鬓可核；未获S-001第286–287原图，不按转载入口数定独立版本。详105–106。
+
+## S-235｜《公笃相法》卷十三补遗与关系词的跨卷用途
+
+[2014繁体转录](https://www.nangwol.com/post/2894)搜索文字、[阅古籍卷十三中](https://www.yueguji.com/book/411/72f8b118dca5d.html)补遗第一；可查正当、附带、连带等关系词及分用/合用表述。原版与转录链待核；不得把卷十三轻重、卷十二统率与卷十四系强制同义。详105。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

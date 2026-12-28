@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "102–104：GCA-017肺俞位置疑误与1601早刻目录；GCA-018六经12名称11同1异。104四系关系词24条限定窗口，38次条目词出现，10条多标签，保留变体。未获目标图。102–103 CI通过。",
-    "next_work_package": "WP-002P：继续作者四系、气色规则的原文和引述审计。\n\n1. 104已按C01–C24完成关系词限定窗口索引，多标签并存，应证／应、相通／通过、并系均留原词与归并候选。下一阶段核四系在六经图说、疾厄篇、卷十二测量法的具体释义，检查是否存在明确可复核的主辅规则，不自动设权重。C11子贤／子肾、C08/C21层次、C17连带系原字待原页。\n2. 102–103（GCA-017、018）肺俞原字、1601针灸大成两馆藏卷六具体页、仲景六经总图与分图绘制者仍未核；GCA-012–016、唐氏图源及实际版本继续保留。\n3. S-001原字节、216、219–223、239、250、253书影及193–194接缝、铁关刀早本、相理衡真、银匙歌原页仍待。只在可见原图上标坐标；正式教学、真人预测及医美仍缓。"
+    "summary": "105–106：六经末句两组合4/2及前文语境分层；六张固定分值表加总、两颧/两额与发鬓/发际数字校正、第三法组合假设反例；原件未核。104 CI通过。",
+    "next_work_package": "WP-002P：继续四系与测量法的证据审计，优先可复核原页。\n\n1. 105–106完成六经末句两组合及前文语境索引、六张固定权重分表的文字及算术复核；第五法两颧/两额、发鬓/发际保留原件待核。继续核S-001第272、283–291、295–298页及卷十三补遗，追查方案选择、抵折、乘除和组合条件，区分明示/疑读/不可唯一复算；不建立真人评分器。\n2. 104多标签、105六经语境、072统率与轻重分组各自保存，不能套用同一权重。寻找作者自身的可核定义及用法反例；GCA-012–018既有原图和引文未决项保留。\n3. S-001338页原始字节、216、219–223、239、250、253、193–194及针灸大成、唐氏早图、铁关刀、相理衡真、银匙歌原页继续按可访问来源推进；无图不建坐标。正式教学、真人预测及医美仍缓。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "104：考正24条关系词原名索引、计数、非互斥性审计，四系归并与图文边界。",
+  "last_completed_work_unit": "105–106：四系六段关系语境索引、固定分值转录表与算术边界、旧札名词修订、历史数据只读CI检查。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -302,7 +302,9 @@
     "GCA-016：陈氏第二图式11项与唐氏望形察色文字层的对应存在差异，胆、小肠、肾定位词明显有别。是否异版、另引、改绘或改释未证。S-221题名与书局标识实见，刊年待刊记；S-206b117/120截图失败，CADAL原件未取得。见100–101。",
     "GCA-017：陈氏考正6数字文本肺俞两肘之扇骨中，与古籍背俞及现代位置标准有差异；原页、扇骨用义、具体铜人图待核，1601两馆藏原PDF未获。详102。",
     "GCA-018：陈氏六组12名称手少阳命门不同于传统三焦，其第三图式所称仲景总图作者、发明语义及陈氏用本待核；百会跨分图、印堂转述与考正不同不得合并。详103。",
-    "104：四系关系词在考正24条中非互斥，原词应系／应证系、相通系／通过系、并系不擅合；限定窗口计数不等于全书分类，明确判据、权重与原页待核。"
+    "104：四系关系词在考正24条中非互斥，原词应系／应证系、相通系／通过系、并系不擅合；限定窗口计数不等于全书分类，明确判据、权重与原页待核。",
+    "105：六经末句有两组组合且前文足侧亦用正系；四系与统率、轻重或固定权重的统一映射未核。",
+    "106：数字正文第五法两颧8、第四/第五法发鬓，旧札两额/发际，S-001286–287原图待核；第四法颈项范围与第三法组合条件需继续校。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -448,7 +450,9 @@
     "research/RESEARCH-NOTE-101-GCA-016-TANG-GONGDU-SECOND-FACE-CHART-TEXT-CROSSWALK.md",
     "research/RESEARCH-NOTE-102-GCA-017-FEISHU-TEXTUAL-LOCATION-AND-TONGREN-EDITION.md",
     "research/RESEARCH-NOTE-103-GCA-018-SIX-CHANNELS-CLASSIFICATION-AND-MINGMEN.md",
-    "research/RESEARCH-NOTE-104-FOUR-RELATION-TERMS-MULTILABEL-TEXT-AUDIT.md"
+    "research/RESEARCH-NOTE-104-FOUR-RELATION-TERMS-MULTILABEL-TEXT-AUDIT.md",
+    "research/RESEARCH-NOTE-105-SIX-CHANNELS-RELATION-CLAUSES-AND-WEIGHT-BOUNDARY.md",
+    "research/RESEARCH-NOTE-106-MEASUREMENT-TOTALS-VARIANTS-AND-UNDERDETERMINATION.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -476,7 +480,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。102–104引述审计及关系词结构，原页、实际定义、早版与图源待核。",
+    "WP-002P": "进行中。105–106四系与测量法分层；原页、系数定义及早版待核。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
