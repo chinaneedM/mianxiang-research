@@ -42,7 +42,34 @@ def main():
     # An explicitly hypothetical independent combination reading of paragraph 5.
     sums = Counter(map(sum, product([15, 20], [15, 20], [15, 20], [5, 10])))
     assert sums == {50: 1, 55: 4, 60: 6, 65: 4, 70: 1}
-    print("PASS: six historical weight tables, six contextual clause rows, C24 labels and arithmetic interpretation test.")
+    clauses = read("GONGDU-METHOD3-CLAUSE-AUDIT-R1.csv")
+    assert [r["entry"] for r in clauses] == [f"M3-{i:02d}" for i in range(1, 13)]
+    assert Counter(r["算术类型"] for r in clauses) == {
+        "完整列项": 5, "合并分值": 1, "部分小计": 2, "直接总值": 3, "符号约束": 1}
+    # Fixed, text-only arithmetic checks; not rules for assessing a person.
+    examples = [
+        ([30], [25], [15], [20, 25, 30]),
+        ([30], [25], [15], [10, 20]),
+        ([20, 25], [15, 20], [15], [20]),
+        ([20, 25], [20], [20], [10]),
+        ([15, 20], [15, 20], [15, 20], [5, 10]),
+        ([20, 25], [20, 25]),
+    ]
+    for i, choices in enumerate(examples):
+        vals = list(map(sum, product(*choices)))
+        row = clauses[i]
+        assert set(map(int, row["列项可见值或小计或直接总值"].split("|"))) == set(vals)
+        assert int(row["独立组合次数_仅明列列项"]) == len(vals)
+        bounds = row["原文明列总分条件"]
+        if bounds:
+            low, high = map(int, bounds.split("–"))
+            assert sum(not low <= v <= high for v in vals) == int(row["超明列区间次数_假设检验"])
+    for i in (6, 7):
+        assert clauses[i]["算术类型"] == "部分小计"
+        assert clauses[i]["独立组合次数_仅明列列项"] == ""
+        assert clauses[i]["超明列区间次数_假设检验"] == ""
+    assert clauses[11]["列项可见值或小计或直接总值"] == ""
+    print("PASS: six historical weight tables, relation clauses, C24 and twelve historical arithmetic records.")
 
 if __name__ == "__main__":
     main()

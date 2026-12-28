@@ -266,3 +266,5 @@
 - 其数理和五行解释是否能被复算、是否存在内部矛盾。
 
 2026-12-29复核：[105](RESEARCH-NOTE-105-SIX-CHANNELS-RELATION-CLAUSES-AND-WEIGHT-BOUNDARY.md)四系不能与统率或分数直接互换；[106](RESEARCH-NOTE-106-MEASUREMENT-TOTALS-VARIANTS-AND-UNDERDETERMINATION.md)第五法两颧异文、六张固定分表加总、第三法组合条件缺口。原页尚未核，不视数字文本为确定底本；算术可复核不等于可执行或效验成立。
+
+2026-12-29续审：[107](RESEARCH-NOTE-107-THIRD-MEASUREMENT-METHOD-CLAUSE-ARITHMETIC-AUDIT.md)第三法12条算术与未定条件。第4、5条在独立列项选择假设下有超原述区间组合；第7、8条只计已列小计，未知不置零。第8条15或10／S-187仅15待原页。详108的复核门槛。

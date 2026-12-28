@@ -1871,6 +1871,14 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 
 [2014繁体转录](https://www.nangwol.com/post/2894)搜索文字、[阅古籍卷十三中](https://www.yueguji.com/book/411/72f8b118dca5d.html)补遗第一；可查正当、附带、连带等关系词及分用/合用表述。原版与转录链待核；不得把卷十三轻重、卷十二统率与卷十四系强制同义。详105。
 
+## S-236｜卷十二第三法十二条数字文本复核
+
+[劝学网卷十二下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf26.html)第18–39行，[既有S-187扫描文字提取](https://www.scribd.com/document/935621865/公笃相法)第3319–3380行，本轮直接可读。另[六爻阅读](https://www.6ygua.cn/Study/Chapter/1099)搜索摘要可见前三条，展开失败。S-187第8条仅见15，劝学网见15或10，保留提取层差异。繁体转录与用户第284–285页本轮访问失败，未核原书。多个数字入口不作独立版本投票。见107。
+
+## S-237｜卷十二统率及卷十三补遗的运算语义数字文本
+
+[劝学网卷十二下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf26.html)第72–86行；[卷十三中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html)第17–29行；[阅古籍](https://www.yueguji.com/book/411/72f8b118dca5d.html)、[古籍典藏卷十三](https://luckclub.cn/renxiang/002/014/)相应补遗数字文本。记录分用合用及作者承认的精神声音辨认困难，区分运算术语、明确算式与假设。未核原页，不作现代效验。详108。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

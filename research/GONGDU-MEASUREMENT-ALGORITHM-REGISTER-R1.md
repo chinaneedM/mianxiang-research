@@ -53,3 +53,5 @@
 - 任何现代模型都需独立样本、预注册、外部验证和误差报告。
 
 2026-12-29：[106文字权重复核](RESEARCH-NOTE-106-MEASUREMENT-TOTALS-VARIANTS-AND-UNDERDETERMINATION.md)按S-234数字正文暂更正第五法旧录额8为两颧8、第四和第五法发际为发鬓；原件第286–287页待核。六张分表加总及第三法第五条独立组合假设已单独复算。头面至颈项与身体表颈项2分存在范围问题；四系未获统一数值映射。不提供个人评分。
+
+2026-12-29续审：[107 第三法12条](RESEARCH-NOTE-107-THIRD-MEASUREMENT-METHOD-CLAUSE-ARITHMETIC-AUDIT.md)将明确列项、合并值、部分小计、原述总值、符号约束分开；第8条数字异文待原页。[108 运算语义](RESEARCH-NOTE-108-MEASUREMENT-OPERATIONS-AND-REPRODUCIBILITY-GATES.md)区分算术、操作定义和实际效验。没有建立个人评分规则。

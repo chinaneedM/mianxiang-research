@@ -30,3 +30,5 @@
 第一、二、四、五法的列项加总可复核；但给定一个观察如何定为多少分、相互抵折的扣分单位、不同方案的选择条件、关系重叠是否允许重复计分、乘除的运算顺序和系数仍未见完整明示。第三法第五条反例体现分数集合不等于唯一规则。第六法涉及未经验证的危害及预后断辞，本轮不编码其判断规则。四系的文本关系与固定权重表没有已核的数值映射。
 
 新增自动检查 [verify_gongdu_measurement_records.py](verify_gongdu_measurement_records.py)只核历史转录的分母、行数、关键名词、前后语境标签及上述假设算术，不接收真人资料、不输出个人分值或任何结果预测。明确区分工程完整性与学术真实性。
+
+[107 十二条扩展审计](RESEARCH-NOTE-107-THIRD-MEASUREMENT-METHOD-CLAUSE-ARITHMETIC-AUDIT.md)进一步核第4条超界候选、7–8小计、9–12直接总值/未定量，保留第8条数字异文；[108](RESEARCH-NOTE-108-MEASUREMENT-OPERATIONS-AND-REPRODUCIBILITY-GATES.md)核补遗运算语义。106的独立组合假设不是实际评分方案。
