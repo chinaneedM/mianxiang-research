@@ -4,6 +4,8 @@
 关联工作包：WP-002P / GCA-001
 状态：完成两种不同卷数见证的目录核验和部分扫描页检查；十二卷本原图逐册对照、六卷本缺页以外的全卷图像核查仍待继续。
 
+2026-12-28 续核见 [052 残本逐页表](../research/RESEARCH-NOTE-052-NLC-18794-FOLIOS-AND-GAPS.md)、[053 清江书堂书影](../research/RESEARCH-NOTE-053-NAJ-305-0290-EDITION-AND-PICTURES.md)、[054 迁移宫两段](../research/RESEARCH-NOTE-054-MIGRATION-PALACE-SIX-RESIDENCES-AND-SHANLIN.md)。
+
 ## 一、问题
 
 《新刊图像人相编》这一题名存在不同卷数、不同馆藏机构和不同刊刻信息。此前如果只按题名检索，容易把六卷、十二卷和1587年十卷本误当成同一版本的不同著录。
