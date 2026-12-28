@@ -1895,6 +1895,30 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 
 [识典古籍《汉书艺文志》](https://www.shidianguji.com/zh/mid-page/7613512112958357530)数字正文明确著录相人二十四卷；中国哲学书电子化计划对应查询展开失败。目录证明与现存完整传本分开，不等同现传许负相书；关联S-004、005、033。详111。
 
+## S-242｜达摩相神七则的清代汇编配页与陈氏自述
+
+既有S-150 [473册第24幅](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/24>)配页文字未校对，[图像](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng%2C_Volume_473_%281700-1725%29.djvu/page24-1920px-Gujin_Tushu_Jicheng%2C_Volume_473_%281700-1725%29.djvu.jpg>)本轮实见底栏右部篇题及夹注布局；图字细小，未逐字高清核全部夹注。艺术典633卷所收完整21字为早期汇编文本，实见件为后期影印。 [神相全编相主神有七](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90w1l6ntpg>)数字正文；[Ctext卷三64、88–91行](<https://ctext.org/wiki.pl?chapter=174917&if=en>)搜索片段，展开失败；[另一转录](<https://sanqing.com.tw/en/%E5%85%AC%E7%AF%A4%E7%AF%87%E4%BA%8C/>)同段。见112。与既有S-150不增计独立实物。
+
+## S-243｜秦校1925麻衣相诀与公笃页面视图复校
+
+既有S-146[第一册125–129](<https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=125>)实际看到5页，印25–29，达摩祖师相诀秘传、七则、第三法6/4、第四法眼5额3合2、五神五眼总诀。S-001-view178本轮实见54、56、57页，增14字自述、7/3及头面分表、五神五眼。页面服务报178页，不替换338页原件身份。 [近世相诀转录](<https://sanqing.com.tw/en/%E9%81%94%E6%91%A9%E7%A5%96%E5%B8%AB%E7%9B%B8%E8%A8%A3/>)眼三分另存，底版未证。详112–113。
+
+## S-244｜水镜集卷三五来篇与早本目录线索
+
+既有S-174[识典卷三](<https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uymjkr7s6>)第160–176行五来正文，五种来历叙述；[NLC511-03030561-70311目录](<https://upload.wikimedia.org/wikipedia/commons/3/3f/NLC511-03030561-70311_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86%28%E4%B8%8B%E5%86%8A%29.pdf#page=2>)物理1、2原图可见封面与达摩相论五来；[馆藏扫描说明](<https://commons.wikimedia.org/wiki/File:NLC511-03030561-70311_神相水鏡集(下冊).pdf>)155页、文明书局1925-12、责任者字段泰慎安，未据此确定作者或校者。 [1680三让堂](<https://www.guoxuedashi.com/shumu/gj-1229213wg.html>)、[1763刻本](<https://www.guoxuedashi.com/shumu/gj-806618qc.html>)第三方馆藏目录候选，未核原页，不将所见1925目录上推年代。详113。
+
+## S-245｜CBETA《金刚般若波罗蜜经》五眼段
+
+[CBETA T0235](<https://cbetaonline.dila.edu.tw/zh/T0235>) T08, 751b13–20，五眼次序肉、天、慧、法、佛。与S-146秦校总诀及陈氏改序对读，佛教语汇与相书转义分开，不证作者身份。详113。
+
+## S-246｜明人麻衣相法编纂序与书目
+
+[程敏政篁墩文集麻衣相法序](<https://www.shidianguji.com/book/SK2998/chapter/1m1htno1ynuh5>)、[卷二同篇](<https://zh.wikisource.org/zh/篁墩文集/卷2>)、[神相全编倪岳序](<https://www.shidianguji.com/book/SDZJ0174/chapter/1k2ktfcez3jfq>)、[明史卷74艺文三](<https://www.gushiwen.cn/guwen/bookv_23e40961ee51.aspx>)数字正文。鲍氏集刊、三篇相传题署、七卷著录；补既有S-087/088学术研究原文锚点，不作新发现首刊实物。详114。
+
+## S-247｜希夷赐号叙述对读
+
+S-095[明本小序](<https://www.shidianguji.com/zh/book/NGJ89241199903149974518/chapter/1mk415hvk47qr>)数字太宗；[集成艺术典636卷](<https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第636卷>)神异赋序太祖；[宋史卷457陈摶传](<https://www.shidianguji.com/zh/book/LS0020/chapter/LS0020_1910>)、[长编卷25](<https://skqs.dazhishi.com/show_axyqxjwmdq.html>)数字文本记太宗时期984赐号。原刻未核，不以赐号吻合证明其他授业故事。详114。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

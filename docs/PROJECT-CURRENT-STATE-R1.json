@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "109–111：九段时代组序明示/泛述/援引索引、五种时代与内外相术语分层、GCA-019达摩年代与相书题署审计；107–108 CI通过；用户原件及历史原刻未核。",
-    "next_work_package": "WP-002P：继续历史源流和原页考证。\n\n1. 109–110已核九段组序、五种时代术语，保留明示置换与泛述、援引的差异，不把三组、内外相、四柱或五种时代强制映射。继续核卷十三实际历史举例与原件、明确适用条件，避免事后选规则。\n2. 111 GCA-019定位达摩复入五代说与早期佛教史籍年代冲突，续核五来相法的题署、最早可核相书版本及麻衣、希夷归属；先看书目与原页，不把传说作为作者证据。汉书相人目录与现存传本分开，衔接S-005、033敦煌研究线索。\n3. 106–108第三法第4、5、8条及抵折、乘除未定条件保留。S-001338页原字节、283–287、295–298、216、219–223、239、250、253及193–194缺环、GCA-012–018、唐氏及针灸大成图源、早刻银匙歌、相理衡真继续按实际可访问资料推进。无原图不标坐标；正式教学、医美和真人预测仍缓。"
+    "summary": "112–114：用户178页视图54/56/57、秦校125–129、集成473册24及水镜下册1–2实见；GCA-020七则增字自述旧文反证、第三第四法异本、五来同名异文及佛教五眼；麻衣序与希夷赐号数字对照。109–111 CI通过，338页原件未恢复。",
+    "next_work_package": "WP-002P：继续相书早本和达摩相诀文本源流。\n\n1. 112–114：GCA-020陈氏增十四字自述与完整旧文反证已定位，秦校五法125–129、集成473册24幅及用户54/56/57返图实见。优先查S-159、160明刊神相全编中相神七则与达摩总诀、1587/1602人相编及早期麻衣本有无五法全文；校名词和分配，不从民国两本倒推直接传承。\n2. 113水镜集五来同名异文、1925下册目录实见；续查S-244康熙、乾隆原刻卷三，明确五来篇的最早阳性书影。114程、倪序及汉宋书目承接既有S-087/088与S-005/033；继续按明代馆藏、敦煌原卷及早期著录考订，不预设祖师归属。\n3. 106–110测量操作、时代条件仍待原页；S-001338页原字节、283–287、295–298、216、219–223、239、250、253与193–194缺环，GCA-012–019、唐氏/针灸大成、相理衡真及银匙歌早刻仍待。可访问原图优先，不以推测生成坐标。正式教学、医美和真人预测仍缓。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "109–111：时代语句九段及五条词表、抽象标签复算、达摩复入年代反证与汉书书目限定，来源和审计台账更新。",
+  "last_completed_work_unit": "112–114：十一页书影/返图见证、七则增字与测量分配异本审计、五来与五眼语义、明人序及希夷赐号文本对读。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -308,7 +308,9 @@
     "107：第三法第4条列项70/75与60–70区间并存且另述增减，第5条独立组合5/16超上界；7/8未列第四项不填零，第8条15或10与S-187提取仅15待原图。",
     "108：卷十三补遗明述分用合用和辨认困难；抵折、乘除的运算数与顺序、适用条件未核。用户底本284–285本轮读取失败。",
     "109–110：三段明列乱时交换，仅南岳明列过渡轮转；其余泛述、减用或援引。五时代用神与内外相二分、四柱分数、三组无已核统一转换，时代判据及原页待核。",
-    "GCA-019：陈氏卷一、三、十三数字文本见达摩五代复入，早期佛教史籍置达摩活动于北朝并记慧可在其灭化后天平初入邺；实际所据别传、陈本原印及五来相法最早版本待证。汉书相人二十四卷著录与传本分开。"
+    "GCA-019：陈氏卷一、三、十三数字文本见达摩五代复入，早期佛教史籍置达摩活动于北朝并记慧可在其灭化后天平初入邺；实际所据别传、陈本原印及五来相法最早版本待证。汉书相人二十四卷著录与传本分开。",
+    "GCA-020：54返图增十四字自述与集成633卷完整21字旧见证有冲突，秦校125–129及陈本56–57实见分数与五眼序不同；陈氏实用七字本、早刻五法及原字待核。",
+    "113–114：水镜五来正文数字层与1925目录实见，康熙/乾隆早刻目标页未核；程、倪序和宋史984赐号仅数字正文，未证实际师承或相诀作者。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -461,7 +463,10 @@
     "research/RESEARCH-NOTE-108-MEASUREMENT-OPERATIONS-AND-REPRODUCIBILITY-GATES.md",
     "research/RESEARCH-NOTE-109-ERA-GROUP-TRANSFORMATION-SCOPE-AUDIT.md",
     "research/RESEARCH-NOTE-110-FIVE-ERA-STATES-AND-INNER-OUTER-CATEGORY-BOUNDARY.md",
-    "research/RESEARCH-NOTE-111-GCA-019-DAMO-CHRONOLOGY-AND-ATTRIBUTED-TEXTS.md"
+    "research/RESEARCH-NOTE-111-GCA-019-DAMO-CHRONOLOGY-AND-ATTRIBUTED-TEXTS.md",
+    "research/RESEARCH-NOTE-112-GCA-020-DAMO-SEVEN-CLAUSES-AND-MEASUREMENT-VARIANTS.md",
+    "research/RESEARCH-NOTE-113-DAMO-WULAI-TITLE-COLLISION-AND-BUDDHIST-FIVE-EYES.md",
+    "research/RESEARCH-NOTE-114-MAYI-XIYI-PREFACE-ATTRIBUTION-AND-TITLE-CHRONOLOGY.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -489,7 +494,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。109–111时代语义及GCA-019历史归属，原页、早本和适用条件待核。",
+    "WP-002P": "进行中。112–114 GCA-020及历史源流，早刻及直接传承待核。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

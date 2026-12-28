@@ -24,3 +24,5 @@
 ## 四、审计状态
 
 T：陈氏三处数字见证与较早佛教史籍的时间叙述已定位；H：同一历史达摩五代复入之说与早期传记年代存在严重冲突，尚无所核正面史证。L/C：与现代面部测量或理论效验没有直接对应。E：不作任何个体推断。GCA-019 OPEN：人物年代疑点成立于目前文本层，陈氏所据别传、相书早期题署、最早可核书影及后世文本层累仍待。不得将相法归属传说作为技术权威证明。
+
+2026-12-29续核：[112](RESEARCH-NOTE-112-GCA-020-DAMO-SEVEN-CLAUSES-AND-MEASUREMENT-VARIANTS.md)54返图确认复入说及增字自述，秦校本五法和旧文反证另立GCA-020；[113](RESEARCH-NOTE-113-DAMO-WULAI-TITLE-COLLISION-AND-BUDDHIST-FIVE-EYES.md)同名五来异文及佛典术语；[114](RESEARCH-NOTE-114-MAYI-XIYI-PREFACE-ATTRIBUTION-AND-TITLE-CHRONOLOGY.md)麻衣编纂及希夷赐号史籍对读。仍不认定达摩亲撰。
