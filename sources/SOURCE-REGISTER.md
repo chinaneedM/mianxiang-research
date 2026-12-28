@@ -1879,6 +1879,22 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 
 [劝学网卷十二下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf26.html)第72–86行；[卷十三中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html)第17–29行；[阅古籍](https://www.yueguji.com/book/411/72f8b118dca5d.html)、[古籍典藏卷十三](https://luckclub.cn/renxiang/002/014/)相应补遗数字文本。记录分用合用及作者承认的精神声音辨认困难，区分运算术语、明确算式与假设。未核原页，不作现代效验。详108。
 
+## S-238｜卷十三部位轻重与天道的时代语境复核
+
+[劝学网卷十三上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf27.html)第48–64行九段组序、[卷十三中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html)第5–14行五种时代；[古籍典藏卷十三](https://luckclub.cn/renxiang/002/014/)第865–1020、2470–2595行相应文字。与既有S-235、237重合的入口只作按篇补核，不增加版本数。繁体转录展开失败，未得用户原页。详109–110。
+
+## S-239｜卷十二四大柱及卷十三内外相文本
+
+[卷十二上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf25.html)第4行；[卷十三中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html)第5、23行。四柱、内外二类及五种时代重点项目分开，不以古籍当作现代预测模型。详110。
+
+## S-240｜达摩历史年代与陈氏复入叙述对读
+
+陈氏[卷一上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf02.html)、[卷三上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf07.html)搜索片段及[卷十三上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf27.html)第72行；[洛阳伽蓝记卷一](https://zh.wikisource.org/zh-hant/洛陽伽藍記/卷一)第116行、[续高僧传卷十六](https://www.shidianguji.com/book/K1075/chapter/1kksywmflua78)第61–62行，[印顺中国禅宗史](https://cbetaonline.dila.edu.tw/Y0038)现代研究入口。史籍均为数字文本，非新书影。史籍年代与陈氏复入说有严重冲突，题署与成书另考。详111。
+
+## S-241｜《汉书艺文志》形法相人著录
+
+[识典古籍《汉书艺文志》](https://www.shidianguji.com/zh/mid-page/7613512112958357530)数字正文明确著录相人二十四卷；中国哲学书电子化计划对应查询展开失败。目录证明与现存完整传本分开，不等同现传许负相书；关联S-004、005、033。详111。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

@@ -69,7 +69,31 @@ def main():
         assert clauses[i]["独立组合次数_仅明列列项"] == ""
         assert clauses[i]["超明列区间次数_假设检验"] == ""
     assert clauses[11]["列项可见值或小计或直接总值"] == ""
-    print("PASS: six historical weight tables, relation clauses, C24 and twelve historical arithmetic records.")
+    # Check only abstract historical labels and completeness, not ages or predictions.
+    era_group = read("GONGDU-ERA-GROUP-CLAUSES-R1.csv")
+    assert [r["entry"] for r in era_group] == [f"R{i:02d}" for i in range(1, 10)]
+    assert Counter(r["乱时文字层"] for r in era_group) == {
+        "明列一三互换": 3, "泛述反用": 3, "援引前法": 3}
+    assert [r["entry"] for r in era_group if r["过渡明示置换"]] == ["R02"]
+    assert [r["entry"] for r in era_group if r["乱时明示置换"]] == ["R02", "R03", "R04"]
+    assert {r["乱时明示置换"] for r in era_group if r["乱时明示置换"]} == {"3|2|1"}
+    # The only explicit transitional permutation.
+    assert era_group[1]["过渡明示置换"] == "2|3|1"
+    def compose(a, b):
+        return tuple(a[x - 1] for x in b)
+    identity = (1, 2, 3)
+    reverse, cycle = (3, 2, 1), (2, 3, 1)
+    assert compose(reverse, reverse) == identity
+    assert compose(cycle, compose(cycle, cycle)) == identity
+    assert compose(cycle, cycle) != reverse
+    era = read("GONGDU-FIVE-ERA-TERMS-R1.csv")
+    assert [r["entry"] for r in era] == [f"E{i:02d}" for i in range(1, 6)]
+    assert [r["时代原称"] for r in era] == ["极盛", "次盛", "一治一乱", "极乱", "次乱"]
+    assert all(len(r["尤多项"].split("|")) == 3 and len(r["次之项"].split("|")) == 2 for r in era)
+    assert "形格" in era[1]["尤多项"].split("|")
+    assert "形格之眉目" in era[3]["尤多项"].split("|")
+    assert "精神" in era[4]["尤多项"].split("|")
+    print("PASS: historical measurement records, relation clauses and bounded era label checks.")
 
 if __name__ == "__main__":
     main()

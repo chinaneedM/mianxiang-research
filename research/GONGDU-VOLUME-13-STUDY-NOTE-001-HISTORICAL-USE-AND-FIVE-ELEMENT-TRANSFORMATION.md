@@ -317,3 +317,5 @@
 - 明确传统断语的历史语义与现代变量之间哪些可对应、哪些不可对应。
 
 2026-12-29续审：[108](RESEARCH-NOTE-108-MEASUREMENT-OPERATIONS-AND-REPRODUCIBILITY-GATES.md)核补遗第一至四数字文本，分用合用及辨认困难不能替代明确操作定义；统率倍半、轻重、四系不擅合。避免事后选择方案解释失败，原页待核。
+
+2026-12-29续核：[109](RESEARCH-NOTE-109-ERA-GROUP-TRANSFORMATION-SCOPE-AUDIT.md)九段组序逐条区分明列、反用与援引；南岳轮转不推广全书。[110](RESEARCH-NOTE-110-FIVE-ERA-STATES-AND-INNER-OUTER-CATEGORY-BOUNDARY.md)五种时代重点项与内外二类分存；骨质不能自动立为独立第五柱。[111](RESEARCH-NOTE-111-GCA-019-DAMO-CHRONOLOGY-AND-ATTRIBUTED-TEXTS.md)达摩复入年代疑点另立GCA-019，书目与传本分层。原页及适用条件仍待核，未构建个人预测模型。
