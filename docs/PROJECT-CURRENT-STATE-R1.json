@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "十件旧赋和注核至湿灰。正面注顴、頭、額三读，左目释名与双目所及同见，卷十重引太阳明指交关。",
-    "next_work_package": "WP-002P 接卷八图与卷十同名异位。\n\n1. 177 图按题签、所称部位数与 191–193 编号分开复核。查 241 图及 244–251 明释，补坐标、疑字和复算。\n2. 复核一生穷及颈项规则，分《银匙歌》雨中鸡与《铁关刀》原句。\n3. 接续 38 颜色、神态和贫而多难的旧本邻句。逐阶段验收，真人预测、教学成图及医美仍缓。"
+    "summary": "第 177、241 页图分别索引 50、38 处文字中心。卷八 45 部位未获唯一计法。卷十 27 条有 24 组图文候选。卷八目录第七章在 193–194 未接入，数字来源另核 24 条。卷十一 264 明释太阳。",
+    "next_work_package": "WP-002P 接一生穷及颈项旧说。\n\n1. 先校《银匙歌》雨中鸡、亲情、耳压眉，再比《铁关刀》与《相理衡真》问答的肉背尸行。\n2. 续核卷三颈项规则及卷二 38 贫而多难、神态邻句。文字、历史身份用语与当代观测分开。\n3. 并查卷八末连续书影。223、239 考正图和 253 危险图仍待索引。逐阶段验收，真人预测、教学成图及医美仍缓。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "081–082 完成十件旧赋连续八句分层校勘，回查陈本 16、29、32、37–38、43–44、115、118–119、125、244，增 GCA-008 至 011。",
+  "last_completed_work_unit": "083–085 两张研究用图、四表及双向核对脚本，回查卷八篇次缺环及卷十总目异字，修 GCA-010。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -92,12 +92,12 @@
     "卷七男女厄年法的原文规则存在复杂分支，尚未完成逐条复算和版本对校",
     "卷七中西与中国地域取法是作者基于照片和人物事迹的历史归纳，缺乏代表性样本与盲法验证",
     "本件黯与暗、惨与枯、晦与滞及尘垢色见 075。惨定与枯定并举、次则与第一、不敬尽两处待早本。",
-    "卷八45个气色部位图的全部标签和边界尚未完成逐项索引",
+    "卷八 177 图五十签已索引，四十五部位计法、日角重题、俞门与命门、井灶和边界待证。",
     "S-001 338 页实测指纹见来源台账。旧 178 页返回值没有对应文件指纹，不能推断存在另一版本。",
     "自序署民国十一年与补遗“丙子之春”可能存在年代差异，需核查后期增补或版本拼合",
-    "072 已逐岁比统率与轻重，图签抽核八处。与 45 气色、24 考正、27 疾厄、12 危险部位的全映射未校完。",
+    "卷八和卷十疾厄图已做题签坐标，待连同考正两图和危险图分别核对，不能直接互换。",
     "不同卷测量权重并非单一公式，需按用途和版本分别复核",
-    "十四种气色名称和部分传统骨名、纹名存在 OCR 疑字",
+    "卷八十四色已据本件核名；部分传统骨名、纹名及图内小字仍待清本。",
     "作者的名人案例、地域归纳和疾病／寿夭断语缺乏独立验证",
     "黄金比例是否对特定面部比例或审美评价具有独立解释力仍有争议，不可预设为医美目标",
     "黄金比例与传统三停、五官、五岳、十二宫及命运断语之间尚无可验证关系",
@@ -286,7 +286,9 @@
     "金形二岁疑三，天城二疑三，地阁七十与七十一、颂阁及图上七十末字待早印本。兼形试算不代替定根加推实人例证。",
     "306 交爻图未见，307 古法与前页自命是否同形未定。江案步态叙事未得事前原件。16、101 天与夭、48 不忠和三九四九待早本。",
     "柳庄卷上实见血白如粉，少汗与少年异文、口诀所据本及贵贱反转层次未定。见 077、078、080。",
-    "正面注三读所从、陈本命门本篇的篇及无砖的砖、244 交关与 125 太阳用名、枯骨和湿灰的取比范围待核。"
+    "正面注三读所从、陈本命门本篇的篇及无砖的砖、244 交关与 125 太阳用名、枯骨和湿灰的取比范围待核。",
+    "目录第七章气色断验秘诀在卷八末未接入。网络见七、十两种章号与另起的二十四条，须据连续原页核查。",
+    "卷十 241 图三项未见单列签，242 命官、浊阙、玄武与分条有异。244、264 同引太阳，颜色限定不同。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -410,7 +412,10 @@
     "research/RESEARCH-NOTE-079-TIANZHAI-FUDE-AND-MULTIPLE-ASSIGNMENTS.md",
     "research/RESEARCH-NOTE-080-LIUZHUANG-XUEBAI-AND-PARALLEL-GLOSSES.md",
     "research/RESEARCH-NOTE-081-JIMU-SHEXING-AND-ZHENGMIAN.md",
-    "research/RESEARCH-NOTE-082-KOUJIAO-TAIYANG-AND-COLOR-SIMILES.md"
+    "research/RESEARCH-NOTE-082-KOUJIAO-TAIYANG-AND-COLOR-SIMILES.md",
+    "research/RESEARCH-NOTE-083-GONGDU-COMPLEXION-TITLES-AND-COUNTS.md",
+    "research/RESEARCH-NOTE-084-GONGDU-CHART-241-AND-TAIYANG.md",
+    "research/RESEARCH-NOTE-085-COMPLEXION-CHAPTER-SEQUENCE-AND-GAP.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -438,7 +443,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。十件旧赋与 GCA-008 至 011 首核。续气色图及贫贱规则，GCA-001 未决。",
+    "WP-002P": "进行中。083–085 卷八与卷十图签、章次已核，四十五计法待证。续雨中鸡、肉背尸行及颈项。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

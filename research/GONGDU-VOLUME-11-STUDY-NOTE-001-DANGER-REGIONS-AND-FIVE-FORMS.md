@@ -7,6 +7,8 @@
 
 2026-12-28 复核　258–259 页五项眼神中神变列举五种平日与忽变。见[074 时间条件](../research/RESEARCH-NOTE-074-ONSET-CHANGES-AND-SINGLE-IMAGES.md)。
 
+264 交关重引「黑掩太阳」明指三阳中的太阳，见[084 卷十、十一对读](../research/RESEARCH-NOTE-084-GONGDU-CHART-241-AND-TAIYANG.md)。
+
 ## 一、卷十一结构
 
 - PDF 第253页：《新修考正危险总图》

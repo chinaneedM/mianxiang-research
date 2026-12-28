@@ -1615,7 +1615,7 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 
 ## S-186｜《公笃相法》卷八转录
 
-[法海经藏](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/12/)，第一章两处不敬尽。仅校读，未证独立底本。
+[法海经藏](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/12/)，第一章两处不敬尽。另核[第六章](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/17/)接[第十章](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/18/)，与 S-190、191 比较见 085。仅校读，未证独立底本。
 
 ## S-187｜《公笃相法》另一数字转录
 
@@ -1660,6 +1660,14 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 | S-102 | 26 | 1280 × 1683 | 8b0665d00d7073e6e692490b4fbfc9939192ae2049d8fb0cad7458cb402f5b69 |
 | S-102 | 32 | 1280 × 1702 | 40a6cb8104f49a08020f3e45320a5aee46b156a017eb36e4d17e671d36560c61 |
 | S-102 | 46 | 1280 × 1683 | 528a8f60928a14942dad14c9f351d2dce71cb2501512f4cbc07549bc0dab3127 |
+
+## S-190｜加拿大国际风水命理研究中心《公笃相法（十七）》
+
+[卷八下](https://www.cafengshuinet.com/show_detail.php?id=2817)，第六章承浆后接第七章《气色断验秘诀》，第二组一至廿四。只核数字正文，不确定排印底本。
+
+## S-191｜中华典藏《公笃相法》下篇卷八续
+
+[同页两章](https://www.diancangwang.cn/xuanxuewushu/14e94f0e3908/32c6cfee0a11.html)，第六章后接第十章同题。与 S-186 章号、十七两眉句同读，暂不作独立证据。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

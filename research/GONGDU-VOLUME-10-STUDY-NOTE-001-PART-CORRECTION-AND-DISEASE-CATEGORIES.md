@@ -162,7 +162,7 @@
 
 ## 八、《疾厄通论详解》：死亡、流连、暂时三类（PDF 第241—252页）
 
-244 死亡类第七直接引「黑掩太阳」，指交关、三阳，见[082 左目、双目与上眼皮](../research/RESEARCH-NOTE-082-KOUJIAO-TAIYANG-AND-COLOR-SIMILES.md)。
+图签与正文的 24 组对应及 3 条未见单签者见[084 卷十对读](../research/RESEARCH-NOTE-084-GONGDU-CHART-241-AND-TAIYANG.md)。244 死亡类第七直接引「黑掩太阳」，指交关、三阳，见[082 左目、双目与上眼皮](../research/RESEARCH-NOTE-082-KOUJIAO-TAIYANG-AND-COLOR-SIMILES.md)。
 
 作者把相关断辞分为三类。
 
