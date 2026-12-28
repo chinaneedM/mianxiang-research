@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "090–091：秦校1925第76页、集成473册62幅原图补校；亲情非陈本独有，鸡／推疑讹；卷二与卷十二各十一类但重分。公开338页PDF文字层复核卷八193–194接缝；原始文件和连续书影仍待。",
-    "next_work_package": "WP-002P 续推进可检原页和跨卷术语。 \n1. 090–091 已分清亲情／亲戚、相／扌旁疑擡、鸡／推与寒品异义。优先取早刻《银匙歌》原图、1925秦校本关键动词高清字形；查 S-089 浅草文库安永本的书影及原刊记，不以识典转录的两中鸡／耳厌看定本。\n2. S-001 原始文件仍未授权；S-194 公布338页排印PDF文字层可读，截图失败，未验同一性。继续核223、239考正图、253危险图和部位命名，确实可见图像后才建坐标表。目录第七章与193–194换卷缺环仍待有连续原页的独立早本。 \n3. S-197等《相理衡真》早刻正文仍待可靠影像；避免反复失败路径。可独立推进前代相书其他GCA与语义审计，正式教学、真人预测、医美仍缓。"
+    "summary": "092：C24、D27、H12文字对照（36行），C链接22个、H链接13个疾厄编号；屏藩两额误录改正，命宫等用途分层；三图截图及网页嵌图失败，坐标仍待。090–091已通过CI。",
+    "next_work_package": "WP-002P：续核部位图与文本层，避免重复已失败的访问路径。\n\n1. 092已建C24、D27、H12文字对照。继续取223、239、253的真实书影；先确认文件身份和图题，再逐签编号、坐标、双向核验。公开PDF与劝学网、老资料网嵌图本轮读取失败，不制作推测地图。\n2. 优先复核屏藩250页原字（旧札两颊，公共文字两颧）、前卫起界、命宫多义、C11与D10范围、三阴三阳用途。保留卷一、八、十、十一分别定义。\n3. S-001338页原字节、193–194连续书影、早刻银匙歌及S-197相理衡真正文仍待；转向有可得早本原页的其他GCA条目。正式教学、真人预测与医美仍缓。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "090–091 两处原图、三组异文归因修正、寒品跨卷十一类对照、公开PDF篇次接缝文字复核及台账更新。",
+  "last_completed_work_unit": "092 24考正／27疾厄／12危险编号对照、36行CSV及复算脚本、屏藩误录更正、跨卷边界与三图访问记录。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -292,7 +292,8 @@
     "《银匙歌》亲戚／亲情、檯（台）／擡／相、鸡／推的具体版本与《公笃相法》原页读法未定；相理衡真1925本问答原页未查，数字丰脊／丰肩／鹅／鹑与内背／肉背不擅合。",
     "2026-12-29 S-001原始字节仍无授权；页面服务报178页，1、50–53、177–178可见，52支持亲情、相、推；178止在卷八中途，与338页旧锚点相容但未证字节一致。38、193–194、223、239、253及原文件52待核，见088。",
     "S-197天津图书馆1833《相理衡真》著录及第一册封面已见，正文和刊记未验；S-198多馆藏候选、S-199北大书目提取与第三方册数／责任者冲突待原始目录及书影，见089。",
-    "亲情非陈本独有：S-146 1925原图已见，S-089早本数字文本亦见但未核图。亲情早见年代、扌旁动词与相字传承、鸡／推讹误层次及寒品重分缘由待证，见090–091。"
+    "亲情非陈本独有：S-146 1925原图已见，S-089早本数字文本亦见但未核图。亲情早见年代、扌旁动词与相字传承、鸡／推讹误层次及寒品重分缘由待证，见090–091。",
+    "092 文字对照：C24、D27、H12不是同一空间分区；屏藩250旧读两颊与公共文字层两颧、前卫司空／天庭、命宫印堂／山根／间段、天真范围待原图。223、239、253截图及嵌图未获，未生成坐标。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -425,7 +426,8 @@
     "research/RESEARCH-NOTE-088-GONGDU-PAGE-SERVICE-IDENTITY-AND-YINCHI-GLYPHS.md",
     "research/RESEARCH-NOTE-089-XIANGLI-HENGZHEN-EARLY-IMPRINT-CATALOG-LEADS.md",
     "research/RESEARCH-NOTE-090-YINCHI-1925-AND-JICHENG-IMAGE-COLLATION.md",
-    "research/RESEARCH-NOTE-091-HAN-CROSS-VOLUME-TERM-AND-CHAPTER-GAP.md"
+    "research/RESEARCH-NOTE-091-HAN-CROSS-VOLUME-TERM-AND-CHAPTER-GAP.md",
+    "research/RESEARCH-NOTE-092-GONGDU-24-27-12-REGION-SCHEME-CROSSWALK.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -453,7 +455,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。090–091 原图异文与寒品跨卷；公开PDF文字层接缝已核，图与底本字节待证。",
+    "WP-002P": "进行中。092三套部位文字交叉索引完成；223、239、253像素未取得，图示及早本仍待。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
