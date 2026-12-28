@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "第 177、241 页图分别索引 50、38 处文字中心。卷八 45 部位未获唯一计法。卷十 27 条有 24 组图文候选。卷八目录第七章在 193–194 未接入，数字来源另核 24 条。卷十一 264 明释太阳。",
-    "next_work_package": "WP-002P 接一生穷及颈项旧说。\n\n1. 先校《银匙歌》雨中鸡、亲情、耳压眉，再比《铁关刀》与《相理衡真》问答的肉背尸行。\n2. 续核卷三颈项规则及卷二 38 贫而多难、神态邻句。文字、历史身份用语与当代观测分开。\n3. 并查卷八末连续书影。223、239 考正图和 253 危险图仍待索引。逐阶段验收，真人预测、教学成图及医美仍缓。"
+    "summary": "086–087：银匙歌亲戚／亲情、擡／相、鸡／推异文；1925铁关刀61–62、73原页复核；相理衡真问答定位数字见证；卷二38现代排印邻句复核。S-001本轮原页权限受限。083–085图签及篇次未决保留。",
+    "next_work_package": "WP-002P 续取可检的底本页与图签。\n\n1. S-001 授权读页恢复后，先核 50–53《银匙歌》相关页、38 神态句，再核 193–194 连续书影及目录。将亲情／亲戚、相／擡、鸡／推与原页逐字对齐，勿以数字本多数决。\n2. 《相理衡真》S-195 数字问答已定位；S-196 的 1925 年扫描待定位正文页并核丰脊／丰肩／鹅／鹑、肉背／内背。继续查更早《银匙歌》书影、独立《公笃相法》印本。\n3. 223、239 考正图和 253 危险图仍待索引。若 S-001 暂不可读，转入独立早本、公开图文和术语的有界校核；不可伪造坐标或原页。正式教学、真人预测及医美仍缓。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "083–085 两张研究用图、四表及双向核对脚本，回查卷八篇次缺环及卷十总目异字，修 GCA-010。",
+  "last_completed_work_unit": "086–087：银匙歌跨书异读，铁关刀颈项及一生穷原页复核，相理衡真数字问答及卷二神态邻句分层；更新来源与审计台账。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -288,7 +288,9 @@
     "柳庄卷上实见血白如粉，少汗与少年异文、口诀所据本及贵贱反转层次未定。见 077、078、080。",
     "正面注三读所从、陈本命门本篇的篇及无砖的砖、244 交关与 125 太阳用名、枯骨和湿灰的取比范围待核。",
     "目录第七章气色断验秘诀在卷八末未接入。网络见七、十两种章号与另起的二十四条，须据连续原页核查。",
-    "卷十 241 图三项未见单列签，242 命官、浊阙、玄武与分条有异。244、264 同引太阳，颜色限定不同。"
+    "卷十 241 图三项未见单列签，242 命官、浊阙、玄武与分条有异。244、264 同引太阳，颜色限定不同。",
+    "《银匙歌》亲戚／亲情、檯（台）／擡／相、鸡／推的具体版本与《公笃相法》原页读法未定；相理衡真1925本问答原页未查，数字丰脊／丰肩／鹅／鹑与内背／肉背不擅合。",
+    "2026-12-29 S-001 Library 文件已定位但当前读页无授权原始字节路径；38、50–53、193–194、223、239、253 原页再核暂停，不以公开数字排印代替。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -415,7 +417,9 @@
     "research/RESEARCH-NOTE-082-KOUJIAO-TAIYANG-AND-COLOR-SIMILES.md",
     "research/RESEARCH-NOTE-083-GONGDU-COMPLEXION-TITLES-AND-COUNTS.md",
     "research/RESEARCH-NOTE-084-GONGDU-CHART-241-AND-TAIYANG.md",
-    "research/RESEARCH-NOTE-085-COMPLEXION-CHAPTER-SEQUENCE-AND-GAP.md"
+    "research/RESEARCH-NOTE-085-COMPLEXION-CHAPTER-SEQUENCE-AND-GAP.md",
+    "research/RESEARCH-NOTE-086-YINCHI-RAIN-CHICKEN-AND-POVERTY-TEXTUAL-WITNESSES.md",
+    "research/RESEARCH-NOTE-087-NECK-POSTURE-AND-STATE-CLAUSES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -443,7 +447,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。083–085 卷八与卷十图签、章次已核，四十五计法待证。续雨中鸡、肉背尸行及颈项。",
+    "WP-002P": "进行中。086–087 银匙歌、铁关刀颈项与尸行、相理衡真问答数字对照；S-001 原页权限待恢复，下一步独立文献或图签核对。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

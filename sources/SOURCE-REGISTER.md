@@ -1669,6 +1669,26 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 [同页两章](https://www.diancangwang.cn/xuanxuewushu/14e94f0e3908/32c6cfee0a11.html)，第六章后接第十章同题。与 S-186 章号、十七两眉句同读，暂不作独立证据。
 
+## S-192｜《神相全编·银匙歌》数字读法
+
+[金鎖賦附银匙歌](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90wfkz8euc)、[单篇入口](https://www.shidianguji.com/book/HY1392/chapter/1mb90wfkz8rhg)。同书入口，不作两本；亲戚檯／台、雨中鷄／鸡，图像待核。见 086。
+
+## S-193｜《古今图书集成》艺术典卷637
+
+[数字正文](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdkybyfdhl)，同歌亲戚擡、雨中鷄。汇编与前书传承待证，不作独立效验样本。
+
+## S-194｜《公笃相法》卷二、三数字见证组
+
+[法海经藏卷三](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/4/)、[加拿大风水中心卷三](https://www.cafengshuinet.com/m/show_detail.php?id=2804)、[卷二](https://www.cafengshuinet.com/m/show_detail.php?id=2803)、[VR-D 数字排印 PDF](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=38)。卷三同亲情相不出、雨中推；卷二第38现代排印页面与数字文字对读。可能与已有 S-185/186 等转载来源重合，不增计独立版本；不替 S-001 用户扫描。见 086、087。
+
+## S-195｜陈钊《相理衡真》识典数字正文
+
+[雨中鸡与肉背尸行问答](https://www.shidianguji.com/zh/mid-page/7722240558072905755)，[丰背鹅行与内背尸行](https://www.shidianguji.com/zh/mid-page/7722240558073135131)，[形态变化问答](https://www.shidianguji.com/mid-page/7722240558072725531)。三段同书数字见证，书页、刊年及具体底版待核，未确认与 S-196 同版。
+
+## S-196｜NLC 藏《相理衡真》民国十四年文明书局本及现代目录线索
+
+[Commons 馆藏扫描说明](https://commons.wikimedia.org/wiki/File:NLC416-13jh001904-46790_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F.pdf)，目录卷一虚虚子问答章，504 PDF 页，著录秦慎安校勘，1925 年。直链 PDF 本轮访问失败，未核正文页。[武陵书目所录自序](https://www.nccsoft.com/books/goods.php?id=2087)署道光十三年癸巳，序年与刊年分开。不是1925年原页见证。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
