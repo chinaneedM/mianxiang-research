@@ -44,6 +44,29 @@
 | 滤镜、修图、合成或AI生成风险 |  |
 | 同人其他视角／同一时期照片 |  |
 
+## 时点与复评附表
+
+仅在用途已获准、确有必要时使用。此处是空表。关联键和记录须受控保存，公开仓库不填个人记录。逐项标明来源，未知不补。
+
+| 字段 | 记录 |
+|---|---|
+| longitudinal_subject_id | 匿名纵向编号 |
+| image_timepoint_id | 单张影像编号，同次多图也分号 |
+| capture_date_precision | 日／月／年／区间／未知。另记拍摄日、发布日期、直接观察日和复评日 |
+| age_at_capture | 实龄或区间与依据。图签岁次另列 |
+| outcome_status_at_capture | 未发生／已发生／不明。结果资料单独保存，评阅者不可见 |
+| known_change_since_previous_image | 上次后有来源的变化或未知 |
+| known_intervention | 干预、成像加工及资料来源或未知 |
+| capture_condition_comparability | 与哪个时点比较、各条件可比／不可比／待核及理由 |
+| feature_temporal_stability | 相对稳定／阶段性／动态／干预敏感／未知。附依据与分歧 |
+| 初现信息 | 最后可比且未见、首次可见、回忆或有日期记录、是否有中间空档 |
+| session、site、color、protocol | 同次观察、候选部位与颜色、方案版本。远近两行共用这些键 |
+| observer、repeat、distance | 评阅者、轮次、远或近。另记次序与遮盲情况 |
+| seen、quality | 各距有／无／未采／遮挡／难辨。该对可比性和原因 |
+| 时间窗 | 判断封存时间、预设窗口、结果发生与核实日。另表保存、授权后才关联 |
+
+同一材料的复评、同次重拍和改日重拍分开。示例见[076 合成试算](../research/RESEARCH-NOTE-076-REPEATED-OBSERVATION-AND-MISSING-DATA.md)。
+
 ## 形态干扰因素（仅记录可靠资料）
 
 | 字段 | 记录 |

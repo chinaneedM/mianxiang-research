@@ -1612,6 +1612,18 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 
 [Dclef 卷一](https://dclef.com/xuanxuedocs/公笃相法/001《公笃相法》卷一.html)。与 S-020 同见忠土。另见[劝学网补遗](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html)交爻、[法海经藏卷五](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/7/)夭亡。未证独立底本。见 073、074，核至数字正文，未核刻本原页。
 
+## S-186｜《公笃相法》卷八转录
+
+[法海经藏](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/12/)，第一章两处不敬尽。仅校读，未证独立底本。
+
+## S-187｜《公笃相法》另一数字转录
+
+[Scribd 935621865](https://www.scribd.com/document/935621865/公笃相法)，部位轻重法要诀两耳、两眉、两目、人中、承浆、归来段。天城三四，颂阁七十二又重奴仆，见 072 补记。只查可见文本，原书及识别错误未分。
+
+## S-188｜两名观察者的分类一致性
+
+Kevin A. Hallgren, 2012. [Computing Inter-Rater Reliability for Observational Data: An Overview and Tutorial](https://pmc.ncbi.nlm.nih.gov/articles/PMC3402032/)。名义分类、边际频数和 Cohen κ。076 的输入与数字为项目合成算例。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

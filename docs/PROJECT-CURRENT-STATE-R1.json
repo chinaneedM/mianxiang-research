@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "江忠源案江苏与安徽相歧，所核文献不支持点名李直接加害。鱼尾交爻纹校字，306 回问与 307 古法分录。斑的初现、久看、忽变、事后残留须分别记录。",
-    "next_work_package": "WP-002P 接卷八原页与可重复标注。\n1. 复核气色说、十四色异名、浮沉定，记录气与色的引提前量和持续期。\n2. 用无真人的缺测、远近与跨期反例校验规则，区分观察者分歧和无法判读。\n3. 旧赋鸡目步态气色、十二宫田宅福德、柳庄斑条与贫贱语义，逐阶段验收。正式教学图、真人预测、效验和医美仍缓。"
+    "summary": "卷八气色说否定词已校。十四色章间互查，三态明举十四例词，合异名得十三格。远近、复评与跨期分开，75 种可见性输入及缺测反例通过。072 新增数字异读。",
+    "next_work_package": "WP-002P 续做《柳庄》及旧赋平行文本。\n1. 已在清刻《柳庄》卷下发现少年与老人的「生」字，核页题、出版和句序，补 074。\n2. 对照旧籍田宅、福德多处用名，复核鸡目、蛇行、正面与命门异文，继续贫贱规则。\n3. 卷八 45 处标签与边界、观察者正式一致性试验另列。逐阶段推送验收，真人预测、教学成图及医美仍缓。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "WP-002P 史事与观察链两案，五类时间条件，跨卷台账与 S-179 至 185 已登记。",
+  "last_completed_work_unit": "WP-002P × WP-004A 卷八复核及合成演练已完成，真人采样未启动。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -91,7 +91,7 @@
     "需要获取有授权的中国汉族三维面部数据，才能讨论群体常模",
     "卷七男女厄年法的原文规则存在复杂分支，尚未完成逐条复算和版本对校",
     "卷七中西与中国地域取法是作者基于照片和人物事迹的历史归纳，缺乏代表性样本与盲法验证",
-    "卷八十四种颜色中的黄类别种、黑类别种及第十四种颜色名称仍需高清原页和异本复核",
+    "本件黯与暗、惨与枯、晦与滞及尘垢色见 075。惨定与枯定并举、次则与第一、不敬尽两处待早本。",
     "卷八45个气色部位图的全部标签和边界尚未完成逐项索引",
     "S-001 338 页实测指纹见来源台账。旧 178 页返回值没有对应文件指纹，不能推断存在另一版本。",
     "自序署民国十一年与补遗“丙子之春”可能存在年代差异，需核查后期增补或版本拼合",
@@ -242,7 +242,7 @@
     "第73页肉背尸行有同页眉批协证。仍待释背肩形态与行动如何拆分、历史贫困与身份如何区分。",
     "卷三第62页“色黑多贱，色白多贵”属于颈项相中的历史等级化判断，须研究其时代语境及可能的肤色／阶层偏见，不得作为现代事实或个体评价。",
     "传统相术各条面部征候的时间稳定性尚无本项目纵向样本数据；不能仅凭理论将其归类为先天稳定或后天动态。",
-    "时变警语只提供历史论证。记录 F(t)、Y(t+Δ) 及后天变化的可重复方法待设计。",
+    "074、076 及采样空表已分初现、时点和事件。远近可比演练通过，实际重复性、长期采集与结果数据未验。",
     "面相判断不准确的相对贡献尚未量化：时间错配、后天状态、观察与成像误差、模态缺失、社会反向塑形、事后偏差及规则本身预测效度不足均为竞争解释。",
     "未来真人样本能否获得同一对象多时点、标准化且授权的图像仍未确定；纵向设计须评估隐私、授权、样本流失和图像可比性。",
     "第63页慕道、遇仙、木节、旋生等工作读法见050，金〔阙〕等墨重字及辞义需另本。",
@@ -400,7 +400,9 @@
     "research/RESEARCH-NOTE-071-GONGDU-AGE-SHIFT-AND-OBSERVATION-TIMES.md",
     "research/RESEARCH-NOTE-072-GONGDU-99-AGE-INDEX-AND-RANK-GROUPS.md",
     "research/RESEARCH-NOTE-073-OBSERVATION-EVENT-AND-RECALL.md",
-    "research/RESEARCH-NOTE-074-ONSET-CHANGES-AND-SINGLE-IMAGES.md"
+    "research/RESEARCH-NOTE-074-ONSET-CHANGES-AND-SINGLE-IMAGES.md",
+    "research/RESEARCH-NOTE-075-COMPLEXION-DISTANCE-AND-COLOR-NAMES.md",
+    "research/RESEARCH-NOTE-076-REPEATED-OBSERVATION-AND-MISSING-DATA.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -428,7 +430,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。073、074 核叙事和初现，未得可比复访。继续卷八和观察条件。",
+    "WP-002P": "进行中。卷八可见性与时点演练已核。续查柳庄、田宅、鸡目蛇行，GCA-001 未决。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
