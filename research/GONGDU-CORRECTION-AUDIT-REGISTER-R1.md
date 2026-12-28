@@ -384,6 +384,8 @@ Wikisource、Ctext、Dclef的多处读法高度一致，但不能按网页数量
 - 此两项属于卷三篇名校勘，与大富“腹垂／眼垂”等正文异文分开管理。详见研究札记044、045及来源S-120。
 
 
+卷一山林图签 29、30 在卷十二 289 由印堂统率，在卷十三 296 属两眉之运的第一、第三组。分段不等于空间处所，见[072 逐岁分组](../research/RESEARCH-NOTE-072-GONGDU-99-AGE-INDEX-AND-RANK-GROUPS.md)。
+
 ## 五、案例 GCA-002｜「山林重」是否当改为「山林陷」
 
 **校复旧文暂保留重。** 陈氏修订文本照印陷，注出他报告的旧读。详 [067 十行见证](../research/RESEARCH-NOTE-067-GCA-002-SHANLIN-ZHONG-OR-XIAN.md)、[068 篇名与八段对读](../research/RESEARCH-NOTE-068-SHISHI-AND-SHENYI-ALIGNED-PASSAGES.md)。

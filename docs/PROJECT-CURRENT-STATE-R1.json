@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "GCA-003 旧赋暂取「多厄」，陈本大字「多危」，批拟「多劳」。004 旧注限独起，005 旧文作恐无儿。两目田宅正部和眉棱外库之田宅宫分录。",
-    "next_work_package": "WP-002P 接查时点与观测条件。\n1. 对照起运口诀、自注和岁图，分开图上年龄、加推、应期和实见。查同人先后叙事、初现与拍摄、平日与当次。\n2. 卷八核浮沉定、十四色及缺测反例。接查旧赋鸡目、步态和气色连句，复核各本田宅与福德。\n3. 续查贫贱和观察者一致性，逐阶段推送验收。暂缓正式教学图、真人预测、效验和医美。"
+    "summary": "口诀金二与自注金三相歧。兼形八组有三组涉金，相加与减半试读支持三。逐岁分列统率与轻重，卷十三原条重二缺三。36、58、64 岁统率列第三组，地阁 70、71 异文。",
+    "next_work_package": "WP-002P 接查观察时点与实际叙事。\n1. 核第 306 页交爻纹、事后询问、同次多模态及初现与照片，区分应期、持续、事后残留和观察时间。\n2. 卷八核浮沉定、十四色及缺测反例，补可复算标注规则。\n3. 接查旧赋鸡目、步态、气色和田宅福德，续查贫贱和观察者一致性。逐阶段推送验收。暂缓正式教学图、真人预测、效验和医美。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "WP-002P 已校第37页三联，十行多厄与两式注尾，卷一眉尾棱骨、18793 筋字和卷二分层记录已更新。",
+  "last_completed_work_unit": "WP-002P × WP-004B 起运数字与 99 岁次分组已复算。卷一、十二、十三及权重台账已互校。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -95,7 +95,7 @@
     "卷八45个气色部位图的全部标签和边界尚未完成逐项索引",
     "S-001 338 页实测指纹见来源台账。旧 178 页返回值没有对应文件指纹，不能推断存在另一版本。",
     "自序署民国十一年与补遗“丙子之春”可能存在年代差异，需核查后期增补或版本拼合",
-    "99流年、45气色、24考正、27疾厄、12危险部位之间的完整映射尚未全部校勘",
+    "072 已逐岁比统率与轻重，图签抽核八处。与 45 气色、24 考正、27 疾厄、12 危险部位的全映射未校完。",
     "不同卷测量权重并非单一公式，需按用途和版本分别复核",
     "十四种气色名称和部分传统骨名、纹名存在 OCR 疑字",
     "作者的名人案例、地域归纳和疾病／寿夭断语缺乏独立验证",
@@ -282,7 +282,8 @@
     "正义校记表明下二府以肩骨、阁为旧读，改为虎耳、库，改字理由与补图逐件来源仍待查。",
     "GCA-002 所据旧本未明。早期陷本、髭与鬚的各书分名、土少木多末字、18793 重后若或者仍需复核。",
     "第36页「辅插长骨」与「骨插边庭」邻句同序，但改写者与删节层次未定。",
-    "GCA-003 厄、危的底本关系及辛苦入正文时间未定。004 独起参照、孤刑释义和福堂量法未定。005 恐无儿与主劳碌的传变未定。"
+    "GCA-003 厄、危的底本关系及辛苦入正文时间未定。004 独起参照、孤刑释义和福堂量法未定。005 恐无儿与主劳碌的传变未定。",
+    "金形二岁疑三，天城二疑三，地阁七十与七十一、颂阁及图上七十末字待早印本。兼形试算不代替定根加推实人例证。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -394,7 +395,9 @@
     "research/RESEARCH-NOTE-067-GCA-002-SHANLIN-ZHONG-OR-XIAN.md",
     "research/RESEARCH-NOTE-068-SHISHI-AND-SHENYI-ALIGNED-PASSAGES.md",
     "research/RESEARCH-NOTE-069-GCA-003-JIN-RUO-YINPAN-AND-DUOE.md",
-    "research/RESEARCH-NOTE-070-GCA-004-005-BROW-THROAT-AND-OBSERVATION-SCOPE.md"
+    "research/RESEARCH-NOTE-070-GCA-004-005-BROW-THROAT-AND-OBSERVATION-SCOPE.md",
+    "research/RESEARCH-NOTE-071-GONGDU-AGE-SHIFT-AND-OBSERVATION-TIMES.md",
+    "research/RESEARCH-NOTE-072-GONGDU-99-AGE-INDEX-AND-RANK-GROUPS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -422,7 +425,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-001 未决，002 校复保留重，003 暂取厄，004、005 部位、语气和判断对象有别。续核时间。",
+    "WP-002P": "进行中。071、072 口诀、统率与轻重分开。GCA-001 未决。续核事前事后、观察时间及缺测。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
