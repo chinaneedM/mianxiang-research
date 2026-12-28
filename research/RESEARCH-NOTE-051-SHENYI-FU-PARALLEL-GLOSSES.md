@@ -23,7 +23,7 @@ S-099《神相全編》[第 225 页](https://upload.wikimedia.org/wikipedia/comm
 | 骨插边庭 | [上 29 左](https://upload.wikimedia.org/wikipedia/commons/a/a4/NLC892-411999031499-74518_新刊圖相麻衣相法_第1冊.pdf#page=29)「邊庭在輔角髮際之間〔若〕額聳起插入邊庭者…」。上栏人物旁另题骨插边庭 | [63 右 7](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC892-411999021002-92809_欽定古今圖書集成_第3184冊.pdf#page=63)「邊庭在輔角髮際之間若額聳起入邊地者主武貴」。检索文本额后多窄，原图不见该字 | [242 印十八](https://upload.wikimedia.org/wikipedia/commons/2/22/NLC416-13jh001662-59167_%E7%A5%9E%E7%9B%B8%E5%85%A8%E7%B7%A8.pdf#page=242)大字骨插边庭，注「邊庭在輔角髮際之間若額聳起入邊地者」。下文又提驿马与边地 |
 | 外郊插额 | [下 4 右](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_新刊圖相麻衣相法_第2冊.pdf#page=4)上图亦有题。大字「利處山林」，小注「外郊在山林之下有骨□額者」，疑插，墨重。接「正面無權難居舍宅」 | [71 右 8–9](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC892-411999021002-92809_欽定古今圖書集成_第3184冊.pdf#page=71)「外郊在山林之下有骨接額者」，下有「幽閑」，内木 | [248 印二四](https://upload.wikimedia.org/wikipedia/commons/2/22/NLC416-13jh001662-59167_%E7%A5%9E%E7%9B%B8%E5%85%A8%E7%B7%A8.pdf#page=248)大字山林，小注「有骨接額者」。「幽閒」内月，原先按字和小注开头的閒均撤回 |
 
-另据 S-095 [上 30 左](https://upload.wikimedia.org/wikipedia/commons/a/a4/NLC892-411999031499-74518_新刊圖相麻衣相法_第1冊.pdf#page=30)「土星薄而山林重」及注均用林。此处与上 20 的「山林骨起」各有语境。上 21 的「贯入发际」属于下一条金城骨分，不续在上一条山林注内。
+另据 S-095 [上 30 左](https://upload.wikimedia.org/wikipedia/commons/a/a4/NLC892-411999031499-74518_新刊圖相麻衣相法_第1冊.pdf#page=30)「土星薄而山林重」及注均用林。注原件髟下从此，读「髭多」，见[067 山林重](../research/RESEARCH-NOTE-067-GCA-002-SHANLIN-ZHONG-OR-XIAN.md)。此处与上 20 的「山林骨起」各有语境。上 21 的「贯入发际」属于下一条金城骨分，不续在上一条山林注内。
 
 ## 三、哪些异文值得继续追
 

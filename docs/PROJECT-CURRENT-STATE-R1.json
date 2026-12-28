@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "《水镜集》流年、十三部位、迁移、六府、总论对读，见润、应、林。《正义》正文润、盈、林，上栏留根字旧读，另改下二府。已核公笃取段，所批两说未指认。",
-    "next_work_package": "WP-002P 接卷二第 37 页「山林重」改「陷」，再转观察的时间与可靠性。\n1. 逐句对《神异赋》多件原图及小注，分髭、须、部位、骨势。检验陈氏以不解而改字有无依据，区分版本和逻辑问题。\n2. 对照初现与拍摄、浮沉定与跨期稳定、平日与当次，补卷八颜色术语和缺测反例。\n3. 各阶段回写台账并验收，续查贫贱与观察者一致性。暂缓正式教学图、真人预测、效验和医美。"
+    "summary": "GCA-002 校复旧文暂保留「重」，陈本「陷」为明示拟改。明本髭多与另一组鬚多分读，1587 年本同题石室神异赋。GCA-001 所批两说仍待证。",
+    "next_work_package": "WP-002P 接查卷二第 37 页「少闲多危」与批语「或为多劳之误」。\n1. 逐本查筋、蟠、厄、危、劳及紧邻眉棱注。区分正文改读、注文解释、部位扩缩。\n2. 回到同人不同时点。对照初现与拍摄、远近与跨期、平日与当次，补卷八颜色术语和缺测反例。\n3. 回写各台账，逐阶段推送验收，续查贫贱与观察者一致性。暂缓正式教学图、真人预测、效验和医美。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "2026-12-28｜WP-002P 065–066。水镜集、正义原页、总论反例、明校。S-170–177。前阶段 8512eea42f7b94cac620c09a2fa365e7f958c290。",
+  "last_completed_work_unit": "2026-12-28｜WP-002P 067–068。第 37 页修订、十行书影与篇内邻句。补 S-160、161、178 及 18793 页索引。前阶段 e06d55dfa0b24fc36e6e9178d849de16d0791eed。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -279,7 +279,9 @@
     "rarecatx0302254与rarecatx0224454两条目录是否同一藏件待核。",
     "卷十「其地原名天仓」指代范围及天门取段差异的成因未定。第 105 页「又有」另述至百会者，仍待早本。",
     "S-173 十三部位图和总歌的天仓、天井差异，S-174 图邊城与歌邊地异，成因待查。",
-    "正义校记表明下二府以肩骨、阁为旧读，改为虎耳、库，改字理由与补图逐件来源仍待查。"
+    "正义校记表明下二府以肩骨、阁为旧读，改为虎耳、库，改字理由与补图逐件来源仍待查。",
+    "GCA-002 所据旧本未明。早期陷本、髭与鬚的各书分名、土少木多末字、18793 重后若或者仍需复核。",
+    "第36页「辅插长骨」与「骨插边庭」邻句同序，但改写者与删节层次未定。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -387,7 +389,9 @@
     "research/RESEARCH-NOTE-063-TIEGUANDAO-SHANLIN-TEXT-AND-WOODCUTS.md",
     "research/RESEARCH-NOTE-064-GONGDU-SHANLIN-AND-BIANCHENG-INTERNAL-EVIDENCE.md",
     "research/RESEARCH-NOTE-065-SHUIJINGJI-REGION-GRID-AND-AGES.md",
-    "research/RESEARCH-NOTE-066-SEIGI-EDITORIAL-CHANGES-AND-SHANLIN.md"
+    "research/RESEARCH-NOTE-066-SEIGI-EDITORIAL-CHANGES-AND-SHANLIN.md",
+    "research/RESEARCH-NOTE-067-GCA-002-SHANLIN-ZHONG-OR-XIAN.md",
+    "research/RESEARCH-NOTE-068-SHISHI-AND-SHENYI-ALIGNED-PASSAGES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -415,7 +419,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-001 见024、048–066、台账4.3。天门取段不一，水镜集与正义有混合读法。两说所指待定，转核陈氏改字。",
+    "WP-002P": "进行中。GCA-001 台账4.3 未决。GCA-002 暂留重，保留陈改陷。续查第37页下一句的改字与注释。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

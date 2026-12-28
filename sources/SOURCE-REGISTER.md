@@ -731,6 +731,7 @@
 
 ## S-079｜《新刊校正增释合并麻衣先生人相编》十卷（1587年）原图
 
+- 卷五 219 左题「麻衣先生石室神異賦」，242 左正文、细注与眉批及 241–243 邻句，见 067、068。
 - 主标题依卷一及 S-144 作新刊。卷内兼有新刻、新雕和短题，卷十末款可见万历丁亥，见札记 058。
 - 年代：明万历十五年（1587）。
 - 馆藏：台湾地区国家图书馆（National Central Library, Taiwan；简称NCL-TW），登录号NCL-06591。注意：不得与中国国家图书馆（National Library of China；简称NLC-CN）混写。
@@ -1503,7 +1504,11 @@
 - [著录](https://commons.wikimedia.org/wiki/File:Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf)，明，十二卷首一卷，九行二十字。所列 1465–1620 是范围，未断确年。
 - [第二册](https://upload.wikimedia.org/wikipedia/commons/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf#page=47) 65 页，47 左卷三。另查[第五册](https://upload.wikimedia.org/wikipedia/commons/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf#page=2) 69 页开头，从齿注接入，不能以此定山林注有无。与 53261098 分开。
 
-## S-161｜宝翰楼《神相全編》卷三
+- 另核[第四册卷五](https://upload.wikimedia.org/wikipedia/commons/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf#page=22)，65 页。22 左注明鬚多，见 067。
+
+## S-161｜宝翰楼《神相全編》卷三、五
+
+- [卷五 SSID-13003392](https://upload.wikimedia.org/wikipedia/commons/0/05/SSID-13003392_神相全編_卷5.pdf#page=36)，72 页，著录 1786，36 见山林重。卷三、五分别保留文件身份。
 
 - [文件著录](https://commons.wikimedia.org/wiki/File:SSID-13003397_神相全編_卷3.pdf)标出版者宝翰楼、1786。[SSID-13003397](https://upload.wikimedia.org/wikipedia/commons/3/37/SSID-13003397_神相全編_卷3.pdf#page=3)，79 页。第 3 页核《人面总论》，未据卷三首叶断年、断作者。
 
@@ -1573,6 +1578,10 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 ## S-177｜《异体字字典》角部
 
 [𧢲 A03777-001-1](https://dict.variants.moe.edu.tw/dictView.jsp?ID=41296)。仅作第 49 幅辅角的肉形结构参照，读音仍据原书，不用字典代替画面。
+
+## S-178｜胡文焕校《新刻麻衣相神異賦》
+
+哈佛燕京 53261115，[书目](https://commons.wikimedia.org/wiki/File:Harvard_drs_53261115_新刻麻衣相神異賦_v.1.pdf)著录胡文焕文会堂，明万历间，未定确年。[第一册](https://upload.wikimedia.org/wikipedia/commons/3/3a/Harvard_drs_53261115_新刻麻衣相神異賦_v.1.pdf#page=17) 31 页，3、17–18、29–30。[第二册](https://upload.wikimedia.org/wikipedia/commons/e/e9/Harvard_drs_53261115_新刻麻衣相神異賦_v.2.pdf#page=9) 30 页，9–10、15。篇名、图签、山林重注、辅角发际与邻文见 [067 旧注](../research/RESEARCH-NOTE-067-GCA-002-SHANLIN-ZHONG-OR-XIAN.md) 及 [068 篇名](../research/RESEARCH-NOTE-068-SHISHI-AND-SHENYI-ALIGNED-PASSAGES.md)。只核相关册，不据两文件断全套册数。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
@@ -1662,3 +1671,7 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 | S-173 PDF 190 页 | d67371815a40484f339cade6c7550254d07e246234dbbfeb01aafaa702e81e4e |
 | S-176 PDF 347 页 | cd3d9bbc11896e96bbd989b9d7b8d4e9d52b7803e1fc93035b111f3f072c1377 |
 | S-174 第 2 图 JPEG | a5e57e07b494e22baca563a8e7376d79414100d7ae38cd59f2fc76c00b404d11 |
+| S-160 第四册 PDF | 51f72c20f4ca1372056310089908539a57faed913428e532302912ac4fc020e1 |
+| S-161 卷五 PDF | c1f5dff5e5a06c0b7f5ee964dba2ab05f207c546e5e874d70aed98f4741af586 |
+| S-178 第一册 PDF | 7ddfd20f7b2ac109ca454d44f207176ead5d805812da40836886ff322d3a90d9 |
+| S-178 第二册 PDF | 5e8dd5a99fa7d1a3f23445c937f89e847f3ad97b0b55ba3fb6dfc741bd59b3d6 |
