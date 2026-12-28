@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "086–087：银匙歌亲戚／亲情、擡／相、鸡／推异文；1925铁关刀61–62、73原页复核；相理衡真问答定位数字见证；卷二38现代排印邻句复核。S-001本轮原页权限受限。083–085图签及篇次未决保留。 新增S-197天津图书馆1833刻本扫描著录；原PDF不可读，词句待证。",
-    "next_work_package": "WP-002P 续取可检的底本页与图签。\n\n1. S-001 授权读页恢复后，先核 50–53《银匙歌》相关页、38 神态句，再核 193–194 连续书影及目录。将亲情／亲戚、相／擡、鸡／推与原页逐字对齐，勿以数字本多数决。\n2. 《相理衡真》S-195 数字问答已定位；S-196 的 1925 年扫描待定位正文页并核丰脊／丰肩／鹅／鹑、肉背／内背。优先核S-197天津图书馆1833刻本卷一问答影像、刊记与页序；继续查更早《银匙歌》书影、独立《公笃相法》印本。\n3. 223、239 考正图和 253 危险图仍待索引。若 S-001 暂不可读，转入独立早本、公开图文和术语的有界校核；不可伪造坐标或原页。正式教学、真人预测及医美仍缓。"
+    "summary": "088–089：178页视图1、50–53、177–178可见；52亲情／相／推获页面支持，338页原件字节尚未恢复。S-197封面已见，S-198八条馆藏目录候选、S-199北大书目提取冲突，未核原刻正文。086–087及前轮补录CI通过。",
+    "next_work_package": "WP-002P：继续原页与独立早本校勘。\n\n1. S-001 338页原始字节授权恢复后，复算大小、页数、SHA-256，与本轮178页返回件逐页比较；先核38、52、193–194、223、239、253。178页返回件非独立出版版本证据，不将其坐标及页数回填S-001。\n2. S-197仅封面缩略图可见，续寻1833年原刻正文及其他早刻（S-198、199）；先卷一问答、刊记、责任者、丰背／肉背尸行等，保留同年异刻及同刻异装的可能。\n3. 若正文书影仍受阻，沿已核原页和独立公共图像推进其他GCA条目，不反复尝试同一失效路径；待证项不作已决。真人预测、正式教学、医美仍缓。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "086–087：银匙歌跨书异读，铁关刀颈项及一生穷原页复核，相理衡真数字问答及卷二神态邻句分层；更新来源与审计台账。 补录S-197道光十三年《相理衡真》扫描著录及访问边界。",
+  "last_completed_work_unit": "088–089：页面服务身份隔离、银匙歌关键字形复核、天津1833本封面与目录树核验、北大馆藏著录冲突登记。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -290,8 +290,8 @@
     "目录第七章气色断验秘诀在卷八末未接入。网络见七、十两种章号与另起的二十四条，须据连续原页核查。",
     "卷十 241 图三项未见单列签，242 命官、浊阙、玄武与分条有异。244、264 同引太阳，颜色限定不同。",
     "《银匙歌》亲戚／亲情、檯（台）／擡／相、鸡／推的具体版本与《公笃相法》原页读法未定；相理衡真1925本问答原页未查，数字丰脊／丰肩／鹅／鹑与内背／肉背不擅合。",
-    "2026-12-29 S-001 Library 文件已定位但当前读页无授权原始字节路径；38、50–53、193–194、223、239、253 原页再核暂停，不以公开数字排印代替。",
-    "S-197天津图书馆1833《相理衡真》扫描著录已见，原PDF直链访问失败；卷一问答的具体物理页、字形及刊记仍未验。"
+    "2026-12-29 S-001原始字节仍无授权；页面服务报178页，1、50–53、177–178可见，52支持亲情、相、推；178止在卷八中途，与338页旧锚点相容但未证字节一致。38、193–194、223、239、253及原文件52待核，见088。",
+    "S-197天津图书馆1833《相理衡真》著录及第一册封面已见，正文和刊记未验；S-198多馆藏候选、S-199北大书目提取与第三方册数／责任者冲突待原始目录及书影，见089。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -420,7 +420,9 @@
     "research/RESEARCH-NOTE-084-GONGDU-CHART-241-AND-TAIYANG.md",
     "research/RESEARCH-NOTE-085-COMPLEXION-CHAPTER-SEQUENCE-AND-GAP.md",
     "research/RESEARCH-NOTE-086-YINCHI-RAIN-CHICKEN-AND-POVERTY-TEXTUAL-WITNESSES.md",
-    "research/RESEARCH-NOTE-087-NECK-POSTURE-AND-STATE-CLAUSES.md"
+    "research/RESEARCH-NOTE-087-NECK-POSTURE-AND-STATE-CLAUSES.md",
+    "research/RESEARCH-NOTE-088-GONGDU-PAGE-SERVICE-IDENTITY-AND-YINCHI-GLYPHS.md",
+    "research/RESEARCH-NOTE-089-XIANGLI-HENGZHEN-EARLY-IMPRINT-CATALOG-LEADS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -448,7 +450,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。086–087 银匙歌、铁关刀颈项与尸行、相理衡真问答数字对照；S-001 原页权限待恢复，下一步独立文献或图签核对。",
+    "WP-002P": "进行中。088–089 部分页面返图、字形和早刻目录；底本字节及相理衡真正文待核。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
