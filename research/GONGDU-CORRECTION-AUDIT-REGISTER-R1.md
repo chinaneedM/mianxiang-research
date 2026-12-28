@@ -567,3 +567,11 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 二十、案例 GCA-016｜医家第二图式的文字传承与定位差异
 
 [100 版本与实见题名页](RESEARCH-NOTE-100-TANG-YIJING-PRINT-LINEAGE-AND-PRIMARY-TITLE-PAGES.md) · [101 十一项文字对照](RESEARCH-NOTE-101-GCA-016-TANG-GONGDU-SECOND-FACE-CHART-TEXT-CROSSWALK.md)。T：以陈氏第二图式11项为键，唐氏望形察色数字正文对照，4项名义相符、1项近似、3项定位词有别、3项边界待定；三焦为唐注补配，不能回填古经。H：两图确切所据版本及是否改绘待原页，不能凭引唐语确定第二图来源。L：文字锚点与图上坐标分开。C：不将古经、唐注、陈氏转述及现代人体知识混为一谈。E：无现代医学或个体效验。OPEN。
+
+## 二十一、案例 GCA-017｜肺俞引述的部位疑误
+
+[102](RESEARCH-NOTE-102-GCA-017-FEISHU-TEXTUAL-LOCATION-AND-TONGREN-EDITION.md)。T：陈氏考正6数字正文两肘之扇骨中，灵枢背腧、针灸大成卷六及WHO BL13均列背部；焦／椎异读分存。H：陈氏原页、扇骨用义和所引铜人图未核；不判陈氏本人误引已决。L：背俞位置不可直接移作两眉位置。C：穴位存在不推出面部专属观察或因果联系。E：无效验。OPEN。
+
+## 二十二、案例 GCA-018｜六经总图的配属与层次
+
+[103](RESEARCH-NOTE-103-GCA-018-SIX-CHANNELS-CLASSIFICATION-AND-MINGMEN.md)，[六组文字CSV](GONGDU-SIX-CHANNELS-TEXT-CROSSWALK-R1.csv)。T：12个文字键中11名义相合，手少阳陈氏作命门，灵枢及针灸大成作三焦。H：素问热论已有经名，仲景发明一语可有阐发义；陈氏所称仲景总图出处未证，唐氏三焦命门说为候选。L/C：六病证、十二经脉、作者总管和现代解剖不可互换；第二图式印堂应肺，考正5印堂应心，各存篇章。E：无效验。OPEN。

@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "100–101：中国文学书局本1、3、4、185四页实见，1899购版馆藏摘录、CADAL下册76页入口、晚期两图117/120文字层；GCA-016十一项唐陈文字对照，4名义相符、1近似、3定位词有别、3边界待定。原图未获。098–099 CI通过。",
-    "next_work_package": "WP-002P：继续医家图源与经脉引用的原页审计。\n\n1. 100–101（GCA-016）已核S-221题名、五种总目及书局标识四页；S-223史语所1908示谕著录有1899购版线索；S-224北大下册档案入口可见但正文未获。唐氏S-206b 117/120为两图文字层定位，截图仍失败。优先取独立早本正文和原图，按M01–M11核字及实际边界，勿把文本比照当图像同源鉴定。\n2. 沿陈氏卷十引用《针灸大成》铜人图、六经法及肺俞等术语的具体出处推进；先分清原经、唐注及陈氏转述，不把传统经络作现代人体结构。GCA-012–015既有未决项保留。\n3. S-001338页原始字节、216与219–220及223/239/250/253页图、193–194缺环、铁关刀早本、相理衡真与银匙歌原图仍待。选择可检书影，避免重复失效访问。正式教学、真人预测、医美仍缓。"
+    "summary": "102–103：GCA-017肺俞位置疑误，1601针灸大成两馆藏目录与访问限制；GCA-018六组12个配属名称文字比较11同1异，手少阳命门／三焦，印堂医家转述与作者考正分开；未获目标图。100–101 CI通过。",
+    "next_work_package": "WP-002P：续校医家经穴引述与作者四系分类。\n\n1. 102–103（GCA-017、018）已核肺俞古籍位置、两馆1601目录及六组经脉12个名称的文字比较；先找S-229卷六具体物理页、仰人／伏人等图版，再核S-001考正第6条原字与第三图式、六分图。手少阳命门／三焦、发明六经的语义及陈氏所引仲景总图作者仍待证。\n2. 沿卷十24考正条文梳理正系、应系、通过系、连带系的明确自释及交叉重叠；重点保留第二图式的医家转述与作者自说。先建立文本关系证据，不画推测的人体通路或给个人诊断、预测。GCA-012–016既有未决项不删除。\n3. S-001原始字节、216、219–223、239、250、253原图和193–194缺环，唐氏早本两图、铁关刀早本、相理衡真与银匙歌原页仍待；选择实际可访问的独立资料，避免反复失效路径。正式教学、真人预测、医美仍缓。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "100–101：唐氏四页直接书影、馆藏版本链及备用入口核对；GCA-016十一项第二图式文字对照、来源和审计台账。",
+  "last_completed_work_unit": "102–103：肺俞位置古今文本对照、针灸大成早刻目录、六组名称交叉表及GCA-017/018登记，来源台账更新。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -299,7 +299,9 @@
     "GCA-013补查见神相全编卷十、集成642、太乙照神经卷三平行句；铁关刀数字全文未匹配不等于原句不存在。明刊卷十与太乙原页、陈氏所据版次及传承方向待证，见096。",
     "GCA-014：陈氏216数字见证王叔和难经，传统书目难经秦越人、脉经王叔和；实际原页、脱误、特殊题署与所据版本待核。鼻肺金对应确见现传古医籍，不能以书目疑误否定正文，见097。",
     "GCA-015：陈氏131视图报178页，实见鼻肾水、四窍；216原页与五部丹经具体原引未证。参同契阐幽、吕祖全书所核卷及黄庭相关文本见异向对应；唐氏督脉平行段来源方向未证；现代正常鼻腔无所称独立入脑循督入肾呼吸管道。详098–099。",
-    "GCA-016：陈氏第二图式11项与唐氏望形察色文字层的对应存在差异，胆、小肠、肾定位词明显有别。是否异版、另引、改绘或改释未证。S-221题名与书局标识实见，刊年待刊记；S-206b117/120截图失败，CADAL原件未取得。见100–101。"
+    "GCA-016：陈氏第二图式11项与唐氏望形察色文字层的对应存在差异，胆、小肠、肾定位词明显有别。是否异版、另引、改绘或改释未证。S-221题名与书局标识实见，刊年待刊记；S-206b117/120截图失败，CADAL原件未取得。见100–101。",
+    "GCA-017：陈氏考正6数字文本肺俞两肘之扇骨中，与古籍背俞及现代位置标准有差异；原页、扇骨用义、具体铜人图待核，1601两馆藏原PDF未获。详102。",
+    "GCA-018：陈氏六组12名称手少阳命门不同于传统三焦，其第三图式所称仲景总图作者、发明语义及陈氏用本待核；百会跨分图、印堂转述与考正不同不得合并。详103。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -442,7 +444,9 @@
     "research/RESEARCH-NOTE-098-GCA-015-NOSE-ELEMENTS-DAOIST-TEXTS-AND-COUNTEREXAMPLES.md",
     "research/RESEARCH-NOTE-099-NOSE-FOUR-APERTURES-TANG-DUMAI-AND-ANATOMY-BOUNDARY.md",
     "research/RESEARCH-NOTE-100-TANG-YIJING-PRINT-LINEAGE-AND-PRIMARY-TITLE-PAGES.md",
-    "research/RESEARCH-NOTE-101-GCA-016-TANG-GONGDU-SECOND-FACE-CHART-TEXT-CROSSWALK.md"
+    "research/RESEARCH-NOTE-101-GCA-016-TANG-GONGDU-SECOND-FACE-CHART-TEXT-CROSSWALK.md",
+    "research/RESEARCH-NOTE-102-GCA-017-FEISHU-TEXTUAL-LOCATION-AND-TONGREN-EDITION.md",
+    "research/RESEARCH-NOTE-103-GCA-018-SIX-CHANNELS-CLASSIFICATION-AND-MINGMEN.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -470,7 +474,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。100–101 书版与图源文字审计，GCA-016未决；原图和早本待核。",
+    "WP-002P": "进行中。102–103 GCA-017、018引述、六经分层与名称索引；原页、图源和早版待核。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

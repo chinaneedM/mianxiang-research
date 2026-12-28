@@ -1831,6 +1831,38 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 
 [陈氏第二图式数字正文](<https://www.nangwol.com/post/2891>)及[另一转录](<https://www.001h.cn/dianji/%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95/%E7%AC%AC1%E6%AE%B5-2/>), [第一图式Ctext](<https://ctext.org/wiki.pl?chapter=289094&if=en>)；唐氏[S-205望形察色](<https://zh.wikisource.org/zh-hant/%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)与[保安堂](<https://www.baoantang.com/zhongyishuji/zhongxihuitongyijingjingyi/767-7-8.html>)、[Ctext](<https://ctext.org/wiki.pl?chapter=487751&if=gb>)；[灵枢五色](<https://ctext.org/huangdi-neijing/wu-se/zh>)及[四部丛刊数字本](<https://www.shidianguji.com/zh/book/SBCK073/chapter/SBCK073_59>)。按11条陈氏文字对照，非图签数量或医学验证，未证独立底版。详101。
 
+## S-226｜《公笃相法》卷十两段六经及肺俞数字文本
+
+[卷十](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/20/>)第61–86行第二、第三图式及六分图详解；[卷十续](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)第45–46行考正第5、6条，肺俞位置语为两肘之扇骨中；[另一转录](<https://www.001h.cn/dianji/%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95/%E7%AC%AC1%E6%AE%B5-2/>)搜索摘要同读。未获S-001原页，不据同源转录判陈氏原字，不制作坐标。见102–103。
+
+## S-227｜《灵枢·背腧》与后世注释
+
+[背腧数字正文](<https://ctext.org/huangdi-neijing/bei-yu/zh>)及[灵枢悬解卷四](<https://ctext.org/wiki.pl?chapter=849580&if=gb>)第1–2条，肺腧在背部；焦／椎异字分别记录。文字层，未核原刻。见102。
+
+## S-228｜《针灸大成》卷六、七、八及卷二数字见证
+
+[卷六足太阳经穴主治](<https://ctext.org/wiki.pl?chapter=803347&if=gb&remap=gb>)第29条，[CADAL02093067卷六](<https://www.shidianguji.com/book/CADAL02093067/chapter/1laxhtr82tr17>)、[NA08718卷六](<https://www.shidianguji.com/book/NA08718/chapter/1mdun4cx5ik9n>)、[NA06097卷六](<https://www.shidianguji.com/book/NA06097/chapter/1m7cs78zl5355>)均见肺俞第三椎下脊旁；[卷六总段](<https://ctext.org/wiki.pl?chapter=576040&if=gb&remap=gb>)有脏腑、仰人、伏人经图题名；[卷七手少阳](<https://ctext.org/wiki.pl?chapter=193489&if=gb&remap=gb>)为三焦，[卷八穴法图](<https://www.shidianguji.com/book/NCM011X411999030508/chapter/1ly7mwa32uh3v>)百会文字，[卷二](<https://zh.wikisource.org/zh-hans/%E9%87%9D%E7%81%B8%E5%A4%A7%E6%88%90/%E5%8D%B7%E4%BA%8C>)督脉段百会。均只核文字或搜索摘要，未定位铜人具体图像，多个入口不作独立版本投票。见102–103。
+
+## S-229｜万历二十九年《针灸大成》两馆藏扫描说明
+
+[台湾国家图书馆06063](<https://commons.wikimedia.org/wiki/File:NCL-06063_%E9%8D%BC%E7%81%B8%E5%A4%A7%E6%88%90.pdf>)著录1601赵文炳刊、十卷十册、10行22字，701物理页；[中国国家图书馆善本18980第一册](<https://commons.wikimedia.org/wiki/File:NLC011-411999031716-797_%E9%87%9D%E7%81%B8%E5%A4%A7%E6%88%90_%E7%AC%AC1%E5%86%8A.pdf>)同年同刊人，63物理页；[第三册](<https://commons.wikimedia.org/wiki/File:NLC011-411999031716-652_%E9%87%9D%E7%81%B8%E5%A4%A7%E6%88%90_%E7%AC%AC3%E5%86%8A.pdf>)搜索元数据同善本号，说明页打开失败。两个原PDF直链本轮不可读，未核正文、刊记和图版，不认定两个不同刻版。见102。
+
+## S-230｜WHO经穴位置标准（用于术语位置核对）
+
+[WHO Standard Acupuncture Point Locations in the Western Pacific Region，印页106](<https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf#page=115>)2008版、2009更新重印，BL13上背部第三胸椎水平；PDF第114零基截图请求失败，文字层可读。仅用于标准位置名义核对，非针刺指导、传统疗效或生理机制证明。
+
+## S-231｜古医籍六病证的文字对照
+
+[素问热论](<https://ctext.org/huangdi-neijing/re-lun/zh>)、[伤寒论宋版](<https://ctext.org/wiki.pl?chapter=960797&if=gb>)数字正文。区分经名、六病证和后世图式；不由经名存在推定成书具体年代或图像作者。见103。
+
+## S-232｜《灵枢》经脉、营气与本输的手少阳文本
+
+[经脉](<https://ctext.org/huangdi-neijing/jing-mai/zh>)搜索摘要列三焦手少阳，正文展开失败；[营气](<https://ctext.org/text.pl?if=gb&node=81217&show=parallel>)和[本输](<https://ctext.org/text.pl?if=gb&node=80974&show=parallel>)平行文本可核三焦与手少阳。与S-228卷七传统经名交叉，非新书影。见103。
+
+## S-233｜唐宗海三焦、命门解释数字文本
+
+[医经精义数字正文](<https://zh.wikisource.org/zh-hans/%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)搜索段落见命门、三焦及膜油关系。与S-205、220属同书多处内容，非独立版本；用于比较陈氏少阳改名的历史候选，不视为现代生理。见103。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
