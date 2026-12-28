@@ -1731,6 +1731,26 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 [卷十一](https://www.laoziliao.net/doc/1633857079358164)，第1至12条文字可读，屏藩为两颧；嵌图直链读取失败。数字文本，未见底本刊记；与S-202、S-194不作独立原版计数。详092。
 
+## S-204｜《灵枢·五色第四十九》传世文字与注释对照
+
+[识典四库文本](<https://www.shidianguji.com/book/SK1418/chapter/1m1e05a7ei14e>)第6行，[四部丛刊数字正文](<https://www.shidianguji.com/zh/book/SBCK073/chapter/SBCK073_59>)，[Ctext平行段](<https://ctext.org/text.pl?if=gb&node=81556&show=parallel>)，三项古经对应文字；[灵枢悬解](<https://zh.wikisource.org/zh-hant/%E7%81%B5%E6%9E%A2%E6%82%AC%E8%A7%A3>)、[灵枢识](<https://zh.wikisource.org/zh-hant/%E9%9D%88%E6%A8%9E%E8%AD%98>)另见下极等位置解释。皆数字正文，未核底本原图，不作独立物证数量累加。GCA-012见093。
+
+## S-205｜唐宗海《中西汇通医经精义》下卷望形察色数字文本
+
+[Ctext下卷](<https://ctext.org/wiki.pl?chapter=487751&if=gb>)第14–22行，[维基文库](<https://zh.wikisource.org/zh-hant/%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)、[中华文库](<https://www.zhonghuashu.com/wiki/%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)。古经句、唐氏解释及相书名称分层。维基文库数字自序署光绪十八年，不据序年确定各印本；部分数字本图缺，不据文字补图。见093–094。
+
+## S-206｜唐宗海《医经精义》后期重校扫描提取层
+
+NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=120>)搜索及提取层印页三十九有面图；印页三十六另有图题。提取层序跋署民国22、23年，具体刊年目录未明；[目录](https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/NLC/%E6%B0%91%E5%9B%BD%E6%96%87%E7%8D%BB/PD2022/04)。S-206b [SSID-12987483第120页](<https://upload.wikimedia.org/wikipedia/commons/c/c8/SSID-12987483_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9_%E4%B8%8A%E3%80%81%E4%B8%8B.pdf#page=120>)搜索提取层亦见面图，目录著录1934大达；[备份目录](https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/SSID/1933-1934)。两件图像像素及具体题签未见，不将自动提取描述当图像核验，不认定同一扫描或具体早版。见094。
+
+## S-207｜唐氏早印本和CADAL检索路径
+
+[CiNii BB17093255](https://ci.nii.ac.jp/ncid/BB17093255)，京都大学农学部图书室藏千頃堂書局光绪34年（1908）示谕，唐宗海著、鄧其章参校，石印两册，13行36字；上下馆藏号200029459509、200029459518。正式书目，未读书影。第三方线索[重庆1892](https://www.guoxuedashi.com/shumu/gj-1241203gh.html)、[湖北1908影印](https://www.guoxuedashi.com/shumu/6777v.html)（续修四库全书982册）均待原馆藏记录。 [CADAL分类页](<https://commons.wikimedia.org/wiki/Category:%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)、[Ctext馆藏](https://ctext.org/library.pl?if=gb&res=2778)著录北大上册02092743、下册02092744，下册入口失败，版年与目标页未证。见094。
+
+## S-208｜《灵枢经》商务印书馆影印本提取层
+
+[NLC416-01jh006295-78935 第73页](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=73>)，网页提取见阙上、阙中、下极三项；首页提取说明商务印书馆印明赵府居敬堂本。截图失败，未直接校字，不作明刻原图见证。见093。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

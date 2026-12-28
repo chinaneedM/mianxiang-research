@@ -207,3 +207,7 @@
 重点研究作者如何将形格、气色和眼神组合成危险判断，并审查其规则是否可复核、是否存在过度解释。所有死亡、犯罪、灾祸和健康判断仍只作历史文本研究。
 
 2026-12-29：新增[092三套文字体系对照](RESEARCH-NOTE-092-GONGDU-24-27-12-REGION-SCHEME-CROSSWALK.md)及[36行CSV](GONGDU-24-12-REGION-CROSSWALK-R1.csv)。危险12条涉及疾厄13个编号（死亡7、流连4、暂时2），并非死亡类11条同义清单。223、239、253截图与网页嵌图均未取得；只核文字，不生成坐标。
+
+## 2026-12-29 补审：唐宗海与《灵枢》
+
+219–220公开PDF文字层明确指向唐宗海；陈氏称内经无此说，传世《灵枢·五色》却列对应三项，详[093](RESEARCH-NOTE-093-GCA-012-LINGSHU-TANG-GONGDU-TEXTUAL-COUNTEREVIDENCE.md)。[094](RESEARCH-NOTE-094-TANG-YIJING-FACE-CHART-PROVENANCE-AND-EDITION-LEADS.md)定位唐氏晚期重校扫描中的两处面部图提取记录及1908、1892早刻线索。未核图像及陈氏实用版本，不认定图源同版，不依据图文作医学推断。

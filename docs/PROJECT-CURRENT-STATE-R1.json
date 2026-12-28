@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "092：C24、D27、H12文字对照（36行），C链接22个、H链接13个疾厄编号；屏藩两额误录改正，命宫等用途分层；三图截图及网页嵌图失败，坐标仍待。090–091已通过CI。",
-    "next_work_package": "WP-002P：续核部位图与文本层，避免重复已失败的访问路径。\n\n1. 092已建C24、D27、H12文字对照。继续取223、239、253的真实书影；先确认文件身份和图题，再逐签编号、坐标、双向核验。公开PDF与劝学网、老资料网嵌图本轮读取失败，不制作推测地图。\n2. 优先复核屏藩250页原字（旧札两颊，公共文字两颧）、前卫起界、命宫多义、C11与D10范围、三阴三阳用途。保留卷一、八、十、十一分别定义。\n3. S-001338页原字节、193–194连续书影、早刻银匙歌及S-197相理衡真正文仍待；转向有可得早本原页的其他GCA条目。正式教学、真人预测与医美仍缓。"
+    "summary": "093–094：GCA-012传世《灵枢·五色》对陈氏否认三项的文字反证；唐氏医经精义图源和1908正式书目已定位，1892候选，晚期扫描仅见提取层，未核书影。092 CI通过；三幅图及250截图仍失败。",
+    "next_work_package": "WP-002P：核GCA-012的原页与图源，再推进卷十其他批评。\n\n1. 093–094已发现《灵枢·五色》对陈氏“内经无此说”的文字层反证；先取得S-204古本、S-205唐氏早印本、S-001卷十219–220直接书影，确认批评对象与原字。比对唐氏面部图、面图与陈氏第一、第二图，按实际题签和图像鉴定，不拿文字推测坐标。\n2. 223、239、253及250原图仍待，S-194截图和公开PDF下载失败；保留092的36行文字对照，沿可检馆藏或有权限的原件推进。\n3. 追查卷十《铁关刀》五色与五脏批评的具体篇章、王叔和／难经等题署及六经总图的来源。先做文本与归属审计，不作现代诊断、真人预测或教学图。S-197、银匙歌早本、卷八缺环仍待。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "092 24考正／27疾厄／12危险编号对照、36行CSV及复算脚本、屏藩误录更正、跨卷边界与三图访问记录。",
+  "last_completed_work_unit": "093–094：内经—唐宗海—陈公笃三层术语及文字反证；GCA-012登记；唐氏图源、早版与晚期扫描候选分级，更新卷十审计和来源台账。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -293,7 +293,8 @@
     "2026-12-29 S-001原始字节仍无授权；页面服务报178页，1、50–53、177–178可见，52支持亲情、相、推；178止在卷八中途，与338页旧锚点相容但未证字节一致。38、193–194、223、239、253及原文件52待核，见088。",
     "S-197天津图书馆1833《相理衡真》著录及第一册封面已见，正文和刊记未验；S-198多馆藏候选、S-199北大书目提取与第三方册数／责任者冲突待原始目录及书影，见089。",
     "亲情非陈本独有：S-146 1925原图已见，S-089早本数字文本亦见但未核图。亲情早见年代、扌旁动词与相字传承、鸡／推讹误层次及寒品重分缘由待证，见090–091。",
-    "092 文字对照：C24、D27、H12不是同一空间分区；屏藩250旧读两颊与公共文字层两颧、前卫司空／天庭、命宫印堂／山根／间段、天真范围待原图。223、239、253截图及嵌图未获，未生成坐标。"
+    "092 文字对照：C24、D27、H12不是同一空间分区；屏藩250旧读两颊与公共文字层两颧、前卫司空／天庭、命宫印堂／山根／间段、天真范围待原图。223、239、253截图及嵌图未获，未生成坐标。",
+    "GCA-012：S-194卷十219–220称内经无此说，现传灵枢五色明列相关三项，批评范围和陈氏所据内经、唐氏印本未证；S-206晚期扫描仅提取层，S-207 1908正式书目与1892目录候选待书影，见093–094。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -427,7 +428,9 @@
     "research/RESEARCH-NOTE-089-XIANGLI-HENGZHEN-EARLY-IMPRINT-CATALOG-LEADS.md",
     "research/RESEARCH-NOTE-090-YINCHI-1925-AND-JICHENG-IMAGE-COLLATION.md",
     "research/RESEARCH-NOTE-091-HAN-CROSS-VOLUME-TERM-AND-CHAPTER-GAP.md",
-    "research/RESEARCH-NOTE-092-GONGDU-24-27-12-REGION-SCHEME-CROSSWALK.md"
+    "research/RESEARCH-NOTE-092-GONGDU-24-27-12-REGION-SCHEME-CROSSWALK.md",
+    "research/RESEARCH-NOTE-093-GCA-012-LINGSHU-TANG-GONGDU-TEXTUAL-COUNTEREVIDENCE.md",
+    "research/RESEARCH-NOTE-094-TANG-YIJING-FACE-CHART-PROVENANCE-AND-EDITION-LEADS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -455,7 +458,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。092三套部位文字交叉索引完成；223、239、253像素未取得，图示及早本仍待。",
+    "WP-002P": "进行中。093–094 GCA-012文字反证及医家图源定位；原图、陈氏所据版本、批评范围待核。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
