@@ -211,3 +211,5 @@
 ## 2026-12-29 补审：唐宗海与《灵枢》
 
 219–220公开PDF文字层明确指向唐宗海；陈氏称内经无此说，传世《灵枢·五色》却列对应三项，详[093](RESEARCH-NOTE-093-GCA-012-LINGSHU-TANG-GONGDU-TEXTUAL-COUNTEREVIDENCE.md)。[094](RESEARCH-NOTE-094-TANG-YIJING-FACE-CHART-PROVENANCE-AND-EDITION-LEADS.md)定位唐氏晚期重校扫描中的两处面部图提取记录及1908、1892早刻线索。未核图像及陈氏实用版本，不认定图源同版，不依据图文作医学推断。
+
+2026-12-29补审：[095 GCA-013](RESEARCH-NOTE-095-GCA-013-TIEGUANDAO-COLOR-CLAIM-AND-CONDITIONS.md)，核1925铁关刀卷四89–91实见时间、颜色、润明等限定；91反对拘泥春木青色。陈氏216所引五色说未定位至具体原篇，先分开分类归属、排他因果和条件，暂不判其引文真伪。
