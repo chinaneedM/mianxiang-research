@@ -64,6 +64,8 @@
 
 [068 篇名与连续段落](../research/RESEARCH-NOTE-068-SHISHI-AND-SHENYI-ALIGNED-PASSAGES.md)。1587 年本卷五实题「麻衣先生石室神異賦」。36–37 页辅插长骨、声自丹田、土星、鬓、筋等顺序可对，文字有变，局部还缺句。请以本节补正初读中统称「原文」之处。
 
+同页三案续见 [069 GCA-003](../research/RESEARCH-NOTE-069-GCA-003-JIN-RUO-YINPAN-AND-DUOE.md) 和 [070 GCA-004、005](../research/RESEARCH-NOTE-070-GCA-004-005-BROW-THROAT-AND-OBSERVATION-SCOPE.md)。多劳留在批语。独起与骨起、他州与路毙、无儿与劳碌均分列。第 31、35 页另有喉齿合说。
+
 ## 四、时代差异：卷二也明确提出古今不可机械套用（PDF 第28—32、35、39页）
 
 本卷反复出现时代适用性问题：
