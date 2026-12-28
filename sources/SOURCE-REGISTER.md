@@ -730,7 +730,7 @@
 
 ## S-079｜《新刊校正增释合并麻衣先生人相编》十卷（1587年）原图
 
-- 题名据卷端及 S-144 改新刻为新刊。
+- 主标题依卷一及 S-144 作新刊。卷内兼有新刻、新雕和短题，卷十末款可见万历丁亥，见札记 058。
 - 年代：明万历十五年（1587）。
 - 馆藏：台湾地区国家图书馆（National Central Library, Taiwan；简称NCL-TW），登录号NCL-06591。注意：不得与中国国家图书馆（National Library of China；简称NLC-CN）混写。
 - 原始扫描PDF（530页）：https://upload.wikimedia.org/wikipedia/commons/0/0d/NCL-06591_%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%A2%9E%E9%87%8B%E5%90%88%E4%BD%B5%E9%BA%BB%E8%A1%A3%E5%85%88%E7%94%9F%E4%BA%BA%E7%9B%B8%E7%B7%A8.pdf
@@ -828,15 +828,14 @@
 - 正式期刊入口：https://toaj.stpi.niar.org.tw/journals/4b1141f97ce46933017ce469b63d008d/issues/4b1141f9896f3dcd018972325c7c00f2/articles/4b1141f9896f3dcd0189727d68e101d5
 - 摘要提出：通过《明史·艺文志》及文集、目录、墓志、史传考证《麻衣相法》编者为鲍栗之，并讨论初版年代、地点及其与《神相全编》的关系。
 - 用途：作为《麻衣相法》编纂者和版本谱系研究的核心学术假说来源。
-- 证据等级：V2学术论文书目与摘要。
-- 限制：本轮未取得全文，1481—1482年初编时间为佐藤2021年对梁说的转述，仍须取得原文独立复核。
+- 已核[论文全文](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_034_004_01_05.pdf)，尤其页 151–154、160–162，卷本及机构辨误见札记 058。鲍克宽字栗之、约成化十七至十八年为作者的考证意见，非直接刊款。
 
 ## S-088｜佐藤实2021年《『麻衣相法』について》
 
 - 作者：佐藤实（Minoru Sato）。
 - 期刊：《人間生活文化研究》31号，2021年，461—470页。
 - PDF：https://journal.otsuma.ac.jp/documents/journal/2021no31/2021_461.pdf
-- 论文自标注“査読無し”（非同行评审）。
+- 论文自标注“査読無し”（非同行评审）。已核页 463–468，见札记 058。论文所写馆名与梁文注 63、书目须区分。
 - 核心内容：比较五卷《麻衣相法》、1587年十卷《人相编》、日本传存十二卷《图像人相编》与《神相全编》；指出十二卷本与十卷本内容相近但篇目编排不同，保存程敏政序及多种图版；讨论五卷本倪岳序约140字省略，完整序文在九卷《神相全编》中可见。
 - 用途：建立竞争性版本谱系假说，指导原书序文、目录、图版和篇目对校。
 - 证据等级：V2学术研究（作者明确标注非同行评审）。
@@ -1036,6 +1035,7 @@
 - 第三册原始扫描PDF：https://upload.wikimedia.org/wikipedia/commons/f/f1/Harvard_drs_53261098_%E6%96%B0%E5%88%8B%E4%BA%AC%E6%9C%AC%E9%A2%A8%E9%91%91%E7%9B%B8%E6%B3%95%E4%BA%BA%E7%9B%B8%E7%B7%A8_v.3%E4%B8%89%E5%8D%B7.pdf
 - 位置：PDF第38页。
 - 可见内容：女性人物插图与女相歌诀同页出现。
+- 同册 PDF 2、5 另核《人伦大统赋》的题署和注文，详见札记 060。
 - 用途：核验1602年复合汇编中女性形象与女相文本的编排关系。
 - 证据等级：V1原书扫描页见证。
 - 限制：该页目前不作为完整女性面部区域地图证据；须核原页图题和篇界。
@@ -1307,7 +1307,7 @@
 
 - URL：https://www.shidianguji.com/book/NA09049/chapter/1m5wvxtrpg1f6
 - 类型：古籍数字文本与图像链接，V4。
-- 用途：检索十二卷本目录、十三部位与流年相关条目、十二宫及迁移宫文本。
+- 用途：检索十二卷本目录、十三部位与流年相关条目、十二宫及迁移宫文本。另见卷十二末局部原图，书坊和干支已有直接证据，详见 058。
 - [054 分宫与秘诀](../research/RESEARCH-NOTE-054-MIGRATION-PALACE-SIX-RESIDENCES-AND-SHANLIN.md)分别记录两处迁移。卷一迁移宫论数字转录见“边池驿马山林发际乃为出入之所”；“边池”不得未经原页核定改为“边地”。
 - 限制：尚未证明该数字文本与日本国立公文书馆305-0290四册影像为同一具体印本或同一册叶来源。
 
@@ -1431,6 +1431,7 @@
 
 ## S-146｜中国国家图书馆《麻衣相法》秦慎安校勘本
 
+- 第一册 PDF 37、149 及第二册 79–80 另核《人面总论》、歌及两太阳的分组，见札记 060。
 - MG/B992.3/17，五卷二册，文明书局。第二册 PDF 第114页版权页署民国十四年十二月出版。V1 直接影像，馆藏字段见[文件著录](https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44092_麻衣相法_第2卷.pdf)。
 - [第一册 153 页](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf)，图版 3–5，歌与十二宫 15–27。
 - [第二册 115 页](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf)，卷四夹注 24、27、34、40，段落对照 50。文件名与书内卷号分记，见[札记049](../research/RESEARCH-NOTE-049-SHANLIN-1602-MARGINAL-GLOSSES-AND-1925-MAYI.md)。
@@ -1464,7 +1465,46 @@
 
 - [网页与公开书影](https://xuanjishuge.com/zh-hant/books/hui-tu-shen-xiang-tie-guan-dao)。原站称 33 页，公开六幅。水印、压缩和转存使原件出处不明。限可辨图文，不能作全本或刊年证据。
 - 版心一见书题、上海锦章图书局及两处地址。版心二的序署时非印时。参札记 057 和 S-137 卷一。与 S-036 单列。
-- 指纹表末尾六行为本次网页返回的 JPEG 内容指纹，供识别同一取图，平台换格式后不保证相同。未下载商业全书。
+- 指纹表 S-152 六行为本次网页返回的 JPEG 内容指纹，供识别同一取图，平台换格式后不保证相同。未下载商业全书。
+
+## S-153｜北京国图善本 12808《新刻校正增釋合併麻衣先生人相編》
+
+- [三册入口](https://commons.wikimedia.org/wiki/Category:新刻校正增釋合併麻衣先生人相編)，NLC892-411999021882。十卷存二、九、十。[第一册](https://upload.wikimedia.org/wikipedia/commons/6/63/NLC892-411999021882-139383_新刻校正增釋合併麻衣先生人相編_第1冊.pdf) 55 页，[第二册](https://upload.wikimedia.org/wikipedia/commons/8/89/NLC892-411999021882-139380_新刻校正增釋合併麻衣先生人相編_第2冊.pdf) 31 页，[第三册](https://upload.wikimedia.org/wikipedia/commons/7/71/NLC892-411999021882-139381_新刻校正增釋合併麻衣先生人相編_第3冊.pdf) 53 页。
+- 札记 058 逐卷参核 S-079，第三册 52 右见丁亥孟秋、金陵唐氏益轩。札记 059 读第一册 32 右。
+
+## S-154｜《中国古籍善本书目》子部 3
+
+- [SSID-13990657 PDF 41–42](https://upload.wikimedia.org/wikipedia/commons/d/db/SSID-13990657_中國古籍善本書目_子部_3.pdf#page=41)，第 4061、4079 条。用于核题名和所存卷次，机构和年代另据各件。
+
+## S-155｜《欽定古今圖書集成》3188 册
+
+- [NLC892-411999021002-92822](https://upload.wikimedia.org/wikipedia/commons/a/a4/NLC892-411999021002-92822_欽定古今圖書集成_第3188冊.pdf#page=61) 共 88 页，卷 642 第 61–66 页。《论头面黑子》及相邻三幅图见札记 059。与 3184 册及中华书局影印第 473 册分别定位。
+
+## S-156｜《太清神鑒錄》上，明吴缉刻本
+
+- [北京国图善本 12753 第一册](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC892-411999021824-75178_太清神鑒錄_第1冊.pdf#page=57)，NLC892-411999021824-75178，74 页。十行二十字，白口，左右双边。第 57 页见重复辅角。另号 A01454 的文件未取得，不据同题同页数认同件。
+
+## S-157｜四库本《太清神鑑》卷四至六
+
+- [CADAL06056492](https://upload.wikimedia.org/wikipedia/commons/3/3b/CADAL06056492_太清神鑑·卷四~卷六.djvu)，DjVu 96 幅。核 69–71，卷六《黑痣部》《頭面黑痣》。第 71 幅转角条与 S-158 成组同读，传承关系未定。
+
+## S-158｜秦慎安校勘《太清神鑒》
+
+- [NLC416-13jh001253-42698](https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=102)，114 页。卷六见 101–102，113 版权页署民国十四年十二月出版发行，江阴秦慎安校勘，文明书局印刷，中华书局发行。1925 年。与 S-146 为两书。
+
+## S-159｜台北 06582《神相全編》
+
+- [文件著录](https://commons.wikimedia.org/wiki/File:NCL-06582_神相全編.pdf)，306.5 06582，明末叶坊刊，十二卷六册。[扫描 581 页](https://upload.wikimedia.org/wikipedia/commons/1/14/NCL-06582_神相全編.pdf#page=142)。
+- 142 左卷三《人面总论》，282 右、285–286 卷六《人伦大统赋》，详札记 060。同书两篇对校。
+
+## S-160｜哈佛 53262204《神相全編》
+
+- [著录](https://commons.wikimedia.org/wiki/File:Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf)，明，十二卷首一卷，九行二十字。所列 1465–1620 是范围，未断确年。
+- [第二册](https://upload.wikimedia.org/wikipedia/commons/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf#page=47) 65 页，47 左卷三。另查[第五册](https://upload.wikimedia.org/wikipedia/commons/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf#page=2) 69 页开头，从齿注接入，不能以此定山林注有无。与 53261098 分开。
+
+## S-161｜宝翰楼《神相全編》卷三
+
+- [文件著录](https://commons.wikimedia.org/wiki/File:SSID-13003397_神相全編_卷3.pdf)标出版者宝翰楼、1786。[SSID-13003397](https://upload.wikimedia.org/wikipedia/commons/3/37/SSID-13003397_神相全編_卷3.pdf#page=3)，79 页。第 3 页核《人面总论》，未据卷三首叶断年、断作者。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
@@ -1491,3 +1531,19 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 | S-152 图 4 JPEG | d66eaabdcffa2e68bc69de9c09a98ef41e62c6bc0f60d57e4ad45e613e36a9eb |
 | S-152 图 5 JPEG | 0ca96bcdd2a975f534c54f9db69b909151886303fcfaaf5ea313f3d8411a72a2 |
 | S-152 图 6 JPEG | 345339926a140fa87c96ec09e601e1865dee810e4cd2fc5a5e977d7c22658eb6 |
+| S-087 | ed8602a10231400ab9a7c87a3a8fa5c9e1864109c14945dbe956b90390c86af7 |
+| S-088 | 4e6a0d4f2a2255bf29bbdf1a2e5c8423d6bf0a2dc8230948546d0fa86d5838c1 |
+| S-105 | 515db517ac3f22f275aa0d995bd48fc360f6768105c2883192306c099d7834f8 |
+| S-131 卷十二末 JPEG | 85642e44cf8c222518f6c94930642ee9f2c50e0c370baf04e1e34651b3af886c |
+| S-153 一 | 70cbf3a09cba126ac85921b6a943add6b70362cd915b4280096f9a5657916754 |
+| S-153 二 | 08f7f8d8e267e8b06e6fcfb2e41d15a0c8c324352d1c0a0bd5150138d9bf1af5 |
+| S-153 三 | 7eee7ec1db2a7f47fc649f045df89a062baf422d9d58413ed65f6acac90f2a23 |
+| S-154 | e562a7af9c9aac5daf641172110133f8f203cebeb1ebcd1bad4fd515979cf2ab |
+| S-155 | 62dae269c5dd108cbbe78b13fa766d70d2b50f0bc628de0aad66690e0cf92386 |
+| S-156 | f9d52fc9cf74a0fef5881952462b0dc184e3c2f2155a23b3d53ff27d688a31df |
+| S-157 | 5b3998446cd5c5f06cd41f1608b9ac1c22e6108a57bae31ec7f70a06050d6ed8 |
+| S-158 | f6129a2be72df87a7361316b49468629f19fb75bcc50c05c3fbada29d5283e59 |
+| S-159 | 57273f5c122ad32fa1891675abf464c3e4c45a4566a270a41d111d02c4d8f8ea |
+| S-160 二 | bc83f9e4c068587f102885d701a845d513d6947e6aae0bf3ff6b8bddddcab178 |
+| S-160 五 | a0e2ef5634f6656283e5548cc670fb7873b5b8e7ec1d9a8ae62597c306b9ba7a |
+| S-161 卷三 | 6123ed949e036328d7c65f6f8db454c292e6530a12e1c33fcc6f7a01a4dd2d3f |

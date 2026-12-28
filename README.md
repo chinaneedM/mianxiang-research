@@ -67,13 +67,15 @@
 
 ## 当前研究阶段（2026-12-28）
 
+[058 万历十卷与十二卷](research/RESEARCH-NOTE-058-WANLI-IMPRINTS-AND-VOLUME-TITLES.md) · [059 辅角与转角](research/RESEARCH-NOTE-059-HEIZI-FUJIAO-ZHUANJIAO-AND-FACE-PLATES.md) · [060 天仓之上与山根异文](research/RESEARCH-NOTE-060-RENLUN-AND-RENMIAN-VARIANTS.md)
+
 [055 山林在天仓异文](research/RESEARCH-NOTE-055-RENLUN-DATONG-FU-TIANCANG-AND-SHANLIN.md) · [056 贵格例与大贵格](research/RESEARCH-NOTE-056-JICHENG-SHENXIANG-FU-GUI-CLAUSES.md) · [057 左右侧图与驿马](research/RESEARCH-NOTE-057-JINZHANG-SIDE-VIEWS-AND-REGION-LABELS.md)
 
 [052 六卷本残页](research/RESEARCH-NOTE-052-NLC-18794-FOLIOS-AND-GAPS.md) · [053 十二卷本眉相书影](research/RESEARCH-NOTE-053-NAJ-305-0290-EDITION-AND-PICTURES.md) · [054 迁移与六府](research/RESEARCH-NOTE-054-MIGRATION-PALACE-SIX-RESIDENCES-AND-SHANLIN.md)
 
 [048 明本图歌与十二宫](research/RESEARCH-NOTE-048-1587-CHARTS-AGE-AND-PALACES.md) · [049 山林定位](research/RESEARCH-NOTE-049-SHANLIN-1602-MARGINAL-GLOSSES-AND-1925-MAYI.md) · [050 铁关刀卷三逐栏表](research/RESEARCH-NOTE-050-1925-TIEGUANDAO-VOL3-COLUMN-AUDIT.md) · [051 神异赋异文](research/RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)
 
-《人伦大统赋》注有「山林在天仓」「山林在天仓上」之别。两种《神相铁关刀》侧图的「辅角旁」均指驿马。不能以天仓代边城，或把驿马的旁位移给山林。陈公笃所批两种俗本仍待指认。
+《人伦大统赋》注从万历丁亥本「山林在〔天〕倉之上」到「天倉上」「天倉」共见三读。两种《神相铁关刀》侧图的「辅角旁」均指驿马。不能以天仓代边城，或把驿马的旁位移给山林。陈公笃所批两种俗本仍待指认。
 
 - 当前主线：WP-002P《公笃相法》修订前代规则的逐条证据审计；首例 GCA-001“山林位置”仍未决。
 - 当前可访问的个人 Library 同名 PDF 为178个PDF页；旧项目记录曾称338个物理页。两者是否同一文件、不同扫描件或不同分页口径尚未确认，禁止混用页码或据页数推定版本。
