@@ -46,3 +46,6 @@ jobs:
               root = ET.parse(path).getroot()
               assert root.tag.endswith("svg"), f"Not an SVG root: {path}"
           PY
+
+      - name: Verify textual region crosswalk integrity
+        run: python research/verify_gongdu_region_crosswalk.py
