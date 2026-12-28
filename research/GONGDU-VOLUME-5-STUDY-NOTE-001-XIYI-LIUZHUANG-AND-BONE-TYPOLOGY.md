@@ -59,7 +59,7 @@
 ### 3.2 作者批注的价值
 
 本节特别适合建立逐条校勘表：
-- 柳庄原句；
+- 公笃本所列诀文与各本同位文分栏。见[077 少年生斑](../research/RESEARCH-NOTE-077-LIUZHUANG-BLACK-SPOTS-ONSET-AND-ORDER.md)、[078 血白及身面清浊](../research/RESEARCH-NOTE-078-GCA-006-007-XUEBAI-AND-GUIJIAN.md)。
 - 陈公笃解释；
 - 陈公笃否定或修正的理由；
 - 他提出的替代规则；
