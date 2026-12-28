@@ -1,5 +1,7 @@
 # 研究札记 054｜同一卷的两段迁移宫，能否定位山林
 
+> 2026-12-28 续核见 [055 山林在天仓异文](../research/RESEARCH-NOTE-055-RENLUN-DATONG-FU-TIANCANG-AND-SHANLIN.md)。
+
 2026-12-28 · WP-002P · GCA-001 · [六卷残本](RESEARCH-NOTE-052-NLC-18794-FOLIOS-AND-GAPS.md) · [十二卷图像证据](RESEARCH-NOTE-053-NAJ-305-0290-EDITION-AND-PICTURES.md)
 
 **结论。** 万历三十年本卷一先以眉角、天仓说明迁移宫，又在《十二宫秘诀》九迁移写「邊地驛馬山林髮際」。后一句说的是出入之所，没有给山林单独下方位定义。六府的「自輔角至天倉」说明上二府的范围。把两段接起来推成「山林在辅角之侧」，中间仍缺一步。

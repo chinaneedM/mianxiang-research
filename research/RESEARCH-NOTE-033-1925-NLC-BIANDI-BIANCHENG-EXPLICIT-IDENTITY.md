@@ -1,5 +1,7 @@
 # 研究札记 033｜1925年NLC《神相鐵關刀》对“边地—边城”的版本内明确定义
 
+> 2026-12-28 续核见 [057 左右侧图与驿马](../research/RESEARCH-NOTE-057-JINZHANG-SIDE-VIEWS-AND-REGION-LABELS.md)。
+
 > 2026-12-28 校订　「於頭號邊城」已回图核为號。下文所列边庭数字转录，现可复核哈佛藏本第二册第 27 页和《图书集成》第 3184 册第 63 页。两本在插入邊庭／入邊地处分歧，见[札记 049](RESEARCH-NOTE-049-SHANLIN-1602-MARGINAL-GLOSSES-AND-1925-MAYI.md)、[051](RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)。
 
 日期：2026-12-27
