@@ -1,5 +1,7 @@
 # 研究札记 053｜清江书堂十二卷本的馆藏号、图像清单与眉相图
 
+> 2026-12-28 续核见 [061 安永本与藏书编号](../research/RESEARCH-NOTE-061-JAPANESE-AND-QING-EDITION-IDENTIFIERS.md)。
+
 > 2026-12-28 补校见 [058 万历十卷与十二卷](../research/RESEARCH-NOTE-058-WANLI-IMPRINTS-AND-VOLUME-TITLES.md)。
 
 2026-12-28 · WP-002P · GCA-001 · [四册画幅清单](NAJ-305-0290-CANVASES.csv) · [六卷本页表](NLC-18794-PAGE-INDEX.csv)
