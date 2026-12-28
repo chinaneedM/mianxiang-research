@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "内阁文库三组分册清单已核 766 幅元数据，18793 两册 66 幅已分层索引。文明本铁关刀改读「聳突〔縐〕處」「髮密號林」「額角髮際」，另两组图作「聳突處約」。公笃所批俗本仍未指认。",
-    "next_work_package": "WP-002P 优先回核用户底本第6、9–10、14、105、253–254、289页，对读水镜集与正义原页。\n1. 逐字核第七式「又有」的范围，审查「过边城。上山林」与卷十一天门、卷一迁移宫和俗本批评的内在关系。修正过度概括。\n2. 核水镜集流年、十三部位、六府与人面总论的反例。分开正文、图与校记，记录正义的有意改字。\n3. 完成条件比较、GCA、来源台账和状态更新及远端验收。再转时变性、贫贱与观察者一致性。暂缓正式教学图、真人预测、效验和医美。"
+    "summary": "公笃卷一批取边城之上，卷十、十一又明说山林在上。天门在 228 为下段，254 为全段。第 105 页「又有」不能并入必经路径。S-001 338 页已固定指纹。",
+    "next_work_package": "WP-002P 继续检验水镜集与正义的图文分歧。\n1. 对水镜集流年、十三部位、六府、总论作跨本对照，核验山林与山根搭配的反例。\n2. 核正义校记、补图、改字及迁移左右。回到卷二第 37 页「山林重」校改及古本。\n3. 回写各台账，按阶段验收并转时变性、贫贱与观察者一致性。暂缓正式教学图、真人预测、效验和医美。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "2026-12-28｜WP-002P 札记061–063。藏号、眉图、18793两册、未定年铁关刀两组图及文明本第22页重校。S-162 至 S-168。前阶段见eae53736ee4799b88add8f7d092b4959264775fa。",
+  "last_completed_work_unit": "2026-12-28｜WP-002P 064。复核底本、六个字框与旧图反向比较，校订第七式。S-001、069、169。前阶段 9d771869507711365e609412ea9e57fcd32678fc。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -93,7 +93,7 @@
     "卷七中西与中国地域取法是作者基于照片和人物事迹的历史归纳，缺乏代表性样本与盲法验证",
     "卷八十四种颜色中的黄类别种、黑类别种及第十四种颜色名称仍需高清原页和异本复核",
     "卷八45个气色部位图的全部标签和边界尚未完成逐项索引",
-    "当前可访问的Library同名《公笃相法》PDF为178个PDF页；旧项目记录曾称338个物理页，两者是否同一文件、不同扫描或分页口径尚未确认，需先建立文件版本对应关系。",
+    "S-001 338 页实测指纹见来源台账。旧 178 页返回值没有对应文件指纹，不能推断存在另一版本。",
     "自序署民国十一年与补遗“丙子之春”可能存在年代差异，需核查后期增补或版本拼合",
     "99流年、45气色、24考正、27疾厄、12危险部位之间的完整映射尚未全部校勘",
     "不同卷测量权重并非单一公式，需按用途和版本分别复核",
@@ -276,7 +276,8 @@
     "《人面总论》八见证的山林与山根分别伴随阔应、润盈，口好与口如跨组。独立异本是否反例待核。",
     "《贵格例》肉角少顶与中富格五长五短的读法待考，条件回指见056。",
     "黑子条次见辅角与转角成组异读，未据两条相邻定面部接界，见059。",
-    "rarecatx0302254与rarecatx0224454两条目录是否同一藏件待核。"
+    "rarecatx0302254与rarecatx0224454两条目录是否同一藏件待核。",
+    "卷十「其地原名天仓」指代范围及天门取段差异的成因未定。第 105 页「又有」另述至百会者，仍待早本。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -381,7 +382,8 @@
     "research/RESEARCH-NOTE-060-RENLUN-AND-RENMIAN-VARIANTS.md",
     "research/RESEARCH-NOTE-061-JAPANESE-AND-QING-EDITION-IDENTIFIERS.md",
     "research/RESEARCH-NOTE-062-NLC-18793-TWO-VOLUMES-AND-BROW-GLOSSES.md",
-    "research/RESEARCH-NOTE-063-TIEGUANDAO-SHANLIN-TEXT-AND-WOODCUTS.md"
+    "research/RESEARCH-NOTE-063-TIEGUANDAO-SHANLIN-TEXT-AND-WOODCUTS.md",
+    "research/RESEARCH-NOTE-064-GONGDU-SHANLIN-AND-BIANCHENG-INTERNAL-EVIDENCE.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -409,7 +411,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-001 见024、048–063、台账4.3。铁关刀已扩见处约、縐处及发际。两俗本、山林唯一性和百会是否必经优先回核用户底本。",
+    "WP-002P": "进行中。GCA-001 见024、048–064、台账4.3。天门取段不一，山林在上与取位依据须分开，两说所指仍待定。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
