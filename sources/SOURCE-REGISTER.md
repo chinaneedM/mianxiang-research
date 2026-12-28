@@ -1783,6 +1783,38 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 
 [难经本义卷下Ctext](<https://ctext.org/wiki.pl?chapter=897212&if=gb&remap=gb>)、[八十一难经维基文库](<https://zh.wikisource.org/zh-hant/八十一難經>)、[识典四十难](<https://www.shidianguji.com/zh/book/NA07823/chapter/1l3xazawexglb>)，核传统五色分类、鼻肺金命题以及四诊文句；经注分录，未核原书书影。见097。
 
+## S-215｜《公笃相法》卷六鼻相条解与卷十鼻部三种归属
+
+2026-12-29 页面服务实际返回用户文件131页图像、报178页，题鼻相条解，肾窍属水和四窍说可见；记为S-001-view178，不作独立出版版本。 [Ctext卷六续49条](<https://ctext.org/wiki.pl?chapter=518750&if=en>)、[卷六转录](<https://xh.yi958.com/qszk/8143>)、[公开PDF131](<https://vr-d.com/pdf-file/%E9%9D%A2%E7%9B%B8%E6%89%8B%E7%9B%B8%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=131>)文字层相应，公共PDF截图失败。[Ctext卷十12条](<https://ctext.org/wiki.pl?chapter=289094&if=en>)搜索摘要可见五部丹经列名与皆云概述，展开访问失败；216原页未见。详098–099。
+
+## S-216｜《参同契》经文及不同注本数字对照
+
+[周易参同契全览](<https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93%E5%8F%83%E5%90%8C%E5%A5%91/%E5%85%A8%E8%A6%BD>)384行入口检索鼻无匹配；[朱元育参同契阐幽](<https://zh.wikisource.org/zh-hans/%E5%8F%83%E5%90%8C%E5%A5%91%E9%97%A1%E5%B9%BD>)28章第804–805行，肺金鼻窍、肾水耳窍，并有丹道五行不系五脏说；[周易参同契发挥](<https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%E5%8F%83%E5%90%8C%E5%A5%91%E7%99%BC%E6%8F%AE>)相应章注借五脏譬喻五行。数字正文，经注分别记录，未核原刻。详098。
+
+## S-217｜《黄庭经》相关道教文本鼻部语义
+
+[黄庭内景玉经注修真十书本](<https://zh.wikisource.org/zh/%E9%BB%83%E5%BA%AD%E5%85%A7%E6%99%AF%E7%8E%89%E7%B6%93%E8%A8%BB_(%E6%A2%81%E4%B8%98%E5%AD%90_%E4%BF%AE%E7%9C%9F%E5%8D%81%E6%9B%B8%E6%9C%AC)>)肺部章九、琼室章21（1127–1129行），[云笈七签卷11](<https://zh.wikisource.org/zh-hant/%E9%9B%B2%E7%AC%88%E4%B8%83%E7%B1%A4_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/11>)相应注释，[修真十书黄庭内景五藏六府图肺藏图](<https://ctext.org/wiki.pl?chapter=752132&if=gb&remap=gb>)。鼻为中岳、鼻气与肾联系、肺金开窍于鼻等分别记，注释象喻不可冒充人体结构。数字正文及注释，未核书影。详098。
+
+## S-218｜陈氏点名丹书的限定检索
+
+[金丹真传](<https://zh.wikisource.org/zh-hant/%E9%87%91%E4%B8%B9%E7%9C%9F%E5%82%B3>)410行数字页检索鼻未命中；[吕祖全书卷32 CADAL06030201](<https://www.shidianguji.com/zh/book/CADAL06030201/chapter/1l5jhrof82yp0>)第103行肺以鼻为门户；[张三丰先生全集卷3](<https://zh.wikisource.org/zh-hant/%E5%BC%B5%E4%B8%89%E4%B8%B0%E5%85%88%E7%94%9F%E5%85%A8%E9%9B%86/%E5%8D%B73>)355行仅鼻祖、视鼻两处。不同全集和重编本不得自动等同陈氏所阅版。仅所检范围，不宣告全书无句。详098。
+
+## S-219｜《神相全编》鼻的三套命名
+
+[五岳](<https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfinazyna>)鼻为嵩山、[五星六曜决断诗](<https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfinb1d7q>)鼻为土星、[四渎](<https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfinb0bae>)鼻为济。SDZJ0174数字正文，不混合象征层，也不作个人预测。详098。
+
+## S-220｜唐宗海督脉解释与医籍传播
+
+[医经精义](<https://zh.wikisource.org/zh-hant/%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)上卷督脉段1060–1062行及后文、[叶霖难经正义卷二28难](<https://zh.wikisource.org/zh-hant/%E9%9B%A3%E7%B6%93%E6%AD%A3%E7%BE%A9/%E5%8D%B7%E4%BA%8C_%E8%AB%96%E7%B6%93%E7%B5%A1>)引唐按语、[奇经八脉考督脉](<https://zh.wikisource.org/zh-hant/%E5%A5%87%E7%B6%93%E5%85%AB%E8%84%88%E8%80%83/%E7%9D%A3%E8%84%88>)。数字正文，经文、按语与历史通路假说分层，不视为现代解剖。详099。
+
+## S-221｜《中西汇通医经精义》督脉段的两个扫描提取位置
+
+[NLC416-18jh000777-104656 PDF102](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=102>)印页九四，[备份目录](<https://commons.wikimedia.org/wiki/Commons%3ALibrary_back_up_project/file_list/NLC/%E6%B0%91%E5%9C%8B%E5%9C%96%E6%9B%B8/PD2022/06>)著录中国文学书局[1925]；既有S-206 [NLC511-034031612010066-54218 PDF78](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=78>)印页六九。两件截图均失败，仅核文字提取，不凭图像描述称亲见原图，未取得早版刊记。详099。
+
+## S-222｜现代鼻腔解剖文献（仅用于结构校验）
+
+[StatPearls 鼻腔解剖](<https://www.ncbi.nlm.nih.gov/books/NBK544232/>)2023-07-24更新，[鼻甲解剖](<https://www.ncbi.nlm.nih.gov/books/NBK546636/>)。鼻中隔、前鼻孔、后鼻孔、鼻咽和嗅觉神经通路的现代知识参照；不将传统四窍比附为实有肾道，不作个体诊断。详099。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

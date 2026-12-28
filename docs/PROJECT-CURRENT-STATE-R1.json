@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "096–097：GCA-013五色配属平行文本、限定阴性全文检索及早本路径；GCA-014王叔和难经题署疑误与鼻肺金古经正文分层。095及部位交叉索引Python CI已通过；目标原图未恢复。",
-    "next_work_package": "WP-002P：沿确切文字与原图继续推进。\n\n1. GCA-013（095–096）：追查S-160明刊卷十、S-150第108幅及S-210卷三原页；早期《铁关刀》具体原句尚未证，数字全文未匹配不作全书无此说。按实际可见版面推进，避免重复失败截图。\n2. GCA-014（097）：核陈本216原字、题署及丹经参同契等具体所据篇章；从书名、作者、引句、部位语义分别对照。GCA-012唐氏医家图源及219–220原图仍待。\n3. S-001338页原始字节、193–194连续书影、223/239/253三图和250原字、S-197相理衡真正文、银匙歌早本仍待。无图不建坐标；正式教学、真人预测及医美仍缓。"
+    "summary": "098–099：GCA-015卷六131页178页视图实见鼻肾水、四窍；丹经异向文本、唐氏近义督脉段、现代鼻腔结构反证分层。216原页及实际早本待核；096–097 CI通过。",
+    "next_work_package": "WP-002P：继续卷十引述源流与部位图审计。\n\n1. 098–099（GCA-015）丹经与医籍异向文本已登记，131返图可见，216原页和陈氏所据具体丹经版本未核。优先检S-207唐氏早印本上卷督脉、下卷两图，以及陈氏卷十219–220；不把唐氏平行段当已证直接引源。\n2. GCA-013五色原句、GCA-014难经题署与实际原字仍待。沿已定位独立早本推进，避免把同一合集、经文注本或转载反复计为独立来源。\n3. 223、239、253与250原页、193–194缺环、S-001338页原始字节、S-197相理衡真正文及早刻银匙歌仍待。有实图才建图签坐标；正式教学、真人预测及医美仍缓。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "096–097：五色理论跨书平行见证、早本目录、题署及古经正文分层；新增GCA-014，补订GCA-013，台账更新。",
+  "last_completed_work_unit": "098–099：131返图证据、丹经限定检索和异向见证、唐氏督脉来源候选、现代解剖校验、GCA-015及来源台账更新。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -297,7 +297,8 @@
     "GCA-012：S-194卷十219–220称内经无此说，现传灵枢五色明列相关三项，批评范围和陈氏所据内经、唐氏印本未证；S-206晚期扫描仅提取层，S-207 1908正式书目与1892目录候选待书影，见093–094。",
     "GCA-013：S-137卷四89–91直接书影有时点、明暗及季节非机械限定；陈氏216所转五色发于五脏的具体篇目、早本与排他因果语义仍待，详095。",
     "GCA-013补查见神相全编卷十、集成642、太乙照神经卷三平行句；铁关刀数字全文未匹配不等于原句不存在。明刊卷十与太乙原页、陈氏所据版次及传承方向待证，见096。",
-    "GCA-014：陈氏216数字见证王叔和难经，传统书目难经秦越人、脉经王叔和；实际原页、脱误、特殊题署与所据版本待核。鼻肺金对应确见现传古医籍，不能以书目疑误否定正文，见097。"
+    "GCA-014：陈氏216数字见证王叔和难经，传统书目难经秦越人、脉经王叔和；实际原页、脱误、特殊题署与所据版本待核。鼻肺金对应确见现传古医籍，不能以书目疑误否定正文，见097。",
+    "GCA-015：陈氏131视图报178页，实见鼻肾水、四窍；216原页与五部丹经具体原引未证。参同契阐幽、吕祖全书所核卷及黄庭相关文本见异向对应；唐氏督脉平行段来源方向未证；现代正常鼻腔无所称独立入脑循督入肾呼吸管道。详098–099。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -436,7 +437,9 @@
     "research/RESEARCH-NOTE-094-TANG-YIJING-FACE-CHART-PROVENANCE-AND-EDITION-LEADS.md",
     "research/RESEARCH-NOTE-095-GCA-013-TIEGUANDAO-COLOR-CLAIM-AND-CONDITIONS.md",
     "research/RESEARCH-NOTE-096-GCA-013-FIVE-COLOR-PARALLEL-TEXTS-AND-ATTRIBUTION.md",
-    "research/RESEARCH-NOTE-097-GCA-014-NANJING-MAIJING-ATTRIBUTION-AND-NOSE.md"
+    "research/RESEARCH-NOTE-097-GCA-014-NANJING-MAIJING-ATTRIBUTION-AND-NOSE.md",
+    "research/RESEARCH-NOTE-098-GCA-015-NOSE-ELEMENTS-DAOIST-TEXTS-AND-COUNTEREXAMPLES.md",
+    "research/RESEARCH-NOTE-099-NOSE-FOUR-APERTURES-TANG-DUMAI-AND-ANATOMY-BOUNDARY.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -464,7 +467,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。096–097 GCA-013、014文本与题署审计，原图及实际引用版本待核。",
+    "WP-002P": "进行中。098–099 GCA-015丹经引述及四窍结构审计；三图和早本未核。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

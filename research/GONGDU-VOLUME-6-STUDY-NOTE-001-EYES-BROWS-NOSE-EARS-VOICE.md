@@ -230,3 +230,5 @@
 - 建立眼、眉、鼻、耳四个模块的现代标志点候选表；
 - 对声音说建立传统术语与现代声学参数对照表；
 - 将卷六中的静态形态、动态神态和声音资料分层纳入未来案例库。
+
+2026-12-29补核：第131页S-001-view178页面实见鼻相条解肾窍属水、四窍说；原件仍未取。详[098](RESEARCH-NOTE-098-GCA-015-NOSE-ELEMENTS-DAOIST-TEXTS-AND-COUNTEREXAMPLES.md)丹道异向文本、[099](RESEARCH-NOTE-099-NOSE-FOUR-APERTURES-TANG-DUMAI-AND-ANATOMY-BOUNDARY.md)唐氏历史通路与现代鼻腔解剖反证。鼻部命名及实体结构分层，不作个人预测或诊断。

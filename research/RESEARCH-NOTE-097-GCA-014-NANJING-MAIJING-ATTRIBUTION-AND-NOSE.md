@@ -27,3 +27,5 @@
 ## 四、五维审计
 
 T：数字本见王叔和难经，正式书目支持两部书分属不同传统题署；经典正文鼻与肺金对应可核。H：陈氏所读版本及题署来源未证，勿将今本注释回填早本。L：鼻窍、鼻准、中岳、祖气等不直接等同现代解剖分区。C：书目归属、引句内容、理论分类、实体机制分别检验。E：未有临床效验。状态OPEN（书目疑误有据，原页及具体引书未核），不改底本字。
+
+2026-12-29续审：[098](RESEARCH-NOTE-098-GCA-015-NOSE-ELEMENTS-DAOIST-TEXTS-AND-COUNTEREXAMPLES.md)131视图支持鼻水、四窍；具名丹经存在异向解释，[099](RESEARCH-NOTE-099-NOSE-FOUR-APERTURES-TANG-DUMAI-AND-ANATOMY-BOUNDARY.md)唐氏督脉近义段及现代结构校验；另立GCA-015，不以此解决GCA-014题署。
