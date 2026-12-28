@@ -1751,6 +1751,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=120>)搜索及提取层印页三十九有面图；印页三十六另有图题。提取层序跋署民国22、23年，具体刊年目录未明；[目录](https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/NLC/%E6%B0%91%E5%9B%BD%E6%96%87%E7%8D%BB/PD2022/04)。S-206b [SSID-12987483第120页](<https://upload.wikimedia.org/wikipedia/commons/c/c8/SSID-12987483_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9_%E4%B8%8A%E3%80%81%E4%B8%8B.pdf#page=120>)搜索提取层亦见面图，目录著录1934大达；[备份目录](https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/SSID/1933-1934)。两件图像像素及具体题签未见，不将自动提取描述当图像核验，不认定同一扫描或具体早版。见094。
 
+- 2026-12-29 S-206b [PDF117](<https://upload.wikimedia.org/wikipedia/commons/c/c8/SSID-12987483_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9_%E4%B8%8A%E3%80%81%E4%B8%8B.pdf#page=117>)文字层报告面部图、印三十六；[120](<https://upload.wikimedia.org/wikipedia/commons/c/c8/SSID-12987483_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9_%E4%B8%8A%E3%80%81%E4%B8%8B.pdf#page=120>)面图、印三十九。S-206 [120](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=120>)文字层同名；两文件前言提取有1934序及大连图书供应社，旧目录大达著录待核。4个目标截图均失败，不提升图像证据等级。详100。
+
 ## S-207｜唐氏早印本和CADAL检索路径
 
 [CiNii BB17093255](https://ci.nii.ac.jp/ncid/BB17093255)，京都大学农学部图书室藏千頃堂書局光绪34年（1908）示谕，唐宗海著、鄧其章参校，石印两册，13行36字；上下馆藏号200029459509、200029459518。正式书目，未读书影。第三方线索[重庆1892](https://www.guoxuedashi.com/shumu/gj-1241203gh.html)、[湖北1908影印](https://www.guoxuedashi.com/shumu/6777v.html)（续修四库全书982册）均待原馆藏记录。 [CADAL分类页](<https://commons.wikimedia.org/wiki/Category:%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)、[Ctext馆藏](https://ctext.org/library.pl?if=gb&res=2778)著录北大上册02092743、下册02092744，下册入口失败，版年与目标页未证。见094。
@@ -1811,9 +1813,23 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 
 [NLC416-18jh000777-104656 PDF102](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=102>)印页九四，[备份目录](<https://commons.wikimedia.org/wiki/Commons%3ALibrary_back_up_project/file_list/NLC/%E6%B0%91%E5%9C%8B%E5%9C%96%E6%9B%B8/PD2022/06>)著录中国文学书局[1925]；既有S-206 [NLC511-034031612010066-54218 PDF78](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=78>)印页六九。两件截图均失败，仅核文字提取，不凭图像描述称亲见原图，未取得早版刊记。详099。
 
+- 2026-12-29 本轮实见[NLC416-18jh000777-104656物理1](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=1>)、[3](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=3>)、[4](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=4>)及[185](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=185>)的题名、发行者、五种总目和书局标识。文件服务报185页；第3页上海中国文学书局印行直接可见，1925仍是目录信息；未取得版权页或督脉原图。详100。
+
 ## S-222｜现代鼻腔解剖文献（仅用于结构校验）
 
 [StatPearls 鼻腔解剖](<https://www.ncbi.nlm.nih.gov/books/NBK544232/>)2023-07-24更新，[鼻甲解剖](<https://www.ncbi.nlm.nih.gov/books/NBK546636/>)。鼻中隔、前鼻孔、后鼻孔、鼻咽和嗅觉神经通路的现代知识参照；不将传统四窍比附为实有肾道，不作个体诊断。详099。
+
+## S-223｜史语所1908千顷堂《中西匯通醫書》馆藏记录
+
+[史语所数字典藏记录1530](<https://ascdc.digitalarchives.tw/collection_8354442.html>)、[联合目录8354442](<https://catalog.digitalarchives.tw/item/00/7f/7a/8a.html>)，光绪34年石印板，著录示谕中的光绪25年（1899）购版线索；同一馆藏的两个目录入口，不视两种独立刻本。原示谕未直接读图。与S-207京都大学1908示谕书目并行核查。详100。
+
+## S-224｜北大CADAL02092744的互联网档案馆备用入口
+
+[Internet Archive 02092744.cn](<https://archive.org/details/02092744.cn>)元数据可见76页、北京大学图书馆贡献、2010入档；[Commons分类](<https://commons.wikimedia.org/wiki/Category:%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)同号同页数。[公开PDF](<https://archive.org/download/02092744.cn/02092744.cn.pdf>)及OCR文件访问失败，容器下载DNS失败。 [识典下卷章](<https://www.shidianguji.com/zh/book/CADAL02092743/chapter/1lb0s2fz8sy77>)搜索正文挂CADAL02092743，未直接打开；[集成网电子本](<https://jicheng.tw/tcm/book/%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9/index.html>)搜索元数据注明北大扫描底本，未打开。仅访问路径与目录证据，不确认原版刊年、文件字节或两图。详100。
+
+## S-225｜陈氏医家第二图式与唐氏望形察色的文字对照
+
+[陈氏第二图式数字正文](<https://www.nangwol.com/post/2891>)及[另一转录](<https://www.001h.cn/dianji/%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95/%E7%AC%AC1%E6%AE%B5-2/>), [第一图式Ctext](<https://ctext.org/wiki.pl?chapter=289094&if=en>)；唐氏[S-205望形察色](<https://zh.wikisource.org/zh-hant/%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)与[保安堂](<https://www.baoantang.com/zhongyishuji/zhongxihuitongyijingjingyi/767-7-8.html>)、[Ctext](<https://ctext.org/wiki.pl?chapter=487751&if=gb>)；[灵枢五色](<https://ctext.org/huangdi-neijing/wu-se/zh>)及[四部丛刊数字本](<https://www.shidianguji.com/zh/book/SBCK073/chapter/SBCK073_59>)。按11条陈氏文字对照，非图签数量或医学验证，未证独立底版。详101。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
