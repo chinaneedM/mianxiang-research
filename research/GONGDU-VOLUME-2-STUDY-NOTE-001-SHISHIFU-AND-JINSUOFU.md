@@ -5,6 +5,8 @@
 范围：PDF 第25—49页
 状态：首轮逐页结构研读；部分异体字和 OCR 疑字待高清校对。
 
+2026-12-28 校记　37–38 续见[081 鸡目至命门](../research/RESEARCH-NOTE-081-JIMU-SHEXING-AND-ZHENGMIAN.md)及[082 口角至湿灰](../research/RESEARCH-NOTE-082-KOUJIAO-TAIYANG-AND-COLOR-SIMILES.md)。244 重引作「黑掩太阳」，本卷作「黑卷太阳」。
+
 ## 一、卷二结构
 
 卷二由两部分组成：
