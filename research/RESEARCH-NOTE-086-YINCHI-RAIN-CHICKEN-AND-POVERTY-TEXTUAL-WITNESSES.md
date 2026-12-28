@@ -50,3 +50,7 @@ S-001 为 338 页用户底本，旧卷三笔记锚定物理 50–53。此次找�
 ## 六、2026-12-29 视图复验
 
 [088](RESEARCH-NOTE-088-GONGDU-PAGE-SERVICE-IDENTITY-AND-YINCHI-GLYPHS.md)记录页面服务返178页，52图确见亲情、相不出、雨中推，但未获原始文件字节，不称338页原件已经复核，不认定独立版本。S-197仅见封面，新增馆藏候选见[089](RESEARCH-NOTE-089-XIANGLI-HENGZHEN-EARLY-IMPRINT-CATALOG-LEADS.md)。
+
+## 七、原图与跨卷自释修正（2026-12-29）
+
+[090](RESEARCH-NOTE-090-YINCHI-1925-AND-JICHENG-IMAGE-COLLATION.md)秦校1925卷五印十九原图见亲情与雞，S-150原图见亲戚与雞，亲情并非陈本文字所独有。动词仍待校。[091](RESEARCH-NOTE-091-HAN-CROSS-VOLUME-TERM-AND-CHAPTER-GAP.md)公开排印件47、275–276两处以鸡释形寒，52推疑讹，须保留见证原字。原先“本段无测量定义”不等于全书无释语。

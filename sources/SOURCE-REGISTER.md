@@ -1440,6 +1440,8 @@
 - [第一册 153 页](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf)，图版 3–5，歌与十二宫 15–27。
 - [第二册 115 页](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf)，卷四夹注 24、27、34、40，段落对照 50。文件名与书内卷号分记，见[札记049](../research/RESEARCH-NOTE-049-SHANLIN-1602-MARGINAL-GLOSSES-AND-1925-MAYI.md)。
 
+- 2026-12-29 第二册 [76](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=76>) 原图可辨卷五印十九、亲情、耳压眉、雨中雞；扌旁动词待高清，见090。
+
 ## S-147｜《欽定古今圖書集成》第3184册，艺术典卷六百三十六
 
 - [NLC892-411999021002-92809 扫描](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC892-411999021002-92809_欽定古今圖書集成_第3184冊.pdf#page=54)共90页。第54页左「山林在郊外髮際之間」。夹注详[札记051](../research/RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)。
@@ -1459,6 +1461,8 @@
 
 - [Commons 影印件](https://commons.wikimedia.org/wiki/File:Gujin_Tushu_Jicheng,_Volume_473_%281700-1725%29.djvu)，DjVu 139 幅。原页边有「中華書局影印」，文件名的年代不用于断本件刊年。
 - S-123 数字入口所据页另核。卷 631–633 见第 10–13、22、25–26、29 幅，卷 636、637 见第 51、52、54、56、62、[63](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_%281700-1725%29.djvu/63) 幅。札记 055、056 附各图入口。与 S-147 分开定位，同一部汇编不作多次独立传承。
+
+- 2026-12-29 第62幅[图像](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng%2C_Volume_473_%281700-1725%29.djvu/page62-1920px-Gujin_Tushu_Jicheng%2C_Volume_473_%281700-1725%29.djvu.jpg>)可见亲戚、雞，配页转录未校，动词待高清；见090。
 
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
@@ -1710,6 +1714,14 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 ## S-199｜《北京大学图书馆藏李氏书目》中册目录提取层
 
 [PDF第87页](https://upload.wikimedia.org/wikipedia/commons/3/33/SSID-10495577_%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%B8%E5%9C%96%E6%9B%B8%E9%A4%A8%E8%97%8F%E6%9D%8E%E6%B0%8F%E6%9B%B8%E7%9B%AE_%E4%B8%AD.pdf#page=87)，提取层相理衡真十卷、宝庆经纶堂，责任者字及册数与S-198北大项待核；截图失败，未核书目原页，不据此判定作者、馆藏册数或年代。详089。
+
+## S-200｜《公笃相法》寒字跨卷数字文本对照组
+
+[三清公篤篇二](<https://sanqing.com.tw/en/%E5%85%AC%E7%AF%A4%E7%AF%87%E4%BA%8C/>)卷二金锁、卷三银匙及卷十二寒品；[Ctext卷二续](<https://ctext.org/wiki.pl?chapter=393397&if=en&remap=gb>)第121–124条。与S-194的公开PDF 47、52、275–276页提取文字互校；多个转载入口不等于多个独立版本。S-194服务本次报338页，193–194文字接续与085一致，截图未成功，未取文件散列。详091。
+
+## S-201｜《钦定古今图书集成》3185册艺术典637卷
+
+[第12页](https://upload.wikimedia.org/wikipedia/commons/8/89/NLC892-411999021002-92810_%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90_%E7%AC%AC3185%E5%86%8A.pdf#page=12)提取文字含银匙歌目标段；PDF截图失败。与S-150第62幅原图、S-193转录属同一汇编内容，不作独立传承计数。详090。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
