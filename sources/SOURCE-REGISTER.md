@@ -1542,6 +1542,38 @@
 
 [十页 PDF](https://d.zixueguoxue.com/2020/09/2020090321073080.pdf#page=6)，6–7 页部位证明，现代 Word 文件。和 S-001 重字与迸城同，来源关系未明，不能充早期独立版本。见 064。
 
+## S-170｜人相水鏡集，国文研松野
+
+[国文研书志 200013982](https://codh.rois.ac.jp/pmjt/book/200013982/) · [IIIF](https://codh.rois.ac.jp/pmjt/book/200013982/manifest.json)。54-303-1～5，五册 174 幅，宝历六年。刊记 173 左，读图、总论和宫位见 [065 水镜集](../research/RESEARCH-NOTE-065-SHUIJINGJI-REGION-GRID-AND-AGES.md)。引用图号从 1 计。
+
+## S-171｜神相水鏡集，文明书局上册
+
+NLC 15jh007760，[99042](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf)、[99043](https://upload.wikimedia.org/wikipedia/commons/a/a6/NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf)，文件从卷一和卷二起，114、77 页。目录题 [1925]，上册第 15–18、25、42–43、48–49 等页见 065。
+
+## S-172｜神相水鏡集，文明书局下册
+
+NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_神相水鏡集_第1卷.pdf)、[43060](https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_神相水鏡集_第2卷.pdf#page=61)，93、62 页。文件题第1、2卷，实际下册卷三、四起。第二件 61 页刊记 1925 年 12 月，未与上册作同一馆藏号处理。
+
+## S-173｜神相水鏡集全編，平台题扫叶书房
+
+[SSID-13003387](https://upload.wikimedia.org/wikipedia/commons/1/19/SSID-13003387_神相水鏡集全編_卷1.pdf)，190 页，缺加载页 3、4。未以数字文件时间断刊年。图、文、歌在天仓一处存在分歧，见 065。
+
+## S-174｜识典水鏡集 NA09068
+
+[卷一](https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uydj8233i)，第 2 图标识 1m6ydlr3fypfj，780 × 1000，和卷一录文分别核。图签邊城，歌文邊地。底版未定，见 065。
+
+## S-175｜神相全編正義，国文研
+
+[国文研书志 200016061](https://codh.rois.ac.jp/pmjt/book/200016061/) · [IIIF](https://codh.rois.ac.jp/pmjt/book/200016061/manifest.json)。ヤ5-483-1～3，文化四年，三册 183 幅。凡例、校改、补图、书目和刊记见 [066 正义](../research/RESEARCH-NOTE-066-SEIGI-EDITORIAL-CHANGES-AND-SHANLIN.md)。
+
+## S-176｜神相全編正義，韩国藏扫描
+
+[CNTS-00047693269](https://upload.wikimedia.org/wikipedia/commons/3/34/CNTS-00047693269_神相全編正義._上%2C_中%2C_下-_陳圖南_秘傳.pdf)，347 页，62、76、77、99、109 与 S-175 第 30、37、38、49、57 幅相应半叶对勘。按 PDF 页码，与图下另加数字区分。见 066，不另计一次改字。
+
+## S-177｜《异体字字典》角部
+
+[𧢲 A03777-001-1](https://dict.variants.moe.edu.tw/dictView.jsp?ID=41296)。仅作第 49 幅辅角的肉形结构参照，读音仍据原书，不用字典代替画面。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
@@ -1600,3 +1632,33 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 | S-167 图 10 JPEG | ad908b2b37964269ab60bcb59a723922d0758ccbae16f6af34a1277009d4827a |
 | S-167 图 21 JPEG | b49110c1fa806b97481a9606950eb536403a80179d51ff6f7dcb0c810588b1f2 |
 | S-169 PDF | 706730003cdd45b0732a1fbdd96b0d8bad6dd2b646dbd196303fe0e3203b691e |
+| S-170 IIIF JSON | 9b73161865199fcb4f64c8750a4bffa7e44c396f6bacdb4617d5439b8aaab75b |
+| S-170 幅 7 JPEG | 145de103684603a8f329538514bbb0b28d64a2f1aba8798d3c288d5fcf7c758c |
+| S-170 幅 8 JPEG | 76cbcd02d90bef85a24abece3e91e1736fdec64d25befb58c7ef675031c06417 |
+| S-170 幅 9 JPEG | c23b37492d13168611a3fb6d206a83c44aa0adb5b958c65c70bb99103d8a1f55 |
+| S-170 幅 10 JPEG | 457becded11b5112569f037c119e6878445921cfc9d89f2cbf53548b91c26d89 |
+| S-170 幅 17 JPEG | b0318f6fc7a71c305c98a869d319f4985ad4f000f5a5d2757c1aaa522219b63c |
+| S-170 幅 35 JPEG | bbcafd73c3b5d1d96bbbf35ce478cca406519f92a3e008f56a0dd91a7a2d5c2e |
+| S-170 幅 36 JPEG | 9da18fce03e1b37e726e7af666b8421cd2804da12473b07f41da02ac80481a8e |
+| S-170 幅 41 JPEG | 773c98a12371b990d044ef94ef2bd9c6c7df87e23e27f957e5d18f69a87f07e0 |
+| S-170 幅 173 JPEG | 4ebe641ed2ae927202be75e97924af60c5f157c9e2833e01f768947f5fa14c07 |
+| S-175 IIIF JSON | e885c8c7d7df5489f5c0f82d616b18e65aaed91da2285f9263590a341c4f2b35 |
+| S-175 幅 12 JPEG | 4d693aa2dd5cb49f9b77b2d1eedd9e43ba9e477ce78b98f750f293dccf47e055 |
+| S-175 幅 13 JPEG | 41c6dd4f52e9e71ea854a6828901864915604c3b20064420ab58cd93917e878f |
+| S-175 幅 29 JPEG | af6a18baedb494a78c46a7cb710b7fbe061064662c30f8744560034ef249965e |
+| S-175 幅 30 JPEG | 0dda0e78670ad24dcaa261fd40e18ef29caa0ad16cf8c2a4886379fdf8915308 |
+| S-175 幅 31 JPEG | a1c759fed25f719bdc4ef8228a025aa94502a1da23e3f1df39c24a395e48449b |
+| S-175 幅 37 JPEG | 2882eb2485f4f0218ad01ed355bc652976a436cd83037ed29d756d9a516e3a4a |
+| S-175 幅 38 JPEG | c4c3b3d7ef01a449ef0da355e3741375618721db4562e507ef56903cc421fd1e |
+| S-175 幅 46 JPEG | 376246b7513b37fccab7b0a68ec960ffb6d95450d334d7959d0532e21cad581d |
+| S-175 幅 49 JPEG | 51931715157c0cb2e3eb92c2a7c016755b28f92c7a23e7a9792bf01391767a4b |
+| S-175 幅 57 JPEG | 38999a114e3f321ff45c2ceb705f41e44b0e568739a2c7f8549e7f4469a35787 |
+| S-175 幅 180 JPEG | f7edb0fcc4cd45c59fc71c646fceadf189137d8f4054904e812b3e09ee3cf2f3 |
+| S-175 幅 181 JPEG | dad8067cab748e186e0efdc7632e4f169a25bf3cb7a9a7ae951b95e3ed2498c1 |
+| S-171 PDF 114 页 | d6b303ca31af6f4f523f8c6d8030f84c551038e686fbebcedfdb74ec8eb05017 |
+| S-171 PDF 77 页 | 7b25ebf7d2d0c44efe59162120cd3dec7338c9c5d77e57f37e5689ae2d9d471f |
+| S-172 PDF 93 页 | 4276503b003a5851f1f5093a2ddadcff52bd923610bff1c37eb7883bb72269f1 |
+| S-172 PDF 62 页 | fbe988a3548fe06e58a37422e2dad2d2de4e8e74fbc37d60e00c92943f90442a |
+| S-173 PDF 190 页 | d67371815a40484f339cade6c7550254d07e246234dbbfeb01aafaa702e81e4e |
+| S-176 PDF 347 页 | cd3d9bbc11896e96bbd989b9d7b8d4e9d52b7803e1fc93035b111f3f072c1377 |
+| S-174 第 2 图 JPEG | a5e57e07b494e22baca563a8e7376d79414100d7ae38cd59f2fc76c00b404d11 |

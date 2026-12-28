@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "公笃卷一批取边城之上，卷十、十一又明说山林在上。天门在 228 为下段，254 为全段。第 105 页「又有」不能并入必经路径。S-001 338 页已固定指纹。",
-    "next_work_package": "WP-002P 继续检验水镜集与正义的图文分歧。\n1. 对水镜集流年、十三部位、六府、总论作跨本对照，核验山林与山根搭配的反例。\n2. 核正义校记、补图、改字及迁移左右。回到卷二第 37 页「山林重」校改及古本。\n3. 回写各台账，按阶段验收并转时变性、贫贱与观察者一致性。暂缓正式教学图、真人预测、效验和医美。"
+    "summary": "《水镜集》流年、十三部位、迁移、六府、总论对读，见润、应、林。《正义》正文润、盈、林，上栏留根字旧读，另改下二府。已核公笃取段，所批两说未指认。",
+    "next_work_package": "WP-002P 接卷二第 37 页「山林重」改「陷」，再转观察的时间与可靠性。\n1. 逐句对《神异赋》多件原图及小注，分髭、须、部位、骨势。检验陈氏以不解而改字有无依据，区分版本和逻辑问题。\n2. 对照初现与拍摄、浮沉定与跨期稳定、平日与当次，补卷八颜色术语和缺测反例。\n3. 各阶段回写台账并验收，续查贫贱与观察者一致性。暂缓正式教学图、真人预测、效验和医美。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "2026-12-28｜WP-002P 064。复核底本、六个字框与旧图反向比较，校订第七式。S-001、069、169。前阶段 9d771869507711365e609412ea9e57fcd32678fc。",
+  "last_completed_work_unit": "2026-12-28｜WP-002P 065–066。水镜集、正义原页、总论反例、明校。S-170–177。前阶段 8512eea42f7b94cac620c09a2fa365e7f958c290。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -273,11 +273,13 @@
     "第75页题奸，第76页题役，数字目录设字所据版本待核。",
     "NCL-TW 06591 官方单书记录已定位 S-144，暂未取得馆方另一套更清影像。",
     "NA09052与305-0293目录段相应，卷五浅草文库印记与书坊原字待实核。S-086另件。",
-    "《人面总论》八见证的山林与山根分别伴随阔应、润盈，口好与口如跨组。独立异本是否反例待核。",
+    "060 八例的整组搭配已被 065、066 的润应林及润盈林打破。《正义》两条旧读回代相合，具体旧本仍未确定。",
     "《贵格例》肉角少顶与中富格五长五短的读法待考，条件回指见056。",
     "黑子条次见辅角与转角成组异读，未据两条相邻定面部接界，见059。",
     "rarecatx0302254与rarecatx0224454两条目录是否同一藏件待核。",
-    "卷十「其地原名天仓」指代范围及天门取段差异的成因未定。第 105 页「又有」另述至百会者，仍待早本。"
+    "卷十「其地原名天仓」指代范围及天门取段差异的成因未定。第 105 页「又有」另述至百会者，仍待早本。",
+    "S-173 十三部位图和总歌的天仓、天井差异，S-174 图邊城与歌邊地异，成因待查。",
+    "正义校记表明下二府以肩骨、阁为旧读，改为虎耳、库，改字理由与补图逐件来源仍待查。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -383,7 +385,9 @@
     "research/RESEARCH-NOTE-061-JAPANESE-AND-QING-EDITION-IDENTIFIERS.md",
     "research/RESEARCH-NOTE-062-NLC-18793-TWO-VOLUMES-AND-BROW-GLOSSES.md",
     "research/RESEARCH-NOTE-063-TIEGUANDAO-SHANLIN-TEXT-AND-WOODCUTS.md",
-    "research/RESEARCH-NOTE-064-GONGDU-SHANLIN-AND-BIANCHENG-INTERNAL-EVIDENCE.md"
+    "research/RESEARCH-NOTE-064-GONGDU-SHANLIN-AND-BIANCHENG-INTERNAL-EVIDENCE.md",
+    "research/RESEARCH-NOTE-065-SHUIJINGJI-REGION-GRID-AND-AGES.md",
+    "research/RESEARCH-NOTE-066-SEIGI-EDITORIAL-CHANGES-AND-SHANLIN.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -411,7 +415,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-001 见024、048–064、台账4.3。天门取段不一，山林在上与取位依据须分开，两说所指仍待定。",
+    "WP-002P": "进行中。GCA-001 见024、048–066、台账4.3。天门取段不一，水镜集与正义有混合读法。两说所指待定，转核陈氏改字。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
