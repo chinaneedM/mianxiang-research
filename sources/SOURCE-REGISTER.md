@@ -3128,6 +3128,30 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 
 续 S-168 [展页](<https://theme.npm.edu.tw/exh107/Kerchiefbox/ch/page-7.html>)的公开检索文字，对[《古人掌中書──院藏巾箱本特展》導覽手冊公开目录](<https://reading.udn.com/ebook/store/store_product.do?pid=146857&source=%E6%9C%80%E6%96%B0%E6%9B%B8%E7%B1%8D>)出版信息及目录 211–214。产品页列 2019 年、ISBN 9789575628116。展页与目录末两项次序相反，作者项异，手册目录多列上海廣益書局發行。未以展示项目推定底本刊年。见 188。
 
+## S-479｜《公笃相法》卷十三中补遗第五的数字旁证
+
+[劝学网卷十三中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html) 59–71 行；[古籍典藏](https://luckclub.cn/renxiang/002/014/) 4490–4831 及后续总说；[阅古籍](https://www.yueguji.com/book/411/72f8b118dca5d.html) 搜索可见六条，直接展开失败；[2014 繁体转录](https://nangwol.com/post/2894) 可见后四条及总说。与既有数字来源重合，不能计新古本。S-001 本轮原页接口与原字节物化失败，不改先前原页记录。见190。
+
+## S-480｜《五行精纪》五行旺相囚休死例及母色释义
+
+[维基文库数字本](https://zh.wikisource.org/zh-hans/五行精紀) 检索两段，旺相囚休死例及所引《烛神经》状态与颜色。仅核数字层，未取原书影像，不能视作面相规则的历史实证。见191。
+
+## S-481｜准头俗语与财材数字旁证
+
+[Ctext 卷十续](https://ctext.org/wiki.pl?chapter=801235&if=gb)、[2014繁体卷十](https://www.nangwol.com/post/2891)、[卷十三](https://nangwol.com/post/2894)，另[铁关刀数字本](https://zh.wikisource.org/zh-hant/神相鐵關刀) 相关准头红气，以及[现代传播](https://www.lnka.tw/amp/article/reddening-facial-features-signs-aEUSOt.html) 中堂定位。未找到可独立断代的前陈氏俗语原页；这些入口不作独立版本计数。见191。
+
+## S-482｜日本国立公文书馆2022年复制计划《燕山初集》馆号
+
+[官方2022年7月公告](https://www.archives.go.jp/news/pdf/20220713.pdf#page=66)，PDF物理66/76；本轮查看第66页图像，305-0297 燕山初集同一行。续 S-162 同一公告，不另计独立版本。仅证公告、馆号及题名，未获得古籍原页或下载指纹。
+
+## S-483｜《燕山初集》四册书目旁证
+
+[国学大师](https://www.guoxuedashi.com/shumu/gj-3565666yk.html) 石楷、江户写本四册、日本内阁文库；[博物馆书目汉籍门卷三数字转录](https://www.shidianguji.com/zh/book/NDL1870210/chapter/1mf4uemjdx1rf) 载燕山初集四册。未核后者原书页及内阁文库现行详细馆目。
+
+## S-484｜《燕山集》渔古山房刻本与乾隆乙卯提要候选
+
+[国学大师书目](https://www.guoxuedashi.com/shumu/482871x.html) 康熙六十年渔古山房五卷；[识典提要检索](https://www.shidianguji.com/zh/mid-page/7715192391795441714) 乾隆乙卯五卷。后者已见搜索文字，直接展开失败，续 S-472。未见刊记、提要原图或古籍正文。见192。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

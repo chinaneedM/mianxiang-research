@@ -52,3 +52,6 @@ jobs:
 
       - name: Verify historical measurement transcription and relation clauses
         run: python research/verify_gongdu_measurement_records.py
+
+      - name: Verify supplement V digital witness structure
+        run: python research/verify_gongdu_supplement_five.py

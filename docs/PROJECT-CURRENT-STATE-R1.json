@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "186–189 已核《长短经》四本四季二十项，宋刊缩图只认注位。石楷《燕山集》木分四时的旧目原图已见。1894 重庆一册、四册各一条。秦本鼻条火后确作災。249 血缕通常与例外俱见，童、重两字分录。183–185 Actions 467 通过。",
-    "next_work_package": "WP-002P 复查准头两条之后，陈氏怎样解释相反事实。\n\n1. 由 311 明指补遗第五追回 313–314，校六条和五形，分轻重、方向、事后解释及是否同一对象，做表图复核。\n2. 复核俗语来历与棺财、棺材异字。把 234 火生土同 240–241 相生及卷十三生我者死对读，查早书的主宾和「数学」。\n3. 继续查石楷等题名与旧目原页，回写出处，逐项复算和远端检查。"
+    "summary": "190–192 已以数字旁证核补遗第五三色六条、五形顺位及六条反有利益分支；区分原书页锚与本轮未读原页。234、240–241、326–338 宾主及简化假设反证入表，早期五行标签另核。日本公文书馆2022公告第66页直核燕山初集305-0297；1721、1795刊本与江户写本分列。上一批186–189 Actions通过。",
+    "next_work_package": "WP-002P 继续核准头、气色与早期书源。\n1. 优先恢复 S-001 311、313–314、234 原页；校六条及五形总说字词、棺财/棺材。若不能恢复，维持数字证据等级并转独立取证。\n2. 按 305-0297 取得《燕山初集》官方详细馆目与原书图；核卷一五形生克、卷二气色及卷五起年。对渔古山房、乾隆乙卯候选独立查证。\n3. 追查陈氏数学的实际语义及前代旺相休囚死、火烧中堂语源，区分同一术语的主体、观察时间、推论方向。阶段验收后自动衔接。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "186–189 已核《长短经》四本四季二十项，宋刊缩图只认注位。石楷《燕山集》木分四时的旧目原图已见。1894 重庆一册、四册各一条。秦本鼻条火后确作災。249 血缕通常与例外俱见，童、重两字分录。183–185 Actions 467 通过。",
+  "last_completed_work_unit": "190–192 已以数字旁证核补遗第五三色六条、五形顺位及六条反有利益分支；区分原书页锚与本轮未读原页。234、240–241、326–338 宾主及简化假设反证入表，早期五行标签另核。日本公文书馆2022公告第66页直核燕山初集305-0297；1721、1795刊本与江户写本分列。上一批186–189 Actions通过。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -335,7 +335,9 @@
     "秦校《铁关刀》卷二印二十肺窍、土星连说，赤主火災已核。网录及现代原文提取作亦主，今译补鼻红。两读先后和陈氏所用版本未定。",
     "《长短经》四季所引「经」的全题、所据注本、宋刊各小字及「魏」以下史例的异文先后未定。",
     "燕山集卷五首年辛亥须原本，王氏鉴是否即王氏风鉴，兰陵集、相法须知、相法捷要的相书题叶及卷端未定。",
-    "准头 249「两倍童之」疑重，棺财运两处与补遗发棺材运的比较、反例先决条件与结果时限待核。"
+    "准头 249「两倍童之」疑重，棺财运两处与补遗发棺材运的比较、反例先决条件与结果时限待核。",
+    "补遗第五原页本轮无法读取或物化；六条数字旁证与五形顺序已核，S-001 311、313–314 的分行疑字、财/材及五形与六条组合范围待高清原页。",
+    "日本国立公文书馆2022公告第66页列燕山初集305-0297；当前官方详细目录、写本卷端、卷五起年、1721渔古山房与1795乾隆本原书仍待证。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -566,7 +568,10 @@
     "research/RESEARCH-NOTE-186-CHANGDUANJING-AND-THE-SOURCE-OF-FOUR-SEASONS.md",
     "research/RESEARCH-NOTE-187-YANSHANJI-AND-FOUR-OTHER-TITLES-IN-GONGDU.md",
     "research/RESEARCH-NOTE-188-TIEGUANDAO-CONTENTS-AND-TWO-READINGS-OF-RED.md",
-    "research/RESEARCH-NOTE-189-TWO-READINGS-OF-THE-EXCEPTION-AT-BAOQUE.md"
+    "research/RESEARCH-NOTE-189-TWO-READINGS-OF-THE-EXCEPTION-AT-BAOQUE.md",
+    "research/RESEARCH-NOTE-190-SIX-FIRE-COLOR-CLAUSES-AND-FIVE-FORMS.md",
+    "research/RESEARCH-NOTE-191-FIRE-EARTH-RELATIONS-AND-THE-SCOPE-OF-WO.md",
+    "research/RESEARCH-NOTE-192-YANSHAN-CHUJI-ARCHIVE-CALL-NUMBER-AND-EDITION-LEADS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -594,7 +599,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-001 至 039 分题复核。已核长短经四种后本、燕山集旧目、铁关刀刊字与宝阙前两例。续查补遗第五、俗语及生我的对象。",
+    "WP-002P": "进行中。GCA-001 至 039 分题复核；补遗第五数字结构、三章宾主、燕山初集官方馆号已核；原页接口受限及早本正文仍待查。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
