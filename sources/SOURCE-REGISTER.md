@@ -3244,6 +3244,22 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 台湾学术网路十四版（正式七版）2024：[頤 A04557](https://dict.variants.moe.edu.tw/dictView.jsp?ID=50366&q=1)异体列頥；[頷 A04554](https://dict.variants.moe.edu.tw/dictView.jsp?ID=50332)、[頦 B05673](https://dict.variants.moe.edu.tw/dictView.jsp?ID=75218&la=0)、[頜 B05678](https://dict.variants.moe.edu.tw/dictView.jsp?ID=75239&powerMode=2)相关古义与现代义。词书为整理性证据，未取各引书原刻页，不能用于断相书几何位置。见201。
 
+## S-504｜《释名》释形体及口部转引
+
+[识典HY6730](https://www.shidianguji.com/zh/book/HY6730/chapter/1lda59kuoqyar)、[维基卷二](https://zh.wikisource.org/zh-hant/釋名/卷二)、[Ctext释形体](https://ctext.org/shi-ming/shi-xing-ti/zh)（检索可见、直接展开失败）；[集成人事典卷14](https://zh.wikisource.org/zh-hant/欽定古今圖書集成/明倫彙編/人事典/第014卷)及[386册29配页](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_386_(1700-1725).djvu/29)数字转引。頰、頤、輔車、立人、承漿、距、項等，只据数字层，不认独立原书图像。见202。
+
+## S-505｜《周易注疏》夬九三经注疏的面權
+
+[阮元校刻本卷五数字录文](https://zh.wikisource.org/zh-hant/周易註疏_(阮元校刻本)/卷五)，夬九三，王弼注和孔颖达疏分别登记。仅义项证据，不作相术效验证据，未见本轮原刻图。见202。
+
+## S-506｜《经典释文》夬卦面權条与顴字
+
+[四库本卷二（二）数字录文](https://zh.wikisource.org/zh-hant/經典釋文_(四庫全書本)/卷02/2)夬传第五，頄音切、顴义及不同家说，面權下注字书作顴。未取本件影像，不以音切直接定其他版本字形。见202。
+
+## S-507｜《周易集解》卷九夬九三辑录注义
+
+[Ctext卷九](https://ctext.org/wiki.pl?chapter=412194&if=gb&remap=gb)第40–47段，翟玄颊间骨、王弼面顴，与S-505面權对读。简体显示与数字转录未核原刻，不据改五行大义。见202。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
