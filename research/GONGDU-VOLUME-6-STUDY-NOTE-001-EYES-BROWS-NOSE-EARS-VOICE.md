@@ -238,3 +238,5 @@
 2026-12-29 续校　[逐形核对五十条结语](RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md)。形克音一列在前五类为得、后五类为减，原段次也能复现方向。未见由程度词换算分数的定值。
 
 2026-12-29 续校　[秦本相鼻与陈氏三处解释](RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md)。前札所待陈本 216 原页已见。131 红燥与 234 枯燥、红赤躁绛分记。
+
+> 续211（2026-12-29）：本轮S-001-view178 115–118实见，目形图说至117第十二条，117红题转目相条解。早期摘要神轮坛、外紫应参数字与图像相容读神轮垣、外眦；内帝不作定字，第6条公开录文内赀，底本细字待高清。十二条并非12个互斥的现代解剖区。详[211](RESEARCH-NOTE-211-TWELVE-EYE-CLAUSES-AND-OBSERVATION-REFERENCE-LAYERS.md)。

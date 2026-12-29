@@ -55,3 +55,5 @@
 ## 九、1925年NLC本卷三第63页直接骨名见证
 
 PDF第63页（书内印刷第3页）已直接出现玉环骨、圆光骨、日月角骨、慕道／墓道骨、神佑骨、玉枕骨、文曲骨、品字骨、金骨、天柱骨、玉梁骨、驿马外驰骨、富贵骨等骨名。该页与《公笃相法》卷五骨相术语可进行直接对校；但不可将这些静态骨形描述与“辅角插天骨”路径混为一谈。详见research/RESEARCH-NOTE-026-1925-NLC-VOLUME-III-BONE-CHAPTER-PAGE63-TRANSCRIPTION-ANCHOR.md。
+
+> 续210（2026-12-29）：S-001-view178 103–114本轮全12幅核34式起止页，图版未见；6式驴/骢（繁驄）、16式簪/垒候选待高清，早期摘要保留沿革，不作定字。劝学网第一式附图可见但出处未明。详[210](RESEARCH-NOTE-210-THIRTY-FOUR-BONE-FORMS-TEXT-PAGE-AND-MISSING-PLATE-AUDIT.md)及新页次CSV。

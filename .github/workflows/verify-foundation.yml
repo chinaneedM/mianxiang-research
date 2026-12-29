@@ -70,3 +70,6 @@ jobs:
 
       - name: Verify Baoque historical term contexts
         run: python research/verify_baoque_term_witnesses.py
+
+      - name: Verify bone-form and eye-clause page spans
+        run: python research/verify_gongdu_bone_eye_page_spans.py
