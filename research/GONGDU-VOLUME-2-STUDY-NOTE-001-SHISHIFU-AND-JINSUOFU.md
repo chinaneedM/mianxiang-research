@@ -171,3 +171,5 @@
 - 对作者引用的历史人物、医学术语和“盛世／衰世”说法建立独立来源台账。
 
 2026-12-29 续校　[130 亲情、寒与陈氏拟改](RESEARCH-NOTE-130-COLD-TERMS-QINQING-AND-EDITORIAL-CONJECTURES.md)。S-001 第 38 页三见天，按上下文可校夭，印字照存。秦校二册 43–44 所见醉愁等在注文，陈本又入正文。47–48 两处疑字与秦校 73–74 分列。
+
+2026-12-29 续校　陈氏所驳的六类和题柳庄本不完全相同，[六害两组原字](RESEARCH-NOTE-133-LIUZHUANG-WULU-LIUHAI-AND-GONGDU-PARAPHRASE.md)。[袁氏父子和存目](RESEARCH-NOTE-135-YUAN-GONG-ORIGINS-AND-SIKU-CATALOGUES.md)。

@@ -34,3 +34,5 @@ S-195 两个短页点「查看完整内容」均到[同一长页](https://www.sh
 - [S-284 后人引文](https://tianma09.blogspot.com/2010/12/blog-post_07.html)明标卷一，问、答均作豐肩鵝行，答有肉背屍行。未附底本。S-146、196 又同署秦慎安、文明书局，不能拿相同校者的两种书与现代摘引投票决定清刻用字。
 
 下一次优先对读卷一「巨商」与「虎形五等」之间、卷二「问贵在额」与「三番回首」之间两段书影。每段分列正文、注文、机器读值。此处只讨论书中文字与解释，未据外形判断人的经济状况。
+
+2026-12-29 续校　S-197 已能翻到实页。见[卷二与卷三](RESEARCH-NOTE-136-XIANGLIHENGZHEN-TEN-FACE-TITLES-AND-SINGLE-PART-CLAIMS.md)、[卷九五露](RESEARCH-NOTE-137-WULU-THROAT-VOICE-AND-THE-SCOPE-OF-SHENLU.md)。此前未见正文只记旧进度。

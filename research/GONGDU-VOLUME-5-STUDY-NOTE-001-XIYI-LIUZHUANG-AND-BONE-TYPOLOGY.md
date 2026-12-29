@@ -180,3 +180,5 @@ PDF第105页第七式原文可辨为：“按第七图式。名为辅角插天�
 该式又称“山林骨”。必须将它视为骨相路径／骨势类型，而非卷一静态部位“辅角”或“山林”的单点定义。后续与其他版本比较时，分别记录路径起点、经过区域、终点和骨形状态，不把路径压成一个位置名称。
 
 完整跨卷坐标分析见research/RESEARCH-NOTE-024-GCA-001-SHANLIN-CROSS-VOLUME-COORDINATE-COMPARISON.md。
+
+2026-12-29 续校　陈氏所驳的六类和题柳庄本不完全相同，[六害两组原字](RESEARCH-NOTE-133-LIUZHUANG-WULU-LIUHAI-AND-GONGDU-PARAPHRASE.md)。[袁氏父子和存目](RESEARCH-NOTE-135-YUAN-GONG-ORIGINS-AND-SIKU-CATALOGUES.md)。

@@ -12,6 +12,7 @@
 - 2026-12-29 校卷八、九接缝及卷十三古事、成绩说与补遗。第 194 页两口、第 315 页堕谊、第 317 页一三三均保留原读。查札记 122–125。
 - 续查 216、219–239、241–242、250、253–255。三幅图 96 个字串约中心及七项引述的本件原字见 126–127。219–222 见图说未见对应图像。
 - 2026-12-29 续查 9、38、47–48、52、212–214、275–276、300。校天、亲情及毛、彩，重查水镜所举唐宋人。219–220 对唐氏重校图。见 128–130。
+- 2026-12-29 · 132–137 复核物理 9、46、60、212、214–216。陈氏转述、陈氏自解和对应传本逐项分列。
 - 当前已识别内容：
   - 目录涉及五官、四渎、十二宫、六府三才三停、五星、男女面痣、格推论、骨相图说、气色、纹相、寿夭、部位等多个模块
   - 卷一 9–10 批两说，卷二 32 批语明言至百会，卷五 105 另用「又有」。卷十 224、227–228 与卷十一 254 对天门的取段不同。详[064 天门分段及第七式](../research/RESEARCH-NOTE-064-GONGDU-SHANLIN-AND-BIANCHENG-INTERNAL-EVIDENCE.md)。
@@ -1018,6 +1019,8 @@
 - 证据等级：V1原书扫描图像见证。
 - 后校　[第 75 页](https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=75)书名《柳莊相法》，民国二十四年五月出版（1935），校阅者笑胡塗，出版者大達圖書供應社，发行人周健人。文件题名为《校正柳庄相法全编》。70–71 另核《秘傳口訣》。图中细字及馆藏号仍待核。
 
+- 2026-12-29 · S-102 续核（133）。大达本卷中[物理41](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_%E6%A0%A1%E6%AD%A3%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95%E5%85%A8%E7%B7%A8.pdf#page=41>)印二九内题《永樂百問》，[42](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_%E6%A0%A1%E6%AD%A3%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95%E5%85%A8%E7%B7%A8.pdf#page=42>)印三〇左末三行五露五反问答，[43](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_%E6%A0%A1%E6%AD%A3%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95%E5%85%A8%E7%B7%A8.pdf#page=43>)印三一接五小五极。实见书影。
+
 ## S-103｜光绪十五年《柳庄相法》相关本男女面痣图及卷下口诀
 
 - 扫描文件：NLC892-GBZX0301014460-272078《袁柳庄先生神相全编》二卷第一册。
@@ -1582,6 +1585,8 @@ NLC 15jh007760，[99042](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC
 
 NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_神相水鏡集_第1卷.pdf)、[43060](https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_神相水鏡集_第2卷.pdf#page=61)，93、62 页。文件题第1、2卷，实际下册卷三、四起。第二件 61 页刊记 1925 年 12 月，未与上册作同一馆藏号处理。
 
+- 2026-12-29 · S-172 续核（133）。43060 [物理3](<https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86_%E7%AC%AC2%E5%8D%B7.pdf#page=3>)印一题卷四《永樂百問》，[8](<https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86_%E7%AC%AC2%E5%8D%B7.pdf#page=8>)至[9](<https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86_%E7%AC%AC2%E5%8D%B7.pdf#page=9>)印六至七有十八贵相中的五岳、五官、五露，[41](<https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86_%E7%AC%AC2%E5%8D%B7.pdf#page=41>)至[42](<https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86_%E7%AC%AC2%E5%8D%B7.pdf#page=42>)印三九至四〇论五小、五极。实见原图，后段提取误读的「五露」不采。
+
 ## S-173｜神相水鏡集全編，平台题扫叶书房
 
 [SSID-13003387](https://upload.wikimedia.org/wikipedia/commons/1/19/SSID-13003387_神相水鏡集全編_卷1.pdf)，190 页，缺加载页 3、4。未以数字文件时间断刊年。图、文、歌在天仓一处存在分歧，见 065。
@@ -1589,6 +1594,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 ## S-174｜识典水鏡集 NA09068
 
 [卷一](https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uydj8233i)，第 2 图标识 1m6ydlr3fypfj，780 × 1000，和卷一录文分别核。图签邊城，歌文邊地。底版未定，见 065。
+
+- 2026-12-29 · S-174 续核（133）。[NA09068卷二](<https://www.shidianguji.com/book/NA09068/chapter/1m69uyiox5m2x>)第135行的两组五露，目、鼻、口、耳、声。第244、256行另见火形语境。卷二为数字录文，不与卷四问答混引。
 
 ## S-175｜神相全編正義，国文研
 
@@ -1682,6 +1689,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 | S-102 | 32 | 1280 × 1702 | 40a6cb8104f49a08020f3e45320a5aee46b156a017eb36e4d17e671d36560c61 |
 | S-102 | 46 | 1280 × 1683 | 528a8f60928a14942dad14c9f351d2dce71cb2501512f4cbc07549bc0dab3127 |
 
+- 2026-12-29 · S-189 续核（133）。文明书局本[物理57](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95.pdf#page=57>)印四一《十八上貴掛印封侯》，[73](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95.pdf#page=73>)印五七五露五反答，[149](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95.pdf#page=149>)印一三一左末行至[150](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95.pdf#page=150>)印一三二首六害眉句及六项。实见书影，「眉新親又」在此本确见。
+
 ## S-190｜加拿大国际风水命理研究中心《公笃相法（十七）》
 
 [卷八下](https://www.cafengshuinet.com/show_detail.php?id=2817)，第六章承浆后接第七章《气色断验秘诀》，第二组一至廿四。只核数字正文，不确定排印底本。
@@ -1726,6 +1735,10 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 - 2026-12-29 复核：[分类页](https://commons.wikimedia.org/wiki/Category:相理衡真)十册文件元数据，合计412页（未实测文件）；第一册第1页公开500px缩略图见092130，正文页及整PDF未能打开。封面已见，刊记未见。详089。
 
+- 2026-12-29 续核（136）。通过 Commons 分页实见第二册 [2 卷端](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page2-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)至[10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page10-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)，上栏十图见 [3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page3-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page4-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page5-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page6-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page7-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page8-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[9](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page9-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)。第三册 283728 [35 下栏《部位面圖補遺》](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/NLC892-GBZX0301011729-283728_相理衡真_十卷_第3冊.pdf/page35-500px-NLC892-GBZX0301011729-283728_相理衡真_十卷_第3冊.pdf.jpg>)。图题与上文相核，所称未读正文是此前情况。刊年据题录。
+
+- 2026-12-29 · S-197 续核（137）。天津图书馆[第九册 283794](<https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf>)著录清道光十三年刻，37 幅。实见[物理 2 卷端](<https://commons.wikimedia.org/w/index.php?page=2&title=File:NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf>)及[22 印二一](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf/page22-500px-NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf.jpg>)、[23 印二二](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf/page23-500px-NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf.jpg>)下栏《五露捷徑》《五露歌》，经 Commons 翻页取得 500 像素预览。总列喉结，分说结喉。目录年不代原刊记，其余册和同题后本仍分核。
+
 ## S-001-view178｜2026-12-29 页面服务返回件（访问标签，非独立来源编号）
 
 同名文件元数据仍报102386595字节；实际页面服务报178页，1、50–53、177–178可见，38与原始字节授权失败，52未提取可读文本。178转卷八第二章起首，非书终。52关键字亲情、相、推；177图题及四十五部位数与旧锚点相合。未获字节和指纹，不改变S-001实测338页及既有SHA-256，不另立出版版本。详088。无原文件或私有文件标识写入仓库。
@@ -1745,6 +1758,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 ## S-201｜《钦定古今图书集成》3185册艺术典637卷
 
 [第12页](https://upload.wikimedia.org/wikipedia/commons/8/89/NLC892-411999021002-92810_%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90_%E7%AC%AC3185%E5%86%8A.pdf#page=12)提取文字含银匙歌目标段；PDF截图失败。与S-150第62幅原图、S-193转录属同一汇编内容，不作独立传承计数。详090。
+
+- 2026-12-29 · S-201 续核（133）。[3185册物理9](<https://upload.wikimedia.org/wikipedia/commons/8/89/NLC892-411999021002-92810_%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90_%E7%AC%AC3185%E5%86%8A.pdf#page=9>)实见《麻衣金鎖賦》，版边《藝術典》第六百三十七卷相术部汇考七之七。右版末行「六害眉心親義絕」，秋月圆接左版右首还缺。只升级本页，未据此升级银匙歌第12页。
 
 ## S-202｜劝学网《公笃相法》卷十中、卷十一上
 
@@ -1964,6 +1979,8 @@ NLC511-027032013020557-10338 [第 68–69 页](https://upload.wikimedia.org/wiki
 
 [丛书集成初编本](https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=13) NLC416-06jh007408-1829，PDF 13–14 印七八，77 刊记民国二十八年十二月。另见 S-158 [16–17](https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=16)。禽兽句及成和子统论。重编次序不能直接上推。详 116、117。
 
+- 2026-12-29 续核（133、137）。[卷二物理 18 印十二](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=18>)小注在《金書寶印上篇》之前。五露齐全与神露分两句。
+
 ## S-254｜秦琼、李密与僧一行的史传时间
 
 《旧唐书》数字本[卷六十八](https://zh.wikisource.org/wiki/舊唐書/卷68)、[卷一](https://zh.wikisource.org/wiki/舊唐書/卷1)、[卷一九一](https://zh.wikisource.org/zh-hant/舊唐書/卷191)。传记与本纪互核，未据原刻。检验 S-252 所叙三人同场的条件，详 117。
@@ -2089,6 +2106,90 @@ NLC416-09jh000641-29518，[封面](<https://upload.wikimedia.org/wikipedia/commo
 ## S-284｜《天马行空》相学词典对《相理衡真》卷一的摘引
 
 [2010 年 12 月 7 日「豐肩鵝行」](https://tianma09.blogspot.com/2010/12/blog-post_07.html)引问答，[2011 年 8 月「肉背屍行」](https://tianma09.blogspot.com/2011/08/blog-post_18.html)转指前条。同一博客的引文与索引，未交代底本。只记现代引法，不增加古本证据。见 131。
+
+## S-285｜《隋书》永安郡麻城条
+
+[《隋书》卷三十一](<https://zh.wikisource.org/wiki/隋書/卷31>)，永安郡下麻城，录文 1298，信安与开皇十八年改名。用于上溯县名，不据此断同一县署延续不迁。见 132。
+
+## S-286｜两唐书黄州总条及麻城条
+
+[《旧唐书》卷四十](<https://zh.wikisource.org/zh-hans/舊唐書/卷40>)，录文 359、363，黄州与麻城县各记亭州省废，两条七、八年不同。[《新唐书》卷四十一](<https://zh.wikisource.org/wiki/新唐書/卷041>)同检黄州齐安郡，麻城条有元和三年省、建中三年复。均取数字录文。S-292 所见为方志引文，尚未对校唐书刻本。见 132。
+
+## S-287｜《太平寰宇记》卷一二四，黄州与麻城
+
+NLC403-312001056844-1081 配页[第 2 幅](<https://zh.wikisource.org/wiki/Page:NLC403-312001056844-1081_太平寰宇記_卷一百二十四.pdf/2>)黄州领县、[第 4 幅](<https://zh.wikisource.org/wiki/Page:NLC403-312001056844-1081_太平寰宇記_卷一百二十四.pdf/4>)麻城专条。配页录文作周大象元年置、唐元和元年三月并，需再核版叶，不能以录文独定年月。见 132。
+
+## S-288｜吴任臣《十国春秋》卷一一一地理表
+
+[卷一一一](<https://zh.wikisource.org/wiki/十國春秋/卷111>)第 346、384 行，吴、南唐黄州领县三，麻城注旧县。[四库本录文](<https://zh.wikisource.org/wiki/十國春秋_(四庫全書本)/卷111>)第 378 行同。清代追记，两个入口不重复计证。见 132。
+
+## S-289｜《宋史》黄州属县
+
+[《宋史》卷八十八](<https://zh.wikisource.org/wiki/宋史/卷088>)第 771 行，麻城治什子山。取县名与移治区别，未核原叶。见 132。
+
+## S-290｜《读史方舆纪要》黄州府麻城县
+
+[卷七十六](<https://zh.wikisource.org/zh-hant/讀史方輿紀要/卷七十六>)第 496 行。[香港中文大学汉语多功能字库相关条目](<https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/chinaPlaces.php?pid=080302000>)同书另一入口。并县后「寻复置」，未具体系年，麻秋筑城为转引。见 132。
+
+## S-291｜复旦历史地名查询，黄州属县
+
+[黄州 hvd_34389](<https://tgaz.fudan.edu.cn/tgaz/placename/hvd_34389>)，检索摘要见麻城县时段及黄州沿革注（3）（4），援引正史和《十国春秋》等，列为追索目录。未据县条 hvd_43530 原页定日。见 132。
+
+## S-292｜光绪《麻城县志》卷七《古迹考》麻城故城
+
+NLC403-312001075153-14666 [物理 1](<https://upload.wikimedia.org/wikipedia/commons/e/ea/NLC403-312001075153-14666_麻城縣誌_清光緒2年%281876%29_卷八.pdf#page=1>)实见。文件名卷八，正文卷之七，版心卷之七、古迹志城。左半引唐书地理志，跨栏可辨大中三年复置。年代依文件标识，不能由此直接改 S-286 的录文。见 132。
+
+## S-293｜光绪《麻城县志》卷十四《职官志》唐宋间表格
+
+NLC403-312001075153-9073 [物理 4，版心三](<https://upload.wikimedia.org/wikipedia/commons/9/91/NLC403-312001075153-9073_麻城縣誌_清光緒2年%281876%29_卷一十五.pdf#page=4>)实见。文件名卷一十五，版心卷十四。麻秋、史宁、唐栏县令与宋栏相对位置可核。以[《周书》卷二十八](<https://zh.wikisource.org/zh/周書/卷28>)和[《北史》卷六十一](<https://zh.wikisource.org/wiki/北史/卷061>)史宁传录文核东义州刺史所在时代。名表不全。见 132。
+
+## S-294｜麻衣道者的两种文献语境
+
+[《湘山野录》四库本全览](<https://zh.wikisource.org/zh-hant/湘山野録_(四庫全書本)/全覽>)第 238 行钱文僖公若水条，[《事实类苑》卷五十](<https://zh.wikisource.org/zh-hant/事實類苑_(四庫全書本)/卷50>)第 118 行明注前书。另核[《四库全书总目》浙本卷一一〇](<https://zh.wikisource.org/zh/欽定四庫全書總目_(浙本)/卷110>)第 178、182 行《正易心法》旧题与辨伪。笔记称谓、转引与易书署名分记，均限录文。见 132。
+
+## S-295｜《新刻袁柳庄先生秘传相法》五露与六害两段
+
+识典NA09051 [卷上](<https://www.shidianguji.com/zh/book/NA09051/chapter/1m69tr1ab4dft>)第425行十八上贵，第656行永乐百问，第736–742行五露五反、五小五极。[卷下](<https://www.shidianguji.com/book/NA09051/chapter/1m69tr47y7wvi>)第919行六害条，近卷终。上下卷同一书号，均为数字录文。题署、底版及作者归属另考，见133。
+
+## S-296｜识典《人相编》卷五及《神相全编》卷六《金锁赋》平行段
+
+[NA09052卷五](<https://www.shidianguji.com/book/NA09052/chapter/1m584rpttekgr>)与[SDZJ0174卷六](<https://www.shidianguji.com/book/SDZJ0174/chapter/1kf9mkqh9cqvu>)各有六害眉心亲义绝、秋月、害子语。前者沿S-089书号，后者沿S-034书号，均为补充章节定位，不添实体版本数。另比S-192、S-201。见133。
+
+## S-297｜《神相水镜集全编》卷二，SSID-13003388
+
+[提取入口59](<https://upload.wikimedia.org/wikipedia/commons/0/09/SSID-13003388_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86%E5%85%A8%E7%B7%A8_%E5%8D%B72.pdf#page=59>)及[60](<https://upload.wikimedia.org/wikipedia/commons/0/09/SSID-13003388_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86%E5%85%A8%E7%B7%A8_%E5%8D%B72.pdf#page=60>)，提取行632–635见五露论及目、鼻、口、耳、声两列。仅用于和S-174数字录文互校，未见该页书影，页锚不作纸本页号。见133。
+
+## S-298｜吴珫《三才廣記》NLC892-CBM1375-371618
+
+[文件说明](<https://commons.wikimedia.org/wiki/File:NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf>)，第 23 册，83 页，明抄本、11 行、平馆藏书，载卷十一至十六。文件历史标 23/33。[额部位检索入口](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf#page=9>)，提取行 271–296。已实见本件 500 像素宽书影 [8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf/page8-500px-NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf.jpg>)、[9](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf/page9-500px-NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf.jpg>)，第 9 页右半第 3、10 栏读数见 134。另看 11–13 的额、面段次及 [15 左半](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf/page15-330px-NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf.jpg>) 330 像素宽书影，见廣志卷之十二。未把抄本年代作刊年。与 S-299 合并为同源待核组，见 134。
+
+## S-299｜《三才廣志》NCL-08044 代管微片组
+
+[国图代管原平图古籍微片清单](<https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/Rare_Books_%26_Special_Collections%2C_National_Central_Library/國圖代管原平圖古籍微片>)，行 3481 列 072 文件。[同号 084 文件说明](<https://commons.wikimedia.org/wiki/File:NCL-08044_084_三才廣志.pdf>)署明吴珫，明蓝格钞本，数量 33，索书号 8044。该说明只用于同号书目。[072 文件额部位检索入口](<https://upload.wikimedia.org/wikipedia/commons/2/28/NCL-08044_072_三才廣志.pdf#page=35>)提取行 1627–1658。未见该页图像，不据检索页定叶次。见 134。
+
+## S-300｜姚广孝署《故承直郎太常寺丞柳庄袁先生墓志铭》
+
+《皇明文衡》卷一百，[识典篇次](<https://www.shidianguji.com/zh/book/NA11801/chapter/1m8o63lt6b09v>)。文渊阁四库全书 1374 册[793](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1374冊.djvu/793>)、[794](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1374冊.djvu/794>)、[795](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1374冊.djvu/795>)配页录文。未校，不作实见志石。见 135。
+
+## S-301｜《明史》袁珙传与鄞地
+
+[卷二九九](<https://zh.wikisource.org/zh-hans/明史/卷299>)袁珙、子忠彻，[卷四十四](<https://zh.wikisource.org/zh-hant/明史/卷44>)宁波府鄞县条。点校录文，籍贯、世居与受召地点分别核。见 135。
+
+## S-302｜浙本《钦定四库全书总目》卷一〇九及一一一
+
+[卷一〇九](<https://zh.wikisource.org/zh-hant/欽定四庫全書總目_(浙本)/卷109>)录文 218–282，十四目、各题下卷数、所据来源及小计。[卷一一一](<https://zh.wikisource.org/wiki/欽定四庫全書總目_(浙本)/卷111>)存目《古今識鑒》514–518。太清题署与辑书说明同查。分卷沿浙本，见 135。
+
+## S-303｜《钦定四库全书简明目录》卷十一与《星学大成》卷三十
+
+[简明目录](<https://zh.wikisource.org/wiki/欽定四庫全書簡明目錄_(四庫全書本)/卷十一>)416–461 行，《星学大成》三十卷，末计五十三。另查[卷三十](<https://zh.wikisource.org/zh-hant/星學大成_(四庫全書本)/卷30>)录文。目录小计与各项数值未据原图定误。见 135。
+
+## S-304｜《四库全书总目提要》存目《古今识鉴》页影
+
+NLC511-027032013020028-15178 [物理 86](<https://upload.wikimedia.org/wikipedia/commons/c/c2/NLC511-027032013020028-15178_四庫全書總目提要_第21卷.pdf#page=86>)，实见印八十二，卷册标二十一，子部术数类存目二，明袁忠彻编、父珙号柳庄、宣宗命采、景泰二年奏进。页中「象人賦一首」亦与提取字串不合。不同分册号不移作浙本卷号。见 135。
+
+## S-305｜Livia Kohn 论《神相全编》的材料来源
+
+“A Textbook of Physiognomy: The Tradition of the Shenxiang quanbian”, Asian Folklore Studies 45(2), 1986, pp. 227–258。[日本国立国会图书馆收录论文](<https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10208875>)，核提取行 755–786，印 241–242。作逐篇复勘的二手研究入口。见 135。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

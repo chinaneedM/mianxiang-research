@@ -53,3 +53,5 @@ S-174 卷三末附序给 116 增添了一条直接线索。第 500、503、507�
 - **相同书市题名。** S-277 上海益新书社《图书目录》封面民国十八年印（1929）。[85 末与 86 首](<https://upload.wikimedia.org/wikipedia/commons/8/83/NLC416-09jh000641-29518_益新書社圖書目錄.pdf#page=85>)相接，前列柳庄相法二本，后列水镜相法石印本装四本，定价一角五分，六折。前页另售相理衡真五本。这里能证明四字题名确用于售书。四本是装订单位，尚无作者、内题、行款可把它和四卷本对齐。S-195–197 所系陈钊《相理衡真》也不能由此移署到《水镜集》。
 - **近人改题与古代异书。** S-278 世界知识出版社 2010 年《水镜神相》题右髻道人著、金志文译注，目录保留水镜集序、约篇、问难、相外别传、增删百问，可归为现代译注线索。S-276《四库全书总目》卷一七四收元人元淮一卷《水镜集》，论其诗，排除。
 - **明代另本待证。** S-275《明史》卷九十八《艺文三》「已上星相」前见《古今识鉴》《麻衣相法》《人相编》。该卷录文检「水鏡、水鑑、水鑒、水镜、水鉴」无命中。另以「水鏡相法／水镜相法」「明刊」「司馬徽」「水鏡集」交叉检索，未取得明刻同题相书的原叶。清修史志非明代藏书全目。应继续找益新书目对应的四本石印书首尾，再查是否有明刊本实署司马徽。未获前保留这两处空缺。
+
+2026-12-29 续校　[麻衣县名](RESEARCH-NOTE-132-MAYI-MACHENG-PLACE-NAME-AND-COUNTY-OFFICE.md) · [柳庄五露六害](RESEARCH-NOTE-133-LIUZHUANG-WULU-LIUHAI-AND-GONGDU-PARAPHRASE.md) · [重眉左右](RESEARCH-NOTE-134-SANCAI-SHANLIN-ZHONGMEI-AND-FUJIAO.md) · [袁氏与四库](RESEARCH-NOTE-135-YUAN-GONG-ORIGINS-AND-SIKU-CATALOGUES.md) · [十字面](RESEARCH-NOTE-136-XIANGLIHENGZHEN-TEN-FACE-TITLES-AND-SINGLE-PART-CLAIMS.md) · [五露各说](RESEARCH-NOTE-137-WULU-THROAT-VOICE-AND-THE-SCOPE-OF-SHENLU.md)。

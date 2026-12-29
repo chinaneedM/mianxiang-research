@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "128–131 核陈本 9、38、47–48、52、212–214、275–276、300。水镜十名唐宋人对上九名，同页马进宝可断一层时限。唐氏重校本 117、120 实图，订《五色》至物理 89。陈氏拟改与他本分列。126–127 Actions 453 通过。",
-    "next_work_package": "WP-002P 接查卷十引书与旧说的根据。\n\n1. 复查陈本 9、46、212 的麻衣县令和麻城地望。214–215 对柳庄五露、六害的批评，先找柳庄本及平行问答的原页。\n2. 追山林早图、早刻水镜与银匙歌，核早本问答、图签和先后关系。先解决能拿到实页的未决条目。\n3. 只公开校勘记录和索引。S-001 不外传，不据书中文字推断个人，正式教学、临床和医美应用继续暂缓。"
+    "summary": "132–137 核麻衣县名、柳庄五露六害、明抄山林条、袁珙墓志及四库著录。天津本《相理衡真》实见卷二十图、卷三单断限制和卷九五露，陈列仅八个字面相合。128–131 Actions 454 通过。",
+    "next_work_package": "WP-002P 续查古书的题名、归属和陈公笃立论的对照范围。\n\n1. 检李淳风与一行题书、太清和大清神鉴所指、杂说三篇和柳庄杂论。\n2. 核第一册问答、第二册赋文与他本异读。回到陈本 217 的损失比较和古书分数，看哪些条件能复算。\n3. 书影只能用到已核页，不公开私人底本，不作个体推断。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "128–131 核陈本 9、38、47–48、52、212–214、275–276、300。水镜十名唐宋人对上九名，同页马进宝可断一层时限。唐氏重校本 117、120 实图，订《五色》至物理 89。陈氏拟改与他本分列。126–127 Actions 453 通过。",
+  "last_completed_work_unit": "132–137 核麻衣县名、柳庄五露六害、明抄山林条、袁珙墓志及四库著录。天津本《相理衡真》实见卷二十图、卷三单断限制和卷九五露，陈列仅八个字面相合。128–131 Actions 454 通过。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -188,7 +188,7 @@
     "《公笃相法》所说两种“俗本”是否属于《神相鐵關刀》刻本、五卷《麻衣相法》、十／十二卷《人相编》或《神相全编》不同版本，仍无直接原文／图版对应。",
     "六府起讫已对校1587、1602、18794与秦本，NA09052 的六府、人面总论还须核所据原页。",
     "1587年本和1925年《麻衣相法》均可断辅角二十、二十一。NA09052 所据安永七年原图的而陵等疑字仍待实核。",
-    "所见「辅角旁」指驿马，「山林在〔天〕倉之上」指天仓。山林直接系于辅角之侧、边城之上的原页仍待寻。",
+    "「辅角旁」曾指驿马。明抄 S-298 辅角左右为边地、重眉左右为山林，仍缺陈氏所说两种俗本明文。见 134。",
     "香港中文大学目录著录1887年上海授经山房成记藏板五卷本，与KABC所录1887年苏州校经山房三卷本卷数和刊刻机构不同；两者是否不同印本须取得原书牌记与图版核对。",
     "Ctext线上图书馆“同治本”《增释麻衣相法全编》两卷数字文件是否对应NCL 1873年五卷本尚未确认，须下载并核对卷目、序文和图版。",
     "《术藏》目录所列1882年京都文兴堂五卷本是否对应NCL 1882年《增释麻衣相法全编》记录尚未确认。",
@@ -291,7 +291,7 @@
     "卷十 241 图三项未见单列签，242 命官、浊阙、玄武与分条有异。244、264 同引太阳，颜色限定不同。",
     "《银匙歌》S-001 第 52 页亲情、相、推已核。亲情可指亲属，前两字未必异义。鸡有内外证，相、擡之先后与文法未决。相理衡真 1925 本两段只定位检索文字，待原图。见 130–131。",
     "S-001 338 页原件已核同指纹。088 的 38、52、193–194、223、239、253 均已核。服务旧视图 178 页字节不明，不断为另一版本。",
-    "S-197天津图书馆1833《相理衡真》著录及第一册封面已见，正文和刊记未验；S-198多馆藏候选、S-199北大书目提取与第三方册数／责任者冲突待原始目录及书影，见089。",
+    "S-197 天津图书馆本已见第二册十字面、第三册部位面图补遗、第九册五露，刊记和 198–199 版本关系待证。见 136–137。",
     "亲情亦见 S-146。第 47 页气寒与 275 神带寒均用不愁似愁，重分缘由待查。见 130。",
     "092、126–127：250 已核两颧，前卫、命宫、天真等跨篇界线未定。239 中勾陈未见独签，机枢暂疑。223 鼻翼图右与正文膈膜待校。",
     "GCA-012：商务缩印本《五色》实在物理 89，唐重校 116 注释下极为阙下。陈本 220 反驳的具体范围未明。见 129。",
@@ -314,7 +314,9 @@
     "115–119：S-001 实见 53–58，眊与耗、体与礼存异，陈氏所据简本及第五法取舍待核。1925 水镜五来正文实见，清早刻待核。秦琼问答若指张遂则年代不合。敦煌 P.3390 子题、P.2572 尾题原图及明刻目标叶待验。",
     "122–125：晋阳与晋盗故事的中间文本未明，194 口疑日、315 堕谊疑应证、317 第一个第三疑第二均待早印。成绩说未见独立样本或命中分母。",
     "GCA-021：清初马进宝故事可约束所在文字层，四册《水镜相法》与四卷《水镜集》是否同书仍未定。赵普、马超及三才九流待核。",
-    "GCA-022：陈氏寒滞和形厚拟改待早本支持。形彩可作让步句，秦本另有面大眉寒，见 130。"
+    "GCA-022：陈氏寒滞和形厚拟改待早本支持。形彩可作让步句，秦本另有面大眉寒，见 130。",
+    "132–135 麻衣县名与别传未证，五露、六害所据传本待考。《星学大成》十、三十与总计五十三须核目录原叶。",
+    "136–137 天津本王、圆两图与陈列日、月不能强配。陈氏所引五露同列眉、眼神光等条件的传本未定。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -487,7 +489,13 @@
     "research/RESEARCH-NOTE-128-SHUIJING-NAMES-LAYERS-AND-DATING.md",
     "research/RESEARCH-NOTE-129-TANG-TWO-FIGURES-AND-LINGSHU-WUSE-PAGE-CORRECTION.md",
     "research/RESEARCH-NOTE-130-COLD-TERMS-QINQING-AND-EDITORIAL-CONJECTURES.md",
-    "research/RESEARCH-NOTE-131-XIANG-LI-HENG-ZHEN-TWO-PASSAGES-AND-SHI.md"
+    "research/RESEARCH-NOTE-131-XIANG-LI-HENG-ZHEN-TWO-PASSAGES-AND-SHI.md",
+    "research/RESEARCH-NOTE-132-MAYI-MACHENG-PLACE-NAME-AND-COUNTY-OFFICE.md",
+    "research/RESEARCH-NOTE-133-LIUZHUANG-WULU-LIUHAI-AND-GONGDU-PARAPHRASE.md",
+    "research/RESEARCH-NOTE-134-SANCAI-SHANLIN-ZHONGMEI-AND-FUJIAO.md",
+    "research/RESEARCH-NOTE-135-YUAN-GONG-ORIGINS-AND-SIKU-CATALOGUES.md",
+    "research/RESEARCH-NOTE-136-XIANGLIHENGZHEN-TEN-FACE-TITLES-AND-SINGLE-PART-CLAIMS.md",
+    "research/RESEARCH-NOTE-137-WULU-THROAT-VOICE-AND-THE-SCOPE-OF-SHENLU.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -515,7 +523,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。已至札记 131，GCA-001–022 逐项追版本、古义和引证层。卷十 212–215 仍有未核批评。",
+    "WP-002P": "进行中。GCA-023–027 加入地名、名物、计数、书目与单断的反例，GCA-001 续核明抄名位。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
