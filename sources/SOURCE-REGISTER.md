@@ -240,6 +240,8 @@
 
 续221：本轮卷一9、10受限视图与数字录文第二、五、六、七、九、十条相容；第九明确运限左右、气色上下。作为辅助转录，不计新古本。
 
+续222–223：卷一十二宫第三条右损父左损母数字文与本轮13视图相容；网页十二宫图及六曜图图像链接本轮访问失败。偏斜条件不等于单侧部位。
+
 ## S-021｜《钦定古今图书集成》艺术典卷632：六府、三才、三停异说
 
 - URL: https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第632卷
@@ -1841,6 +1843,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 [同页两章](https://www.diancangwang.cn/xuanxuewushu/14e94f0e3908/32c6cfee0a11.html)，第六章后接第十章同题。与 S-186 章号、十七两眉句同读，暂不作独立证据。
 
+续223：本轮同一数字入口L107第六章二十俞门、L133秘诀十命门，未定原字；193本轮未见图，不计新版本。
+
 ## S-192｜《神相全编·银匙歌》数字读法
 
 [金鎖賦附银匙歌](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90wfkz8euc)、[单篇入口](https://www.shidianguji.com/book/HY1392/chapter/1mb90wfkz8rhg)。同书入口，不作两本；亲戚檯／台、雨中鷄／鸡，图像待核。见 086。
@@ -1927,6 +1931,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 续221：本轮实见6、9–10、125、132、177六幅，仍报178页；6及177微字不重新定字，9–10、125、132正文核阴阳用途参照、华盖、边城驿马、年上寿上与井灶整体释名。未恢复原文件字节，不提交私有图像。
 
+续222–223：本轮实际返回6、12–16、125、131–132、135、177共11幅。125及131–132正文侧别可辨；6、16、177微字不逐字重定。13偏斜短语保留原语境。未恢复原件字节，不提交私有图像。
+
 ## S-198｜《相理衡真》早刻馆藏目录线索组
 
 [1833善成堂国图](https://www.guoxuedashi.com/shumu/778717dp.html)、[1850国图](https://www.guoxuedashi.com/shumu/722812mx.html)、[道光国图](https://www.guoxuedashi.com/shumu/818041os.html)、[1833上图](https://www.guoxuedashi.com/shumu/gj-1884514rh.html)、[1833陕图](https://www.guoxuedashi.com/shumu/gj-857011lz.html)、[1833吉林宝庆经纶堂](https://www.guoxuedashi.com/shumu/gj-2580493ef.html)、[1833民族图](https://www.guoxuedashi.com/shumu/885885cy.html)、[清北大宝庆经纶堂](https://www.guoxuedashi.com/shumu/3232730un.html)。第三方目录，非馆藏原页。八条候选的册数与版次详089；不能当八种独立文本。
@@ -2010,6 +2016,8 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 ## S-215｜《公笃相法》卷六鼻相条解与卷十鼻部三种归属
 
 2026-12-29 页面服务实际返回用户文件131页图像、报178页，题鼻相条解，肾窍属水和四窍说可见；记为S-001-view178，不作独立出版版本。 [Ctext卷六续49条](<https://ctext.org/wiki.pl?chapter=518750&if=en>)、[卷六转录](<https://xh.yi958.com/qszk/8143>)、[公开PDF131](<https://vr-d.com/pdf-file/%E9%9D%A2%E7%9B%B8%E6%89%8B%E7%9B%B8%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=131>)文字层相应，公共PDF截图失败。[Ctext卷十12条](<https://ctext.org/wiki.pl?chapter=289094&if=en>)搜索摘要可见五部丹经列名与皆云概述，展开访问失败；216原页未见。详098–099。
+
+续223：本轮131–132视图复见兰台左鼻孔、廷尉右鼻孔分别称井灶，及井灶即两孔；数字卷六续52–59条相容，不赋井与灶各自侧别。
 
 ## S-216｜《参同契》经文及不同注本数字对照
 
@@ -2182,6 +2190,8 @@ NLC511-027032013020557-10338 [第 68–69 页](https://upload.wikimedia.org/wiki
 续218：本轮实见1939丛书集成初编本[物理19–20](https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=19)、[22](https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=22)、[24–26](https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=24)，印13、14、16、18、19、20。印20天子巷后有顿号；印19家食后商旅另句；印14地阁后頦頥连文。印16中正輔骨与四库輔角分存。物理21、23截图失败。未下载整文件或取新指纹，详218。
 
 续220：本轮重试物理21、23截图失败；印13–20等已见原页沿用218记录，不重新计数。
+
+续222：本轮重试物理21、23截图失败，既有218/220图像记录不变。
 
 ## S-254｜秦琼、李密与僧一行的史传时间
 
@@ -3397,6 +3407,10 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-526｜守山阁丛书第65册《太清神鉴》另一扫描PDF文字层
 
 [SSID-12480132 第65册卷二入口](<https://upload.wikimedia.org/wikipedia/commons/d/d3/SSID-12480132_%E5%AE%88%E5%B1%B1%E9%96%A3%E5%8F%A2%E6%9B%B8_65.pdf#page=33>)，本轮检索提取层426–435总题与中央13，494輔角、537交友、558輔骨、703商旅、707–719承浆六及天子巷；提取含大量疑字。截图尝试失败，目标实际物理页、版本身份及文件指纹未核，不与S-525计为独立古刻或本轮亲见原图。见220。
+
+## S-527｜《公笃相法》卷九侧别用词及现代解释的数字旁证
+
+[法海经藏卷九断富捷法](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/19/)及[劝学网](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf19.html)同见左兰台、右兰台；S-194公开PDF物理198提取层相容。[现代原文与白话页面](https://libokang.com/zh-hans/classics/mianxiang/gongdu-s-methods-of-physiognomy/)卷九首条原文保留两口角，白话作日角并有编者按；解释不是旧本原字。数字入口来源链未证，不计独立古本或原页。公开PDF198、209截图失败。见223。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

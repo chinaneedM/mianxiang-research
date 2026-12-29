@@ -88,3 +88,6 @@ jobs:
 
       - name: Verify Ta Qing witness variants and purpose-specific axes
         run: python research/verify_taiqing_variants_and_gongdu_axes.py
+
+      - name: Verify historical text and viewer side witness layers
+        run: python research/verify_gongdu_side_witnesses.py
