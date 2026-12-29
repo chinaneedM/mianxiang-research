@@ -8,7 +8,7 @@ def verify():
     with (base / "GONGDU-SIX-FU-ENDPOINT-WITNESSES-R1.csv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f))
     ids = {r["编号"]: r for r in rows}
-    assert len(rows) == 15 and set(ids) == {f"F{i:02d}" for i in range(1, 16)}
+    assert len(rows) == 17 and set(ids) == {f"F{i:02d}" for i in range(1, 18)}
     ledger = (base.parent / "sources" / "SOURCE-REGISTER.md").read_text(encoding="utf-8")
     sources = set(re.findall(r"^## (S-\d{3})｜", ledger, re.M))
     for r in rows:
@@ -28,6 +28,9 @@ def verify():
     assert "待高清" in ids["F10"]["关系及限制"]
     assert "重取失败" in ids["F06"]["关系及限制"]
     assert all(ids[f"F{i:02d}"]["证据层"].startswith("前次原图") for i in range(1,10))
+    assert ends("F16") == ends("F02") and ids["F16"]["证据层"] == "数字录文"
+    assert ends("F17") == ends("F13") and ids["F17"]["证据层"] == "数字录文"
+    assert "F02" in ids["F16"]["关系及限制"] and "F13" in ids["F17"]["关系及限制"]
     return len(rows)
 
 if __name__ == "__main__":

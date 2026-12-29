@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "203–204 追回054/065/066既有原页记录，统一15条六府端点见证：1587肩、1602額、明刻18794肩、1756肩，1807正义栏上报告旧肩/閣而改正文虎耳/庫；现代肩→颊译释与古籍异文分层。S-150幅22缩图本轮复见，高清仍待。秦简书证据张显成论文提取及战国策、说文字书旁证，权/颴/颊分层。202 CI #476成功。",
-    "next_work_package": "WP-002P：继续原页及历史名物审计，先查已核证据索引避免重复。\n1. 六府端点以203及054/065/066的明确原页与校记为基础；优先核1602额骨、1807正义幅49校记、集成473册22幅高清及明刻神相全编卷二；补证腮骨底本，不以转录数量定字。\n2. 查秦简法律答问88简图及整理释文、《经典释文》卷二、《说文》页部、方言释名目标原图，再回五行大义卷五權、颐/头/顶。重试S-425、S-158、S-320、S-469物理65及五行精纪物理105；维持证据等级。\n3. 继续S-001原页、四库卷108和燕山初集305-0297官方馆目正文。WP-002P不冻结。"
+    "summary": "205–206 核1602額骨数字旁证与054旧原图相容、上府/上輔及中府/中輔异读；六府索引加两条数字见证不计新古本。实见S-253太清1939排印卷五物理62–63印56–57、卷六物理72印66，眉间/鼻准/頦及又云身三停；9条语境和字面端点链核验。203–204 CI #477通过。秦校、哈佛1602、1807正义及集成3182目标图本轮仍受限。",
+    "next_work_package": "WP-002P：继续三停、六府和头面名物的原页审计。\n1. 优先取四库太清卷五頰/頦目标原图、秦校92/106、集成631/633目标原图及明刻神相全编前三卷；比较上下辅/府、面三停与身三停的语境，不从字面链推几何连续。\n2. 核1602額骨、1807正义幅49、集成473册22幅高清；补证腮字底本；查秦简法律答问88及经典释文、方言释名等版本原图。回五行大义卷五、S-425、S-320、S-469物理65及五行精纪105。\n3. 继续S-001卷一15及311–314、四库108和燕山初集305-0297；若原图仍受限保持证据层。WP-002P不冻结。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "203–204 追回054/065/066既有原页记录，统一15条六府端点见证：1587肩、1602額、明刻18794肩、1756肩，1807正义栏上报告旧肩/閣而改正文虎耳/庫；现代肩→颊译释与古籍异文分层。S-150幅22缩图本轮复见，高清仍待。秦简书证据张显成论文提取及战国策、说文字书旁证，权/颴/颊分层。202 CI #476成功。",
+  "last_completed_work_unit": "205–206 核1602額骨数字旁证与054旧原图相容、上府/上輔及中府/中輔异读；六府索引加两条数字见证不计新古本。实见S-253太清1939排印卷五物理62–63印56–57、卷六物理72印66，眉间/鼻准/頦及又云身三停；9条语境和字面端点链核验。203–204 CI #477通过。秦校、哈佛1602、1807正义及集成3182目标图本轮仍受限。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -348,7 +348,8 @@
     "集成473册22幅已定位六府图及下二府目标行，缩图细字未最终裁定肩/腮；23幅两套范围及年龄字序已定位。方言古义近义不等于相书区域完全同一，需底本原图与语境。",
     "相秘决昆仑權有周易注疏、经典释文、周易集解数字释义旁证，仍须卷五多刊本原图、左右与区域范围验证；釋名词义非相书坐标证据。",
     "六府异文须合读054/065/066/203：既有原图记录1587肩、1602額、1807正义明校虎耳/库；腮读目前仅数字旁证，现代颊译不计古籍，集成高清与最早底本待证。",
-    "秦简顴/頰用例目前据张显成论文数字提取，原简88图像及整理版释文未取，不能以词义旁证裁定相书几何边界。"
+    "秦简顴/頰用例目前据张显成论文数字提取，原简88图像及整理版释文未取，不能以词义旁证裁定相书几何边界。",
+    "太清丛书集成初编本印56原图下止頦，四库维基数字作頰，秦校提取須待原图；三停/三府/身三停字面端点链不等于几何连续，明刻及公笃15页待校。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -594,7 +595,9 @@
     "research/RESEARCH-NOTE-201-CHIN-TERMS-FANGYAN-AND-REGION-EQUIVALENCE.md",
     "research/RESEARCH-NOTE-202-SHIMING-QIAN-MIAN-QUAN-AND-YI-CROSS-REFERENCES.md",
     "research/RESEARCH-NOTE-203-SIX-FU-ENDPOINT-WITNESS-AND-EDITORIAL-CHANGE-INDEX.md",
-    "research/RESEARCH-NOTE-204-QUAN-QUAN-AND-JIA-LEXICAL-ATTESTATIONS.md"
+    "research/RESEARCH-NOTE-204-QUAN-QUAN-AND-JIA-LEXICAL-ATTESTATIONS.md",
+    "research/RESEARCH-NOTE-205-SIX-FU-E-BONE-AND-THREE-FU-LABEL-VARIANTS.md",
+    "research/RESEARCH-NOTE-206-FACE-AND-BODY-THREE-STOPS-SCAN-AND-REFERENCE-GRAPH.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -622,7 +625,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-001至039分题；203追回054/065/066证据及正义明校，204扩展古义旁证，六府端点表15条；原图重取、底本与实际区域待证。",
+    "WP-002P": "进行中。GCA-001至039分题；205六府端点旁证、206太清卷五及六三个原页与三停9语境；古刻与几何语义待证。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

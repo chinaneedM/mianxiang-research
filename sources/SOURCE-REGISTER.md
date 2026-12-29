@@ -1014,6 +1014,8 @@
 - 证据等级：V4数字文本见证。
 - 限制：数字文本不替代原书扫描；卷一图版、卷二释义须按子文本分层，不可先验视为统一术语系统。
 
+续205：卷一SDZJ0632《六府论法》明确下二府額骨至地閣，与S-097物理44右054旧原图记录相容；三才三停前段上輔、中府、下輔。此次S-097整册与缩图访问失败，不作本轮图像或独立古本。
+
 ## S-099｜NLC 1925年《神相全编》六册五十二卷原始扫描
 
 - 题名：《神相全编》。
@@ -1610,6 +1612,8 @@
 
 - 2026-12-29 · S-158 续核（181）。秦慎安校《太清神鉴》[4](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=4>) 原序，[13](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=13>)、[14](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=14>) 卷一《神秘论》形体及双行注，[54](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=54>)、[55](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=55>) 卷三五藏所生，[59](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=59>) 五形本色及五色得地，[60](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=60>)、[61](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=61>) 黄色出没，[62](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=62>) 赤色出没，[65](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=65>)、[66](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=66>) 紫色出没、紫色吉凶歌，[68](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=68>) 卷三末，[69](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=69>)、[70](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=70>)、[71](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=71>) 卷四《论形》《五形》。各幅按同一文件计数，卷内印页另起。
 
+续206：[物理92](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=92>)提取层论面部末字作須，[106](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=106>)三停后明见身三停；本轮两目标截图均失败，須不认作实物字形。
+
 ## S-159｜台北 06582《神相全編》
 
 - [文件著录](https://commons.wikimedia.org/wiki/File:NCL-06582_神相全編.pdf)，306.5 06582，明末叶坊刊，十二卷六册。[扫描 581 页](https://upload.wikimedia.org/wikipedia/commons/1/14/NCL-06582_神相全編.pdf#page=142)。
@@ -2149,6 +2153,8 @@ NLC511-027032013020557-10338 [第 68–69 页](https://upload.wikimedia.org/wiki
 
 - 2026-12-29 · S-253 续核（181）。《丛书集成初编》本 [43](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=43>) 印三七《赤色出没》囚秋死冬，[46](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=46>) 印四〇《紫色出没》及次题。两处均见原图。
 
+续206：本轮实见同一丛书集成初编本[物理62](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=62>)、[63](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=63>)卷五印56–57，论面部眉間、鼻準、準人中至頦，跨页续至论眉部；[物理72](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=72>)卷六印66，三停后明确又云身三停。PDF截图原页确认，未下载整文件或计算新指纹。
+
 ## S-254｜秦琼、李密与僧一行的史传时间
 
 《旧唐书》数字本[卷六十八](https://zh.wikisource.org/wiki/舊唐書/卷68)、[卷一](https://zh.wikisource.org/wiki/舊唐書/卷1)、[卷一九一](https://zh.wikisource.org/zh-hant/舊唐書/卷191)。传记与本纪互核，未据原刻。检验 S-252 所叙三人同场的条件，详 117。
@@ -2447,6 +2453,8 @@ CiNii [BA7470040X](<https://ci.nii.ac.jp/ncid/BA7470040X>)、[BD0510622X](<https
 本次另复用 S-158 秦慎安校勘本原图，[物理 2](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=2>)题字，[17–18](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=17>)四民、贫贱与寿夭，[33](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=33>)外男，[40–42](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=40>)三辅学堂，[57](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=57>)家舍。印页随卷另起，与西安抄本页码各记。
 
 续198：[四库卷二](https://zh.wikisource.org/zh-hant/太清神鑑_(四庫全書本)/卷2)第128–131行五岳、四渎、五官六府，目淮口河、頷/顴、目上/辅角/颧骨；S-158秦校物理38印16的提取有頰及輔頰，截图失败。见198。
+
+续206：[四库卷五数字录文](https://zh.wikisource.org/zh-hant/太清神鑑_(四庫全書本)/卷5)117行末端頰，与S-253印56实见頦不同；全览241行卷六另有身三停。四库目标抄本原图未取。
 
 ## S-320｜四库本《太清神鉴》卷一《袖里金》夹注及卷二《杂说》三篇
 
@@ -3234,6 +3242,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [识典SDZJ0174四渎](https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfinb0bae)目河口淮；[HY1392六府论法](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90w1l6jyn8)下二府肩骨至地阁；[SDZJ0174十观](https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfcez9icm)三停原词及上停长少年忙、下停长老吉祥；[CSSG068卷一网页](https://www.shidianguji.com/zh/book/CSSG068/chapter/1kxrl92qnfghe)载五岳、四渎、六府等，对应S-319四库卷二128–134行。网页篇次与卷端分存，不能按同题认原图。见198。
 
+续205：[HY1392三才三停论](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90w1l6kbac)上輔、中府、下輔，与S-098相合；不可据字词差异径定独立空间体系。
+
 ## S-499｜《针灸甲乙经》卷一五脏六腑官数字录文
 
 [维基文库卷01](https://zh.wikisource.org/wiki/針灸甲乙經/卷01)五脏六腑官第四；五官鼻、目、口唇、舌、耳与五脏旧配属。仅历史术语对照，不当作现代医学或临床证据。未见本轮原书图。见199。
@@ -3289,6 +3299,18 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-512｜铁关刀归来、颐及颧权数字旁证
 
 [维基神相铁关刀](https://zh.wikisource.org/zh-hant/神相鐵關刀)辨相面刻误秘旨及[Ctext卷二](https://ctext.org/wiki.pl?chapter=701246&if=gb&remap=gb)提取131–137段（直接展开失败），归来句颧骨、腮骨、地阁骨；两颐凹及颧、权用字。只作数字语义证据，版本、卷端和原页待核，不替其他相书校字。见204。
+
+## S-513｜《集成》卷631、633三停分篇及国图第3182册
+
+[卷631数字录文](https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第631卷)十观及825行面三停；[卷633](https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第633卷)相面、二卷三停先见小注；[识典SDZJ0174面三停](https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktffhoooxf)。[NLC892-411999021002-92796第3182册PDF](<https://upload.wikimedia.org/wikipedia/commons/4/43/NLC892-411999021002-92796_欽定古今圖書集成_第3182冊.pdf>)提取层1277–1285行及印一之五十七，截图失败（物理10、59候选），未据提取定目标物理页或字形。不重复计汇编或独立传承。见206。
+
+## S-514｜《太清神鉴》卷五、卷六平行数字录文
+
+[识典SK1613卷五](https://www.shidianguji.com/zh/book/SK1613/chapter/1m12i0dfxhb8a)、[CADAL01036331卷五](https://www.shidianguji.com/zh/book/CADAL01036331/chapter/1l3e36lij4utc)论面部末字頦，与S-253本轮印56图像相容；[CADAL08000354卷六](https://www.shidianguji.com/zh/book/CADAL08000354/chapter/1lab58ouazt48)三停后一段明称身三停。各底本关系未证，数字层不计本轮新原书影像。见206。
+
+## S-515｜《鬼谷子相法全书》六府及三才三停现代数字旁证
+
+[三清网站](https://sanqing.com.tw/en/鬼谷子相法全書/)六府下二府腮骨至地阁，三才三停三段均作輔；与S-501高度近似，底本不明，不计独立古本。见205。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

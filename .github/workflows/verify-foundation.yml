@@ -64,3 +64,6 @@ jobs:
 
       - name: Verify six-fu endpoint evidence layers
         run: python research/verify_six_fu_endpoint_witnesses.py
+
+      - name: Verify historical three-stops reference schemes
+        run: python research/verify_three_stops_schemes.py
