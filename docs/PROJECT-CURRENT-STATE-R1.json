@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "196 核佐藤实2022论文印552、554–555原图及京都、识典五行大义卷五录文；两早期相书引文五岳异位，论文原图颐、六律与提取头、八卦分层；S-467书名及钟武隶/謙不混并。194–195 Actions #471成功。古籍卷五目标图像仍受限。",
-    "next_work_package": "WP-002P：继续早期相书源流与核心部位的原页审计。\n1. 优先取 S-469卷五物理115–117及佚存叢書本卷五原页，核左慈相决、相秘决题名和颐/头/顶、权、六律；核S-492印556及564注8–9；另查月波洞中记、太清神鉴五岳原文与图，分版本与侧后位置。\n2. 继续核五行精纪物理105木休/木囚及五行大义解释段异本；不合并卜筮四季十八日与季夏六月。\n3. 重试S-001补遗原页、四库卷108与燕山初集305-0297官方馆目原书图；不可获得的证据保留等级，不因一项阻塞停止独立任务。阶段验收后自动衔接。"
+    "summary": "197 重核佐藤实2022论文印552、554原图及印564注8–9文字，确认观相秘决→相秘决、头→颐为作者校改；纠正196钟武謙及本轮提取差异的肯定表述。新增NDL 1699元禄本pid14488304正式公开目录，1799、1804、1882、1899候选分列。196 Actions #472成功；旧刊原图仍未取。",
+    "next_work_package": "WP-002P：继续五岳四渎、三停六府、五官五候的跨书原义研究。\n1. 核月波洞中记河岳、太清神鉴、神相全编相应篇，分别记录頥/順、頷、頦与眼口四渎倒置，六府及三停不同空间层。\n2. 核五行大义卷三论配藏府原页及甲乙经五官与相书五候，区分鼻人中、其他脏腑对应和后世官名；核1699旧刊图像及卷五校记仍未决。\n3. 继续五行精纪、S-001、燕山初集和四库卷108原页取证；若图像仍不可得，保持证据等级。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "196 核佐藤实2022论文印552、554–555原图及京都、识典五行大义卷五录文；两早期相书引文五岳异位，论文原图颐、六律与提取头、八卦分层；S-467书名及钟武隶/謙不混并。194–195 Actions #471成功。古籍卷五目标图像仍受限。",
+  "last_completed_work_unit": "197 重核佐藤实2022论文印552、554原图及印564注8–9文字，确认观相秘决→相秘决、头→颐为作者校改；纠正196钟武謙及本轮提取差异的肯定表述。新增NDL 1699元禄本pid14488304正式公开目录，1799、1804、1882、1899候选分列。196 Actions #472成功；旧刊原图仍未取。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -341,7 +341,8 @@
     "四库卷108数学定义数字录文已核、目标页图像访问失败；清末数学名词表原件未读，陈氏数学的局部词义及全书同异、直接承袭来源仍待原页与上下文审查。",
     "S-469五行大义印27所畏为死、所尅为囚与表列在固定当王主语读法下10格不合；原书异本与主语转换、传抄颠倒的竞争解释待证。",
     "五行精纪长夏木休/木囚数字异文，NLC抄本第一册物理105提取文字作囚，原图访问失败；保留原读。",
-    "五行大义卷五左慈相决及相秘决五岳配置、颐/头/顶、权、六律原页待核；佐藤实2022印554原图与数字提取有实质差异，印564校记目标图未取，作者归属须独立证据。"
+    "五行大义卷五左慈相决及相秘决五岳配置、颐/头/顶、权、六律原页待核；佐藤实2022印554原图与数字提取有实质差异，印564校记目标图未取，作者归属须独立证据。",
+    "197 新增NDL元禄12本特2-1453、pid14488304及父pid14486667，正式目录公开但阅读器/manifest不可取；1799、1804、1882、1899各本具体原页待核。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -579,7 +580,8 @@
     "research/RESEARCH-NOTE-193-HISTORICAL-SHU-XUE-AND-ARITHMETIC-CLAIMS.md",
     "research/RESEARCH-NOTE-194-EARLY-FIVE-RELATIONS-AND-REVERSED-CLAUSE-IN-WUXING-DAYI.md",
     "research/RESEARCH-NOTE-195-CHANGXIA-MU-QIU-AND-MU-XIU-IN-WUXING-JINGJI.md",
-    "research/RESEARCH-NOTE-196-EARLY-FIVE-PEAKS-SIX-FU-AND-SATO-READING-LAYERS.md"
+    "research/RESEARCH-NOTE-196-EARLY-FIVE-PEAKS-SIX-FU-AND-SATO-READING-LAYERS.md",
+    "research/RESEARCH-NOTE-197-SATO-EMENDATIONS-AND-GENROKU-EDITION-CATALOG.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -607,7 +609,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-001至039分题；194–195休王原页已核；196早期五岳、六府引文和论文提取误字分层；古籍卷五原图、补遗及燕山正文待证。",
+    "WP-002P": "进行中。GCA-001至039分题；196–197早期相书引文及主动校改已分层；元禄本官方目录已取，古籍卷五原页未取。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

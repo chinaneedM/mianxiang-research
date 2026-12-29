@@ -3188,6 +3188,8 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 
 续196：印554原图⑦读頤、六府従六律，而本轮网页提取作頭、八卦；印555释读下颌、六律。印552有鍾武謙，与S-467既有读法不合，未据改原书。印556表及印564注8–9截图失败，数字提取不代原图。见196。
 
+续197：复见物理1、3（印552、554）原图，当前PDF文字层31、33行作鍾武隷，206–211行作頤、六律，故撤回196「鍾武謙」差异的肯定结论，本轮提取未重现头、八卦异常。印564注8–9文字层1098–1101明确报告底本觀相秘決、頭，作者据诸本改相秘決、頤；注11记眼口四渎互换。印556及564目标截图仍失败，注释只核文字层。未改历史引文，见197。
+
 ## S-493｜五行大义卷五左慈相决、相秘决引文数字对读
 
 [京都大学卷五](<https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_05_g.html>)、[识典CADAL02094362](https://www.shidianguji.com/zh/book/CADAL02094362/chapter/1meo7mxtrv31v)、[识典佚存叢書](https://www.shidianguji.com/zh/book/NGJ89241200000497723703/chapter/1lqy6kx96gppu)、[识典CADAL01025957](https://www.shidianguji.com/book/CADAL01025957/chapter/1l3dfsii1g3s4)。京都读颐、六律；另有头、观相秘决等读。未取这些本子的目标原图，不按入口数计版本。见196。S-469第一册物理115提取见论人配五行起段，116–117目标截图失败。
@@ -3195,6 +3197,14 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 ## S-494｜商务印书馆《五行大义（二）》卷五目标页
 
 [NLC511-023031404016947-25263 第二册](<https://upload.wikimedia.org/wikipedia/commons/9/9a/NLC511-023031404016947-25263_五行大義_二.pdf#page=42>) 元数据/提取为1939初版、1959补印，物理42两段数字文字有顶、权、六律，目标页图像失败。不得把提取漏字认作排印本缺文。见196。
+
+## S-495｜日本国立国会图书馆元禄十二年《五行大義》正式数字目录
+
+[NDL Search [3]](https://ndlsearch.ndl.go.jp/books/R100000039-I14488304)，特2-1453，pid14488304，父pid14486667，1699京都井上忠兵衞刊，2025-10-27数字开放，IIIF [manifest](https://dl.ndl.go.jp/api/iiif/14488304/manifest.json)及[阅读器](https://dl.ndl.go.jp/pid/14488304)本轮无法读取。目录层，未取原图，不能将册号[3]当作卷号。见197。
+
+## S-496｜《五行大义》日藏多版本书目对照
+
+NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%E4%BA%94%E8%A1%8C%E5%A4%A7%E7%BE%A95%E5%8D%B7%22&size=20)所见1799跋、1804序、1882重刊佚存丛书、1699存3卷；[1804序本](https://ndlsearch.ndl.go.jp/books/R100000136-I1970304959817557037)、[1699存3卷](https://ndlsearch.ndl.go.jp/books/R100000136-I1971430859771675418)、[1899序武进盛氏重雕本](https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484886370830)，后者封面里著录光绪丁酉（1897）依日本佚存叢書本重雕，区分序年与刊记。仅书目，不算实见正文。见197。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
