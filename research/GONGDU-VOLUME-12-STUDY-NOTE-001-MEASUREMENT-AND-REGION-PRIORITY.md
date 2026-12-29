@@ -270,3 +270,5 @@
 2026-12-29续审：[107](RESEARCH-NOTE-107-THIRD-MEASUREMENT-METHOD-CLAUSE-ARITHMETIC-AUDIT.md)第三法12条算术与未定条件。第4、5条在独立列项选择假设下有超原述区间组合；第7、8条只计已列小计，未知不置零。第8条15或10／S-187仅15待原页。详108的复核门槛。
 
 2026-12-29 续校 [120](RESEARCH-NOTE-120-GONGDU-WEIGHTS-AND-PARTIAL-SUMS-IN-THE-338-PAGE-COPY.md)。第 285 页第八条明列 15 或 10。两颧、发鬓原字已核。第 287 页的眼 35/100 和所引达摩之半各有分母，卷三两层乘积即使同为 35%，所指全身与面部仍不同。
+
+2026-12-29 续校　[130 亲情、寒与陈氏拟改](RESEARCH-NOTE-130-COLD-TERMS-QINQING-AND-EDITORIAL-CONJECTURES.md)。卷十二第九寒品两种动物的譬喻在 S-001 275，276 续收尾。不愁似愁在 47 属气寒，在 275 属神带寒。

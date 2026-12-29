@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[126 卷十引书及四系原页](../research/RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md) · [127 三图 96 处题签](../research/RESEARCH-NOTE-127-GONGDU-THREE-CHARTS-LABEL-CENTERS-AND-MISSING-KEYS.md)。
+[128 水镜书名与人名断代](../research/RESEARCH-NOTE-128-SHUIJING-NAMES-LAYERS-AND-DATING.md) · [129 唐氏两图和灵枢实页](../research/RESEARCH-NOTE-129-TANG-TWO-FIGURES-AND-LINGSHU-WUSE-PAGE-CORRECTION.md) · [130 寒、亲情、原字与拟改](../research/RESEARCH-NOTE-130-COLD-TERMS-QINQING-AND-EDITORIAL-CONJECTURES.md) · [131 相理衡真两段异文](../research/RESEARCH-NOTE-131-XIANG-LI-HENG-ZHEN-TWO-PASSAGES-AND-SHI.md)。
 
-126–127 实见陈本卷十、十一。核 GCA-012–018 及六经、考正二十四条。两颧与三焦在四处用四词。223、239、253 三图题签 39、39、18 处，校图时图面左右与文中左右分开。122–125 Actions 452 通过。
+128–131 核陈本 9、38、47–48、52、212–214、275–276、300。水镜十名唐宋人对上九名，同页马进宝可断一层时限。唐氏重校本 117、120 实图，订《五色》至物理 89。陈氏拟改与他本分列。126–127 Actions 453 通过。
 
-WP-002P 接续书影与引书。
+WP-002P 接查卷十引书与旧说的根据。
 
-1. 复看 212–214、300 水镜及柳庄断代，追相书内所举人名和序跋。核唐宗海面图与原经，重查《灵枢》扫描页码。已做的 223、239、253 题签索引与早图分开。
-2. 继续 38、52 疑文，早刻水镜、铁关刀、相理衡真、银匙歌及明刻目标原叶。以新增直接证据为先。
-3. S-001 及渲染原图仍仅本地使用，暂缓正式教学、医美与个人推断。
+1. 复查陈本 9、46、212 的麻衣县令和麻城地望。214–215 对柳庄五露、六害的批评，先找柳庄本及平行问答的原页。
+2. 追山林早图、早刻水镜与银匙歌，核早本问答、图签和先后关系。先解决能拿到实页的未决条目。
+3. 只公开校勘记录和索引。S-001 不外传，不据书中文字推断个人，正式教学、临床和医美应用继续暂缓。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

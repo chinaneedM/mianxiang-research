@@ -11,7 +11,7 @@ S-194 公布排印 PDF [物理第219–220页](<https://www.vr-d.com/pdf-file/%E
 ## 二、《灵枢》传世文字中的明确对应
 
 - S-204 [识典《灵枢经》五色第四十九](<https://www.shidianguji.com/book/SK1418/chapter/1m1e05a7ei14e>)，第6行在首面之后列「阙上者，咽喉也；阙中者，肺也；下极者，心也」；[四部丛刊数字正文](<https://www.shidianguji.com/zh/book/SBCK073/chapter/SBCK073_59>)及[Ctext平行段](<https://ctext.org/text.pl?if=gb&node=81556&show=parallel>)同见。这里是可查的文本证据，不是医学事实。
-- S-208 [国图扫描目录标识 NLC416-01jh006295-78935，PDF第73页](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=73>)的搜索提取层同见三项；首页提取层载商务印书馆影印明赵府居敬堂本。截图失败，不能声称核过明版原字。另见《灵枢悬解》与《灵枢识》数字注释的“下极”释义（S-204），不将转录入口按独立实物计数。
+- S-208 [国图文件 NLC416-01jh006295-78935，物理89](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=89>)。2026-12-29 据[129 《五色》经文与唐氏两图](RESEARCH-NOTE-129-TANG-TWO-FIGURES-AND-LINGSHU-WUSE-PAGE-CORRECTION.md)更正。原记第 73 页为检索入口，实际书影卷六有《逆顺肥瘦》。目标在卷八印八六上栏末三行。实核商务缩印本，未直接见明版。另见《灵枢悬解》与《灵枢识》数字注释的“下极”释义（S-204），不将转录入口按独立实物计数。
 - 《灵枢》另有关于明堂、阙、庭、蕃、蔽的定义及王宫与下极的关系。注意该篇原词是下极，而陈氏第220页转述成阙之下； 不能以同义关系取消词形差异。
 
 ## 三、唐宗海的文本层与陈氏转述

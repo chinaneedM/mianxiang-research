@@ -329,3 +329,5 @@
 2026-12-29 续核 [124 成绩、分母与反例](RESEARCH-NOTE-124-GONGDU-CLAIMS-OF-SUCCESS-DENOMINATORS-AND-EXCEPTIONS.md)。301 两次「十分成绩」均附条件。卷八、十三两组色名逐项合并，按原写法计 25，先归并惨与枯得 24，再试合燥与躁得 23。后两数均需说明归并条件。
 
 2026-12-29 续校 [125 补遗第六十二条](RESEARCH-NOTE-125-GONGDU-SUPPLEMENT-SIX-ORDINALS-AND-CONDITIONAL-READINGS.md)。前六条的条件分栏和后六条的次序分栏不同。第四条「堕谊」疑「应证」，第十条一三三重号仍留原字。
+
+2026-12-29 续校　[128 人名、内题和断代](RESEARCH-NOTE-128-SHUIJING-NAMES-LAYERS-AND-DATING.md)。陈本 212–213、300 同参。卷三十名唐宋人物中九名可定位，郭子仪故事前的马进宝条已涉清初。蒋序录文另举成和子五来，与卷中达摩篇题分记。1929 所售《水镜相法》四本仅证题名和装数。

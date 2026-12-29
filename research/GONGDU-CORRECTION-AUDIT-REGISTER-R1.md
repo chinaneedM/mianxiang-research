@@ -540,6 +540,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 补核 [126](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md)。219–220 原页见阙之下及余考，陈氏转述层与所按原典仍须逐字分开。
 
+2026-12-29 续证　[129 《五色》经文与唐氏两图](RESEARCH-NOTE-129-TANG-TWO-FIGURES-AND-LINGSHU-WUSE-PAGE-CORRECTION.md)。经文 89 有阙上、阙中、下极三项，唐氏 116 小注释下极为阙下。若陈氏否认三项本身，有直接反证。若否认具体措辞及解释，尚待划定指涉。
+
 ## 十七、案例 GCA-013｜铁关刀的五色归类与陈氏反驳
 
 [095 原页与条件反例](RESEARCH-NOTE-095-GCA-013-TIEGUANDAO-COLOR-CLAIM-AND-CONDITIONS.md)。T：1925本89–91卷四及41卷二直见，91明确不拘泥春木青色；216陈氏所引五色发于五脏尚缺具体出处。H：1925本不能替陈氏实用早本。L：色、气、部位和时间限定分开。C：颜色类别、排他因果、多个子类是不同命题。E：无效验。状态OPEN，不以局部反例断言原句全书不存在。
@@ -578,6 +580,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 补核 [126](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md)。220 医家二图式两处王系已核，223 另起考正图，不能互代。
 
+2026-12-29 续证　[129 《五色》经文与唐氏两图](RESEARCH-NOTE-129-TANG-TWO-FIGURES-AND-LINGSHU-WUSE-PAGE-CORRECTION.md)。115–120 图文已连核，陈文合列膀胱、子宫，唐图分签。M09 对读出现下颊与耳珠的区别，M08 对读以耳前与颊车之侧分记。重校序至 1934，不能回推陈氏底本。
+
 ## 二十一、案例 GCA-017｜肺俞引述的部位疑误
 
 [102](RESEARCH-NOTE-102-GCA-017-FEISHU-TEXTUAL-LOCATION-AND-TONGREN-EDITION.md)。T：陈氏考正6数字正文两肘之扇骨中，灵枢背腧、针灸大成卷六及WHO BL13均列背部；焦／椎异读分存。H：陈氏原页、扇骨用义和所引铜人图未核；不判陈氏本人误引已决。L：背俞位置不可直接移作两眉位置。C：穴位存在不推出面部专属观察或因果联系。E：无效验。OPEN。
@@ -603,3 +607,11 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 [两组七则与眊、耗](RESEARCH-NOTE-115-DAMO-FIVE-METHODS-SEVEN-CLAUSES-AND-MAO.md)。S-001 原件 53–58 实见。秦校 127 目旁眊，陈本 56 耗及释语同向，未见作者明言改字。第五法与总诀第一不可合并，陈本此处无单列第五法题。T 可对校，H 所据版本仍待，E 无。[水镜五来、五眼](RESEARCH-NOTE-116-SHUIJING-FIVE-ORIGINS-FIVE-EYES-AND-CHANGE.md)及[取象句读](RESEARCH-NOTE-117-QUXIANG-PUNCTUATION-AND-YIXING-CHRONOLOGY.md)补同名与托名的辨识例，不转作个人归类。
 
 2026-12-29 续校 [120](RESEARCH-NOTE-120-GONGDU-WEIGHTS-AND-PARTIAL-SUMS-IN-THE-338-PAGE-COPY.md)。第 285 页第八条明列 15 或 10。两颧、发鬓原字已核。第 287 页的眼 35/100 和所引达摩之半各有分母，卷三两层乘积即使同为 35%，所指全身与面部仍不同。
+
+## 二十五、案例 GCA-021｜水镜人名、书名与成书推断
+
+[128 人名、内题和断代](RESEARCH-NOTE-128-SHUIJING-NAMES-LAYERS-AND-DATING.md)。T 见陈本 212–213、300。S-172 卷三印四六李白、哥舒翰、郭子仪同段，前接提督马进宝。另核九名中的其余六名，赵普未定位。H 据 S-268 可识陈氏所指司马徽，未见署名著述的同代记载。若为这一系书，陈氏指出唐宋史事晚出有据，推至元明不足，含马事的一层至少涉及清初。L 不涉及部位。C 题名可以用典，卷首、序文、市场题名与托名作者分存。E 不涉及个人效验。待核同题四册石印本、赵普和早刻。
+
+## 二十六、案例 GCA-022｜寒毛、形彩与作者拟改
+
+[130 亲情、寒与陈氏拟改](RESEARCH-NOTE-130-COLD-TERMS-QINQING-AND-EDITORIAL-CONJECTURES.md)。T 在第 47、48 页明见恐、疑。S-146 二册 73 的前四字面大眉寒，与陈本面有寒毛并列保存。74 亦作形彩，定与亦另校。H 同句寒滞、形厚的先行版本待证。L 面、眉、毛、形及光彩不可互换。C 虽与亦可成让步，词义相反未必是抄误。E 无独立效验。立字形和解释两项待查，不据作者怀疑改底本。

@@ -54,3 +54,7 @@ S-001 为 338 页用户底本，旧卷三笔记锚定物理 50–53。此次找�
 ## 七、原图与跨卷自释修正（2026-12-29）
 
 [090](RESEARCH-NOTE-090-YINCHI-1925-AND-JICHENG-IMAGE-COLLATION.md)秦校1925卷五印十九原图见亲情与雞，S-150原图见亲戚与雞，亲情并非陈本文字所独有。动词仍待校。[091](RESEARCH-NOTE-091-HAN-CROSS-VOLUME-TERM-AND-CHAPTER-GAP.md)公开排印件47、275–276两处以鸡释形寒，52推疑讹，须保留见证原字。原先“本段无测量定义”不等于全书无释语。
+
+2026-12-29 续校　[130 亲情、寒与陈氏拟改](RESEARCH-NOTE-130-COLD-TERMS-QINQING-AND-EDITORIAL-CONJECTURES.md)。S-001 338 页原件第 52 页实核亲情、相、推。亲情在古文中有指亲属义，和亲戚未必语义相斥。鸡可据外本及陈本互证，未决动词及讹误层次。
+
+2026-12-29 续校　[131 《相理衡真》问答和赋文](RESEARCH-NOTE-131-XIANG-LI-HENG-ZHEN-TWO-PASSAGES-AND-SHI.md)。秦校首册 133 两处实为屍，检索字作虎。S-196 的 64、83 只作问答与赋文检索入口。

@@ -31,3 +31,5 @@ S-206b [SSID-12987483 PDF117](<https://upload.wikimedia.org/wikipedia/commons/c/
 [Internet Archive 02092744.cn](<https://archive.org/details/02092744.cn>)页面可访问，贡献者北京大学图书馆，报告76页、2010年入档；与[Commons分类页](<https://commons.wikimedia.org/wiki/Category:%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)的CADAL02092744下册76页相符。档案平台的入档年份不是原版刊年。该入口的PDF及OCR文件请求失败，工作容器尝试公开PDF地址也因DNS无法解析而未取得原文件。不能把入口元数据当已完成书影校勘。[识典CADAL02092743下卷章](<https://www.shidianguji.com/zh/book/CADAL02092743/chapter/1lb0s2fz8sy77>)搜索结果含望形察色正文，直接打开失败，章挂在上册编号下，故不从站内书号推定下卷物理页。[集成网电子本](<https://jicheng.tw/tcm/book/%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9/index.html>)元数据注明北大扫描底本，网页打开失败，也不增加独立版本数。
 
 结论：新增4页直接图像、1899购版馆藏摘录、晚期两图页码候选和下册备用入口；尚未获得唐氏目标两图与陈本两张医家原有图的像素。下一阶段按[101文字对照](RESEARCH-NOTE-101-GCA-016-TANG-GONGDU-SECOND-FACE-CHART-TEXT-CROSSWALK.md)逐一核原签，不先填坐标。
+
+2026-12-29 续校　[129 《五色》经文与唐氏两图](RESEARCH-NOTE-129-TANG-TWO-FIGURES-AND-LINGSHU-WUSE-PAGE-CORRECTION.md)。已核 S-206 重校本物理 117、120，S-208 商务缩印本卷八 88–89。陈本 220 将第三项写成阙之下，唐注 116 可接下极。唐本次图肾在颊下，陈文指两耳珠。陈本 223 另题考正，仍缺医家原图和早本。
