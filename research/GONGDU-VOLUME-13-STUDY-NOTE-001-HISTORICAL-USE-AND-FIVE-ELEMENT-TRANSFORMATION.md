@@ -321,3 +321,5 @@
 2026-12-29 续校 [125 补遗第六十二条](RESEARCH-NOTE-125-GONGDU-SUPPLEMENT-SIX-ORDINALS-AND-CONDITIONAL-READINGS.md)。前六条的条件分栏和后六条的次序分栏不同。第四条「堕谊」疑「应证」，第十条一三三重号仍留原字。
 
 2026-12-29 续校　[128 人名、内题和断代](RESEARCH-NOTE-128-SHUIJING-NAMES-LAYERS-AND-DATING.md)。陈本 212–213、300 同参。卷三十名唐宋人物中九名可定位，郭子仪故事前的马进宝条已涉清初。蒋序录文另举成和子五来，与卷中达摩篇题分记。1929 所售《水镜相法》四本仅证题名和装数。
+
+2026-12-29 续校　[最忌与次忌的主语](RESEARCH-NOTE-172-SEASONAL-ORDER-AND-THE-SUBJECT-OF-KE-IN-THREE-VOLUMES.md)。五形中土形青腻一例连修饰字都相同。卷八最忌春、次忌夏，卷十三分释为春囚相、夏死死。卷十还另比较部位，三章不可拼成一张轻重表。

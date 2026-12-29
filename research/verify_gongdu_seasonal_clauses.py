@@ -55,12 +55,43 @@ def relation(first, second):
     return TERMS[(CYCLE.index(second) - CYCLE.index(first)) % 5]
 
 
-def verify(data=DATA, fig=FIG):
+ORDERS = BASE / "GONGDU-SEASONAL-ORDERS-R1.csv"
+
+
+def verify_orders(index, orders):
+    """Compare the two stated seasons without guessing a combined rank."""
+    with orders.open(encoding="utf-8", newline="") as handle:
+        reader = csv.reader(handle)
+        assert next(reader) == "卷八条 页 形 本色 前色 最忌令 次忌令 卷十三条 卷十三色词 同词 最忌令段页 次忌令段页".split()
+        records = list(reader)
+    assert len(records) == 5
+    for i, row in enumerate(records):
+        num, page, f, own, opposite, early, late, target, color, same, p, q = row
+        assert num == NUM[i] and page == ["190", "190", "190–191", "191", "191"][i]
+        assert f == "木火金水土"[i]
+        assert own == "青润 红活 白莹 黑润 黄润".split()[i]
+        assert opposite == "白滑 黑枯 红赤 黄暗而滞 青腻".split()[i]
+        assert (early, late) == [("秋", "冬"), ("冬", "春"), ("夏", "三六九全月之土令"),
+                                 ("三六九全月", "秋"), ("春", "夏")][i]
+        assert target == "三 九 十四 十七 廿二".split()[i]
+        assert (color == opposite) == (same == "是") == (i == 4)
+        assert color[0] == opposite[0] and same in ("是", "否")
+        assert color == "白莹 黑润 红燥 黄明 青腻".split()[i]
+        for season, pair, where in [(early, "囚相", p), (late, "死死", q)]:
+            t = CYCLE["春夏三秋冬".index(season[0])]
+            c = CYCLE["青红黄白黑".index(color[0])]
+            assert relation(f, c) == "囚"
+            assert relation(f, t) + relation(t, c) == pair
+            assert index[f, t, c] == (target, color, pair, where)
+
+
+def verify(data=DATA, fig=FIG, orders=ORDERS):
     with data.open(encoding="utf-8", newline="") as handle:
         reader = csv.reader(handle)
         assert next(reader) == "形序 色题原字 时令原字 段页 配对字面 分释形 分释时 校记".split()
         rows = list(reader)
     assert len(rows) == len(MARKS) == 125
+    by_key = {}
     order, anomalies, white, triples = Counter(), [], {}, set()
     counts = Counter()
     by_step = defaultdict(Counter)
@@ -105,6 +136,7 @@ def verify(data=DATA, fig=FIG):
         T = CYCLE["春夏三秋冬".index(season[0])]
         C, = [e for c, e in zip("青红黄白黑", CYCLE) if c in title]
         triples.add((F, T, C))
+        by_key[F, T, C] = (num, title[3:5], x+y, pages)
         left, right = relation(F, T), relation(T, C)
         assert x == left
         if y != right:
@@ -122,6 +154,7 @@ def verify(data=DATA, fig=FIG):
         for l, r in product(readings, repeat=2):
             scores["".join(l), "".join(r)] += (predicted[l], predicted[r]) == (x, y)
     assert triples == set(product(CYCLE, repeat=3))
+    verify_orders(by_key, orders)
     assert swapped == [("一", "秋"), ("十二", "冬"), ("十三", "冬")]
     assert order == {"single": 1, "other": 1, "same": 120, "reversed": 3}
     assert anomalies == [("三", "春", "废", "囚"), ("三", "夏", "囚", "废"),

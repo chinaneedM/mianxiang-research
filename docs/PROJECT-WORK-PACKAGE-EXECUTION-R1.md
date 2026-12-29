@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[166 三六九全月](../research/RESEARCH-NOTE-166-THE-FOURTH-EARTH-MONTH-IN-A-SICHUAN-CALENDAR.md) · [167 配对和分释](../research/RESEARCH-NOTE-167-ONE-HUNDRED-TWENTY-FIVE-SEASONAL-CLAUSES-AND-THREE-REVERSALS.md) · [168 四个白莹色反例](../research/RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md)。
+[169 沈括取象与朱雀草火](../research/RESEARCH-NOTE-169-SHEN-KUO-CHOOSING-IMAGES-AND-SIX-QI-IN-FIVE-NAMES.md) · [170 宫人与声音](../research/RESEARCH-NOTE-170-GONG-PERSON-AND-FIVE-TONES-IN-THE-REN-LUN-ANNOTATION.md) · [171 图内腾蛇与两题原页](../research/RESEARCH-NOTE-171-TAIYI-SIX-QI-FIGURES-AND-TWO-CHAPTERS-CHECKED-ON-THE-PAGE.md) · [172 忌令的主语](../research/RESEARCH-NOTE-172-SEASONAL-ORDER-AND-THE-SUBJECT-OF-KE-IN-THREE-VOLUMES.md)。
 
-166–168 三六九全月定位 34 处，释第四个月为十二月。复校卷十三，办改囚，旺、吐分存。逐段核 125 对分释和 36 种方向组合，形对令、令对色能复现 121 对，春夏白莹色四处例外。配对另有三处反序。校验含十四次误改试验。163–165 Actions 462 通过。
+169–172 复核沈括青龙取象、赋注宫人、北大本《太乙》六气图与卷三原页。图内口旁有腾蛇，《论色》仅列五名。重句跳读可解释十八字差，仍留异文。卷八五组时令与卷十三十段复算，七次误改均拦截。166–168 Actions 463 通过。
 
-WP-002P 查卷十三对旧相书的评价及卷内异例。
+WP-002P 核卷十三 337 页对旧相书的评价。
 
-1. 查沈括所言取象与相书用譬，核《太乙》六气两篇及五名、六名的原幅。
-2. 对照《人伦大统赋》《照胆经》五声与形，复核内外生克词句。将卷八、十、十三的主语和轻重分列。
-3. 查 337 提到的《月波经》《照胆经》题名、年代及有无气化克制之说。核对来源、回改旧条、运行校验并回读远端。
+1. 分别复核《月波经》与《照胆经》的题名、年代、气色和生克。逐格复核《照胆经》五声人、内外生克与陈氏五十条。
+2. 查《水镜》《柳庄》《衡真》是否已有气化的文字或与卷十三同式的判法，区别泛称、明确关系、完整两步及逐条表格。
+3. 更新证据审计表与相关旧札，复算、交叉核字并检查远端结果。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

@@ -61,3 +61,5 @@
 [卷十二的五十段](RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md) 若取音为甲、形为乙，同与甲生乙均得，乙生甲与甲克乙均减，只有乙克甲随前后组改向。卷十三末说的克我列「小受制」。若强行把 338 的三个不利位都读成减、其余两位都读成得，再套回声音，后五类可合，前五类全在形克音处错。合计 45 / 50。这说明五行关系可以共享，至于得减，要另读每一章的对象和文字。
 
 [原字与页次](GONGDU-FIVE-ELEMENT-SEASONAL-CLAUSES-R1.csv) · [复算程序](verify_gongdu_seasonal_clauses.py)。在仓库根目录运行 `python3 research/verify_gongdu_seasonal_clauses.py`。125 是文中组合数，重复的例式不构成 125 件观察，121 / 125 不能当作命中率。
+
+2026-12-29 续校　[最忌与次忌的主语](RESEARCH-NOTE-172-SEASONAL-ORDER-AND-THE-SUBJECT-OF-KE-IN-THREE-VOLUMES.md)。五形中土形青腻一例连修饰字都相同。卷八最忌春、次忌夏，卷十三分释为春囚相、夏死死。卷十还另比较部位，三章不可拼成一张轻重表。

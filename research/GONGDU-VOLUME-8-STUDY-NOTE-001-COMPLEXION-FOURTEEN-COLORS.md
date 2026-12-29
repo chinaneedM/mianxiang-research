@@ -215,3 +215,5 @@
 2026-12-29 续校 [123](RESEARCH-NOTE-123-GONGDU-CHAPTER-GAP-CHENGJIANG-AND-RIJIAO.md)。S-001 第 193 页以廿五承浆收，194 入卷九。S-187 的第七章另列廿四承浆，篇末又见评论。194 两处口角与 209 日角纹、月角纹对读，保留口字并提出疑日。
 
 2026-12-29 续校　[全月指十二月的证据](RESEARCH-NOTE-166-THE-FOURTH-EARTH-MONTH-IN-A-SICHUAN-CALENDAR.md)，同参[卷十三春夏白莹色的四处例外](RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md)。
+
+2026-12-29 续校　[最忌与次忌的主语](RESEARCH-NOTE-172-SEASONAL-ORDER-AND-THE-SUBJECT-OF-KE-IN-THREE-VOLUMES.md)。五形中土形青腻一例连修饰字都相同。卷八最忌春、次忌夏，卷十三分释为春囚相、夏死死。卷十还另比较部位，三章不可拼成一张轻重表。

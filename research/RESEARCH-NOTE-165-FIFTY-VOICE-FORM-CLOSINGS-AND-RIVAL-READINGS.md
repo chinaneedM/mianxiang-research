@@ -51,3 +51,5 @@
 在仓库根目录运行 `python3 research/verify_gongdu_voice_forms.py` 可核原序、题字、页次、结语、图中单元及四项复算。它检查录入的一致性，不能代替目验底本。
 
 2026-12-29 续校　[卷十三五行两步的复算](RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md)。把两利三不利直接移给卷十二，形克音一列仍有五处不合。
+
+2026-12-29 续校　[按色称宫人与商音配土形](RESEARCH-NOTE-170-GONG-PERSON-AND-FIVE-TONES-IN-THE-REN-LUN-ANNOTATION.md)。金为土子与陈本土形得减讨论的结果不同。

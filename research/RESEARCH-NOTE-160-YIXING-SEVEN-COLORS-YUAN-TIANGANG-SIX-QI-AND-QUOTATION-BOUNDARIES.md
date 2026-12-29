@@ -58,3 +58,5 @@ S-150 幅 113 目录及正文大题为《神相全编十三》。幅 117 上栏�
 所以，陈公笃「并无一字留传后世」若指后书中连一行名下的相法文字都找不到，幅 117 已足纠正。若指张遂亲撰相书中的原句能否确认，这一页仍不足定案。记录时宜写「《气色论》引一行禅师说七色」，不把「一行禅师曰」改写成「唐张遂撰《气色论》」。
 
 2026-12-29 续校　[续查《太乙照神经》相邻两题](RESEARCH-NOTE-163-TAIYI-TWO-SIX-QI-SECTIONS-AND-ATTRIBUTION.md)。末句止水与可、不可有三种搭配，暂不删补。
+
+2026-12-29 续校　[北大本卷一图与卷三原幅](RESEARCH-NOTE-171-TAIYI-SIX-QI-FIGURES-AND-TWO-CHAPTERS-CHECKED-ON-THE-PAGE.md)核第一篇末「神衰血旺」、第二篇末无止水有可。图上方题字五列，口旁另有腾蛇。另看[《论色》只列五名的原页](RESEARCH-NOTE-169-SHEN-KUO-CHOOSING-IMAGES-AND-SIX-QI-IN-FIVE-NAMES.md)，勿与两篇连读。

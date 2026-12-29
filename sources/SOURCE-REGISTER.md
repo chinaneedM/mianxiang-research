@@ -17,6 +17,7 @@
 - 2026-12-29 札记 144–147。第 52 页亲情条、214–215 页五露与六害、215 页十字面甲字初运二十年，补核卷外图说和异署，不改原文。
 - 2026-12-29 · 165 复核 120 角商征羽宫正不正、278 总列至 282 逐形五十段。279 刚澡、刚燥、刚躁并存，281 见「言未上」「分故」。
 - 2026-12-29 · 167、168 核 326–338，总说及 125 段逐形色时令入表，330 一相一因、332 相差时令也、338 囚气与吐气按原页。
+- 2026-12-29 · 172 核 190–191 白滑、白惨和红躁等原字，240 末与 241 首相接，卷十三同五行色题与五组最、次忌令各两段回查。
 - 当前已识别内容：
   - 目录涉及五官、四渎、十二宫、六府三才三停、五星、男女面痣、格推论、骨相图说、气色、纹相、寿夭、部位等多个模块
   - 卷一 9–10 批两说，卷二 32 批语明言至百会，卷五 105 另用「又有」。卷十 224、227–228 与卷十一 254 对天门的取段不同。详[064 天门分段及第七式](../research/RESEARCH-NOTE-064-GONGDU-SHANLIN-AND-BIANCHENG-INTERNAL-EVIDENCE.md)。
@@ -43,6 +44,8 @@
 - 2026-12-29 · S-001 续核（164）。目录第 2 页上篇卷六，102 红字声忽二句及黑字，120《声音说》声分三类及声尾，121 开头收束转《相神条解》。据项目文件核字。
 
 - 2026-12-29 · S-001 续核（166）。《公笃相法》物理 84–85《辨正 第七》核「正月生与腊月生」，179《气色认法》核「三六九全月」「辰戍丑末」，190–191《五行四时》核四组月名与土令，239–240《气色摘录详解》核「四时各占一月」，267、310、319 复核土形、土令及土局。326–338《五行生化诀》按字串起页逐条对读，其中 336 第二十四条「三六九全月」后未接「之土令」。页位和检索限度见 166 表。
+
+- 2026-12-29 · S-001 续核（170）。上篇卷六第 120 页与下篇卷十二 278–282 互查，表中仅摘土形十处并补明了的水形一处。按 165 保留总目「刚燥」与分题「刚澡」的层次，土形该段作「刚躁」。据项目文件。
 
 ## S-002｜现代人群面部形态研究（待系统纳入）
 
@@ -1527,6 +1530,8 @@
 - [影印件](https://upload.wikimedia.org/wikipedia/commons/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf#page=20)，Tianyige-330000-1705-0001055，49 页。著录清陆心源编、光绪刻本。PDF 5 右题金张行简撰、元薛延年注。
 - 卷上十六、十七正面（PDF 20、21 右）核小字山林、边地、驿马及悬犀骨，详札记 055。卷端题署不作现存各句年代的独立证明。
 
+- 2026-12-29 · S-151 续核（170）。天一阁 330000-1705-0001055 卷上 [5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf/page5-960px-Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf.jpg>) 卷端，[11](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf/page11-1280px-Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf.jpg>)、[12](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf/page12-1280px-Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf.jpg>) 印七、八。第 11 幅右版起「聲若撞鐘」，左版五行与「復注」。第 12 幅右版五色五人及宫人配各声，左版「假令」再举例后转四渎。[15](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf/page15-960px-Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf.jpg>) 左版另见「音聲比雷霆之遠震」。四幅均实见。
+
 ## S-152｜上海锦章图书局石印《繪圖神相鐵關刀》六幅预览
 
 - [网页与公开书影](https://xuanjishuge.com/zh-hant/books/hui-tu-shen-xiang-tie-guan-dao)。原站称 33 页，公开六幅。水印、压缩和转存使原件出处不明。限可辨图文，不能作全本或刊年证据。
@@ -1588,6 +1593,8 @@
 
 - 2026-12-29 · S-160 续核（164）。哈佛 53262204 第二册 [32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page32-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>)、[33](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page33-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>) 卷二《論聲》。第四册 [32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page32-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>)、[33](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page33-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>) 卷五《神異賦》，33 左版上缘缺损，只据可见部分记录「無韻」及破锣小字。
 
+- 2026-12-29 · S-160 续核（170）。哈佛 53262204 第二册 [32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page32-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>) 右版卷二《論五音》，「與形」两句在《論聲》题前。
+
 ## S-161｜宝翰楼《神相全編》卷三、五
 
 - [卷五 SSID-13003392](https://upload.wikimedia.org/wikipedia/commons/0/05/SSID-13003392_神相全編_卷5.pdf#page=36)，72 页，著录 1786，36 见山林重。卷三、五分别保留文件身份。
@@ -1637,6 +1644,8 @@
 
 NLC 15jh007760，[99042](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf)、[99043](https://upload.wikimedia.org/wikipedia/commons/a/a6/NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf)，文件从卷一和卷二起，114、77 页。目录题 [1925]，上册第 15–18、25、42–43、48–49 等页见 065。
 
+- 2026-12-29 · S-171 续核（170）。99043 卷二 [47](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf/page47-500px-NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf.jpg>)、[48](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf/page48-500px-NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf.jpg>)、[49](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf/page49-500px-NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf.jpg>)，印四三至四五。47 冰鉴段后 48 接开谈、语终。第 48 幅自「其說不然」至左末「夫宮人」，第 49 幅首「商聲」至羽声，见「水為土財」，下转五行之说。
+
 ## S-172｜神相水鏡集，文明书局下册
 
 NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_神相水鏡集_第1卷.pdf)、[43060](https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_神相水鏡集_第2卷.pdf#page=61)，93、62 页。文件题第1、2卷，实际下册卷三、四起。第二件 61 页刊记 1925 年 12 月，未与上册作同一馆藏号处理。
@@ -1654,6 +1663,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 - 2026-12-29 · S-174 续核（133）。[NA09068卷二](<https://www.shidianguji.com/book/NA09068/chapter/1m69uyiox5m2x>)第135行的两组五露，目、鼻、口、耳、声。第244、256行另见火形语境。卷二为数字录文，不与卷四问答混引。
 
 - 2026-12-29 · S-174 续核（164）。识典 [NA09068 卷二](<https://www.shidianguji.com/book/NA09068/chapter/1m69uyiox5m2x>)提取行 194、209 助检「有声无音无韵」「无商则乾」。194 所标「郭林宗曰」未用来补 S-297 篇首，两处不计为两份独立古本。
+
+- 2026-12-29 · S-174 续核（170）。识典 [NA09068 卷二](<https://www.shidianguji.com/book/NA09068/chapter/1m69uyiox5m2x>)提取行 202、204、206–209 供核段落。「官人」「木為上財」分别与 S-171、297 对读，未判定录文底本。
 
 ## S-175｜神相全編正義，国文研
 
@@ -2258,6 +2269,8 @@ NLC403-312001075153-9073 [物理 4，版心三](<https://upload.wikimedia.org/wi
 
 - 2026-12-29 · S-297 续核（164）。SSID-13003388 《神相水鏡集全編》卷二 [88](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page88-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[89](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page89-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[90](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page90-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[94](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page94-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>) 此次实见页图。篇题、声先变、语终留余响、声与音问答、无商则乾、声乾与有声无韵。
 
+- 2026-12-29 · S-297 续核（170）。SSID-13003388 卷二 [92](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page92-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[93](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page93-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[94](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page94-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>) 影像。第 92 幅「其說不然」，第 93 幅「夫宮人商聲」及土子、土鬼，第 94 幅右起第三栏末「木為上財」，与 99043 的「水為土財」逐字对看。
+
 ## S-298｜吴珫《三才廣記》NLC892-CBM1375-371618
 
 [文件说明](<https://commons.wikimedia.org/wiki/File:NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf>)，第 23 册，83 页，明抄本、11 行、平馆藏书，载卷十一至十六。文件历史标 23/33。[额部位检索入口](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf#page=9>)，提取行 271–296。已实见本件 500 像素宽书影 [8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf/page8-500px-NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf.jpg>)、[9](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf/page9-500px-NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf.jpg>)，第 9 页右半第 3、10 栏读数见 134。另看 11–13 的额、面段次及 [15 左半](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf/page15-330px-NLC892-CBM1375-371618_三才廣記_一千一百八十四卷_第23冊.pdf.jpg>) 330 像素宽书影，见廣志卷之十二。未把抄本年代作刊年。与 S-299 合并为同源待核组，见 134。
@@ -2734,6 +2747,10 @@ NLC416-13jh001258-42764 全 82 幅。[1](<https://upload.wikimedia.org/wikipedia
 
 [CADAL02119800 第三册](<https://commons.wikimedia.org/wiki/File:CADAL02119800_太乙照神經（三）.djvu>)，126 幅，文件著录清刘学诚辑。与 146 所用 CADAL02119799 第二册分幅定位。第 [7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page7-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page8-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[9](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page9-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page10-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[11](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page11-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 幅实见卷三题《論聲》、声与音之别、所喜所忌、声未发及声未出二句。第 9 幅末「忌」接第 10 幅首「急燥」，「斷續」「尾乾」另有「忌」字。未定刊年和单篇撰者。见 164。
 
+- 2026-12-29 · S-406 续核（170）。CADAL02119800 第三册 [15](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page15-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[16](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page16-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[17](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page17-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[18](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page18-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[19](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page19-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)。五声、五音两题分列，逐音分善否。17 末另题总论，18 补、盖两句，19 转《論氣》。
+
+2026-12-29 · 续校 169、171，详 S-416、419–424。卷三《论色》与《论六气五行诀法》计数有别。
+
 ## S-407｜《公笃相法》卷十三下的二十五条
 
 [劝学网卷十三下](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf29.html>)《五行生化诀》题下，页内第 64–90 行。核总说、二十五条的配对和两项分释。「一相一因」、三处配对反序、第三及第七条的春废夏囚均合 S-001。第十四条夏作「相羞时令也」，PDF 放大作「相差时令也」。本页另见土局「三六九全月」。比对范围限这些词句，不把同文计作另一个独立见证。见 167、168。
@@ -2753,6 +2770,64 @@ NLC416-13jh001258-42764 全 82 幅。[1](<https://upload.wikimedia.org/wikipedia
 ## S-410｜香港天文台《天干和地支》表四的月支次序
 
 [《天干和地支》](<https://www.hko.gov.hk/sc/gts/time/stemsandbranches.htm>) 表四「年干和月干的对应关系」，取表头辰月（三月）、未月（六月）、戌月（九月）、丑月（十二月）对照陈本 179。只核月份与地支的排列，不据此替陈氏定月令交接日或补日数。见 166。
+
+## S-411｜《梦溪笔谈》卷七《象数一》六气配六神的起止
+
+《四部丛刊续编》影明刊本第二册 Sibu Congkan Xubian342。[幅 2](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian342-沈括-夢溪筆談-4-2.djvu/2>)实见卷第七、沈括、象数一。[28](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian342-沈括-夢溪筆談-4-2.djvu/28>)治气之法后另起，青龙五项、北方有二，末接中央。[29](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian342-沈括-夢溪筆談-4-2.djvu/29>)环卫、勾陈和黄庭。[30](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian342-沈括-夢溪筆談-4-2.djvu/30>)首四行收本则，下接易象九为老阳。以上均见页面所附原图。对[同版卷七录文](<https://zh.wikisource.org/wiki/夢溪筆談_(四部叢刊本)/卷七>) 723–782。见 169。
+
+## S-412｜同卷六壬神将和另则四方取象
+
+与 S-411 同册，[7](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian342-沈括-夢溪筆談-4-2.djvu/7>)中间另起六壬有十二神将，下分前后五将。[35](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian342-沈括-夢溪筆談-4-2.djvu/35>)第四行起四方取象，[36](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian342-沈括-夢溪筆談-4-2.djvu/36>)上接丹鹑至末字歟，下接司马彪候气之法。均据图。见 169。
+
+## S-413｜《梦溪笔谈》汤修年跋和张元济跋相邻两幅
+
+[《四部丛刊续编》第四册索引](<https://zh.wikisource.org/wiki/Index:Sibu_Congkan_Xubian344-沈括-夢溪筆談-4-4.djvu>)，幅 [121](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian344-沈括-夢溪筆談-4-4.djvu/121>)实见乾道二年六月、扬州州学教授汤修年跋。[122](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian344-沈括-夢溪筆談-4-4.djvu/122>)实见张元济跋首称明代覆宋，末言世人多认作宋刻。对[张跋录文](<https://zh.wikisource.org/zh-hant/夢溪筆談_(四部叢刊本)/張元濟跋>) 118–135。所据版本按该书编印者之说标记。见 169。
+
+## S-414｜《稗编》卷六十七医类沈括「后同」与《论六气六神》
+
+[四库本卷六十七](<https://zh.wikisource.org/zh/稗編_(四庫全書本)/卷067>)录文 113–123。卷首诸家二十五医，116 沈括后同、118 主客、120–121 六气六神，122 已换苏轼。与 S-411 的「此治气之法也」和「岂可求而得之也哉」两端相对。区别于 160 所校卷六十六。见 169。
+
+## S-415｜《神相水镜集》卷一图上五列字、正文六个名、草火配木
+
+S-171 文明书局 99042 幅 [84](<https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=84>)印六八，论气、色及根苗。[85](<https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=85>)、[86](<https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=86>)印六九至七〇，相中有六气，以「玄武」与「之气」跨页相接，至白虎、六神之气和天机自动。[109](<https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=109>)印九三，仅数《六气之法》人像上方题字。S-269 文明书局 10337 幅 [111](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=111>)印九七，右起第一、三行，朱雀火、腾蛇木。以上实见。对 S-174 [卷一录文](<https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uydj8233i>) 632–634、885–895。见 169。
+
+## S-416｜《太乙照神经》卷三《论色》另一段六气
+
+续 S-210、397、398，[识典卷三](<https://www.shidianguji.com/zh/book/CADAL02119798/chapter/1lmcq93rk2q0j>) 236《论色》，241–242 七色和根苗，244、249 六气和六神，251 天机自动。对 491–505 同卷另一题六气五行。天津藏[《述古丛钞》第 38 册检索幅 29](<https://upload.wikimedia.org/wikipedia/commons/1/10/NLC892-GBZX0301013580-270406_述古叢鈔三十六種_一百五十卷_第38冊.pdf#page=29>) 提取文字 481–490，取青龙、勾陈、玄武、朱雀、白虎顺序和上下文。前者有「相中有六氣」，后者提成「相中有人氣」，不起单字校例。两者版本关系未定。
+
+实核 S-406 北大 CADAL02119800 第三册幅 [48](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page48-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[49](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page49-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[51](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page51-960px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[52](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page52-960px-CADAL02119800_太乙照神經（三）.djvu.jpg>)，依次为《论色》、七色、青龙、勾陈至白虎。52 右起第三行自「一為朱雀」至下一项「一為」，共二十字，第四行首「白虎」。与天津本分记。见 169。
+
+## S-417｜《水镜集》卷三卢杞条的六气和《心镜歌》引语起点
+
+S-252 文明书局 10338 [幅 77](<https://upload.wikimedia.org/wikipedia/commons/b/b8/NLC511-027032013020557-10338_神相水鏡集_第2卷.pdf#page=77>)印六八，来和子答卢杞，末转青龙。S-172 文明书局 43059 [幅 78](<https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_神相水鏡集_第1卷.pdf#page=78>)印六九，右起第三至五行见朱雀、腾蛇、白虎、《心镜歌》引语。两幅实见，系两份文件对应印页，未当作同一册连拍。对 S-174 [卷三录文](<https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uymjkr7s6>) 384。见 169。
+
+## S-418｜四库本《人伦大统赋》卷上「聲若撞鐘」注
+
+[CADAL06056493 卷上至卷下](<https://commons.wikimedia.org/wiki/File:CADAL06056493_人倫大統賦·卷上~卷下.djvu>)，125 幅。实见 [2](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CADAL06056493_人倫大統賦·卷上~卷下.djvu/page2-960px-CADAL06056493_人倫大統賦·卷上~卷下.djvu.jpg>)、[3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CADAL06056493_人倫大統賦·卷上~卷下.djvu/page3-500px-CADAL06056493_人倫大統賦·卷上~卷下.djvu.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CADAL06056493_人倫大統賦·卷上~卷下.djvu/page6-500px-CADAL06056493_人倫大統賦·卷上~卷下.djvu.jpg>)、[8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CADAL06056493_人倫大統賦·卷上~卷下.djvu/page8-500px-CADAL06056493_人倫大統賦·卷上~卷下.djvu.jpg>)、[9](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CADAL06056493_人倫大統賦·卷上~卷下.djvu/page9-500px-CADAL06056493_人倫大統賦·卷上~卷下.djvu.jpg>)、[11](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CADAL06056493_人倫大統賦·卷上~卷下.djvu/page11-500px-CADAL06056493_人倫大統賦·卷上~卷下.djvu.jpg>)，有《钦定四库全书》卷上书签、提要及恭校款、原序论括诸家及署年、卷端金张行简撰元薛延年注。第 [26](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CADAL06056493_人倫大統賦·卷上~卷下.djvu/page26-500px-CADAL06056493_人倫大統賦·卷上~卷下.djvu.jpg>)、[27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CADAL06056493_人倫大統賦·卷上~卷下.djvu/page27-250px-CADAL06056493_人倫大統賦·卷上~卷下.djvu.jpg>)、[28](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CADAL06056493_人倫大統賦·卷上~卷下.djvu/page28-500px-CADAL06056493_人倫大統賦·卷上~卷下.djvu.jpg>)、[29](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CADAL06056493_人倫大統賦·卷上~卷下.djvu/page29-500px-CADAL06056493_人倫大統賦·卷上~卷下.djvu.jpg>)、[30](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CADAL06056493_人倫大統賦·卷上~卷下.djvu/page30-500px-CADAL06056493_人倫大統賦·卷上~卷下.djvu.jpg>) 幅，卷上从「聲若撞鐘」至「四瀆」。第 27 幅仅获小图，核接续不据细字立异文。28 末白、黄二色，29 首接土及青、赤、黑，续宫人所得四声及「自得其聲」，30 有「假令」重举宫人及角人例。与 S-151 为同书对校，题署、序年与具体注句的成文时间分开。见 170。
+
+## S-419｜《太乙》卷一《六气图》和《水镜集》印九三口旁两字
+
+续 S-210 北大 CADAL02119798 [第一册](<https://commons.wikimedia.org/wiki/File:CADAL02119798_太乙照神經（一）.djvu>)。幅 [6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page6-500px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 目录，[23](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page23-500px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 面纹图，[24](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page24-1280px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 六气图，[25](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page25-500px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 三十六宫阴骘部位图。对 S-269 文明书局 10337 幅 [107](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=107>) 印九三《六气之法》，[108](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=108>) 印九四袁天纲先生论六气法。两图口旁分书腾蛇、图上朱雀赤红之别均据图。与 S-171 文明书局 99042 [幅 109](<https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=109>)同一印页另份影像比看。见 171。
+
+## S-420｜北大本第三册卷首与六气题次
+
+续 S-406，北大 [CADAL02119800 第三册](<https://commons.wikimedia.org/wiki/File:CADAL02119800_太乙照神經（三）.djvu>)共 126 幅。[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page5-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 目录，[7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page7-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 卷三署左村、第一题论声。题署据卷首可见文字，刘学诚辑据文件著录，未把 S-397 天津本提取文字所见人名补入本页空白。对 S-398 卷三录文。见 171。
+
+## S-421｜《论六气四季气色诀法》七色、时机和四季
+
+S-406 幅 [93](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page93-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 豫州末、篇题、七色、鸡鸣，[94](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page94-960px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 平旦、血气、人事、烛照、早晚和归垣，[95](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page95-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 五色起去，[96](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page96-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 尘污接春季，[97](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page97-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 四季后诸部。对 S-398 识典卷三 476–489、S-397 第 38 册提取文字 849–903。仅据本册原图确定未乱、人事。见 171。
+
+## S-422｜《太乙》卷三两题相接处的神血、六名和浅深
+
+S-406 幅 [98](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page98-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 末转四问，[99](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page99-960px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 右前三行经营至可以言气色，第四行另题，以下至白虎。[100](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page100-960px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 首行玄武，第四、五行浅深浓淡至而明也，第六行另题。复核 S-269 文明书局 10337 幅 [110](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=110>) 印九六五形、神血内外和四季宫庭，[111](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=111>) 印九七有止水、有不字。与 S-401、403 互参。见 171。
+
+## S-423｜《太乙》第一册左邨序署与光绪五年干支
+
+S-210 北大第一册幅 [2](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page2-500px-CADAL02119798_太乙照神經（一）.djvu.jpg>)《太乙照神经叙》，[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page4-500px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 删补、附录证验百条及校付，[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page5-960px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 己未嘉平月左邨氏署，[34](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page34-500px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 卷一署。对 S-399 序录文及 S-211 京都藏本联目。纪年旁核台北故宫[清任颐花鸟程登甲楷书成扇](<https://digitalarchive.npm.gov.tw/opendata/Pub/Detail?dep=P&id=27094&mode=full>)创作时间清德宗光绪五年（1879）、作者款识光绪己卯。只取纪年对照。见 171。
+
+## S-424｜卷一《神异赋》起讫与柳庄、水镜所在叶
+
+S-210 北大第一册幅 [91](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page91-960px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 题神异赋，[106](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page106-500px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 末接 [107](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page107-960px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 麻衣、陈希夷、柳庄、水镜和此赋，[108](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page108-500px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 新题秘传口诀。对 S-399 卷一录文。未据书中叙述判定麻衣、陈希夷传授事实或水镜版本。见 171。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

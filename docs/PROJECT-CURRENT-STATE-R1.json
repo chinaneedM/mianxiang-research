@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "166–168 三六九全月定位 34 处，释第四个月为十二月。复校卷十三，办改囚，旺、吐分存。逐段核 125 对分释和 36 种方向组合，形对令、令对色能复现 121 对，春夏白莹色四处例外。配对另有三处反序。校验含十四次误改试验。163–165 Actions 462 通过。",
-    "next_work_package": "WP-002P 查卷十三对旧相书的评价及卷内异例。\n\n1. 查沈括所言取象与相书用譬，核《太乙》六气两篇及五名、六名的原幅。\n2. 对照《人伦大统赋》《照胆经》五声与形，复核内外生克词句。将卷八、十、十三的主语和轻重分列。\n3. 查 337 提到的《月波经》《照胆经》题名、年代及有无气化克制之说。核对来源、回改旧条、运行校验并回读远端。"
+    "summary": "169–172 复核沈括青龙取象、赋注宫人、北大本《太乙》六气图与卷三原页。图内口旁有腾蛇，《论色》仅列五名。重句跳读可解释十八字差，仍留异文。卷八五组时令与卷十三十段复算，七次误改均拦截。166–168 Actions 463 通过。",
+    "next_work_package": "WP-002P 核卷十三 337 页对旧相书的评价。\n\n1. 分别复核《月波经》与《照胆经》的题名、年代、气色和生克。逐格复核《照胆经》五声人、内外生克与陈氏五十条。\n2. 查《水镜》《柳庄》《衡真》是否已有气化的文字或与卷十三同式的判法，区别泛称、明确关系、完整两步及逐条表格。\n3. 更新证据审计表与相关旧札，复算、交叉核字并检查远端结果。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "166–168 三六九全月定位 34 处，释第四个月为十二月。复校卷十三，办改囚，旺、吐分存。逐段核 125 对分释和 36 种方向组合，形对令、令对色能复现 121 对，春夏白莹色四处例外。配对另有三处反序。校验含十四次误改试验。163–165 Actions 462 通过。",
+  "last_completed_work_unit": "169–172 复核沈括青龙取象、赋注宫人、北大本《太乙》六气图与卷三原页。图内口旁有腾蛇，《论色》仅列五名。重句跳读可解释十八字差，仍留异文。卷八五组时令与卷十三十段复算，七次误改均拦截。166–168 Actions 463 通过。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -326,7 +326,8 @@
     "156–158 陈本 99 嘴后空字、神黑的成因、女条淫孤的文本出处、老来耳白唇下索与紫等仍待早本。四肢一、二年分校。",
     "159–162 两家光绪款印次、声忽断与乾韵对应、一行七色引语终点、袁氏父子异事与荐主均未定。正文「言未上」暂存。",
     "163–165 止水后的可、不可孰先，第一题袁天纲署名能否上溯，角音与征音的断如何细分，五十段按生克推演或据得减编排，仍待异本和明示。",
-    "166–168 县志目录卷数有改笔，月名句仍据录文。未定土令交接或闰月。三处反序及春夏白莹色四处与通则不同，尚无异本断其成因。「一相一因」不径改。"
+    "166–168 县志目录卷数有改笔，月名句仍据录文。未定土令交接或闰月。三处反序及春夏白莹色四处与通则不同，尚无异本断其成因。「一相一因」不径改。",
+    "169–172 朱雀草火段十八字是否因重文跳读、己未序与各本刊年、卷八最忌是否承前色，尚无定案。旧注宫人先按色称，不能直接等同于陈氏土形。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -536,7 +537,11 @@
     "research/RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md",
     "research/RESEARCH-NOTE-166-THE-FOURTH-EARTH-MONTH-IN-A-SICHUAN-CALENDAR.md",
     "research/RESEARCH-NOTE-167-ONE-HUNDRED-TWENTY-FIVE-SEASONAL-CLAUSES-AND-THREE-REVERSALS.md",
-    "research/RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md"
+    "research/RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md",
+    "research/RESEARCH-NOTE-169-SHEN-KUO-CHOOSING-IMAGES-AND-SIX-QI-IN-FIVE-NAMES.md",
+    "research/RESEARCH-NOTE-170-GONG-PERSON-AND-FIVE-TONES-IN-THE-REN-LUN-ANNOTATION.md",
+    "research/RESEARCH-NOTE-171-TAIYI-SIX-QI-FIGURES-AND-TWO-CHAPTERS-CHECKED-ON-THE-PAGE.md",
+    "research/RESEARCH-NOTE-172-SEASONAL-ORDER-AND-THE-SUBJECT-OF-KE-IN-THREE-VOLUMES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -564,7 +569,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。166–168 完成土月、卷十三 125 段、四个异例与原表纠误。转查相书前例及跨卷对象。",
+    "WP-002P": "进行中。169–172 取象、六气和忌令的主语已按页核读，转 337 页前代说法与五声对读。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

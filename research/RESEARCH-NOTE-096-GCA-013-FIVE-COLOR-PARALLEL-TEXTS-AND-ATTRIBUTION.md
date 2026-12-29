@@ -30,3 +30,5 @@
 - S-210北大CADAL02119798的[影印文件元数据](<https://commons.wikimedia.org/wiki/File:CADAL02119798_%E5%A4%AA%E4%B9%99%E7%85%A7%E7%A5%9E%E7%B6%93%EF%BC%88%E4%B8%80%EF%BC%89.djvu>)著录第一册117幅，题署清刘学诚辑；识典卷三的同号入口不证明卷三在该第一册。S-211联合目录另著录1879年《太乙照神经》三卷与《神相证验百条》二卷合题、京都大学人文科学研究所藏；金陵图书馆1879藏修书屋刻本是第三方线索，不认定与北大扫描同版。
 
 GCA-013维持OPEN。新增可复核阳性平行文本、限定的阴性全文检索、早印本路径，未定位陈氏所称《铁关刀》的具体版本及原句。无个体健康、身份、财富或寿命推断。
+
+2026-12-29 续校　[北大本卷一图与卷三原幅](RESEARCH-NOTE-171-TAIYI-SIX-QI-FIGURES-AND-TWO-CHAPTERS-CHECKED-ON-THE-PAGE.md)核第一篇末「神衰血旺」、第二篇末无止水有可。图上方题字五列，口旁另有腾蛇。另看[《论色》只列五名的原页](RESEARCH-NOTE-169-SHEN-KUO-CHOOSING-IMAGES-AND-SIX-QI-IN-FIVE-NAMES.md)，勿与两篇连读。

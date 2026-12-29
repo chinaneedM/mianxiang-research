@@ -53,3 +53,5 @@
 148 先分谁在相、相的是什么。此处再多问一句，**原文明说彼此哪一点相像？** 只给名称就只录名称。有注落在颜色、动作、情境或用途，分别记其所据。由此推出的贵贱吉凶另栏记录，既不拿推断倒填外观，也不拿字义证明推断有效。
 
 2026-12-29 续校　[乾马、震龙和《太清》八物](RESEARCH-NOTE-154-SHUOGUA-HORSE-DRAGON-MANG-AND-TAIQING-ANIMAL-ORDER.md)，[不同选本如何收录成和子问答](RESEARCH-NOTE-155-CHENGHEZI-ASKING-AFTER-FORM-AND-GOOSE-WALK.md)。
+
+2026-12-29 续校　[沈括取象与《水镜集》配譬](RESEARCH-NOTE-169-SHEN-KUO-CHOOSING-IMAGES-AND-SIX-QI-IN-FIVE-NAMES.md)。青龙合性、神、色、形、虫五项，朱鸟取鹑另以疑问作结。相书中部位、颜色与所譬之物分读。
