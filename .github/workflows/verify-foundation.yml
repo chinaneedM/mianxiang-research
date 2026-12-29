@@ -106,3 +106,6 @@ jobs:
 
       - name: Verify historical numerical correspondences and count objects
         run: python research/verify_historical_number_correspondences.py
+
+      - name: Verify thirteen-region comparisons and historical celestial units
+        run: python research/verify_thirteen_region_and_celestial_units.py

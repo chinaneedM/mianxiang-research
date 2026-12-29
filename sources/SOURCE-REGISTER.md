@@ -1713,6 +1713,8 @@ NLC 15jh007760，[99042](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC
 
 续203：回读065原图记录，99042物理43印27下二府肩骨至地阁；[本轮PDF文字提取](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=43)同，三/一府等提取疑字不据改。物理42、43截图及缩图失败，非新版本或本轮重取原图。
 
+续234：本轮重新成功取得[99042物理16](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=16)印二十三部位總要圖、[17](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=17)印一十三部位總論原图。17明确120总关、额五鼻四下四与海口；16中轴水星及一侧密集横列，另一侧分散题签，不认图上完全左右复制。18、19截图与16宽1920缩图失败，未下载字节或新增版本。
+
 ## S-172｜神相水鏡集，文明书局下册
 
 NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_神相水鏡集_第1卷.pdf)、[43060](https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_神相水鏡集_第2卷.pdf#page=61)，93、62 页。文件题第1、2卷，实际下册卷三、四起。第二件 61 页刊记 1925 年 12 月，未与上册作同一馆藏号处理。
@@ -3372,6 +3374,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [卷631数字录文](https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第631卷)十观及825行面三停；[卷633](https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第633卷)相面、二卷三停先见小注；[识典SDZJ0174面三停](https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktffhoooxf)。[NLC892-411999021002-92796第3182册PDF](<https://upload.wikimedia.org/wikipedia/commons/4/43/NLC892-411999021002-92796_欽定古今圖書集成_第3182冊.pdf>)提取层1277–1285行及印一之五十七，截图失败（物理10、59候选），未据提取定目标物理页或字形。不重复计汇编或独立传承。见206。
 
+续234：[艺术典631卷数字录文](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第631卷)L594–675总歌13题，L604天中9名分词候选、L622中正10名分词候选，不据诗句定全部图签数；与S-171原图及S-319题头分层。
+
 ## S-514｜《太清神鉴》卷五、卷六平行数字录文
 
 [识典SK1613卷五](https://www.shidianguji.com/zh/book/SK1613/chapter/1m12i0dfxhb8a)、[CADAL01036331卷五](https://www.shidianguji.com/zh/book/CADAL01036331/chapter/1l3e36lij4utc)论面部末字頦，与S-253本轮印56图像相容；[CADAL08000354卷六](https://www.shidianguji.com/zh/book/CADAL08000354/chapter/1lab58ouazt48)三停后一段明称身三停。各底本关系未证，数字层不计本轮新原书影像。见206。
@@ -3419,6 +3423,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-524｜陈氏卷八与卷十二用途区分数字旁证
 
 [Ctext卷八](https://ctext.org/wiki.pl?chapter=402863&if=gb)、[法海经藏卷八图后](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/11/)、[祖师馆卷十二统率篇](https://zushiguan.com/en/kanxiang-ku/%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95-%E9%99%88%E5%85%AC%E7%AC%83/%E4%B8%8B%E7%AF%87%E5%8D%B7%E5%8D%81%E4%BA%8C%EF%BC%9A%E6%B5%8B%E9%87%8F%E6%B4%BB%E6%B3%95%E8%AF%A6%E8%A7%A3.html)有name称、Female格等网页混字，不能据此改原书。与S-001既有177/288记录及S-194同段对读，数字入口不计独立古本，见217。
+
+续235：本轮复核卷八数字段365按周天数之义、十三部位总图、删改45；未列具体历法参数或配度/配日逐项规则，参S-550–552单位史证据。
 
 ## S-525｜《太清神鉴》守山阁丛书卷二数字分条旁证
 
@@ -3527,6 +3533,18 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-549｜《素问·气穴论》365及不同计数对象
 
 [Ctext气穴论](https://ctext.org/huangdi-neijing/qi-xue-lun/zh)、[维基素问第十五卷](https://zh.wikisource.org/wiki/黃帝內經/素問第十五卷)第58篇，气穴365应一岁，另孙络与谿谷穴会各365。只登记历史计数名称，不收临床技术或操作；未取原页，不把穴、节、面相部位等同。见233。
+
+## S-550｜《周髀算经》周天历度及岁日的数字录文
+
+[识典立二十八宿以周天历度之法](https://www.shidianguji.com/book/GJ001/chapter/1l5axeapqv9k6)及[维基周髀算经](https://zh.wikisource.org/zh/周髀算經)，周天365又1/4度、岁365又1/4日，分角度与日数。未核古籍原刻或其他历法参数，不写作现代天文常数。见235。
+
+## S-551｜《淮南子·天文训》周天及《尚书·尧典》岁日
+
+[Ctext天文训平行检索](https://ctext.org/text.pl?if=gb&node=3064&show=parallel)日行一度、365又1/4度成岁；[尚书尧典数字原文](https://zh.wikisource.org/wiki/尚書/堯典)L136期三百有六旬有六日及闰月定四时。未见两书原页，历法语境与S-547身体类比分开。见235。
+
+## S-552｜《御制历象考成》周天与岁实不同计量
+
+[识典后编卷一岁实](https://www.shidianguji.com/zh/book/NGJ892312001039712281115/chapter/1luiulevv5zxn)L29古法365又1/4度与日数、西法360度、清代对尧典全数的解释；[四库下编卷二数字录文](https://zh.wikisource.org/zh-hans/御制历象考成_(四库全书本)/下编卷02)周天360度及周岁365.2421875日。数字文本不作古刻影像，历史岁实参数不当现代常数。见235。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

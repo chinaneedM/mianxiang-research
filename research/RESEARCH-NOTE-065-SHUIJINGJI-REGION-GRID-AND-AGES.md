@@ -69,3 +69,5 @@ K [10](https://codh.rois.ac.jp/pmjt/iiif/200013982/200013982_00009.tif/full/full
 | S 75 | 不斷 | 潤 | 如 | 應 | 山林圓滿 | 高弓 |
 
 前八处中「潤」与「盈」「山根」一同出现。K 一例已足以否定从「潤」必推其余两字，W、S 又见同类，不据三件决定传承方向。反过来，「應」与「山林」尚可同见，是否必然同见需另检。下一步用[《神相全编正义》明校](RESEARCH-NOTE-066-SEIGI-EDITORIAL-CHANGES-AND-SHANLIN.md)单独检验「盈」能不能决定后面的字。
+
+> 续234：本轮复见99042物理16–17原图，新增13中轴名比较及条件左右计数检验，见[234](RESEARCH-NOTE-234-THIRTEEN-REGION-HIERARCHIES-AND-BILATERAL-COUNT-BOUND.md)。不把120标称误作全部图签实数，不据图形对称倒凑365。
