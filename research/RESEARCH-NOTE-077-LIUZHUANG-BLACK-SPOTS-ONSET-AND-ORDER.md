@@ -44,3 +44,5 @@
 「少年皮生黑斑」把皮、生、黑都写出。批语「少年生斑」未重述黑，可能承前省略。单凭这句不能扩大到一切颜色。老人「斑高黑」中的高也没有量法，先留原词，不擅定凸起高度或面部所在高低。
 
 设同一人在两次合格记录之间由未见到可见，最多得到出现区间。若早一次被遮挡，只能登记首次看见。即便把「生」解释为新生，也未给年龄界限、持续时长和判据。沿用 [076 复评与缺测](RESEARCH-NOTE-076-REPEATED-OBSERVATION-AND-MISSING-DATA.md)，不据文字判断健康、寿命或他人遭遇。
+
+2026-12-29 续校　[45 组红字、批语及三旧本页位](RESEARCH-NOTE-156-LIUZHUANG-45-RED-GROUPS-THREE-EDITIONS-AND-COMMENTARY.md)，[目、须、梦话的异文](RESEARCH-NOTE-157-LIUZHUANG-EYES-TEXT-AND-COMMENTARY-VARIANTS.md)，[眉毫、耳唇和老不落发](RESEARCH-NOTE-158-LIFE-STAGES-EYEBROW-HAIR-AND-THE-RETURN-OF-EARLIER-READINGS.md)。L39 大达 71 两处均读一年。

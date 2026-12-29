@@ -43,3 +43,5 @@
 ## 四、据此改动台账
 
 GCA-006 的校读从「未找到面本」增为「血白另有同书正例」。GCA-007 仍以本卷批语回指最直接。生斑登记须同时保留篇名、是否写生、形体限定、部位和大小说。可见性、初次记录和实际发生时间继续分栏。
+
+2026-12-29 续校　[45 组红字、批语及三旧本页位](RESEARCH-NOTE-156-LIUZHUANG-45-RED-GROUPS-THREE-EDITIONS-AND-COMMENTARY.md)，[目、须、梦话的异文](RESEARCH-NOTE-157-LIUZHUANG-EYES-TEXT-AND-COMMENTARY-VARIANTS.md)，[眉毫、耳唇和老不落发](RESEARCH-NOTE-158-LIFE-STAGES-EYEBROW-HAIR-AND-THE-RETURN-OF-EARLIER-READINGS.md)。L39 大达 71 两处均读一年。

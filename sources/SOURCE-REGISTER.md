@@ -28,6 +28,10 @@
 
 - 2026-12-29 · S-001 续核（153）。《公笃相法》物理 78–79《辨正第一》「古人常言」，92–96《希夷心相篇》红文与黑字解，96–97「公笃曰」，213–214《相法解释说》第四解。96 名搏，213 名博。按项目原件核，不附原件。
 
+- 2026-12-29 · S-001 续核（157）。《公笃相法》338 页文件，物理 97 起题《柳庄诀》，末条红字跨页接 98 首黑注，98 中下两组脚肚及眼须句，99 红字「十」换行「无一大」及黑字「神黑」「神浮」，102 篇末「公笃曰」。红黑两层均据文件版面，未上推为初印本原貌。
+
+- 2026-12-29 · 156、158 对读　卷五 97–102《柳庄诀》，按红黑相接分 45 组。97、100、101 末三组批语在下页才开始，98 汗条批语跨到 99。100 放大见髟下冉，录髯。102 批鱼尾后另起公笃曰。只入索引与校记。
+
 ## S-002｜现代人群面部形态研究（待系统纳入）
 
 初步公开文献线索：
@@ -1025,6 +1029,10 @@
 
 - 2026-12-29 · S-102 续核（133）。大达本卷中[物理41](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_%E6%A0%A1%E6%AD%A3%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95%E5%85%A8%E7%B7%A8.pdf#page=41>)印二九内题《永樂百問》，[42](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_%E6%A0%A1%E6%AD%A3%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95%E5%85%A8%E7%B7%A8.pdf#page=42>)印三〇左末三行五露五反问答，[43](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_%E6%A0%A1%E6%AD%A3%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95%E5%85%A8%E7%B7%A8.pdf#page=43>)印三一接五小五极。实见书影。
 
+- 2026-12-29 · S-102 续核（157）。大达《校正柳莊相法全編》卷下第 [70](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=70>)、[71](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=71>) 幅印五八、五九，实见《秘傳口訣》篇首、项背句、眼须句及小儿句。第 [72](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=72>)、[73](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=73>) 幅印六〇、六一，核「項內髮肉如堆」及「背忌陷坑」以下，前页「臍忌近下」接次页「腰忌偏斜」。
+
+- 2026-12-29 · 156、158 对读　[70](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=70>)、[71](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=71>)、[72](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=72>)。大达本印五八至六〇。71 唇紫，女老不落发主大寿，四肢乾枯、四肢潤下均读一年。
+
 ## S-103｜光绪十五年《柳庄相法》相关本男女面痣图及卷下口诀
 
 - 扫描文件：NLC892-GBZX0301014460-272078《袁柳庄先生神相全编》二卷第一册。
@@ -1036,6 +1044,8 @@
 - 证据等级：V1原书扫描图像见证。
 - 限制：题名页题“柳庄相法”，版内页题又见“柳庄神相全编”；书名、合订关系与具体卷次应按扫描逐项记录，不把不同题名静默合并。
 - 续核　[NLC892-GBZX0301014460-272079 第二册](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=19) 19 右内题署明柳莊袁忠徹秘傳。图像文件页署袁忠復撰，标天津圖書館。卷上一册 13 右实署袁忠復。卷内有异，见 080。内题、目录责任者与数字化标识分开。45–47 卷下《秘傳口訣》见 077、078。
+
+- 2026-12-29 · 156、158 对读　[45](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=45>)、[46](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=46>)、[47](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=47>)、[48](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=48>)。光绪十五年校经山房旭记款第二册。按卷下题和句首复核次序，45 左末「俱」接 46 右首。46 跨版心女老不落发句，47 四肢条，48 老少多睡至鱼尾。缩图不据以独定漫漶字。
 
 ## S-104｜复旦大学文史研究院段志强《看脸时代》
 
@@ -1711,6 +1721,10 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 - 2026-12-29 · S-189 续核（133）。文明书局本[物理57](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95.pdf#page=57>)印四一《十八上貴掛印封侯》，[73](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95.pdf#page=73>)印五七五露五反答，[149](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95.pdf#page=149>)印一三一左末行至[150](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_%E6%9F%B3%E8%8E%8A%E7%9B%B8%E6%B3%95.pdf#page=150>)印一三二首六害眉句及六项。实见书影，「眉新親又」在此本确见。
 
+- 2026-12-29 · S-189 续核（157）。秦慎安校《柳莊相法》卷下第 [141](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=141>)、[142](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=142>)、[143](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=143>) 幅印一二三至一二五，《秘傳口訣》题及正文。末幅放大可分「頭偏。主無一成」的「主」与前后数句的「十」。第 [147](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=147>)、[148](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=148>) 幅印一二九至一三〇，核换列「俱主招凶」及「背忌陷坎」与相连的两个「膝」字。以上据书影。
+
+- 2026-12-29 · 156、158 对读　[141](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=141>)、[142](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=142>)、[143](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=143>)、[144](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=144>)、[145](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=145>)、[146](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=146>)、[147](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=147>)。秦慎安校本，印一二三至一二九。另题引言、正文分圈和夹注一并核。144 右首列末鬚字与承漿句对看。145 乾后作一年，闊后作二年。
+
 ## S-190｜加拿大国际风水命理研究中心《公笃相法（十七）》
 
 [卷八下](https://www.cafengshuinet.com/show_detail.php?id=2817)，第六章承浆后接第七章《气色断验秘诀》，第二组一至廿四。只核数字正文，不确定排印底本。
@@ -2200,6 +2214,8 @@ NLC403-312001075153-9073 [物理 4，版心三](<https://upload.wikimedia.org/wi
 
 识典NA09051 [卷上](<https://www.shidianguji.com/zh/book/NA09051/chapter/1m69tr1ab4dft>)第425行十八上贵，第656行永乐百问，第736–742行五露五反、五小五极。[卷下](<https://www.shidianguji.com/book/NA09051/chapter/1m69tr47y7wvi>)第919行六害条，近卷终。上下卷同一书号，均为数字录文。题署、底版及作者归属另考，见133。
 
+- 2026-12-29 · S-295 续核（157）。识典 [NA09051 卷下](<https://www.shidianguji.com/book/NA09051/chapter/1m69tr47y7wvi>)，本次提取行 717–719、726–730 项部，748–756 肚、腰、目、须、肩及梦语，763–765 小儿句应比位置，854、868–870 另见项、背、脐、腰、膝。行号只供本次定位，「顶」「雎」「和」「细」均记作网页录文。
+
 ## S-296｜识典《人相编》卷五及《神相全编》卷六《金锁赋》平行段
 
 [NA09052卷五](<https://www.shidianguji.com/book/NA09052/chapter/1m584rpttekgr>)与[SDZJ0174卷六](<https://www.shidianguji.com/book/SDZJ0174/chapter/1kf9mkqh9cqvu>)各有六害眉心亲义绝、秋月、害子语。前者沿S-089书号，后者沿S-034书号，均为补充章节定位，不添实体版本数。另比S-192、S-201。见133。
@@ -2575,6 +2591,14 @@ S-158 秦慎安校本幅 [19](<https://upload.wikimedia.org/wikipedia/commons/6/
 ## S-382｜唐顺之《稗编》卷六十六《人相篇》题注及《总论》
 
 [四库本卷六十六](<https://zh.wikisource.org/wiki/稗編_(四庫全書本)/卷066>)《诸家二十四·相》，录文 130《论形》题下「人相篇〈後同〉」，150–156《袁柳庄杂论三篇》《总论》至《五露》，166–167《气色论》一行禅师曰。对[同书全览三](<https://zh.wikisource.org/zh-hant/稗編_(四庫全書本)/全覽3>)相应 433、453–459、469–470。同系统录文不重计。另核[台北国家图书馆 08047 著录](<https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=c904ecc877ab4e409440208797626ab0fDc0MTY10.f79koxzV58MIuDE1PQ3_QSnd9vhhY1Mz2wS5d39W_OM_&page=2&sourceWhereString=&whereString=IChEYXRlX0NyZWF0ZWQgbGlrZSAnJTE1ODElJyBvciBEb2N1bWVudF9ZZWFyIGxpa2UgJyUxNTgxJScgKSA1.Vi9X_85SulJP9VT8mIOCMKyAEycvKEAsI0FaKNDIFtU_>)，万历辛巳东海茅氏文霞阁刊本一百二十卷、六十册，核年款与书号，未核该本卷六十六。见 155。
+
+## S-383｜重庆上海书局发行《柳莊相法》卷下，1944 年
+
+[书目及原件 NLC416-15jh007317-91918](<https://commons.wikimedia.org/wiki/File:NLC416-15jh007317-91918_柳莊相法.pdf>)，著录明袁柳莊著，重慶上海書局发行，民国三十三年，113 幅。实见第 [102](<https://upload.wikimedia.org/wikipedia/commons/4/43/NLC416-15jh007317-91918_柳莊相法.pdf#page=102>)、[103](<https://upload.wikimedia.org/wikipedia/commons/4/43/NLC416-15jh007317-91918_柳莊相法.pdf#page=103>)、[104](<https://upload.wikimedia.org/wikipedia/commons/4/43/NLC416-15jh007317-91918_柳莊相法.pdf#page=104>) 幅印九一至九三及第 [107](<https://upload.wikimedia.org/wikipedia/commons/4/43/NLC416-15jh007317-91918_柳莊相法.pdf#page=107>) 幅印九六。103 有墨污，左侧「小兒眼黑十無一大」「男子頭偏十無一成」可辨，104 接「生此乃真法」。只作该段另一印本的读法，不作陈氏据本。见 157。
+
+## S-384｜文明书局《柳莊相法（下）》另件的《秘傳口訣》篇首
+
+[书目及原件 NLC511-03030559-70286](<https://commons.wikimedia.org/wiki/File:NLC511-03030559-70286_柳莊相法(下).pdf>)，著录秦慎安、上海文明书局、1925 年 12 月，77 幅。核第 [65](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/NLC511-03030559-70286_柳莊相法(下).pdf/page65-500px-NLC511-03030559-70286_柳莊相法(下).pdf.jpg>)、[66](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/NLC511-03030559-70286_柳莊相法(下).pdf/page66-500px-NLC511-03030559-70286_柳莊相法(下).pdf.jpg>) 幅印一二二、一二三。66 篇题、篇首说解及页末「自然術幾於化矣」可与 S-189 141 对位。后接正文页未取到，不据此断定两件同一实物，也不把第 66 幅以后的字句计入异文见证。见 157。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

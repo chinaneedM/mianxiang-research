@@ -67,3 +67,5 @@
 | 已知事件后首次观察 | 事后状态 | 事前状态、预见该事件 |
 
 即使取得了可比照片，仍要先查遮挡、表情、视角、光照、妆饰、修图及可核实的干预。观察一致性与生命结果的验证分开进行。
+
+2026-12-29 续校　[45 组红字、批语及三旧本页位](RESEARCH-NOTE-156-LIUZHUANG-45-RED-GROUPS-THREE-EDITIONS-AND-COMMENTARY.md)，[目、须、梦话的异文](RESEARCH-NOTE-157-LIUZHUANG-EYES-TEXT-AND-COMMENTARY-VARIANTS.md)，[眉毫、耳唇和老不落发](RESEARCH-NOTE-158-LIFE-STAGES-EYEBROW-HAIR-AND-THE-RETURN-OF-EARLIER-READINGS.md)。L39 大达 71 两处均读一年。

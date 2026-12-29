@@ -42,3 +42,5 @@
 ## 四、用途与反证
 
 本案记录古籍怎样按外貌、性别和身份分等。这类标签不进入真人评价、招录、性格或社会地位判断。后续盲校先遮去黑字及断辞，各自抄录两处颜色词，再揭示前后句和改字说明。若发现面白、贵的同位旧本，分别修改两案的版本判断，不连带承认相应效验。
+
+2026-12-29 续校　[45 组红字、批语及三旧本页位](RESEARCH-NOTE-156-LIUZHUANG-45-RED-GROUPS-THREE-EDITIONS-AND-COMMENTARY.md)，[目、须、梦话的异文](RESEARCH-NOTE-157-LIUZHUANG-EYES-TEXT-AND-COMMENTARY-VARIANTS.md)，[眉毫、耳唇和老不落发](RESEARCH-NOTE-158-LIFE-STAGES-EYEBROW-HAIR-AND-THE-RETURN-OF-EARLIER-READINGS.md)。L39 大达 71 两处均读一年。

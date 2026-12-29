@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "151–155 核王氏明刊十图、目字配属与甲字两数。陈氏卷十所称希夷篇首四字与卷五所收不合，另校《青箱》、弘谋按语及宋廷赐号。取形、取象以《太清》原页、《说卦》八兽图及《稗编》同文互校，鹅鸭异名同具脚短行慢。148–150 Actions 458 通过。",
-    "next_work_package": "WP-002P 转入卷五《柳庄诀》逐组对读。\n\n1. 分开 97–102 诀文、逐条黑字和篇末总论，列全部起讫及秦本、大达本页位，抽查光绪款本。比对本内批语与旧书同文，单列脱字、转述和疑改。\n2. 复核眼、发、四肢、声音等会改变条件的差异，查一行七气所引句界。把时间变化与静态特征分开。\n3. 续做可查回原页的索引、差错测试和远端验收。"
+    "summary": "156–158 已按陈本 97–102 逐组对读三种旧本，45 组有页码与可检索简记。GCA-032 拆眼黑、神黑及拟改神浮，GCA-033 旧本已有朝上及女条主寿。12 次误改检查通过。151–155 Actions 459 通过。",
+    "next_work_package": "WP-002P 续核不同书名下的相同文句及归属。\n\n1. 追查承浆、四肢和声音的观察部位及期限。复核同年不同山房的版式，比较正文、夹注、批评。\n2. 核《气色论》一行和袁天纲题下七色引语的起止及异文。复核陈本卷五所述袁珙生平，检查姚广孝墓志原页、续文及不同荐主。\n3. 阶段对读完成后接下一组待查争议，保留支撑和反例，逐次复核远端。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "151–155 核王氏明刊十图、目字配属与甲字两数。陈氏卷十所称希夷篇首四字与卷五所收不合，另校《青箱》、弘谋按语及宋廷赐号。取形、取象以《太清》原页、《说卦》八兽图及《稗编》同文互校，鹅鸭异名同具脚短行慢。148–150 Actions 458 通过。",
+  "last_completed_work_unit": "156–158 已按陈本 97–102 逐组对读三种旧本，45 组有页码与可检索简记。GCA-032 拆眼黑、神黑及拟改神浮，GCA-033 旧本已有朝上及女条主寿。12 次误改检查通过。151–155 Actions 459 通过。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -322,7 +322,8 @@
     "143–144 两淮本真实卷次和小计沿革未明。中大 04658 明抄本《人象大成》正文及莫棠跋待图。",
     "145–147 问答背削肩下字及陈本相、擡、推仍待原刻。S-341 旧图初刊、卷三和 1792 刊记要核同本。",
     "148–150 《非相》篇首有无人字的宋元本尚须原页。袁赋部位 366 的计数范围、原表及《全编》卷七订下字未决。历史术语的句法、指称和观察方式分层记录。",
-    "151–155 王书与日本十图的直接关系、希夷篇撰者及陈氏另据本未定。太清八物书序不可径配。《稗编》已见四库录文，万历同卷原叶待查。"
+    "151–155 王书与日本十图的直接关系、希夷篇撰者及陈氏另据本未定。太清八物书序不可径配。《稗编》已见四库录文，万历同卷原叶待查。",
+    "156–158 陈本 99 嘴后空字、神黑的成因、女条淫孤的文本出处、老来耳白唇下索与紫等仍待早本。四肢一、二年分校。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -519,7 +520,10 @@
     "research/RESEARCH-NOTE-152-XIANG-XING-LOOKING-LIKENESS-AND-ANALOGY-IN-TAIQING.md",
     "research/RESEARCH-NOTE-153-CHEN-TUAN-XINXIANG-TEXT-AND-GONGDU-REPORT.md",
     "research/RESEARCH-NOTE-154-SHUOGUA-HORSE-DRAGON-MANG-AND-TAIQING-ANIMAL-ORDER.md",
-    "research/RESEARCH-NOTE-155-CHENGHEZI-ASKING-AFTER-FORM-AND-GOOSE-WALK.md"
+    "research/RESEARCH-NOTE-155-CHENGHEZI-ASKING-AFTER-FORM-AND-GOOSE-WALK.md",
+    "research/RESEARCH-NOTE-156-LIUZHUANG-45-RED-GROUPS-THREE-EDITIONS-AND-COMMENTARY.md",
+    "research/RESEARCH-NOTE-157-LIUZHUANG-EYES-TEXT-AND-COMMENTARY-VARIANTS.md",
+    "research/RESEARCH-NOTE-158-LIFE-STAGES-EYEBROW-HAIR-AND-THE-RETURN-OF-EARLIER-READINGS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -547,7 +551,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-031 将希夷篇文、谚语、编者按及陈氏三例分列。十图与取形已续证，转卷五柳庄。",
+    "WP-002P": "进行中。至 GCA-033。卷五 45 组可检索，转异文、归属及史传复核。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

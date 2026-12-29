@@ -675,3 +675,11 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 三十五、案例 GCA-031｜希夷篇首与相由心变
 
 [篇文、按语和另卷评论](RESEARCH-NOTE-153-CHEN-TUAN-XINXIANG-TEXT-AND-GONGDU-REPORT.md)。T 陈本 78 称古人常言，213 称希夷开篇四字，92 实以心者貌之根起。H 陈抟赐号可核，今篇署名不能由此证实。L 《青箱》逐心生属所引谚语，陈弘谋从心生属按语，均不补入篇首。C 陈氏所举救命、全节、保名有自己的设问和反例，宜归入其解释。E 无。
+
+## 三十六、案例 GCA-032｜眼黑、神黑与神浮
+
+[《柳庄诀》45 组表](RESEARCH-NOTE-156-LIUZHUANG-45-RED-GROUPS-THREE-EDITIONS-AND-COMMENTARY.md) L21，[眼黑与神浮](RESEARCH-NOTE-157-LIUZHUANG-EYES-TEXT-AND-COMMENTARY-VARIANTS.md)。T 陈本 99 红字眼黑，黑字回述神黑再拟神浮。秦 143、大达 71、重庆 103 都有眼黑。H 所据本不明。L 眼部、神采、浮动不可合为同一观察。C 「颇验」与紧接着提出的疑问都要保留。E 无。主、十、百无一成须随本记录，未见计数。
+
+## 三十七、案例 GCA-033｜眉生毫和女老不落发
+
+[三条连续的陈批](RESEARCH-NOTE-158-LIFE-STAGES-EYEBROW-HAIR-AND-THE-RETURN-OF-EARLIER-READINGS.md)。T 陈本 99，光绪款二册 46、秦 143–144、大达 71。H 朝上与女条主寿在旧书已有，朝下及红字淫孤所据待查。L 条件改变，耳、唇分断或并断未决。C 陈批与所录相反而与旧本有合处，不宜概括为全盘否定或首创。E 无。

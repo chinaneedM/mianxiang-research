@@ -148,6 +148,11 @@ def main():
         from verify_historical_terms import verify as verify_terms
     terms = verify_terms()
     print(f'PASS: {len(terms)} historical term contexts and source references.')
+    if __package__:
+        from .verify_gongdu_liuzhuang import verify as verify_liuzhuang
+    else:
+        from verify_gongdu_liuzhuang import verify as verify_liuzhuang
+    print(f"PASS: {len(verify_liuzhuang())} Liuzhuang textual groups and page spans.")
     print("PASS: historical measurement records, relation clauses and bounded era label checks.")
 
 def check_supplement():

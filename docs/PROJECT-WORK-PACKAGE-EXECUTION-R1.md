@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[151 王氏十字明图](../research/RESEARCH-NOTE-151-WANG-WENJIE-MING-TEN-FACE-PANELS-AND-METAL-WOOD-VERSUS-WATER.md) · [152 取形取象](../research/RESEARCH-NOTE-152-XIANG-XING-LOOKING-LIKENESS-AND-ANALOGY-IN-TAIQING.md) · [153 希夷心相](../research/RESEARCH-NOTE-153-CHEN-TUAN-XINXIANG-TEXT-AND-GONGDU-REPORT.md) · [154 乾马和震龙](../research/RESEARCH-NOTE-154-SHUOGUA-HORSE-DRAGON-MANG-AND-TAIQING-ANIMAL-ORDER.md) · [155 鹅行鹅形](../research/RESEARCH-NOTE-155-CHENGHEZI-ASKING-AFTER-FORM-AND-GOOSE-WALK.md)。
+[156 柳庄诀45组](../research/RESEARCH-NOTE-156-LIUZHUANG-45-RED-GROUPS-THREE-EDITIONS-AND-COMMENTARY.md) · [157 眼黑和神黑](../research/RESEARCH-NOTE-157-LIUZHUANG-EYES-TEXT-AND-COMMENTARY-VARIANTS.md) · [158 朝上及不落发](../research/RESEARCH-NOTE-158-LIFE-STAGES-EYEBROW-HAIR-AND-THE-RETURN-OF-EARLIER-READINGS.md)。
 
-151–155 核王氏明刊十图、目字配属与甲字两数。陈氏卷十所称希夷篇首四字与卷五所收不合，另校《青箱》、弘谋按语及宋廷赐号。取形、取象以《太清》原页、《说卦》八兽图及《稗编》同文互校，鹅鸭异名同具脚短行慢。148–150 Actions 458 通过。
+156–158 已按陈本 97–102 逐组对读三种旧本，45 组有页码与可检索简记。GCA-032 拆眼黑、神黑及拟改神浮，GCA-033 旧本已有朝上及女条主寿。12 次误改检查通过。151–155 Actions 459 通过。
 
-WP-002P 转入卷五《柳庄诀》逐组对读。
+WP-002P 续核不同书名下的相同文句及归属。
 
-1. 分开 97–102 诀文、逐条黑字和篇末总论，列全部起讫及秦本、大达本页位，抽查光绪款本。比对本内批语与旧书同文，单列脱字、转述和疑改。
-2. 复核眼、发、四肢、声音等会改变条件的差异，查一行七气所引句界。把时间变化与静态特征分开。
-3. 续做可查回原页的索引、差错测试和远端验收。
+1. 追查承浆、四肢和声音的观察部位及期限。复核同年不同山房的版式，比较正文、夹注、批评。
+2. 核《气色论》一行和袁天纲题下七色引语的起止及异文。复核陈本卷五所述袁珙生平，检查姚广孝墓志原页、续文及不同荐主。
+3. 阶段对读完成后接下一组待查争议，保留支撑和反例，逐次复核远端。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 
