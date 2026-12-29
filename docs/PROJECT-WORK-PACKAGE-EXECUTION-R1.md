@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[163 《太乙》六气两题](../research/RESEARCH-NOTE-163-TAIYI-TWO-SIX-QI-SECTIONS-AND-ATTRIBUTION.md) · [164 乾韵与忽断](../research/RESEARCH-NOTE-164-DRY-RESONANCE-ABRUPT-BREAK-AND-VOICE-ENDINGS.md) · [165 十类声音五十段](../research/RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md)。
+[166 三六九全月](../research/RESEARCH-NOTE-166-THE-FOURTH-EARTH-MONTH-IN-A-SICHUAN-CALENDAR.md) · [167 配对和分释](../research/RESEARCH-NOTE-167-ONE-HUNDRED-TWENTY-FIVE-SEASONAL-CLAUSES-AND-THREE-REVERSALS.md) · [168 四个白莹色反例](../research/RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md)。
 
-163–165 核《太乙照神经》卷三两题及前后文。三本止水、可与不可搭配各异。乾韵与忽断暂分。卷六与卷十二按五音对齐，五十句仅形克音一列转向，按原段次也能全合。录文和校读图经十三次改错试验。159–162 Actions 461 通过。
+166–168 三六九全月定位 34 处，释第四个月为十二月。复校卷十三，办改囚，旺、吐分存。逐段核 125 对分释和 36 种方向组合，形对令、令对色能复现 121 对，春夏白莹色四处例外。配对另有三处反序。校验含十四次误改试验。163–165 Actions 462 通过。
 
-WP-002P 转卷十三《五行生化诀》，回查六气与声音的前代说法。
+WP-002P 查卷十三对旧相书的评价及卷内异例。
 
-1. 查三六九全月的卷内、卷外词证，留存原字。
-2. 原序复核二十五条一百二十五处。对分释、配对和结尾总说分别验算，回修首轮误字，辨明卷十二的方向能否沿用。
-3. 向前核六气配譬和五音五形旧说。复查索引、图表、校验与远端结果。
+1. 查沈括所言取象与相书用譬，核《太乙》六气两篇及五名、六名的原幅。
+2. 对照《人伦大统赋》《照胆经》五声与形，复核内外生克词句。将卷八、十、十三的主语和轻重分列。
+3. 查 337 提到的《月波经》《照胆经》题名、年代及有无气化克制之说。核对来源、回改旧条、运行校验并回读远端。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

@@ -138,6 +138,11 @@ def main():
     check_supplement()
     # Recheck the companion CSV, its links to method 3 and the rendered concordance.
     if __package__:
+        from .verify_gongdu_seasonal_clauses import verify as verify_seasons
+    else:
+        from verify_gongdu_seasonal_clauses import verify as verify_seasons
+    print(f"PASS: {len(verify_seasons())} seasonal clauses, four exceptions and SVG.")
+    if __package__:
         from .verify_gongdu_voice_forms import verify as verify_voice
     else:
         from verify_gongdu_voice_forms import verify as verify_voice

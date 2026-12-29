@@ -277,19 +277,9 @@
 - 五官、五岳是良工；
 - 五形决定基础类型，部位与形态组合决定具体表现。
 
-他进一步提出气色与五行生化关系，建立五形、颜色、四时之间的规则矩阵。具体分类见：
-`research/GONGDU-FIVE-ELEMENT-COMPLEXION-TRANSFORMATION-TABLE-R1.md`
+参见[校订后的五行关系表](GONGDU-FIVE-ELEMENT-COMPLEXION-TRANSFORMATION-TABLE-R1.md)。326 以形对令，再以令对色。338 生我为死，我克为废，克我为囚，我生为吐，同我为相。分例在我生的位置写旺。旧录「办气」据原页更正。
 
-### 核心生化规则
-
-以某一人的五形为“我”：
-- 生我者：死气；
-- 我克者：废气；
-- 克我者：办气；
-- 我生者：吐气；
-- 同我者：相气。
-
-作者将其解释为五种气色吉凶等级，再与五形、季节和气色组合。
+[三六九全月](RESEARCH-NOTE-166-THE-FOURTH-EARTH-MONTH-IN-A-SICHUAN-CALENDAR.md)宜读三、六、九、十二月。[配对与分释](RESEARCH-NOTE-167-ONE-HUNDRED-TWENTY-FIVE-SEASONAL-CLAUSES-AND-THREE-REVERSALS.md)有三处反序。[按总说复算](RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md)所得 125 对中有四处与分释不合，均为木、火二形遇白莹色的春夏。下文所谓可复算，只指关系字，不能从中得出吉凶的数值算法。
 
 ### 研究意义
 

@@ -156,7 +156,7 @@
 - 水形—黑润；
 - 土形—黄润。
 
-他再按春、夏、秋、冬及三六九月等时间段，讨论相合与相反的颜色。
+他再按春、夏、秋、冬及「三六九全月」（三、六、九、十二月，见[月名校记](RESEARCH-NOTE-166-THE-FOURTH-EARTH-MONTH-IN-A-SICHUAN-CALENDAR.md)），讨论相合与相反的颜色。
 
 ### 现代审查
 
@@ -213,3 +213,5 @@
 卷九涉及亲属、婚姻、子女、贵富寿等传统判断，必须重点做历史语境分析、现代变量拆分和证据审查。
 
 2026-12-29 续校 [123](RESEARCH-NOTE-123-GONGDU-CHAPTER-GAP-CHENGJIANG-AND-RIJIAO.md)。S-001 第 193 页以廿五承浆收，194 入卷九。S-187 的第七章另列廿四承浆，篇末又见评论。194 两处口角与 209 日角纹、月角纹对读，保留口字并提出疑日。
+
+2026-12-29 续校　[全月指十二月的证据](RESEARCH-NOTE-166-THE-FOURTH-EARTH-MONTH-IN-A-SICHUAN-CALENDAR.md)，同参[卷十三春夏白莹色的四处例外](RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md)。

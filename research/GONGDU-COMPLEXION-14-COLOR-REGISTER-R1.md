@@ -37,3 +37,5 @@
 缺拍、遮挡、不可辨、异时或条件不可比另记。近看变弱但仍见同色，在这一项上是有、有。定只描述这里的远近对照。第三章说十四化四十二，未逐一题列四十二个独立条目。实际重测和观察者一致性见[076](RESEARCH-NOTE-076-REPEATED-OBSERVATION-AND-MISSING-DATA.md)。
 
 不能借此从照片推定某人的健康、品格、处境或未来。古书内的气色解释与可测的光泽、颜色和观察差异分层存放。
+
+2026-12-29 续校　[全月指十二月的证据](RESEARCH-NOTE-166-THE-FOURTH-EARTH-MONTH-IN-A-SICHUAN-CALENDAR.md)，同参[卷十三春夏白莹色的四处例外](RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md)。
