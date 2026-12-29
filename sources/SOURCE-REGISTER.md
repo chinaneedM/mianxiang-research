@@ -1871,6 +1871,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 续210：同一公开PDF入口本轮可检索卷五、卷六文字，0起截图102、104、113均访问失败，非本轮图像证据；不同访问响应不据定文件身份。
 
+续238–239：本轮同一公开PDF报338页、8047提取行；零起176、238、240截图均失败。[物理239（P238）](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=239)L5662–5673考正24条后自述名称异古十之七、合古十之三，未附逐项统计；[物理241–242](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=241)L5708–5724三类11+12+4。文字层与前次原件索引分开，非原图。
+
 ## S-195｜陈钊《相理衡真》识典数字正文
 
 [雨中鸡与肉背尸行问答](https://www.shidianguji.com/zh/mid-page/7722240558072905755)，[丰背鹅行与内背尸行](https://www.shidianguji.com/zh/mid-page/7722240558073135131)，[形态变化问答](https://www.shidianguji.com/mid-page/7722240558072725531)。三段同书数字见证，书页、刊年及具体底版待核，未确认与 S-196 同版。
@@ -1941,6 +1943,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 续222–223：本轮实际返回6、12–16、125、131–132、135、177共11幅。125及131–132正文侧别可辨；6、16、177微字不逐字重定。13偏斜短语保留原语境。未恢复原件字节，不提交私有图像。
 
+续238：本轮请求176–177只返回177，仍报178页；复见图题及365/45文字，显示图小字不足以重定旧CSV，未恢复完整字节。无私有文件标识或原图提交。
+
 ## S-198｜《相理衡真》早刻馆藏目录线索组
 
 [1833善成堂国图](https://www.guoxuedashi.com/shumu/778717dp.html)、[1850国图](https://www.guoxuedashi.com/shumu/722812mx.html)、[道光国图](https://www.guoxuedashi.com/shumu/818041os.html)、[1833上图](https://www.guoxuedashi.com/shumu/gj-1884514rh.html)、[1833陕图](https://www.guoxuedashi.com/shumu/gj-857011lz.html)、[1833吉林宝庆经纶堂](https://www.guoxuedashi.com/shumu/gj-2580493ef.html)、[1833民族图](https://www.guoxuedashi.com/shumu/885885cy.html)、[清北大宝庆经纶堂](https://www.guoxuedashi.com/shumu/3232730un.html)。第三方目录，非馆藏原页。八条候选的册数与版次详089；不能当八种独立文本。
@@ -1962,6 +1966,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 ## S-202｜劝学网《公笃相法》卷十中、卷十一上
 
 [卷十中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf21.html)、[卷十一上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf23.html)，本轮核正文24条及12条编号、题名和边界词，与S-194公共PDF文字层对照；三幅嵌图20-1、20-2、23-1均未能读取，非书影见证。与既有数字本的传承关系未明，不能增加独立版本权重。详092。
+
+续239：本轮复核[卷十中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf21.html)考正部位气色合解、[卷十下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf22.html)各分条、[卷十一上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf23.html)危险部位条，与既有092、127索引及公开S-194文本比对。仅具体释名及范围文字，不作原图或医学证据。
 
 ## S-203｜老资料网《公篤相法》卷十一
 
@@ -3431,6 +3437,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 [Ctext卷八](https://ctext.org/wiki.pl?chapter=402863&if=gb)、[法海经藏卷八图后](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/11/)、[祖师馆卷十二统率篇](https://zushiguan.com/en/kanxiang-ku/%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95-%E9%99%88%E5%85%AC%E7%AC%83/%E4%B8%8B%E7%AF%87%E5%8D%B7%E5%8D%81%E4%BA%8C%EF%BC%9A%E6%B5%8B%E9%87%8F%E6%B4%BB%E6%B3%95%E8%AF%A6%E8%A7%A3.html)有name称、Female格等网页混字，不能据此改原书。与S-001既有177/288记录及S-194同段对读，数字入口不计独立古本，见217。
 
 续235：本轮复核卷八数字段365按周天数之义、十三部位总图、删改45；未列具体历法参数或配度/配日逐项规则，参S-550–552单位史证据。
+
+续238：本轮[劝学网卷八上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf17.html)及[卷八下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf18.html)复核365/45、气色与运限异名、部位应验条次，沿用083、085；未取得后卷原页。
 
 ## S-525｜《太清神鉴》守山阁丛书卷二数字分条旁证
 

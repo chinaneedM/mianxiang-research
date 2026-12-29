@@ -56,3 +56,5 @@
 表列关键情形，脚本枚举 16 种。即使只放开四个条件，也能以三种不同的取舍命中 45。三种方案并无等可能的意思。它们都缺作者的取舍说明。把两项合称当成一个部位也只是试算条件。图上每个点照存，**不删除五签，也不补画二十区**。若有自编号原图、逐项列足的早印本或作者的计数说明，再逐组复验。
 
 > 续216–217：历代部位计数对象与题头算术另见[216](RESEARCH-NOTE-216-HISTORICAL-REGION-COUNTS-AND-TAIQING-HEADER-ARITHMETIC.md)；图上50处31种原录字串和卷十三明确流年条列56种仅严格字面交集6种9处，见[217](RESEARCH-NOTE-217-COMPLEXION-AND-AGE-INDEX-LITERAL-NAME-COMPARISON.md)。此不改变083的45计数候选或原图签，疑日角敏感性单列。
+
+> 续238–239：五幅图原录字串统一复算及陈氏局部释名对照见[238](RESEARCH-NOTE-238-GONGDU-FIVE-DIAGRAM-LEXICAL-INCIDENCE-AUDIT.md)、[239](RESEARCH-NOTE-239-GONGDU-RENAMING-CLAIM-AND-LOCAL-TEXT-LINKS.md)。不改变177原始50读点或45计数候选。

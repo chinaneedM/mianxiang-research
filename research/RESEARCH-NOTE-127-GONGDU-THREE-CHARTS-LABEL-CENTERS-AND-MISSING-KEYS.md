@@ -29,3 +29,5 @@
 - 521 × 737 点的页面以左上为原点，向右、向下递增。按宽 2084 像素渲染，取字串约中心，按裁片偏移加回全页后除以 4。三处局部左上依次为 (575,750)、(575,1080)、(600,870) 像素。坐标保留四分之一点便于复位，实际误差受像素、斜排、残字及人为选心影响，未测得亚点精度。
 - 原图中部分字为繁体，表内统一用简体检索名。悬停 SVG 题签可见条号和注记，疑字仍需回原件。颜色只表示校读状态。223 的「图读」不保证字形已经由第二版本印证。
 - 原有 [177、241 两图脚本](verify_gongdu_charts.py)仍独立工作。运行 `python research/verify_gongdu_region_crosswalk.py` 检查三张新表、[正文对读表](GONGDU-24-12-REGION-CROSSWALK-R1.csv)、页码及 SVG 一致性。只有校字、定位经复核后才用 `python research/verify_gongdu_figure_labels.py --write` 重画三个索引。程序检验记录间关系，无法替代人工识字或测定实际人体位置。
+
+> 续238–239：本札三图与177、241的跨图字串矩阵和局部名称链接已分别入表；见[238](RESEARCH-NOTE-238-GONGDU-FIVE-DIAGRAM-LEXICAL-INCIDENCE-AUDIT.md)、[239](RESEARCH-NOTE-239-GONGDU-RENAMING-CLAIM-AND-LOCAL-TEXT-LINKS.md)。保留原签、局部条号与缺签，不以其他图补点。

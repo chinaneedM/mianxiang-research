@@ -112,3 +112,6 @@ jobs:
 
       - name: Verify historical diagram cluster candidates and group relations
         run: python research/verify_shuijing_diagram_group_relations.py
+
+      - name: Verify five-chart literal strings and local name links
+        run: python research/verify_gongdu_five_chart_name_incidence.py
