@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "132–137 核麻衣县名、柳庄五露六害、明抄山林条、袁珙墓志及四库著录。天津本《相理衡真》实见卷二十图、卷三单断限制和卷九五露，陈列仅八个字面相合。128–131 Actions 454 通过。",
-    "next_work_package": "WP-002P 续查古书的题名、归属和陈公笃立论的对照范围。\n\n1. 检李淳风与一行题书、太清和大清神鉴所指、杂说三篇和柳庄杂论。\n2. 核第一册问答、第二册赋文与他本异读。回到陈本 217 的损失比较和古书分数，看哪些条件能复算。\n3. 书影只能用到已核页，不公开私人底本，不作个体推断。"
+    "summary": "138–142 复查唐人题名、清宫说和三篇夹注。订卷九两篇题及文卧武卧。31 条配对按三卷读法复核，得二五组，未补第六。七项变异测试被拒。132–137 Actions 455 通过。",
+    "next_work_package": "WP-002P 续查同文异署与传本原页。\n\n1. 查《星学大成》十卷与三十卷、《人象大成》和《古今识鉴》的卷次及袁氏父子署名。再对《杂论》麻衣篇与《金书宝印》。\n2. 查天津本《相理衡真》卷一问答和卷二赋文，追雨中鸡、鹅行和反例。回查明刊及清刻对应文字，辨认版本链。\n3. 不用转载入口数替代版本数，未定疑字保留。仅发布校记与索引，不公开私人底本或推断个人。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "132–137 核麻衣县名、柳庄五露六害、明抄山林条、袁珙墓志及四库著录。天津本《相理衡真》实见卷二十图、卷三单断限制和卷九五露，陈列仅八个字面相合。128–131 Actions 454 通过。",
+  "last_completed_work_unit": "138–142 复查唐人题名、清宫说和三篇夹注。订卷九两篇题及文卧武卧。31 条配对按三卷读法复核，得二五组，未补第六。七项变异测试被拒。132–137 Actions 455 通过。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -316,7 +316,9 @@
     "GCA-021：清初马进宝故事可约束所在文字层，四册《水镜相法》与四卷《水镜集》是否同书仍未定。赵普、马超及三才九流待核。",
     "GCA-022：陈氏寒滞和形厚拟改待早本支持。形彩可作让步句，秦本另有面大眉寒，见 130。",
     "132–135 麻衣县名与别传未证，五露、六害所据传本待考。《星学大成》十、三十与总计五十三须核目录原叶。",
-    "136–137 天津本王、圆两图与陈列日、月不能强配。陈氏所引五露同列眉、眼神光等条件的传本未定。"
+    "136–137 天津本王、圆两图与陈列日、月不能强配。陈氏所引五露同列眉、眼神光等条件的传本未定。",
+    "138–140 白鹤掌相残篇、一行相法原文、清宫进书及《玉管》所指杂说仍待查。西安古籍的两个表号分别保留。",
+    "141–142 卷十情神、得二漏列与举例两读待早本。损失额示例无观测，不能据此设阈值。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -495,7 +497,12 @@
     "research/RESEARCH-NOTE-134-SANCAI-SHANLIN-ZHONGMEI-AND-FUJIAO.md",
     "research/RESEARCH-NOTE-135-YUAN-GONG-ORIGINS-AND-SIKU-CATALOGUES.md",
     "research/RESEARCH-NOTE-136-XIANGLIHENGZHEN-TEN-FACE-TITLES-AND-SINGLE-PART-CLAIMS.md",
-    "research/RESEARCH-NOTE-137-WULU-THROAT-VOICE-AND-THE-SCOPE-OF-SHENLU.md"
+    "research/RESEARCH-NOTE-137-WULU-THROAT-VOICE-AND-THE-SCOPE-OF-SHENLU.md",
+    "research/RESEARCH-NOTE-138-YIXING-TEXTS-LI-CHUNFENG-AND-THE-WHITE-CRANE-PALM.md",
+    "research/RESEARCH-NOTE-139-DA-QING-TAI-QING-TITLES-AND-THE-XIAN-MANUSCRIPT.md",
+    "research/RESEARCH-NOTE-140-YUAN-ZALUN-THREE-CHAPTERS-AND-THE-YUGUAN-GLOSS.md",
+    "research/RESEARCH-NOTE-141-SIX-PAIRS-IN-THREE-VOLUMES-AND-THE-MISSING-PAIR.md",
+    "research/RESEARCH-NOTE-142-RELATIVE-LOSS-EXAMPLES-AND-CONDITIONAL-DIRECTION.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -523,7 +530,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-023–027 加入地名、名物、计数、书目与单断的反例，GCA-001 续核明抄名位。",
+    "WP-002P": "进行中。GCA-028–030 核古书题名、同文与归属。31 条配对校验并入历史数据检查。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[132 麻衣与麻城](../research/RESEARCH-NOTE-132-MAYI-MACHENG-PLACE-NAME-AND-COUNTY-OFFICE.md) · [133 五露、六害](../research/RESEARCH-NOTE-133-LIUZHUANG-WULU-LIUHAI-AND-GONGDU-PARAPHRASE.md) · [134 重眉左右与山林](../research/RESEARCH-NOTE-134-SANCAI-SHANLIN-ZHONGMEI-AND-FUJIAO.md) · [135 袁氏籍贯和四库存目](../research/RESEARCH-NOTE-135-YUAN-GONG-ORIGINS-AND-SIKU-CATALOGUES.md) · [136 十字面与单断](../research/RESEARCH-NOTE-136-XIANGLIHENGZHEN-TEN-FACE-TITLES-AND-SINGLE-PART-CLAIMS.md) · [137 喉、声与神露](../research/RESEARCH-NOTE-137-WULU-THROAT-VOICE-AND-THE-SCOPE-OF-SHENLU.md)。
+[138 一行、李淳风和白鹤](../research/RESEARCH-NOTE-138-YIXING-TEXTS-LI-CHUNFENG-AND-THE-WHITE-CRANE-PALM.md) · [139 太清与大清](../research/RESEARCH-NOTE-139-DA-QING-TAI-QING-TITLES-AND-THE-XIAN-MANUSCRIPT.md) · [140 杂论三篇与玉管](../research/RESEARCH-NOTE-140-YUAN-ZALUN-THREE-CHAPTERS-AND-THE-YUGUAN-GLOSS.md) · [141 四取二跨卷对照图](../research/RESEARCH-NOTE-141-SIX-PAIRS-IN-THREE-VOLUMES-AND-THE-MISSING-PAIR.md) · [142 损失金额和比例](../research/RESEARCH-NOTE-142-RELATIVE-LOSS-EXAMPLES-AND-CONDITIONAL-DIRECTION.md)。
 
-132–137 核麻衣县名、柳庄五露六害、明抄山林条、袁珙墓志及四库著录。天津本《相理衡真》实见卷二十图、卷三单断限制和卷九五露，陈列仅八个字面相合。128–131 Actions 454 通过。
+138–142 复查唐人题名、清宫说和三篇夹注。订卷九两篇题及文卧武卧。31 条配对按三卷读法复核，得二五组，未补第六。七项变异测试被拒。132–137 Actions 455 通过。
 
-WP-002P 续查古书的题名、归属和陈公笃立论的对照范围。
+WP-002P 续查同文异署与传本原页。
 
-1. 检李淳风与一行题书、太清和大清神鉴所指、杂说三篇和柳庄杂论。
-2. 核第一册问答、第二册赋文与他本异读。回到陈本 217 的损失比较和古书分数，看哪些条件能复算。
-3. 书影只能用到已核页，不公开私人底本，不作个体推断。
+1. 查《星学大成》十卷与三十卷、《人象大成》和《古今识鉴》的卷次及袁氏父子署名。再对《杂论》麻衣篇与《金书宝印》。
+2. 查天津本《相理衡真》卷一问答和卷二赋文，追雨中鸡、鹅行和反例。回查明刊及清刻对应文字，辨认版本链。
+3. 不用转载入口数替代版本数，未定疑字保留。仅发布校记与索引，不公开私人底本或推断个人。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

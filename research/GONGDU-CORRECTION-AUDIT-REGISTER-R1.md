@@ -637,3 +637,15 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 三十一、案例 GCA-027｜十字面与一部定论
 
 [逐图复查](RESEARCH-NOTE-136-XIANGLIHENGZHEN-TEN-FACE-TITLES-AND-SINGLE-PART-CLAIMS.md)。T 陈本 215–216 与 S-197 第二册 2–10 对上八名，陈列日月，天津本有王圆。H 底本未定。L 宽对形名不等于图义一致。C 第三册 35 容许有时据一部，也明禁拘泥。参看、给定权重、可复算是三个问题。E 无。
+
+## 三十二、案例 GCA-028｜一行遗文和李淳风白鹤掌相
+
+[卷十和卷十三](RESEARCH-NOTE-138-YIXING-TEXTS-LI-CHUNFENG-AND-THE-WHITE-CRANE-PALM.md)。T 陈本 211、212、299。H S-308 相法目录有一行《杂相歌》，S-309 一行撰论。未见署名可确认为张遂的相法遗文。L 量手指与掌上排年月日时有别。C 增补、始创、留文分开。E 无。李淳风所增白鹤本待核。
+
+## 三十三、案例 GCA-029｜清宫进献与程度判断
+
+[西安抄本、筑波刻本及分釐](RESEARCH-NOTE-139-DA-QING-TAI-QING-TITLES-AND-THE-XIAN-MANUSCRIPT.md)，[两道损失比例](RESEARCH-NOTE-142-RELATIVE-LOSS-EXAMPLES-AND-CONDITIONAL-DIRECTION.md)。T 陈本 9 太，216–217 大。H 有大字书目，未证雍乾新撰进献。L/C 若所指六卷《太清》，平民全未论已有反例，卷二亦有三辅合参。十万损两千和一百损十元均为假设，不能定可见程度。E 无。西安本浮签、筑波旧面及正文待原页。
+
+## 三十四、案例 GCA-030｜袁柳庄三篇与同文归属
+
+[《杂论》与《杂说》](RESEARCH-NOTE-140-YUAN-ZALUN-THREE-CHAPTERS-AND-THE-YUGUAN-GLOSS.md)。T 由陈本 214–215 所论袁氏延伸。哈佛明本《神相全编》在卷七，S-320 卷二三篇末注回指上中下。H 《玉管》所指传本与归属未定。L/C 四渎次序、气与色的范围有异，不能从同文推定单一作者。E 无。此为引书归属的旁证，不作陈氏直接引用三篇的依据。
