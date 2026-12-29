@@ -121,3 +121,6 @@ jobs:
 
       - name: Verify historical naming reference lists and witness layers
         run: python research/verify_gongdu_c24_predecessor_witnesses.py
+
+      - name: Verify cross-domain historical naming witness layers
+        run: python research/verify_gongdu_c24_cross_domain_witnesses.py
