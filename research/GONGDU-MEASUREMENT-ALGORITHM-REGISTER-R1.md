@@ -61,3 +61,5 @@
 2026-12-29 续校 [120](RESEARCH-NOTE-120-GONGDU-WEIGHTS-AND-PARTIAL-SUMS-IN-THE-338-PAGE-COPY.md)。第 285 页第八条明列 15 或 10。两颧、发鬓原字已核。第 287 页的眼 35/100 和所引达摩之半各有分母，卷三两层乘积即使同为 35%，所指全身与面部仍不同。
 
 2026-12-29 续校　[四取二，31 处列项核验](RESEARCH-NOTE-141-SIX-PAIRS-IN-THREE-VOLUMES-AND-THE-MISSING-PAIR.md)。卷九第 200 页红题为《变通秘法》，第 203 页《卧相说》。第 204 页是文卧、武卧。卷十「得二」段五组，未列气色与声音。卷十二第三法第七、八条该对取合值，不能据此补卷十。
+
+2026-12-29 续校　[逐形核对五十条结语](RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md)。形克音一列在前五类为得、后五类为减，原段次也能复现方向。未见由程度词换算分数的定值。

@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[159 承浆、四肢和声音](../research/RESEARCH-NOTE-159-LIUZHUANG-LIMBS-VOICE-AND-CHENGJIANG-IN-TWO-1889-PRINTS.md) · [160 一行七色和袁氏六气](../research/RESEARCH-NOTE-160-YIXING-SEVEN-COLORS-YUAN-TIANGANG-SIX-QI-AND-QUOTATION-BOUNDARIES.md) · [161 谁荐袁珙](../research/RESEARCH-NOTE-161-YUAN-GONG-RECOMMENDERS-ITINERARY-AND-FATHER-SON-DIALOGUES.md) · [162 声音的时间参照](../research/RESEARCH-NOTE-162-FOUR-LIMBS-AND-VOICE-WHAT-CHANGES-WITHIN-AN-UTTERANCE.md)。
+[163 《太乙》六气两题](../research/RESEARCH-NOTE-163-TAIYI-TWO-SIX-QI-SECTIONS-AND-ATTRIBUTION.md) · [164 乾韵与忽断](../research/RESEARCH-NOTE-164-DRY-RESONANCE-ABRUPT-BREAK-AND-VOICE-ENDINGS.md) · [165 十类声音五十段](../research/RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md)。
 
-159–162 核两家光绪款三处行款，校四肢闊潤及一、二年。校读图五次误改均拦截。卷六复核亶中，卷十二带煞。七色句有一行引语及袁天纲题下近文。袁珙墓志核至实图 795–797，引荐与答话异说分列。156–158 Actions 460 通过。
+163–165 核《太乙照神经》卷三两题及前后文。三本止水、可与不可搭配各异。乾韵与忽断暂分。卷六与卷十二按五音对齐，五十句仅形克音一列转向，按原段次也能全合。录文和校读图经十三次改错试验。159–162 Actions 461 通过。
 
-WP-002P 续查六气法及十种声音。
+WP-002P 转卷十三《五行生化诀》，回查六气与声音的前代说法。
 
-1. 对照《太乙照神经》同段引名、前后篇和图版。追踪声乾、声断与韵的平行用例。
-2. 对读卷六与卷十二十类声音，逐项核 50 处形音关系，检验五行的方向能否解释增减。只复核文本结构，不给人计分。
-3. 比对同书其他五行表，检验通用解释是否有反例。交叉链接，复核自动检查和远端回读。
+1. 查三六九全月的卷内、卷外词证，留存原字。
+2. 原序复核二十五条一百二十五处。对分释、配对和结尾总说分别验算，回修首轮误字，辨明卷十二的方向能否沿用。
+3. 向前核六气配譬和五音五形旧说。复查索引、图表、校验与远端结果。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

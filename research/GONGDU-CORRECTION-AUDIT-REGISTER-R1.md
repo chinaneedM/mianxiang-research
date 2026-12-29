@@ -666,6 +666,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 续证　[七色引语](RESEARCH-NOTE-160-YIXING-SEVEN-COLORS-YUAN-TIANGANG-SIX-QI-AND-QUOTATION-BOUNDARIES.md)确证相书有「一行禅师曰」所领一句。S-269 袁天纲题下亦见近文，未定张遂原著。
 
+2026-12-29 续证　[《太乙》六气两题](RESEARCH-NOTE-163-TAIYI-TWO-SIX-QI-SECTIONS-AND-ATTRIBUTION.md)和《水镜集》前后两篇接近。《集成》另卷才见一行七色句，引名不可隔题照搬。
+
 ## 三十三、案例 GCA-029｜清宫进献与程度判断
 
 [西安抄本、筑波刻本及分釐](RESEARCH-NOTE-139-DA-QING-TAI-QING-TITLES-AND-THE-XIAN-MANUSCRIPT.md)，[两道损失比例](RESEARCH-NOTE-142-RELATIVE-LOSS-EXAMPLES-AND-CONDITIONAL-DIRECTION.md)。T 陈本 9 太，216–217 大。H 有大字书目，未证雍乾新撰进献。L/C 若所指六卷《太清》，平民全未论已有反例，卷二亦有三辅合参。十万损两千和一百损十元均为假设，不能定可见程度。E 无。西安本浮签、筑波旧面及正文待原页。
@@ -697,3 +699,6 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 三十九、案例 GCA-035｜声忽断与乾韵
 
 [声音与旧注](RESEARCH-NOTE-159-LIUZHUANG-LIMBS-VOICE-AND-CHENGJIANG-IN-TWO-1889-PRINTS.md)，[声音的三种时间参照](RESEARCH-NOTE-162-FOUR-LIMBS-AND-VOICE-WHAT-CHANGES-WITHIN-AN-UTTERANCE.md)。T 陈本 102 前后各有声忽，旧本后句乾韵。H 所据旧本未明。L 一句之内未尽而断有 282 同书例，平日之变须另有参照。C 281 不聚有近文，单项不能区分。E 无。
+
+2026-12-29 续证　[分校乾韵与忽断](RESEARCH-NOTE-164-DRY-RESONANCE-ABRUPT-BREAK-AND-VOICE-ENDINGS.md)。声乾无韵含否定，未得将四字直接省成二字的同条书证。另查[角音与征音的断字](RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md)。
+

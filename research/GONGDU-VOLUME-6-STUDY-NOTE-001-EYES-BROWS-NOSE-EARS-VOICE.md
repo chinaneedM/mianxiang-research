@@ -234,3 +234,5 @@
 2026-12-29补核：第131页S-001-view178页面实见鼻相条解肾窍属水、四窍说；原件仍未取。详[098](RESEARCH-NOTE-098-GCA-015-NOSE-ELEMENTS-DAOIST-TEXTS-AND-COUNTEREXAMPLES.md)丹道异向文本、[099](RESEARCH-NOTE-099-NOSE-FOUR-APERTURES-TANG-DUMAI-AND-ANATOMY-BOUNDARY.md)唐氏历史通路与现代鼻腔解剖反证。鼻部命名及实体结构分层，不作个人预测或诊断。
 
 2026-12-29 续校　[四肢异文图与忽断的时间参照](RESEARCH-NOTE-162-FOUR-LIMBS-AND-VOICE-WHAT-CHANGES-WITHIN-AN-UTTERANCE.md)。120「二出于亶中者」，二为次序，亶中与 286 身体表相合。卷十二第七类为带煞。早期摘要中的二中、带笋据原页改正。
+
+2026-12-29 续校　[逐形核对五十条结语](RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md)。形克音一列在前五类为得、后五类为减，原段次也能复现方向。未见由程度词换算分数的定值。

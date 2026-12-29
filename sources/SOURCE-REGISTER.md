@@ -15,6 +15,7 @@
 - 2026-12-29 · 132–137 复核物理 9、46、60、212、214–216。陈氏转述、陈氏自解和对应传本逐项分列。
 - 2026-12-29 · 138–142 复验 9、200–205、211–212、216–218、283–285、299。卷九红题《变通秘法》《卧相说》，文卧、武卧。第 217 页一处情神。引书题太、大两字分录。
 - 2026-12-29 札记 144–147。第 52 页亲情条、214–215 页五露与六害、215 页十字面甲字初运二十年，补核卷外图说和异署，不改原文。
+- 2026-12-29 · 165 复核 120 角商征羽宫正不正、278 总列至 282 逐形五十段。279 刚澡、刚燥、刚躁并存，281 见「言未上」「分故」。
 - 当前已识别内容：
   - 目录涉及五官、四渎、十二宫、六府三才三停、五星、男女面痣、格推论、骨相图说、气色、纹相、寿夭、部位等多个模块
   - 卷一 9–10 批两说，卷二 32 批语明言至百会，卷五 105 另用「又有」。卷十 224、227–228 与卷十一 254 对天门的取段不同。详[064 天门分段及第七式](../research/RESEARCH-NOTE-064-GONGDU-SHANLIN-AND-BIANCHENG-INTERNAL-EVIDENCE.md)。
@@ -37,6 +38,8 @@
 - 2026-12-29 · S-001 续核（161）。《公笃相法》物理 9、102、214。102 篇末「公笃曰」放大复核「望」「任」两字，另两处只作同书语义对照。
 
 - 2026-12-29 · 162 续核　120–121 声音说尾声、亶中与换题。278–282 十类题目与首句，286 亶中。原字保留撕与嘶、燥与躁。102「声忽急燥」「声忽断」均对回黑字，101 四肢条校读图有批语另栏。
+
+- 2026-12-29 · S-001 续核（164）。目录第 2 页上篇卷六，102 红字声忽二句及黑字，120《声音说》声分三类及声尾，121 开头收束转《相神条解》。据项目文件核字。
 
 ## S-002｜现代人群面部形态研究（待系统纳入）
 
@@ -1482,6 +1485,8 @@
 
 - 2026-12-29 · 159 续核　国图 NLC416-12jh002690-44092 [第二卷文件](<https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44092_麻衣相法_第2卷.pdf>)著录文明书局民国十四年（1925）本。实见 [46](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf/page46-330px-NLC416-12jh002690-44092_麻衣相法_第2卷.pdf.jpg>)，版边印《麻衣相法》卷四、四五。放海及承浆各有「註云」，中隔道路与宫室。与 S-160 第四册 24–25 同文处只作平行校读。见 159。
 
+- 2026-12-29 · S-146 续核（164）。NLC416-12jh002690-44092 文明书局秦校《麻衣相法》第二册 [57](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf/page57-500px-NLC416-12jh002690-44092_麻衣相法_第2卷.pdf.jpg>)、[58](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf/page58-500px-NLC416-12jh002690-44092_麻衣相法_第2卷.pdf.jpg>)、[60](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf/page60-500px-NLC416-12jh002690-44092_麻衣相法_第2卷.pdf.jpg>)、[61](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf/page61-500px-NLC416-12jh002690-44092_麻衣相法_第2卷.pdf.jpg>)。卷四终、卷五首，印三、四之间「眉秀神和」及注，次列「聲乾無韻」、破锣注及「膚澀少光」。
+
 ## S-147｜《欽定古今圖書集成》第3184册，艺术典卷六百三十六
 
 - [NLC892-411999021002-92809 扫描](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC892-411999021002-92809_欽定古今圖書集成_第3184冊.pdf#page=54)共90页。第54页左「山林在郊外髮際之間」。夹注详[札记051](../research/RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)。
@@ -1511,6 +1516,8 @@
 - 2026-12-29 · S-150 续核（146）。《集成》473 册影印本第 [78](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page78-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[79](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page79-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>) 幅，卷 639 下栏至次幅上栏，袁与麻衣两题及《贵贱相法》。第 [131](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page131-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[133](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page133-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[136](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page136-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[137](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page137-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>) 幅，卷 645《照胆经上》卷端、两处风土段、《论异形篇》《论风土刻应篇》《辨形》。另参[维基文库卷 645](<https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第645卷>)、[识典 GJTS17 卷 645](<https://www.shidianguji.com/zh/book/GJTS17/chapter/1me7ghcjbgdo3>)。两平台录文仅助定位。原图 136 下栏五急题后见空白，旁有小字，以秦校本对读。卷 639 的 S-323 两处录文与本次所核书影分层记录。
 
 - 2026-12-29 · S-150 续核（153）。《集成·艺术典》[卷六三四](<https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷>)本次网页行 643–655，胸乳与脐之间《麻衣相心》。[卷六三九](<https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第639卷>)行 244–261《心鏡歌》《得意歌》《相人歌》。此条据录文。
+
+- 2026-12-29 · S-150 续核（164）。《集成》第 473 册[卷六三六](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第636卷>)，[幅 57](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/57>)下栏左部对[原图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng%2C_Volume_473_(1700-1725).djvu/page57-1920px-Gujin_Tushu_Jicheng%2C_Volume_473_(1700-1725).djvu.jpg>)，眉秀神和之后、犯十恶之前「聲乾無韻」一联及下行注文。
 
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
@@ -1576,6 +1583,8 @@
 
 - 2026-12-29 · S-160 续核（159）。哈佛 53262204《神相全编》第二册卷二 [32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page32-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>)、[33](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page33-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>)《論五音》《論聲》及另题《聽聲篇》署许负，乾湿与声、气先后在 33 右版。第四册卷五 [2](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page2-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>)、[24](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page24-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>)、[25](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page25-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>)《神異賦有序》卷首及放海、承浆两处。2 左版叙赐号，大字希夷先生、小字白云先生。第六册卷八 [34](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Harvard_drs_53262204_神相全編_v.6卷之八.pdf/page34-960px-Harvard_drs_53262204_神相全編_v.6卷之八.pdf.jpg>)、[35](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Harvard_drs_53262204_神相全編_v.6卷之八.pdf/page35-960px-Harvard_drs_53262204_神相全編_v.6卷之八.pdf.jpg>)《論四肢》至《相毛》。均实见页图。
 
+- 2026-12-29 · S-160 续核（164）。哈佛 53262204 第二册 [32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page32-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>)、[33](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page33-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>) 卷二《論聲》。第四册 [32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page32-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>)、[33](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page33-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>) 卷五《神異賦》，33 左版上缘缺损，只据可见部分记录「無韻」及破锣小字。
+
 ## S-161｜宝翰楼《神相全編》卷三、五
 
 - [卷五 SSID-13003392](https://upload.wikimedia.org/wikipedia/commons/0/05/SSID-13003392_神相全編_卷5.pdf#page=36)，72 页，著录 1786，36 见山林重。卷三、五分别保留文件身份。
@@ -1640,6 +1649,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 [卷一](https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uydj8233i)，第 2 图标识 1m6ydlr3fypfj，780 × 1000，和卷一录文分别核。图签邊城，歌文邊地。底版未定，见 065。
 
 - 2026-12-29 · S-174 续核（133）。[NA09068卷二](<https://www.shidianguji.com/book/NA09068/chapter/1m69uyiox5m2x>)第135行的两组五露，目、鼻、口、耳、声。第244、256行另见火形语境。卷二为数字录文，不与卷四问答混引。
+
+- 2026-12-29 · S-174 续核（164）。识典 [NA09068 卷二](<https://www.shidianguji.com/book/NA09068/chapter/1m69uyiox5m2x>)提取行 194、209 助检「有声无音无韵」「无商则乾」。194 所标「郭林宗曰」未用来补 S-297 篇首，两处不计为两份独立古本。
 
 ## S-175｜神相全編正義，国文研
 
@@ -1738,6 +1749,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 - 2026-12-29 · S-189 续核（157）。秦慎安校《柳莊相法》卷下第 [141](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=141>)、[142](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=142>)、[143](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=143>) 幅印一二三至一二五，《秘傳口訣》题及正文。末幅放大可分「頭偏。主無一成」的「主」与前后数句的「十」。第 [147](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=147>)、[148](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=148>) 幅印一二九至一三〇，核换列「俱主招凶」及「背忌陷坎」与相连的两个「膝」字。以上据书影。
 
 - 2026-12-29 · 156、158 对读　[141](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=141>)、[142](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=142>)、[143](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=143>)、[144](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=144>)、[145](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=145>)、[146](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=146>)、[147](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=147>)。秦慎安校本，印一二三至一二九。另题引言、正文分圈和夹注一并核。144 右首列末鬚字与承漿句对看。145 乾后作一年，闊后作二年。
+
+- 2026-12-29 · S-189 续核（164）。文明书局秦校 NLC416-13jh001257-42702 [147](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=147>)眼下视后「忽然聲燥主重疾。乾韻主死。」据图。
 
 ## S-190｜加拿大国际风水命理研究中心《公笃相法（十七）》
 
@@ -1968,6 +1981,8 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 ## S-234｜《公笃相法》卷十二测量活法数字文字复核
 
 [劝学网卷十二上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf25.html)、[卷十二下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf26.html)，下卷第7、9、20–57、72–77行；[2014繁体转录](https://www.nangwol.com/post/2893)搜索文字；既有S-187公开数字PDF文字层。第五法两颧8、第四及第五法发鬓可核；未获S-001第286–287原图，不按转载入口数定独立版本。详105–106。
+
+2026-12-29 续核 165。卷十二上清秀至气短，十条五十处结语与本项目 PDF 相合。段中有徵、言末上之别。
 
 ## S-235｜《公笃相法》卷十三补遗与关系词的跨卷用途
 
@@ -2237,6 +2252,8 @@ NLC403-312001075153-9073 [物理 4，版心三](<https://upload.wikimedia.org/wi
 ## S-297｜《神相水镜集全编》卷二，SSID-13003388
 
 [提取入口59](<https://upload.wikimedia.org/wikipedia/commons/0/09/SSID-13003388_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86%E5%85%A8%E7%B7%A8_%E5%8D%B72.pdf#page=59>)及[60](<https://upload.wikimedia.org/wikipedia/commons/0/09/SSID-13003388_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86%E5%85%A8%E7%B7%A8_%E5%8D%B72.pdf#page=60>)，提取行632–635见五露论及目、鼻、口、耳、声两列。仅用于和S-174数字录文互校，未见该页书影，页锚不作纸本页号。见133。
+
+- 2026-12-29 · S-297 续核（164）。SSID-13003388 《神相水鏡集全編》卷二 [88](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page88-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[89](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page89-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[90](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page90-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[94](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page94-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>) 此次实见页图。篇题、声先变、语终留余响、声与音问答、无商则乾、声乾与有声无韵。
 
 ## S-298｜吴珫《三才廣記》NLC892-CBM1375-371618
 
@@ -2628,6 +2645,8 @@ S-158 秦慎安校本幅 [19](<https://upload.wikimedia.org/wikipedia/commons/6/
 
 CNTS-00047977977 [第一册](<https://commons.wikimedia.org/wiki/File:CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf>)、[第二册](<https://commons.wikimedia.org/wiki/File:CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf>)。第一册 [1](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf/page1-500px-CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf/page3-500px-CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf/page4-500px-CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf/page5-500px-CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)，光绪十五年春初新镌，扫叶山房题款，序题与乾隆甲申序末、总目。第二册 [91](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page91-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[92](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page92-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[93](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page93-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[94](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page94-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[95](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page95-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[96](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page96-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)，依次核男子头偏、承浆、四肢、骨如三条、乾韵、男人所忌。93 后项跨栏「四／肢潤二年主富」。据卷内文字著录，文件名「柳主猿」不作署名。与 S-103 对应三叶行款合，未判印次。见 159。
 
+- 2026-12-29 · S-385 续核（164）。扫叶山房《柳莊相法》CNTS-00047977977 第二册 [95](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page95-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)，眼下视和气色好两圈之间「忽然聲躁主重疾乾韻主死」。
+
 ## S-386｜《集成·神相全编十三》一行七色句、上下篇界
 
 S-150 第 473 册幅 [113](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/113>)实见卷六百四十三目录与正文题。幅 [117](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/117>)及[直图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page117-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)，上栏自黑气歌末，经《气色论》《断四季论》至下题。对[卷六百四十三录文](<https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第643卷>)，配页与合卷均把引号断在「圓如」后。实见原图下一行首字「珠」。见 160。
@@ -2671,6 +2690,46 @@ S-269 文明书局 10337 幅 [108](<https://upload.wikimedia.org/wikipedia/commo
 ## S-396｜嘉靖《宁波府志》卷四十一金忠荐袁廷玉
 
 [国图 NLC892-411999018701-25104 第四十册](<https://commons.wikimedia.org/wiki/File:NLC892-411999018701-25104_嘉靖寧波府志_第40冊.pdf>)，著录明嘉靖刻本，卷四十一、四十二。实见 [5](<https://upload.wikimedia.org/wikipedia/commons/d/df/NLC892-411999018701-25104_嘉靖寧波府志_第40冊.pdf#page=5>)、[6](<https://upload.wikimedia.org/wikipedia/commons/d/df/NLC892-411999018701-25104_嘉靖寧波府志_第40冊.pdf#page=6>)。5 左版陆昂后起袁廷玉，末「已又受相術於奉化」，6 右版首接吴国才，接金忠当戍赵州及「忠遂薦廷玉」，跨左版入肆和还宫。另对识典 [NGJ89241199901859325421](<https://www.shidianguji.com/zh/book/NGJ89241199901859325421/chapter/1lmm76da3ry1v>)行 25–26 与 [HY4717](<https://www.shidianguji.com/zh/book/HY4717/chapter/1ky9fnvddfj7z>)行 31–36，两份数字录文不与原图计成三项独立见证。见 161。
+
+## S-397｜天津图书馆《述古丛钞》第 38 册卷三与六气两题
+
+[天津图书馆古籍文件清单 03](<https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/NLC/天津圖書館古籍/03>) 第 504 组，丛书层题刘晚荣辑。第 38 册 [NLC892-GBZX0301013580-270406](<https://upload.wikimedia.org/wikipedia/commons/1/10/NLC892-GBZX0301013580-270406_述古叢鈔三十六種_一百五十卷_第38冊.pdf#page=50>)，幅 50 定位豫州末及六气四季，另有[幅 53](<https://upload.wikimedia.org/wikipedia/commons/1/10/NLC892-GBZX0301013580-270406_述古叢鈔三十六種_一百五十卷_第38冊.pdf#page=53>)定位四问末及六气五行。均为检索锚点。全册文字提取次序 17 目录，130–133 卷三、刘学诚辑、论声，844–851 豫州尾及六气四季起，858–903 五色起去、四季至可以言气色，904–922 六气五行至藏修书屋，923 以下总论。卷首有「昭」、目录有「照」，检索识别未据立异名。未取到该册原页图。见 163。
+
+## S-398｜《太乙照神经》卷三六气四季和六气五行
+
+续 S-210，[识典 CADAL02119798 繁体卷三](<https://www.shidianguji.com/zh/book/CADAL02119798/chapter/1lmcq93rk2q0j>) 72–74 目录，89–93 卷题、左村、论声。472–474 豫州，476–489 六气四季，491–505 六气五行，507–509 总论气色。取篇序和连续文字，不采用「火事未接」「在丙爲氣」等可疑识别。与 S-397 是否同版未明，不按两次独立传承计算。见 163。
+
+## S-399｜左村序所说编次，卷一提到柳庄和水镜的位置
+
+识典 CADAL02119798 [序](<https://www.shidianguji.com/zh/book/CADAL02119798/chapter/1mlyjy171glye>) 12，蓉城需次、删补分类、附录证验百条、左村氏署。[卷一](<https://www.shidianguji.com/zh/book/CADAL02119798/chapter/1lmcq8vlkz5tf>) 672–693《神异赋》末后、下题《秘传口诀》前，第 691 行「柳庄作水鏡」。均为同书录文，不据序末数字文字推算刊年。见 163。
+
+## S-400｜东洋文库《述古丛钞》相邻两书分目
+
+[东洋文库汉籍检索](<https://www.toyo-bunko.org/open/KansekiQueryResult.php?ORDERBY1=&UNIT=20&andor=1&iPage=2645&iTotal=80868&navizonestart=265&searchtype=keyword&sw1=>) V-5-B-109《述古丛钞》，检索顺序 52894《太乙照神經》三卷，52895《神相證騐百條》二卷，均署清刘学诚编。对 S-211 书号 0922016 光绪五年京都藏本的两种卷数。检索顺序号只供定位。见 163。
+
+## S-401｜《神相水镜集》卷一六气题末的守静之例
+
+续 S-269 文明书局 10337，幅 [108](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=108>) 印九四题袁天纲，幅 [110](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=110>) 印九六寿元等四问、四项小结、另题《六气》，幅 [111](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=111>) 印九七从朱雀以下至守静、止水无纹、不可得而明，后转《论卧》。承 160 同册影像复核，特校第二题末句。见 163。
+
+## S-402｜哈佛藏《神相全编》卷十一《气色论》引名线索
+
+续 S-160，[同名第九册著录](<https://commons.wikimedia.org/wiki/File:Harvard_drs_53262204_神相全編_v.9卷之十一.pdf>) 43 幅，著录明刊时段 1465–1620。[哈佛 53262204 第九册卷十一](<https://upload.wikimedia.org/wikipedia/commons/9/9a/Harvard_drs_53262204_神相全編_v.9卷之十一.pdf#page=19>) 检索定位幅 19。提取文字 490–492《气色论》及一行禅师曰，519–533 青色初起至尘污、另题《断四季论》。中间有缺识，不据以定蚕丝前字。年代范围承 S-160。此册未见该叶原图，对照 160 已实见的 S-150 第 473 册幅 117。见 163。
+
+## S-403｜《集成》卷六百四十二末《六气》的止水和「可」
+
+S-150 第 473 册幅 [111](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/111>)下栏另题《六气》，[112](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/112>)右上两行收全卷。[111 直图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page111-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[112 直图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page112-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)实见。对[卷六百四十二录文](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第642卷>) 123–139 目录与《神相全编十二》，513–523《六气》。又对 160 已实见同册幅 113、117。见 163。
+
+## S-404｜秦慎安校《太清神鉴》卷三《论气》否定句的位置
+
+续 S-158，文明书局 42698 幅 [48](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=48>)、[49](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=49>)、[50](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=50>)，卷三印六至八，实见《论气》起、六气之变、取字、六譬、形骨，末过杂气喻山，接《大畜秘神气歌》。对[四库本卷三](<https://zh.wikisource.org/wiki/太清神鑑_(四庫全書本)/卷3>)《论气》。见 163。
+
+## S-405｜秦慎安校《照胆经》卷下《六气》勾陈和玄武配譬
+
+NLC416-13jh001258-42764 全 82 幅。[1](<https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC416-13jh001258-42764_照膽經.pdf#page=1>)《照胆经》全一册上海文明书局印行，[56](<https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC416-13jh001258-42764_照膽經.pdf#page=56>)卷下印一八《六气》，实见勾陈晚烟和雾，玄武黑风吹云。[81](<https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC416-13jh001258-42764_照膽經.pdf#page=81>)民国十四年十二月出版发行，江阴秦慎安校勘。仅作同名条目的譬喻对读。见 163。
+
+## S-406｜刘学诚辑《太乙照神经》第三册
+
+[CADAL02119800 第三册](<https://commons.wikimedia.org/wiki/File:CADAL02119800_太乙照神經（三）.djvu>)，126 幅，文件著录清刘学诚辑。与 146 所用 CADAL02119799 第二册分幅定位。第 [7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page7-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page8-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[9](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page9-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page10-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[11](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page11-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>) 幅实见卷三题《論聲》、声与音之别、所喜所忌、声未发及声未出二句。第 9 幅末「忌」接第 10 幅首「急燥」，「斷續」「尾乾」另有「忌」字。未定刊年和单篇撰者。见 164。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

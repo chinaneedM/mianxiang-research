@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1025" width="1240" height="1025" role="img" aria-labelledby="title desc">
+<title id="title">哪一组的得减方向会变？</title>
+<desc id="desc">十类各有五形。唯有形克音一列在两半之间由得转减。文字按卷十二五十段原结语整理。</desc>
+<rect x="0" y="0" width="1240" height="1025" fill="#FFFDF8"/>
+<rect x="0" y="0" width="1240" height="9" fill="#11665E"/>
+<text x="50" y="56" text-anchor="start" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700">面相文献研究   /   《公笃相法》卷十二</text>
+<text x="1190" y="56" text-anchor="end" fill="#4D6368" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="500">278–282 页     ·     校读图  165</text>
+<text x="50" y="121" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="39" font-weight="700">五种关系里，只有「形克音」一列由得转减</text>
+<text x="50" y="168" text-anchor="start" fill="#4D6368" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500">每格先读形行，再读结语的方向和程度。依关系重排列次，左端沿用总列次序。</text>
+<rect x="50" y="201" width="1140" height="55" fill="#17323C"/>
+<text x="72" y="237" text-anchor="start" fill="#FFFDF8" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700">总列 · 五音五行</text>
+<text id="relation-0" x="353" y="238" text-anchor="middle" fill="#FFFDF8" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700">同</text>
+<text id="relation-1" x="539" y="238" text-anchor="middle" fill="#FFFDF8" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700">音生形</text>
+<rect x="632" y="201" width="186" height="55" fill="#83511A"/>
+<text id="relation-3" x="725" y="238" text-anchor="middle" fill="#FFFDF8" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700">形克音</text>
+<text id="relation-2" x="911" y="238" text-anchor="middle" fill="#FFFDF8" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700">音克形</text>
+<text id="relation-4" x="1097" y="238" text-anchor="middle" fill="#FFFDF8" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700">形生音</text>
+<rect x="50" y="256" width="210" height="56" fill="#E9ECE7"/>
+<text id="row-1" x="72" y="292" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">清秀 · 角木</text>
+<rect x="261" y="256" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-1-0" x="353" y="292" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">木  得·多</text>
+<rect x="447" y="256" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-1-1" x="539" y="292" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">火  得·尤多</text>
+<rect x="633" y="256" width="185" height="56" fill="#FAE9C2"/>
+<text id="cell-1-3" x="725" y="292" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">金  得·最少</text>
+<rect x="1005" y="256" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-1-4" x="1097" y="292" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">水  减·多</text>
+<rect x="819" y="256" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-1-2" x="911" y="292" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">土  减·最少</text>
+<rect x="50" y="313" width="210" height="56" fill="#F1F2ED"/>
+<text id="row-2" x="72" y="349" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">明了 · 商金</text>
+<rect x="261" y="313" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-2-0" x="353" y="349" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">金  得·多</text>
+<rect x="447" y="313" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-2-1" x="539" y="349" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">水  得·尤多</text>
+<rect x="633" y="313" width="185" height="56" fill="#FAE9C2"/>
+<text id="cell-2-3" x="725" y="349" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">火  得·最少</text>
+<rect x="1005" y="313" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-2-4" x="1097" y="349" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">土  减·最多</text>
+<rect x="819" y="313" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-2-2" x="911" y="349" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">木  减·少</text>
+<rect x="50" y="370" width="210" height="56" fill="#E9ECE7"/>
+<text id="row-3" x="72" y="406" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">刚燥 · 征火</text>
+<rect x="261" y="370" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-3-0" x="353" y="406" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">火  得·多</text>
+<rect x="447" y="370" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-3-1" x="539" y="406" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">土  得·尤多</text>
+<rect x="633" y="370" width="185" height="56" fill="#FAE9C2"/>
+<text id="cell-3-3" x="725" y="406" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">水  得·最少</text>
+<rect x="1005" y="370" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-3-4" x="1097" y="406" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">木  减·最多</text>
+<rect x="819" y="370" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-3-2" x="911" y="406" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">金  减·少</text>
+<rect x="50" y="427" width="210" height="56" fill="#F1F2ED"/>
+<text id="row-4" x="72" y="463" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">韵长 · 羽水</text>
+<rect x="261" y="427" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-4-0" x="353" y="463" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">水  得·多</text>
+<rect x="447" y="427" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-4-1" x="539" y="463" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">木  得·尤多</text>
+<rect x="633" y="427" width="185" height="56" fill="#FAE9C2"/>
+<text id="cell-4-3" x="725" y="463" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">土  得·最少</text>
+<rect x="1005" y="427" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-4-4" x="1097" y="463" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">金  减·多</text>
+<rect x="819" y="427" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-4-2" x="911" y="463" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">火  减·少</text>
+<rect x="50" y="484" width="210" height="56" fill="#E9ECE7"/>
+<text id="row-5" x="72" y="520" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">沉迟 · 宫土</text>
+<rect x="261" y="484" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-5-0" x="353" y="520" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">土  得·多</text>
+<rect x="447" y="484" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-5-1" x="539" y="520" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">金  得·尤多</text>
+<rect x="633" y="484" width="185" height="56" fill="#FAE9C2"/>
+<text id="cell-5-3" x="725" y="520" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">木  得·少</text>
+<rect x="1005" y="484" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-5-4" x="1097" y="520" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">火  减·多</text>
+<rect x="819" y="484" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-5-2" x="911" y="520" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">水  减·少</text>
+<rect x="50" y="552" width="210" height="56" fill="#F1F2ED"/>
+<text id="row-6" x="72" y="588" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">撕破 · 角木</text>
+<rect x="261" y="552" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-6-0" x="353" y="588" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">木  得·少</text>
+<rect x="447" y="552" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-6-1" x="539" y="588" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">火  得·多</text>
+<rect x="1005" y="552" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-6-4" x="1097" y="588" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">水  减·最多</text>
+<rect x="819" y="552" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-6-2" x="911" y="588" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">土  减·次</text>
+<rect x="633" y="552" width="185" height="56" fill="#FAE9C2"/>
+<text id="cell-6-3" x="725" y="588" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">金  减·最少</text>
+<rect x="50" y="609" width="210" height="56" fill="#E9ECE7"/>
+<text id="row-7" x="72" y="645" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">带煞 · 商金</text>
+<rect x="261" y="609" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-7-0" x="353" y="645" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">金  得·少</text>
+<rect x="447" y="609" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-7-1" x="539" y="645" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">水  得·尤多</text>
+<rect x="633" y="609" width="185" height="56" fill="#FAE9C2"/>
+<text id="cell-7-3" x="725" y="645" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">火  减·最少</text>
+<rect x="1005" y="609" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-7-4" x="1097" y="645" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">土  减·最多</text>
+<rect x="819" y="609" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-7-2" x="911" y="645" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">木  减·次</text>
+<rect x="50" y="666" width="210" height="56" fill="#F1F2ED"/>
+<text id="row-8" x="72" y="702" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">不聚 · 羽水</text>
+<rect x="261" y="666" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-8-0" x="353" y="702" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">水  得·少</text>
+<rect x="447" y="666" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-8-1" x="539" y="702" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">木  得·最多</text>
+<rect x="633" y="666" width="185" height="56" fill="#FAE9C2"/>
+<text id="cell-8-3" x="725" y="702" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">土  减·最少</text>
+<rect x="1005" y="666" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-8-4" x="1097" y="702" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">金  减·最多</text>
+<rect x="819" y="666" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-8-2" x="911" y="702" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">火  减·次</text>
+<rect x="50" y="723" width="210" height="56" fill="#E9ECE7"/>
+<text id="row-9" x="72" y="759" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">浊杂 · 宫土</text>
+<rect x="261" y="723" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-9-0" x="353" y="759" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">土  得·少</text>
+<rect x="447" y="723" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-9-1" x="539" y="759" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">金  得·多</text>
+<rect x="633" y="723" width="185" height="56" fill="#FAE9C2"/>
+<text id="cell-9-3" x="725" y="759" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">木  减·最少</text>
+<rect x="1005" y="723" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-9-4" x="1097" y="759" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">火  减·最多</text>
+<rect x="819" y="723" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-9-2" x="911" y="759" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">水  减·次</text>
+<rect x="50" y="780" width="210" height="56" fill="#F1F2ED"/>
+<text id="row-10" x="72" y="816" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">气短 · 征火</text>
+<rect x="261" y="780" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-10-0" x="353" y="816" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">火  得·少</text>
+<rect x="447" y="780" width="185" height="56" fill="#E5F2EA"/>
+<text id="cell-10-1" x="539" y="816" text-anchor="middle" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">土  得·多</text>
+<rect x="633" y="780" width="185" height="56" fill="#FAE9C2"/>
+<text id="cell-10-3" x="725" y="816" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">水  减·最少</text>
+<rect x="1005" y="780" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-10-4" x="1097" y="816" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">木  减·多</text>
+<rect x="819" y="780" width="185" height="56" fill="#F9EDE7"/>
+<text id="cell-10-2" x="911" y="816" text-anchor="middle" fill="#994324" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">金  减·次</text>
+<rect x="50" y="545" width="1140" height="2" fill="#17323C"/>
+<text x="50" y="890" text-anchor="start" fill="#11665E" font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700">以木音为例</text>
+<text x="204" y="890" text-anchor="start" fill="#17323C" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500">清秀与撕破遇金形，前者「得·最少」，后者「减·最少」。同一个「最少」，方向相反。</text>
+<rect x="50" y="928" width="1140" height="1" fill="#CFD8D1"/>
+<text x="50" y="974" text-anchor="start" fill="#4D6368" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500">「减」缩写原文「减少」。图中保留「尤多、最多、次」的区别，书中未给各词所值的分数。</text>
+</svg>
