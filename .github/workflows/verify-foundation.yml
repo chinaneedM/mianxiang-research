@@ -61,3 +61,6 @@ jobs:
 
       - name: Verify historical region mappings
         run: python research/verify_historical_region_mappings.py
+
+      - name: Verify six-fu endpoint evidence layers
+        run: python research/verify_six_fu_endpoint_witnesses.py

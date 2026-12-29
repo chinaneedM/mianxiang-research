@@ -1562,6 +1562,8 @@
 
 续200：本轮实见同一473册[幅21](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page21-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[幅22](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page22-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[幅23](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page23-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)，对应索引10L、11R、11L；[配页22](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/22)及[配页23](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/23)未校对。21底图、22六府图及论、23三才三停论续及身相三停。肩/腮目标字所在行已定位，缩图细笔仍待高清；不另算版本或新字节指纹。
 
+续203：本轮从[配页22图像链接](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/22)复见缩图及未校配页146行肩骨；直接高清图下载失败，未裁定细字。与054/065/066既有原页记录合索引，不新增实物或指纹。
+
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
 - [影印件](https://upload.wikimedia.org/wikipedia/commons/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf#page=20)，Tianyige-330000-1705-0001055，49 页。著录清陆心源编、光绪刻本。PDF 5 右题金张行简撰、元薛延年注。
@@ -1646,6 +1648,8 @@
 
 - [文件著录](https://commons.wikimedia.org/wiki/File:SSID-13003397_神相全編_卷3.pdf)标出版者宝翰楼、1786。[SSID-13003397](https://upload.wikimedia.org/wikipedia/commons/3/37/SSID-13003397_神相全編_卷3.pdf#page=3)，79 页。第 3 页核《人面总论》，未据卷三首叶断年、断作者。
 
+续203：新增[卷二文件目录](https://commons.wikimedia.org/wiki/File:SSID-13003394_神相全編_卷2.pdf)宝翰楼著录1786、86页；[PDF](https://upload.wikimedia.org/wikipedia/commons/9/92/SSID-13003394_神相全編_卷2.pdf)本轮未能打开，不证卷二六府目标页或刊记。
+
 ## S-162｜内阁文库 305 函的三种相书与两期公告
 
 - 日本国立公文书馆 [2021 年 PDF 62](https://www.archives.go.jp/news/pdf/20210719.pdf#page=62)、[2022 年 PDF 66](https://www.archives.go.jp/news/pdf/20220713.pdf#page=66)。参 S-148 第 19、22、23、25 条与[藏印展](https://www.archives.go.jp/exhibition/digital/shomotsu/contents/08.html)，展出的是别书。
@@ -1693,6 +1697,8 @@ NLC 15jh007760，[99042](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC
 
 - 2026-12-29 · S-171 续核（170）。99043 卷二 [47](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf/page47-500px-NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf.jpg>)、[48](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf/page48-500px-NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf.jpg>)、[49](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf/page49-500px-NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf.jpg>)，印四三至四五。47 冰鉴段后 48 接开谈、语终。第 48 幅自「其說不然」至左末「夫宮人」，第 49 幅首「商聲」至羽声，见「水為土財」，下转五行之说。
 
+续203：回读065原图记录，99042物理43印27下二府肩骨至地阁；[本轮PDF文字提取](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=43)同，三/一府等提取疑字不据改。物理42、43截图及缩图失败，非新版本或本轮重取原图。
+
 ## S-172｜神相水鏡集，文明书局下册
 
 NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_神相水鏡集_第1卷.pdf)、[43060](https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_神相水鏡集_第2卷.pdf#page=61)，93、62 页。文件题第1、2卷，实际下册卷三、四起。第二件 61 页刊记 1925 年 12 月，未与上册作同一馆藏号处理。
@@ -1716,6 +1722,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 ## S-175｜神相全編正義，国文研
 
 [国文研书志 200016061](https://codh.rois.ac.jp/pmjt/book/200016061/) · [IIIF](https://codh.rois.ac.jp/pmjt/book/200016061/manifest.json)。ヤ5-483-1～3，文化四年，三册 183 幅。凡例、校改、补图、书目和刊记见 [066 正义](../research/RESEARCH-NOTE-066-SEIGI-EDITORIAL-CHANGES-AND-SHANLIN.md)。
+
+续203：[官网书志](https://codh.rois.ac.jp/pmjt/book/200016061/)本轮复核文化四年三册及馆号；幅49图直链失败，依066前次原页记录，旧本报告肩骨/阁，改后虎耳/库。S-176物理99同一校改事件，不独立计数。
 
 ## S-176｜神相全編正義，韩国藏扫描
 
@@ -2704,6 +2712,8 @@ S-158 [秦校本幅 19](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC
 
 - 2026-12-29 · S-376 续核（161）。另查 SDZJ0532 [卷十二《國朝》](<https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kg32y7btgw7v>)第 11、45 行的太宗潜邸、仰山问答。与 S-377 所用末款同一网页，今仅比正文录文，未按「道行」「慶春」「忠澈」「中徹」另立异人异寺。
 
+续203：[SDZJ0532六府论法](https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kjni31vgy33o)数字录文下二府肩骨至地阁，另有顧、摩離、天蒼等提取疑字，不据改原刻。已登记书新增篇定位，不另计版本。
+
 ## S-377｜《人相全编》卷首与崇祯甲申梓行款的数字记录
 
 同一 SDZJ0532 [卷首](<https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kjni31tt065f>)首题《风鉴统会人相全编》，《补图心传相法首篇》下录「潭陽陳王我梓」。[卷十二末《国朝》](<https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kg32y7btgw7v>)内侍王安后，卷终题前录「崇禎甲申歲孟夏月，積善堂陳玉我梓行」。王、玉照录，不立二人。参 Wang Xing [牛津大学 2017 年博士论文题录](<https://ora.ox.ac.uk/objects/uuid%3Ab6da1b53-e50d-425e-97b3-4f77eb071580>)及[全文](<https://ora.ox.ac.uk/objects/uuid%3Ab6da1b53-e50d-425e-97b3-4f77eb071580/files/m2ab478943086409a3d722e1311338112>)页 338 图 10 题注及注 711，另记 1644 年积善堂本并指卷十二 35。只用题注互参，未见该本字款原图，未核两者同一印本。见 155。
@@ -3259,6 +3269,26 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-507｜《周易集解》卷九夬九三辑录注义
 
 [Ctext卷九](https://ctext.org/wiki.pl?chapter=412194&if=gb&remap=gb)第40–47段，翟玄颊间骨、王弼面顴，与S-505面權对读。简体显示与数字转录未核原刻，不据改五行大义。见202。
+
+## S-508｜现代《神相全编》原文与白话同页的肩、颊差别
+
+[Libo原文白话并列](https://libokang.com/zh-hans/classics/mianxiang/the-complete-compilation-of-divine-physiognomy/)六府论法，录文作肩骨，白话作颊骨，现代释译不计作古本原字。[知命书院同段](https://shuyuan.zhiming.life/read/神相全编/16)及[史书馆白话](https://shishuguan.com/books/shenxiang-quanbian-baihuawen-full/volume-3/chapter-7)肩骨，版本关联未证。见203。
+
+## S-509｜肩、腮、頯的字书义项
+
+[康熙字典肉部四画](https://zh.wikisource.org/zh/康熙字典_(同文書局本)/肉部/四畫)肩部数字录文；教育部[腮A03349](https://dict.variants.moe.edu.tw/dictView.jsp?ID=36253&la=0)、[頯B05680](https://dict.variants.moe.edu.tw/dictView.jsp?ID=75245&q=1)及[重编国语辞典頤](https://dict.revised.moe.edu.tw/dictView.jsp?ID=10563)。整理性语义旁证，不能代替目标相书原页； see 203–204.
+
+## S-510｜张显成《〈汉语大词典〉书证缺无简帛补》
+
+[西南大学文献研究所网站PDF](https://wxs.swu.edu.cn/__local/7/7A/C2/9374BC08D037088C1119A55089F_ADA0BBBF_15670B.pdf?e=.pdf#page=19)，《出土文献综合研究集刊》第四辑，印107起、印125顾颧字条，物理19；引《睡虎地秦墓竹简·法律答问》74、88、174。本轮仅见PDF文字层，截图失败，未见原简图或整理本原页，不作为原简直接取字证据。见204。
+
+## S-511｜《战国策》外观语境与易、说文注释旁证
+
+[识典战国策卷十](https://www.shidianguji.com/zh/book/CJF006/chapter/1kxproresp9ft)司马憙说赵王段，眉目準頞權衡；[四库周易注疏卷七](https://zh.wikisource.org/zh/周易正義_(四庫全書本)/卷07)夬九三，与S-505、506注义对读，不计独立古代注释；[说文段注第九篇数字库](https://kanji-database.sourceforge.net/dict/swjz/v16.html)頁部頯、頰注。未取得目标原书图。见204。
+
+## S-512｜铁关刀归来、颐及颧权数字旁证
+
+[维基神相铁关刀](https://zh.wikisource.org/zh-hant/神相鐵關刀)辨相面刻误秘旨及[Ctext卷二](https://ctext.org/wiki.pl?chapter=701246&if=gb&remap=gb)提取131–137段（直接展开失败），归来句颧骨、腮骨、地阁骨；两颐凹及颧、权用字。只作数字语义证据，版本、卷端和原页待核，不替其他相书校字。见204。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
