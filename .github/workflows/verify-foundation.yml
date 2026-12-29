@@ -118,3 +118,6 @@ jobs:
 
       - name: Verify historical naming actions and scoped boundary constraints
         run: python research/verify_gongdu_scoped_naming_actions.py
+
+      - name: Verify historical naming reference lists and witness layers
+        run: python research/verify_gongdu_c24_predecessor_witnesses.py
