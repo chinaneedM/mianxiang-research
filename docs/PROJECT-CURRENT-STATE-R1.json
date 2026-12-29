@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "244–245 核丹经十二楼/重楼喉咙旧义与陈氏卷十层楼额部/祖脉重新赋义；天文辅弼、钩陈仅词义背景，C06明示取左辅右弼，C12中勾陈完整旧部位名未证。太清/神相精舍光殿分存；本轮实见S-189秦校柳庄物理125印107食祿二庫/二倉及口角外侧位置，陈氏命符两口角与旧词范围分层。18项跨领域语境记录；C19完整引句仍未得，S-169旧十页节文及目标古籍截图受限，未重试私有后卷。242–243修正覆盖13条，CI #497成功。",
-    "next_work_package": "WP-002P：继续陈氏改订来源与名物校勘。\n1. 按242–245明确各条的旧词、旧定义、作者命名动作和实际所据书。优先核尚无专门前代名物证据的条目、C19明珠完整引句、C12中勾陈及C22命符完整旧称；使用有具体页锚的早期相书及丹医文献，不把天文/丹经同名视为人体部位等价。\n2. 优先取得可读独立原页、照胆异文、五行大义卷五、骨相原图及其他明确原典分案；S-001完整原件和176、179–338缺口未恢复前不重复请求失败入口。保留各证据层。WP-002P不冻结。"
+    "summary": "246–247 核秦校柳庄42702第149页入口提取双颧、识典NA09051双观及集成639得意歌国印气色语境；C17屏藩与部位、气色名分层。补印堂紫气、山根玉衡/月孛、监察官、准头/土星、承浆近口及百会/瞳子医籍旁证15条（8个C编号），此前缺专项记录的6条已补。三表48条覆盖24编号，仅检索索引覆盖，未锁定实际用本；C12/C19/C22等保留未证。目标原图未取，未重试私有后卷。244–245 CI #498成功。",
+    "next_work_package": "WP-002P：从覆盖索引转入实际用本、原页和引文的优先核查。\n1. 247的24编号仅表示已有专项记录，停止将扩展同名检索当成来源验证。优先核C17柳庄双颧/双观及得意歌原图、C19明珠完整引句、C12中勾陈、C22命符；若无独立材料，保留缺口，不重复同源索引。\n2. 继续原典分案，优先照胆经37/集成139、五行大义卷五、燕山初集及骨相图版可取得的真实原图；陈氏原件338页权限未解除不反复请求。整理证据等级和未决清单，WP-002P不冻结。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "244–245 核丹经十二楼/重楼喉咙旧义与陈氏卷十层楼额部/祖脉重新赋义；天文辅弼、钩陈仅词义背景，C06明示取左辅右弼，C12中勾陈完整旧部位名未证。太清/神相精舍光殿分存；本轮实见S-189秦校柳庄物理125印107食祿二庫/二倉及口角外侧位置，陈氏命符两口角与旧词范围分层。18项跨领域语境记录；C19完整引句仍未得，S-169旧十页节文及目标古籍截图受限，未重试私有后卷。242–243修正覆盖13条，CI #497成功。",
+  "last_completed_work_unit": "246–247 核秦校柳庄42702第149页入口提取双颧、识典NA09051双观及集成639得意歌国印气色语境；C17屏藩与部位、气色名分层。补印堂紫气、山根玉衡/月孛、监察官、准头/土星、承浆近口及百会/瞳子医籍旁证15条（8个C编号），此前缺专项记录的6条已补。三表48条覆盖24编号，仅检索索引覆盖，未锁定实际用本；C12/C19/C22等保留未证。目标原图未取，未重试私有后卷。244–245 CI #498成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -384,7 +384,8 @@
     "陈氏24条中21更名措辞与3沿用措辞可复算；作者七成新旧名称不同的古名全集及比较标准未证，不直接比较两种口径。",
     "命宫的全局别名合并反例及天门分段/总称已入表；实际范围、同名异义及旧书所据本未定，后卷原件读取本轮失败。",
     "有限名单中无命中不等于古书无名；C19明珠旧注具耳珠及气色竞争释义，陈氏完整引句所据版本、C02及命符等出处仍待；旧扫描未重新取得。",
-    "丹经十二楼喉义与陈氏额部层楼区分，实际所据丹经版本未定；中勾陈、命符完整前代部位名仍未取得独立见证。柳庄1925年原图证食禄二仓，不能直接定其为陈氏用本。"
+    "丹经十二楼喉义与陈氏额部层楼区分，实际所据丹经版本未定；中勾陈、命符完整前代部位名仍未取得独立见证。柳庄1925年原图证食禄二仓，不能直接定其为陈氏用本。",
+    "秦校柳庄42702第149页入口提取国印双颧与NA09051双观数字异读待图；得意歌另见气色名。247三表覆盖24条为检索记录覆盖，不等于24项旧书来源锁定。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -671,7 +672,9 @@
     "research/RESEARCH-NOTE-242-C24-OLD-NAME-REFERENCE-LIST-COVERAGE.md",
     "research/RESEARCH-NOTE-243-MINGZHU-COMPETING-GLOSSES-AND-PRE-GONGDU-NAME-WITNESSES.md",
     "research/RESEARCH-NOTE-244-DANJING-TWELVE-STOREYS-AND-ASTRONOMICAL-NAME-CONTEXTS.md",
-    "research/RESEARCH-NOTE-245-JINGSHE-GUANGDIAN-AND-SHILU-TWO-STOREHOUSES.md"
+    "research/RESEARCH-NOTE-245-JINGSHE-GUANGDIAN-AND-SHILU-TWO-STOREHOUSES.md",
+    "research/RESEARCH-NOTE-246-GUOYIN-TANGFU-REGION-AND-COMPLEXION-WITNESSES.md",
+    "research/RESEARCH-NOTE-247-C24-WITNESS-COVERAGE-AND-UNRESOLVED-SOURCE-BOUNDARY.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -699,7 +702,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。244–245建立跨领域词义证据及柳庄125原页，保留实际用本与完整旧称未证状态。",
+    "WP-002P": "进行中。246–247补专项名物证据与24编号覆盖索引；覆盖不等于来源复原，原图与实际用本仍未证。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

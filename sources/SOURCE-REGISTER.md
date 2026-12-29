@@ -254,6 +254,8 @@
 
 续198：[卷632](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第632卷)数字录文416–426行五岳、目河口淮；479行下二府本轮作肩骨（旧登记腮骨不静默改为原字），485行并列两种面部范围，504行另有身三停。原图待核。
 
+2026-12-30 续247：[卷632](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第632卷)L153监察官、L437/439/447印堂紫气、鼻土星、山根月孛；[识典五官总论](https://www.shidianguji.com/book/SDZJ0174/chapter/1k2ktfibg1fdn)瞳子及官名。仅数字录文及历史命名关系。
+
 ## S-022｜《鬼谷子神奇相法全书》六府与三停转录
 
 - URL: https://www.cafengshuinet.com/m/show_detail.php?id=1162
@@ -1853,6 +1855,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 2026-12-30 续245：本轮实见[NLC416-13jh001257-42702物理125](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=125>)，印一〇七，零起124，正文食禄二库，注分食仓、禄仓并合称食禄二仓；仙库、人中边及平口角再外为仓、再外法令。物理123、124截图失败，未新增整文件或散列。1925刊本不等于已证陈氏实际所据本。
 
+2026-12-30 续246：[42702第149页入口](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=149>)本轮全文提取L2271附近唐符眉上辅骨、国印乃双颧，末页标印133；零起148截图及960宽缩图失败，不作本轮原页证据。S-103第二册原PDF亦未打开。
+
 ## S-190｜加拿大国际风水命理研究中心《公笃相法（十七）》
 
 [卷八下](https://www.cafengshuinet.com/show_detail.php?id=2817)，第六章承浆后接第七章《气色断验秘诀》，第二组一至廿四。只核数字正文，不确定排印底本。
@@ -1986,6 +1990,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 2026-12-30 续243：卷十中L60 C19援引明珠朝海、食禄万钟并取耳轮名，和S-150卷636明珠出海及旧注对读；完整引句的具体前代出处未获。当前不把竞争解释中的耳珠释义视为唯一旧说。
 
 2026-12-30 续244–245：卷十中L32、35、43层楼内景及额区祖脉，L47作者取左辅右弼之义，L53中勾陈从旧，L63命符从旧。与旧书词义及局部范围分存，不把声明直接作已证所据版本。
+
+2026-12-30 续246–247：卷十中L58 C17明确两颧国印改屏藩、以国家屏藩说明命名；L46、50、51等旧称与本轮古书语境比较。未重取陈氏后卷原页。
 
 ## S-203｜老资料网《公篤相法》卷十一
 
@@ -2412,6 +2418,8 @@ NLC403-312001075153-9073 [物理 4，版心三](<https://upload.wikimedia.org/wi
 
 - 2026-12-29 · S-295 续核（157）。识典 [NA09051 卷下](<https://www.shidianguji.com/book/NA09051/chapter/1m69tr47y7wvi>)，本次提取行 717–719、726–730 项部，748–756 肚、腰、目、须、肩及梦语，763–765 小儿句应比位置，854、868–870 另见项、背、脐、腰、膝。行号只供本次定位，「顶」「雎」「和」「细」均记作网页录文。
 
+2026-12-30 续246：[NA09051卷下](https://www.shidianguji.com/book/NA09051/chapter/1m69tr47y7wvi)L899作国印乃双观、唐符乃眉上辅骨，数字异读与S-189提取分存，不擅改原字。
+
 ## S-296｜识典《人相编》卷五及《神相全编》卷六《金锁赋》平行段
 
 [NA09052卷五](<https://www.shidianguji.com/book/NA09052/chapter/1m584rpttekgr>)与[SDZJ0174卷六](<https://www.shidianguji.com/book/SDZJ0174/chapter/1kf9mkqh9cqvu>)各有六害眉心亲义绝、秋月、害子语。前者沿S-089书号，后者沿S-034书号，均为补充章节定位，不添实体版本数。另比S-192、S-201。见133。
@@ -2539,6 +2547,8 @@ CiNii [BA7470040X](<https://ci.nii.ac.jp/ncid/BA7470040X>)、[BD0510622X](<https
 2026-12-30 续242–243：卷二L119、L122–125兰台廷尉、天门、命门等短名物复核；121题头约束主名与C24旧名/修订名的有限简繁键比较另表，不作全部太清正文检索。
 
 2026-12-30 续245：卷二L119精舍的眉相关释义、L122印堂横列精舍，有限检索未见光殿；数字文非几何等价，不据此裁中勾陈。
+
+2026-12-30 续247：[卷二](https://zh.wikisource.org/zh-hant/太清神鑑_(四庫全書本)/卷2)L115准头入五岳，L119印堂职官比喻、山根段玉衡、承浆近口。与陈氏更名及范围文字分层，未新增图像。
 
 ## S-320｜四库本《太清神鉴》卷一《袖里金》夹注及卷二《杂说》三篇
 
@@ -2719,6 +2729,8 @@ CiNii [BB2013221X](https://ci.nii.ac.jp/ncid/BB2013221X) 多田希眞述，见�
 ## S-356｜《欽定古今圖書集成》第 3187 册所录《袁柳莊人象賦》
 
 [国图 NLC892-411999021002-92821](<https://commons.wikimedia.org/wiki/File:NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf>)，《艺术典》第六百三十九卷。实见 [3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf/page3-960px-NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf.jpg>) 左版汇考、神相全编九、合题及三才，[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf/page4-960px-NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf.jpg>) 右版三百六十而又六、额小二极，左版眉段。小图 [7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf/page7-330px-NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf.jpg>) 山林与法令，[8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf/page8-330px-NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf.jpg>) 转项、胸等。[9](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf/page9-960px-NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf.jpg>) 女妇、[10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf/page10-960px-NLC892-411999021002-92821_欽定古今圖書集成_第3187冊.pdf.jpg>) 先子、余、悬车与《吴心鉴通元赋》换题。S-150 第 473 册第 74–75 幅所对同一卷，另册另幅定位，不当作两条独立传承。见 149。
+
+2026-12-30 续246：[集成639](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第639卷)L251–254得意歌，唐符国印及赤者名符黄名印；[识典GJTS17同卷](https://www.shidianguji.com/book/GJTS17/chapter/1lpxdl28euh4i)L180–181可作文字旁证。非人象赋小题，目标书影未获。
 
 ## S-357｜《韩非子·解老》骨、图、意想与见功
 
@@ -3540,6 +3552,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [维基甲乙经卷三](https://zh.wikisource.org/zh-hant/鍼灸甲乙經/卷三)、[识典SK1420面凡二十九穴第十](https://www.shidianguji.com/zh/book/SK1420/chapter/1m1jdilmnylgb)、[HY1625](https://www.shidianguji.com/zh/book/HY1625/chapter/1lmi9hou7rkn3)均见水沟在鼻柱下人中，另[识典素问卷三十一](https://www.shidianguji.com/zh/book/LSDZ0998/chapter/1mavl5w8eooi7)注层面中三与相应名称。只摘词义位置，不记录针刺、灸法或临床断语。未核原书图，点名、所在区域及相书五官名物分层。见229。
 
+2026-12-30 续247：[甲乙经卷三](https://zh.wikisource.org/zh-hant/鍼灸甲乙經/卷三)头部第二篇百会、三阳五会、顶中央旋毛中；只摘历史位置名物，不记操作或现代临床结论。
+
 ## S-542｜人中名义的后出汇编与格物讨论
 
 [格致镜原四库卷十一数字文](https://zh.wikisource.org/zh-hans/格致镜原_(四库全书本)/卷011)引逸雅立人、七修类稿天地与九窍释义；[文渊阁1031册146配页](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1031冊.djvu/146)检索可见，直接展开失败。[几暇格物编数字文](https://ctext.org/wiki.pl?chapter=531867&if=gb)170–171讨论多种名义。引书、后出解释与身体实证分层；不采录动物形态主张为现代事实，不取图或定词源。见229。
@@ -3554,6 +3568,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [维基全文](https://zh.wikisource.org/zh-hant/神相鐵關刀)相面秘诀耳日口鼻眉、五官大府口鼻耳目人中；[Ctext卷四](https://ctext.org/wiki.pl?chapter=440418&if=en)搜索条97–104六府两上、两府辅角、两颧衡上，七门二议及一庭。Ctext直接展开失败。[原文白话页面](https://libokang.com/zh-hant/classics/mianxiang/the-iron-gate-blade-of-divine-physiognomy/)保留两上但译释为额上左右两处，释译不算古籍正文。与S-120/512同题数字入口及S-026/137既有秦校扫描见证分层。本轮S-026全PDF只取122页元数据，目标物理页未定位；不算已核1925本目标正文。见230–231。
 
+2026-12-30 续247：[神相铁关刀](https://zh.wikisource.org/zh-hant/神相鐵關刀)相命宫法命宫在印堂，保留与C09山根旧称命宫的语境差异，数字文字非原页。
+
 ## S-545｜《灵枢》邪客、经别人体与天地数目对应数字正文
 
 [四库本卷10邪客第七十一](https://zh.wikisource.org/zh-hans/靈樞經_(四庫全書本)/卷10)天有六律、人有六府，十日手十指、九州九窍、十二月十二节，并列岁365日人360节；[集注](https://zh.wikisource.org/zh-hant/黃帝內經靈樞集注)相应文字，[现代条列版](https://jicheng.tw/tcm/book/靈樞_條列版/index.html)有365节数字异读，底本关系未证。[经别第十一](https://zh.wikisource.org/zh-hant/黃帝內經/靈樞第三卷)十二类数目对应。仅历史词义与数目比较，不收治疗说法，不认原刻图。见232–233。
@@ -3561,6 +3577,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-546｜《灵枢》九针论的一至九法数及七窍、八节语境
 
 [Ctext九鍼论](https://ctext.org/huangdi-neijing/jiu-zhen-lun/zh)、[四部丛刊本卷十二数字录文](https://zh.wikisource.org/zh-hant/黃帝素問靈樞經_(四部叢刊本)/卷第十二)、[识典SDZJ0097卷23](https://www.shidianguji.com/zh/book/SDZJ0097/chapter/1k2krlyim8she)明确一至九法天、地、人、时、音、律、星、风、野；[卷十二数字正文](https://zh.wikisource.org/zh/黃帝內經/靈樞第十二卷)及[九针论数字文](https://www.zhongyidianji.com/books/huang-di-nei-jing/jiu-zhen-lun/)后文星与七窍、风与股肱八节。Ctext目标find访问失败；不把多个录文算原刻见证，不记针法或效验。见232。
+
+2026-12-30 续247：[灵枢卷十二](https://zh.wikisource.org/zh/黃帝內經/靈樞第十二卷)大惑论第八十瞳子与黑眼分名；历史词义旁证，不作为现代生理或相貌推断依据。
 
 ## S-547｜《淮南子·精神训》与《文子·九守》的身体天地类比
 
