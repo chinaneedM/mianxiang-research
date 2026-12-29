@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[183 明本五句与太乙两序](../research/RESEARCH-NOTE-183-FIVE-COLORS-FIVE-VISCERA-TWO-ORDERS-IN-ONE-VOLUME.md) · [184 秦本卷二的十四题](../research/RESEARCH-NOTE-184-TIEGUANDAO-FOURTEEN-HEADINGS-AND-THE-BREAK-AT-TIANTING.md) · [185 鼻条两个又为](../research/RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md)。
+[186 容色注里的经曰](../research/RESEARCH-NOTE-186-CHANGDUANJING-AND-THE-SOURCE-OF-FOUR-SEASONS.md) · [187 燕山集和另外四题](../research/RESEARCH-NOTE-187-YANSHANJI-AND-FOUR-OTHER-TITLES-IN-GONGDU.md) · [188 锦章卷目与秦本災字](../research/RESEARCH-NOTE-188-TIEGUANDAO-CONTENTS-AND-TWO-READINGS-OF-RED.md) · [189 宝阙两条的例外](../research/RESEARCH-NOTE-189-TWO-READINGS-OF-THE-EXCEPTION-AT-BAOQUE.md)。
 
-183–185 已核明刊五色发于五脏一行及《太乙》同卷两序。秦本《铁关刀》相头实在卷二 49–50，改正旧记。十四题实页与网页顺序联查，十一处试改均识别。鼻段同列肺窍、土星，秦本赤主与网页亦主分读。178–182 Actions 466 通过。
+186–189 已核《长短经》四本四季二十项，宋刊缩图只认注位。石楷《燕山集》木分四时的旧目原图已见。1894 重庆一册、四册各一条。秦本鼻条火后确作災。249 血缕通常与例外俱见，童、重两字分录。183–185 Actions 467 通过。
 
-WP-002P 追考陈氏所列前书及举例能否复核。
+WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 
-1. 复查《长短经》察相双行注的年代、版本及经曰所指。对校燕山集等五名的题署与书目，清末民初《铁关刀》版本实证。
-2. 回查 217、234 的损失比例、准头红赤与相反结果。限定原条适用条件和可观察的分界，避免事后选断。
-3. 回写问题清单及出处。核实原文，执行复算与远端检查。
+1. 由 311 明指补遗第五追回 313–314，校六条和五形，分轻重、方向、事后解释及是否同一对象，做表图复核。
+2. 复核俗语来历与棺财、棺材异字。把 234 火生土同 240–241 相生及卷十三生我者死对读，查早书的主宾和「数学」。
+3. 继续查石楷等题名与旧目原页，回写出处，逐项复算和远端检查。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

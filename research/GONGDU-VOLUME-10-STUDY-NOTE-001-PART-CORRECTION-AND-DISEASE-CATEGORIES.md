@@ -251,3 +251,5 @@
 2026-12-29 续校　[大清广告与太清原序](RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md)同见十八字。赤色秋冬用字另有版本之异，与夏季一处检索文字的误读分列。
 
 2026-12-29 续校　[秦本相鼻与陈氏三处解释](RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md)。前札所待陈本 216 原页已见。131 红燥与 234 枯燥、红赤躁绛分记。
+
+2026-12-29 续校　[准头两条的反常发达](RESEARCH-NOTE-189-TWO-READINGS-OF-THE-EXCEPTION-AT-BAOQUE.md)。流连第八宝阙与死亡第八宝仓分查，249 给出血缕限定，两次所得的解释条件须区分事前与事后。

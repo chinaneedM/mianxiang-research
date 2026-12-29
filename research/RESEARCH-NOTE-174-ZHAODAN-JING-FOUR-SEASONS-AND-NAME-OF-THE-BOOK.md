@@ -77,3 +77,5 @@ S-434 四库影印第 675 册第 197 幅下半，《月波洞中记》与《通�
 2026-12-29 续校　[季月与十八日](RESEARCH-NOTE-178-FOUR-EARTH-MONTHS-AND-EIGHTEEN-DAYS-IN-EACH-SEASON.md)分校明刊原页与历书。秦校《铁关刀》卷四印三另见三六九十二月属土，详[月份与同色异处](RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md)。
 
 2026-12-29 续校　[从夏白、夏青复查两套四季色例](RESEARCH-NOTE-179-SUMMER-WHITE-AND-BLUE-IN-PARALLEL-PASSAGES.md)。哈佛本卷十一《断四季论》与天津本卷十《论滞色诀》二十格配法合，列次不同。《长短经》注另与《照胆经上》合。
+
+2026-12-29 续校　[《察相》容色夹注与管辂二客事](RESEARCH-NOTE-186-CHANGDUANJING-AND-THE-SOURCE-OF-FOUR-SEASONS.md)核四种本子同表而后文有异，复核大字一处、小字十七处「经曰」。

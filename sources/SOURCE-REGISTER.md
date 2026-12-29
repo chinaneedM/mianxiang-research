@@ -21,6 +21,7 @@
 - 2026-12-29 · 173–177 核 299 月波照胆偏重及皆舍形色，337 按语紧承二十五条，338 续说五关系。278–282 声形各项与他书对照，326–337 只从分释提取四季的时令字，保留春白、夏白异例。
 - 2026-12-29 · 180–182 复核 9、216–218、300、337 太清、大清；178、180–181、216 分读先后天。179 燥、191 躁，216 躁见三处，红五种两列次序异。
 - 2026-12-29 · 185 复读 131 鼻相、216 解释、234 第十五条。131 红燥，234 同页枯燥与红赤躁绛。
+- 186–189 续校。9、218、300、337 四份书单分开所评，192、234、242、244、246、249、255–257 核宝阙与宝仓，311、313–314 补遗另有五形说明。249 红条作童、赤条作重。
 - 当前已识别内容：
   - 目录涉及五官、四渎、十二宫、六府三才三停、五星、男女面痣、格推论、骨相图说、气色、纹相、寿夭、部位等多个模块
   - 卷一 9–10 批两说，卷二 32 批语明言至百会，卷五 105 另用「又有」。卷十 224、227–228 与卷十一 254 对天门的取段不同。详[064 天门分段及第七式](../research/RESEARCH-NOTE-064-GONGDU-SHANLIN-AND-BIANCHENG-INTERNAL-EVIDENCE.md)。
@@ -301,6 +302,8 @@
 - 用途：定位清代早期可能的版本见证，优先申请或查找馆藏原页。
 - 限制：上述为书目线索，不等于已取得原刻扫描；责任者、刊刻年份、卷册数和版本关系存在差异，须逐本核验，不可先行合并为同一版本。
 
+- 续见 S-477 及 188。重庆图书馆另有光绪二十年同题一册条，北碚恒及堂四册另列。
+
 ## S-028｜《神相铁关刀》在线数字转录与现代整理本
 
 - 维基文库转录：https://zh.wikisource.org/zh-hans/神相鐵關刀
@@ -388,6 +391,8 @@
 2026-12-29 · 180、182 [维基繁体录文](<https://zh.wikisource.org/zh-hant/神相鐵關刀>) 本次 387–395 题相气至辨五官之气，394 无气有色即接永发不休，与 S-137 幅 40 异。614–626 相疾病生死，次序与卷次须对各本，秦本在卷一末。
 
 2026-12-29 · 184、185。维基繁体本目录本次 59–82 行，卷一末 265–283，卷二头题 420–428，鼻题 501–505，项题及续段 516–558。項字照录，正文以须为晚境，秦本 45 篇题相鬚而非相項。须文后又接日月角至地库，平行段位置见秦本卷一 23–25。
+
+- 2026-12-29 · S-039、126、137 续校（188）。S-137 原幅 [5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page5-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page6-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)目录及 [54](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=54>)卷二印二十，右起第十行「赤主火災之患」与本幅末行末比较。S-039 [繁体网本](<https://zh.wikisource.org/zh-hant/神相鐵關刀>)目录 59–81、正文 495–506。S-126 [《神相铁关刀》文白对照本](<https://vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E7%A5%9E%E7%9B%B8%E9%93%81%E5%85%B3%E5%88%80-%E8%B6%B3%E6%9C%AC%E5%85%A8%E8%AF%91.pdf#page=69>)提取 3280–3294 相气，3553–3557 相鼻原文，3576–3580 今译，69 为今译定位，前段循篇题回查。未取得该段页图，所见「亦」只按提取登记。
 
 ## S-041｜《月波洞中记·冥度》骨法与骨气的区分
 
@@ -1436,6 +1441,8 @@
 
 2026-12-29 · 184、185。秦校本目录 [5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page5-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page6-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)。卷一 [22](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page22-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[23](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page23-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[24](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=24>)、[25](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page25-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)，辨相面刻误的部位定义接至地库。卷二 [35](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page35-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[36](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page36-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)，37–44 见 180，[45](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=45>)、[46](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=46>)、[47](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=47>)、[48](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page48-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[49](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page49-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[50](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page50-330px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[51](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page51-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[52](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page52-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[53](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page53-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[54](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=54>)、[55](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page55-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[56](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page56-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[57](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page57-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[58](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page58-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[59](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page59-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[60](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page60-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[61](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page61-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)。50 据 330 像素图核篇界及山林、边城，细字不据此定。54 卷二印二十，两处「又为」与红、赤对看。60 卷二终图，61 卷三首。各处页码均指同件。
 
+- 续见 188。卷二印二十第十行赤主火災之患，巛下火。另对 S-126 译者所补鼻红。
+
 ## S-138｜台湾地区国家图书馆古籍影像检索入口
 
 - URL：https://rbook.ncl.edu.tw/NCLSearch/Search/Index/1
@@ -1666,6 +1673,8 @@
 
 - [《古人掌中书》展览「台湾早期袖珍图书」](https://theme.npm.edu.tw/exh107/Kerchiefbox/ch/page-7.html)列黄震南藏《绘图神相铁关刀》。限展目，未核内页。与文明、锦章分别检索。
 
+- 续见 S-478 及 188。手册目录第 7-3 项作雲谷山人撰。1912 年铸记书局是另一书。
+
 ## S-169｜繁排《公篤相法》节文
 
 [十页 PDF](https://d.zixueguoxue.com/2020/09/2020090321073080.pdf#page=6)，6–7 页部位证明，现代 Word 文件。和 S-001 重字与迸城同，来源关系未明，不能充早期独立版本。见 064。
@@ -1871,6 +1880,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 - 2026-12-29 · S-197 续核（178）。与 176 同件，天津本《相理衡真》第十册 283795 [幅 27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page27-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)印二六《论滞色诀》四季五色及末行「且萬」，[幅 28](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page28-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)印二七右半「物皆從土生」至「皆以氣取之」及下题《气色心印赋》。据图读土及皆。
 
 - 2026-12-29 · S-197 续核（179）。天津藏道光十三年刻本《相理衡真》第十册 NLC892-GBZX0301011729-283795，[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page4-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)、[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page5-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page6-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)、[7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page7-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>) 印三至六，春末日数、夏「青／色」跨版心及白囚黑死，冬红赤、白相，接四季诗与气色形状。另 [27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page27-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)、[28](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page28-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>) 印二六至二七，《论滞色诀》后换《气色心印赋》。幅 5 依所见 500 像素图放大读，保留异文。
+
+- 2026-12-29 · S-197 续核（187）。天津藏道光十三年刻本《相理衡真》第一册[第 8 幅](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page8-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)，自序从水镜接王氏风鉴相法全编数种，列书各项起讫待辨。
 
 ## S-001-view178｜2026-12-29 页面服务返回件（访问标签，非独立来源编号）
 
@@ -2255,6 +2266,8 @@ NLC416-09jh000641-29518，[封面](<https://upload.wikimedia.org/wikipedia/commo
 
 [Commons SSID-13650242](https://commons.wikimedia.org/wiki/File:SSID-13650242_繪圖校正相理衡真_第3版.pdf)著录星相研究社编刊、春明书店、1948 年，232 个 PDF 物理页。只见第 1 页封面，未见刊记和正文原图。S-195 两短页所指[完整内容](https://www.shidianguji.com/zh/book/BWSID13650242/chapter/1mo1s4t9co20j)自题与书号数字相合，尚无同印本或同图证明。见 131。
 
+- 2026-12-29 · S-283 续核（187）。《绘图校正相理衡真》第三版[第 2 幅](<https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/SSID-13650242_繪圖校正相理衡真_第3版.pdf/page2-500px-SSID-13650242_繪圖校正相理衡真_第3版.pdf.jpg>) 见星相研究社编刊、上海春明书店印行，[第 3 幅](<https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/SSID-13650242_繪圖校正相理衡真_第3版.pdf/page3-500px-SSID-13650242_繪圖校正相理衡真_第3版.pdf.jpg>) 自序同段。1948 年仍据著录。已见题页、自序，未据此判本书其他篇题。
+
 ## S-284｜《天马行空》相学词典对《相理衡真》卷一的摘引
 
 [2010 年 12 月 7 日「豐肩鵝行」](https://tianma09.blogspot.com/2010/12/blog-post_07.html)引问答，[2011 年 8 月「肉背屍行」](https://tianma09.blogspot.com/2011/08/blog-post_18.html)转指前条。同一博客的引文与索引，未交代底本。只记现代引法，不增加古本证据。见 131。
@@ -2364,6 +2377,8 @@ NLC511-027032013020028-15178 [物理 86](<https://upload.wikimedia.org/wikipedia
 [卷五十九《艺文志》](<https://zh.wikisource.org/wiki/新唐書/卷059>)录文 2146–2152、2712，历、历议、历立成、历草及《天一太一经》等。[卷二十七上《历志》](<https://zh.wikisource.org/wiki/新唐書/卷027上>)录文 119–121 及以下，明记张说、陈玄景等编次。与 S-254 分辨历术传本与相法遗文。见 138。
 
 - 2026-12-29 · S-306、S-308、S-309 续核（174）。[《新唐书》卷五十九](<https://zh.wikisource.org/wiki/新唐書/卷059>)录文 2688、2749 袁天纲相书、五行类小计。[《通志》卷六十八](<https://zh.wikisource.org/zh/通志_(四庫全書本)/卷068>) 595–596《周易轨革指迷照胆诀》跨行，854–883 相法类。[《宋史》卷二〇六](<https://zh.wikisource.org/wiki/宋史/卷206>) 458、812 三个带「照胆诀」的题名。同 S-432 按卷查照胆经三字，未以检索未见作不存在的证明。
+
+- 2026-12-29 · S-306 续核（186）。《新唐书》卷五十九文渊阁本[第 273 册第 95 幅](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0273冊.djvu/95>)（[图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/文淵閣四庫全書_0273冊.djvu/page95-1280px-文淵閣四庫全書_0273冊.djvu.jpg>)），书脚 273–90，下栏赵蕤《长短要术》十卷及小字，核[卷五十九录文](<https://zh.wikisource.org/wiki/新唐書/卷059>) 1547。
 
 ## S-307｜两唐书李淳风传
 
@@ -2582,6 +2597,8 @@ CiNii [BB2013221X](https://ci.nii.ac.jp/ncid/BB2013221X) 多田希眞述，见�
 ## S-353｜《史记》卷九十二《淮阴侯列传》韩信两问与张晏注
 
 文渊阁本第 244 册幅 [607](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0244冊.djvu/607>)、[608](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0244冊.djvu/608>)，核图页脚 244–602、603。前幅末三栏至后幅首三栏，「相人」「相寡人」及面、背双关，张晏语在《集解》内。另参[三家注录文](<https://zh.wikisource.org/wiki/史記三家註/卷092>)。见 148。
+
+- 2026-12-29 · S-353 续核（186）。《史记》卷九十二文渊阁本[第 244 册第 607 幅](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0244冊.djvu/607>)（[图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/文淵閣四庫全書_0244冊.djvu/page607-1280px-文淵閣四庫全書_0244冊.djvu.jpg>)），书脚 244–602，下半末二行贵贱、骨法、容色、决断。
 
 ## S-354｜《史记》卷七十九蔡泽问唐举与应侯问蔡泽
 
@@ -2991,6 +3008,8 @@ S-210 北大第一册幅 [91](<https://thumb.wikimedia.org/wikipedia/commons/thu
 
 NLC416-06jh007345-1833 [国图转存著录](<https://commons.wikimedia.org/wiki/File:NLC416-06jh007345-1833_長短經.pdf>)题唐赵蕤撰，上海商务印书馆发行，民国二十六年。实图 [25](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page25-960px-NLC416-06jh007345-1833_長短經.pdf.jpg>)、[26](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page26-960px-NLC416-06jh007345-1833_長短經.pdf.jpg>) 印一七、一八。大字论骨法容色，双行小字首称「經曰」，接五色、四季，至魏管辂见二客。以图定春黄黑、夏白黄、秋青黄及冬黄赤。参[《察相第六》录文](<https://zh.wikisource.org/wiki/長短經/察相第六>)。所见印本和所题作者年代分开。详 179。
 
+- 2026-12-29 · S-449 续核（186）。NLC416-06jh007345-1833 实图 [2](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page2-500px-NLC416-06jh007345-1833_長短經.pdf.jpg>)、[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page4-500px-NLC416-06jh007345-1833_長短經.pdf.jpg>)、[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page5-500px-NLC416-06jh007345-1833_長短經.pdf.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page6-500px-NLC416-06jh007345-1833_長短經.pdf.jpg>)、[7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page7-500px-NLC416-06jh007345-1833_長短經.pdf.jpg>)，第 2 幅《丛书集成初编》，第 4 幅说明据《读画斋丛书》本排印，5–6 为《四库全书提要》，7 序。[26](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page26-960px-NLC416-06jh007345-1833_長短經.pdf.jpg>) 印一八双行注四季与二客。S-450《潜夫论》所附校语只证引者称「相经」。另对 S-150《集成》473/135 下栏及 S-339、405 秦校同一文件第 21 幅，链接见 174、179。
+
 ## S-450｜《潜夫论》相列篇校语转引《长短经》
 
 [《相列》录文](<https://www.kepub.net/book/52137/10027>) 第 103 行〔二〕「時」字旧脱的校语，补字后引《长短经》察相篇注所引「相经」。[《潜夫论笺校正》检索对应章](<https://ctext.org/wiki.pl?chapter=655354&if=gb>)。校语归属据前一录文，未核《笺校正》印页。只辨引文层次，不以此证明王符、赵蕤见过今本《照胆经》。详 179。
@@ -3024,6 +3043,90 @@ CiNii Books [横滨国立大学 BB00728035](<https://ci.nii.ac.jp/ncid/BB0072803
 ## S-457｜《太乙》六气四季篇、《水镜集》印九四的五脏与他位
 
 同 S-406 幅 [93](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page93-960px-CADAL02119800_太乙照神經（三）.djvu.jpg>)题《论六气四季气色诀法》，[94](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page94-960px-CADAL02119800_太乙照神經（三）.djvu.jpg>)右起第四行五脏六腑，第五行首「暮歸於心腹」，第六、七行形根神苗及青、黄、黑、赤、白。第六行「在」下字图有上横，近「丙」，文义与下句「在外為色」相对，可按内外读，不径改字。[95](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page95-960px-CADAL02119800_太乙照神經（三）.djvu.jpg>)首行赤色、他位，继白黑黄。对 S-269 文明书局 10337 [幅 108](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=108>)印九四《袁天綱先生論六氣法》，实见「六府」「肺腹」「氣如煙霧」「現動於他宮」，青发于肝至白发于肺次序同。题署按印页，非传授认定。见 183。
+
+## S-458｜宋刊《长短经》影印本的编次与夹注
+
+[ZHSY000243 著录](<https://commons.wikimedia.org/wiki/File:ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf>)题南宋初年杭州净戒院刻本，九卷、二函八册。数字文件 321 幅。实图 [3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf/page3-960px-ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf.jpg>)、[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf/page5-960px-ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf/page6-960px-ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf.jpg>)、[7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf/page7-960px-ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf.jpg>)、[21](<https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf/page21-960px-ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf.jpg>)，编修励守谦、御题、序与卷一子目、左版《察相第六》。[22](<https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf/page22-330px-ZHSY000243_長短經九卷_(唐)趙蕤_撰_南宋初年杭州凈戒院刻本.pdf.jpg>) 只有 330 像素缩图，左版容色、成败之间见夹注，未据此逐格读小字。参[书格书目及题记](<https://www.shuge.org/view/chang_duan_jing/>)，不另算一个本子。见 186。
+
+## S-459｜文渊阁本《长短经》提要、察相与反经
+
+文渊阁[第 849 册](<https://zh.wikisource.org/zh/Index:文淵閣四庫全書_0849冊.djvu>)原图 [7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page7-1280px-文淵閣四庫全書_0849冊.djvu.jpg>)、[20](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page20-1280px-文淵閣四庫全書_0849冊.djvu.jpg>)、[21](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page21-1280px-文淵閣四庫全書_0849冊.djvu.jpg>)、[24](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page24-1280px-文淵閣四庫全書_0849冊.djvu.jpg>)、[54](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page54-1280px-文淵閣四庫全書_0849冊.djvu.jpg>)，书脚依次 849–2、15、16、19、49。第 7 幅提要下栏推测注文作者，第 20 幅《察相》第六与四季，最左双行小字末字「魏」，第 21 幅接管辂二客及下一「经曰」，第 24 幅上半土主季夏，第 54 幅下半卷三《反经》第十三。[四库本卷一连读录文](<https://zh.wikisource.org/wiki/長短經_(四庫全書本)/卷1>) 125–127，用于统计正文与注内「經曰」次数，正文、小字及本条字形以图为据。见 186。
+
+## S-460｜抄本《长短经》07007 第一册
+
+[NCL-07007_01 著录](<https://commons.wikimedia.org/wiki/File:NCL-07007_01_長短經.pdf>)，索书号 7007，著录全四册。实图 [26](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/NCL-07007_01_長短經.pdf/page26-1280px-NCL-07007_01_長短經.pdf.jpg>)、[27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/NCL-07007_01_長短經.pdf/page27-960px-NCL-07007_01_長短經.pdf.jpg>)，26 吴王濞事下小字，27 右版大字骨法、容色，双行小字四季至管辂事，俱起、无宅、流魄。未据索书号推测抄年。见 186。
+
+## S-461｜抄本《长短经》07008
+
+[NCL-07008 著录](<https://commons.wikimedia.org/wiki/File:NCL-07008_長短經.pdf>)，索书号 308 07008，九卷三册。实图 [20](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/NCL-07008_長短經.pdf/page20-960px-NCL-07008_長短經.pdf.jpg>)，右版四季小字，左版接兄家、二客等。与 07007 分件，传抄关系未定。见 186。
+
+## S-462｜《北梦琐言》卷五赵蕤条
+
+[卷五录文](<https://zh.wikisource.org/zh-hant/北夢瑣言/卷五>) 154，赵蕤、长短经十卷。只记作者与卷数，不见本条夹注。见 186。
+
+## S-463｜识典《宋板长短经（反经）》当前网页的正文层
+
+识典 7713134876588769316 [序](<https://www.shidianguji.com/zh/book/7713134876588769316/chapter/1mm2tyo3wxanm>)、[《察相第六》](<https://www.shidianguji.com/zh/book/7713134876588769316/chapter/1mm2tyo3x03si>) 7–15。网页题以反经为别称，此段直接连读容色与成败，不能据其可检文字推定底本无注。未将其当作另一宋刊。见 186。
+
+## S-464｜《郡斋读书志》卷十二《长短经》条
+
+[卷十二录文](<https://zh.wikisource.org/zh-hant/郡齋讀書誌/卷十二>) 167–169。题十卷，注明家本缺第十卷、存六十四篇。见 186。
+
+## S-465｜《四库全书总目》卷一一七《长短经》条
+
+[浙本录文](<https://zh.wikisource.org/wiki/欽定四庫全書總目_(浙本)/卷117>) 203–206。励守谦家藏本、开元四年、一书二名、九卷与自序卷篇不合、注或标议曰或不标等。原页另核 S-459 提要，不将两种提要作两条唐代证言。见 186。
+
+## S-466｜《三国志》魏书二十九管辂遇二客
+
+文渊阁本[第 254 册第 521 幅](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0254冊.djvu/521>)（[图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/文淵閣四庫全書_0254冊.djvu/page521-1280px-文淵閣四庫全書_0254冊.djvu.jpg>)），书脚 254–516。上末至下首，本传双魂无宅、流魂于海之间有小字引《辂别传》。对[卷 29 录文](<https://zh.wikisource.org/wiki/三國志/卷29>) 208。核故事范围，不以传文为色表来源。见 186。
+
+## S-467｜《隋书》经籍志《相经要录》及注中《相经》
+
+文渊阁本[第 264 册第 648 幅](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0264冊.djvu/648>)（[图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/文淵閣四庫全書_0264冊.djvu/page648-1280px-文淵閣四庫全書_0264冊.djvu.jpg>)），书脚 264–643，上半左侧，四十六卷相书后大字《相经要录》二卷，小字另列《相经》三十卷等。参[卷 34 录文](<https://zh.wikisource.org/wiki/隋書/卷34>) 2033，书名层次以图为准。见 186。
+
+## S-468｜佐藤实论《长短经》所引「经曰」
+
+佐藤実『長短経』察相篇考―宋代以前の相術テキストの視点から，《人間生活文化研究》36（2026），[大妻女子大学原刊 PDF](<https://journal.otsuma.ac.jp/2026no36/2026_682.pdf>)，刊标「査読無し」。实见印 683、687–689、696，即 PDF 2、6–8、15。683 说明所用四库本，687 列「经曰」次数，688 拟定书名并交代校文范围，689 校录由②至④，696 注四谈「富贵／贵贱」。见 186。
+
+## S-469｜《五行大义》卷三「相经曰」所引色喻
+
+NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC416-06jh007392-1892_五行大義_第1卷.pdf#page=55>) 印四六，甲乙经死气诸色后，礼记之前，青气如麦生至黑气。此引文可证该处标「相经」，不能充本表逐项复证。见 186。
+
+## S-470｜孙殿起《贩书偶记》所录石楷《燕山集》
+
+[卷十至十二文件](<https://commons.wikimedia.org/wiki/File:SSID-13358347_販書偶記_卷10-12.pdf>) 著录借闲居、1936 年。[第 10 幅原图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/SSID-13358347_販書偶記_卷10-12.pdf/page10-500px-SSID-13358347_販書偶記_卷10-12.pdf.jpg>)，《乾元秘旨》下、《子平真诠》上。可核书名、五卷、暨阳石楷和康熙辛丑刊。见 187。
+
+## S-471｜周中孚《郑堂读书记补逸》卷二十二《燕山集》提要
+
+[《国学基本丛书》本第六册前段](<https://commons.wikimedia.org/wiki/File:NDL1122942_鄭堂読書記_第6_part1.pdf>)，著录商务印书馆、1940 年。[第 82 幅原图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/NDL1122942_鄭堂読書記_第6_part1.pdf/page82-1280px-NDL1122942_鄭堂読書記_第6_part1.pdf.jpg>)，接《乾元秘旨》，条后有「以上命書相書」。核字端章、燕都、五形各四种、木水两例、生克部位气色及辛丑自序。此为周氏提要，未将赞语用作相法效验的独立证明。见 187。
+
+## S-472｜进源本石楷《燕山集》书介与书商所录序目
+
+[进源书局](<https://www.chinyuan.com.tw/combook/more?id=263>) 1997 年，ISBN 9578938381，内容介绍起「一是書雖係風鑑」一条对 S-471。[同 ISBN 售书页](<https://www.ncc.com.tw/books/goods.php?id=294>) 自序末署、目录卷一至五，卷五作辛亥，系网页文字。另记[识典检索条](<https://www.shidianguji.com/zh/mid-page/7715192391795441714>) 摘要题《神相燕山集》五卷，标乾隆乙卯刻本，未见题叶，不据改 S-470 刊年或进源本卷五首字。见 187。
+
+## S-473｜王氏风鉴十卷本的联目与南京藏目转录
+
+[中文古籍联合目录](<https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=ea865a405b8145e0a1dead65d9f51b8afDgxODA10.i5aGzYRsUroaE8wpL_XGgrChpqV5YQcYwgwRMQxOFJM_&page=79691&sourceWhereString=&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_>) 登录号 tracy30014723，德国巴伐利亚邦立图书馆藏《鍥王氏秘傳知人風鑑源理相法全書》十卷，明王文洁，附注兼有题名存疑和万历间刻本。[书格所转载南京图书馆藏术数类古籍目录](<https://www.shuge.org/meet/topic/103392/>) 据同一分类下第 20、21 条，分载汪三益、王文沁，第 2 条另有《新刻惺平合訂命學須知》。转录不作题署原件，作者异字对 S-367。见 187。
+
+## S-474｜同题罗凤彩《兰陵集》的两处著录
+
+光绪《云南通志》[第 25 幅原图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/NLC403-312001091906-43948_雲南通志_清光緒20年(1894)_卷二百一十六.pdf/page25-1280px-NLC403-312001091906-43948_雲南通志_清光緒20年(1894)_卷二百一十六.pdf.jpg>)，文件标卷二百一十六，版心读卷二百十一，艺文志二之二「滇人著述之书下」，右半罗凤彩条，末注临安府志。参方树梅[《明清滇人著述书目》第 144 幅](<https://upload.wikimedia.org/wikipedia/commons/9/96/SSID-13428443_明清滇人著述書目.pdf#page=144>) 集部，后者据提取文字。未以同题定为陈氏所列相书。见 187。
+
+## S-475｜中西书局《鉴人术》两则广告与广益书局《命学须知》目录线索
+
+[蒋问尧编《六壬论》](<https://commons.wikimedia.org/wiki/File:NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf>) 所附广告[第 17 幅](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf/page17-960px-NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf.jpg>) 《鑑人術》题一名相术讲义，内容提要六卷。[第 34 幅](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf/page34-960px-NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf.jpg>) 上海中西书局新出版奇术书一览表左端，另列一名惊人相术奇书。两幅为广告原图，蒋氏系载体之编者。另据上海广益书局 1935 年[《书名汇刊》](<https://commons.wikimedia.org/wiki/File:NLC416-12jh002864-43784_書名彙刊.pdf>)，第 [56](<https://upload.wikimedia.org/wikipedia/commons/9/97/NLC416-12jh002864-43784_書名彙刊.pdf#page=56>)、[57](<https://upload.wikimedia.org/wikipedia/commons/9/97/NLC416-12jh002864-43784_書名彙刊.pdf#page=57>) 幅提取文字，印页四八至四九，相法、命学须知及后列水镜相、铁关刀。此项只作待核价目线索。见 187。
+
+## S-476｜《绘图神相铁关刀》版心二目录及另站同式图
+
+续 S-152 [锦章本预览](<https://xuanjishuge.com/zh-hant/books/hui-tu-shen-xiang-tie-guan-dao>)，[版心一](<https://xuanjishuge.com/media/books/hui-tu-shen-xiang-tie-guan-dao/cover.webp>)书局与地址，[二](<https://xuanjishuge.com/media/books/hui-tu-shen-xiang-tie-guan-dao/page-02.webp>)序末与卷目，[三](<https://xuanjishuge.com/media/books/hui-tu-shen-xiang-tie-guan-dao/page-03.webp>)两审图，[四](<https://xuanjishuge.com/media/books/hui-tu-shen-xiang-tie-guan-dao/page-04.webp>)部位及左侧。另对[方广公开图](<https://r1689.com/a/2020/1431.shtml>)之[二](<https://r1689.com/uploads/allimg/220321/1-220321164453J1.jpg>)、[三](<https://r1689.com/uploads/allimg/220321/1-220321164516346.jpg>)、[四](<https://r1689.com/uploads/allimg/220321/1-220321164611528.jpg>)。第二站首幅即版心二，图示末两张为同一版心四。题名与版心依实图。仅核公开样张，未见确年、鼻条或气条正文。见 188。
+
+## S-477｜光绪二十年重庆两种册数及三十三年三益堂署名兼见
+
+续 S-027、037、056。国学大师检索返回的重庆图书馆[四册](<https://www.guoxuedashi.com/shumu/gj-1229318gv.html>)与[一册](<https://www.guoxuedashi.com/shumu/gj-1245369xv.html>)，均著录梧岡山人集、光绪二十年刻本。另[北碚四册](<https://www.guoxuedashi.com/shumu/gj-846085co.html>)记川坊恆及堂。比[三益堂本订者记录](<https://www.guoxuedashi.com/shumu/190379p.html>)与[上海图书馆藏三益堂记录](<https://m.guoxuedashi.com/shumu/gj-1904191wc.html>)、[同馆同年未署堂名条](<https://www.guoxuedashi.com/shumu/gj-1632483gx.html>)、[光绪十七年条](<https://www.guoxuedashi.com/shumu/190378d.html>)。均据第三方检索文本，未直核馆目、索书号及书影。见 188。
+
+## S-478｜台北故宫袖珍书展导览目录第 7-2、7-3 项
+
+续 S-168 [展页](<https://theme.npm.edu.tw/exh107/Kerchiefbox/ch/page-7.html>)的公开检索文字，对[《古人掌中書──院藏巾箱本特展》導覽手冊公开目录](<https://reading.udn.com/ebook/store/store_product.do?pid=146857&source=%E6%9C%80%E6%96%B0%E6%9B%B8%E7%B1%8D>)出版信息及目录 211–214。产品页列 2019 年、ISBN 9789575628116。展页与目录末两项次序相反，作者项异，手册目录多列上海廣益書局發行。未以展示项目推定底本刊年。见 188。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

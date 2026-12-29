@@ -55,3 +55,5 @@ assert Q(10, 10 + 990) == Q(1, 100)
 ```
 
 同读[陈氏成绩的分母](RESEARCH-NOTE-124-GONGDU-CLAIMS-OF-SUCCESS-DENOMINATORS-AND-EXCEPTIONS.md)及[项目结果验证规范](../docs/FACE-TRADITIONAL-PHYSIOGNOMY-OUTCOME-VALIDATION-PROTOCOL-R1.md)。本文只为 WP-002P 立文献和逻辑边界，不启动个体判定或人群试验。
+
+2026-12-29 续校　[准头两条的反常发达](RESEARCH-NOTE-189-TWO-READINGS-OF-THE-EXCEPTION-AT-BAOQUE.md)。流连第八宝阙与死亡第八宝仓分查，249 给出血缕限定，两次所得的解释条件须区分事前与事后。

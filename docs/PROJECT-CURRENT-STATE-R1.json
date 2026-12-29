@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "183–185 已核明刊五色发于五脏一行及《太乙》同卷两序。秦本《铁关刀》相头实在卷二 49–50，改正旧记。十四题实页与网页顺序联查，十一处试改均识别。鼻段同列肺窍、土星，秦本赤主与网页亦主分读。178–182 Actions 466 通过。",
-    "next_work_package": "WP-002P 追考陈氏所列前书及举例能否复核。\n\n1. 复查《长短经》察相双行注的年代、版本及经曰所指。对校燕山集等五名的题署与书目，清末民初《铁关刀》版本实证。\n2. 回查 217、234 的损失比例、准头红赤与相反结果。限定原条适用条件和可观察的分界，避免事后选断。\n3. 回写问题清单及出处。核实原文，执行复算与远端检查。"
+    "summary": "186–189 已核《长短经》四本四季二十项，宋刊缩图只认注位。石楷《燕山集》木分四时的旧目原图已见。1894 重庆一册、四册各一条。秦本鼻条火后确作災。249 血缕通常与例外俱见，童、重两字分录。183–185 Actions 467 通过。",
+    "next_work_package": "WP-002P 复查准头两条之后，陈氏怎样解释相反事实。\n\n1. 由 311 明指补遗第五追回 313–314，校六条和五形，分轻重、方向、事后解释及是否同一对象，做表图复核。\n2. 复核俗语来历与棺财、棺材异字。把 234 火生土同 240–241 相生及卷十三生我者死对读，查早书的主宾和「数学」。\n3. 继续查石楷等题名与旧目原页，回写出处，逐项复算和远端检查。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "183–185 已核明刊五色发于五脏一行及《太乙》同卷两序。秦本《铁关刀》相头实在卷二 49–50，改正旧记。十四题实页与网页顺序联查，十一处试改均识别。鼻段同列肺窍、土星，秦本赤主与网页亦主分读。178–182 Actions 466 通过。",
+  "last_completed_work_unit": "186–189 已核《长短经》四本四季二十项，宋刊缩图只认注位。石楷《燕山集》木分四时的旧目原图已见。1894 重庆一册、四册各一条。秦本鼻条火后确作災。249 血缕通常与例外俱见，童、重两字分录。183–185 Actions 467 通过。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -332,7 +332,10 @@
     "《照胆经》五声所说生月、下卷面部五色与上卷小字不可混用。衡真四季二十格可换字推读陈本第二项，尚不足据定直接传承，四处白莹异读不改。",
     "土令按月与一季十八日分别记录，陈本未见另限十八日的起算句。朔日、交节、闰月未定。明本四季表与《衡真》二十格次序有别，夏白青等异文不合改。",
     "1885 大清广告与太清原序释名文字合，尚未找到陈氏所说宫中事例。卷三赤色出没秋冬死囚两读均有书影，五命废得紫色待考。",
-    "秦校《铁关刀》卷二印二十肺窍、土星连说，赤主与网本亦主有别。两版关系、火后原字和陈氏所据早本须另核。"
+    "秦校《铁关刀》卷二印二十肺窍、土星连说，赤主火災已核。网录及现代原文提取作亦主，今译补鼻红。两读先后和陈氏所用版本未定。",
+    "《长短经》四季所引「经」的全题、所据注本、宋刊各小字及「魏」以下史例的异文先后未定。",
+    "燕山集卷五首年辛亥须原本，王氏鉴是否即王氏风鉴，兰陵集、相法须知、相法捷要的相书题叶及卷端未定。",
+    "准头 249「两倍童之」疑重，棺财运两处与补遗发棺材运的比较、反例先决条件与结果时限待核。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -559,7 +562,11 @@
     "research/RESEARCH-NOTE-182-THE-OBJECT-OF-DISTANT-VIEWING-AND-EIGHT-CHARS-IN-TIEGUANDAO.md",
     "research/RESEARCH-NOTE-183-FIVE-COLORS-FIVE-VISCERA-TWO-ORDERS-IN-ONE-VOLUME.md",
     "research/RESEARCH-NOTE-184-TIEGUANDAO-FOURTEEN-HEADINGS-AND-THE-BREAK-AT-TIANTING.md",
-    "research/RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md"
+    "research/RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md",
+    "research/RESEARCH-NOTE-186-CHANGDUANJING-AND-THE-SOURCE-OF-FOUR-SEASONS.md",
+    "research/RESEARCH-NOTE-187-YANSHANJI-AND-FOUR-OTHER-TITLES-IN-GONGDU.md",
+    "research/RESEARCH-NOTE-188-TIEGUANDAO-CONTENTS-AND-TWO-READINGS-OF-RED.md",
+    "research/RESEARCH-NOTE-189-TWO-READINGS-OF-THE-EXCEPTION-AT-BAOQUE.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -587,7 +594,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。183–185 回核 GCA-001、013、015。下一组为出处、传写和例外条件。",
+    "WP-002P": "进行中。GCA-001 至 039 分题复核。已核长短经四种后本、燕山集旧目、铁关刀刊字与宝阙前两例。续查补遗第五、俗语及生我的对象。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

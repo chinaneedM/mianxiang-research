@@ -48,3 +48,5 @@ S-001 页 299《古今用神要诀》第三条评《月波经》《照胆经》�
 2026-12-29 续校　[从夏白、夏青复查两套四季色例](RESEARCH-NOTE-179-SUMMER-WHITE-AND-BLUE-IN-PARALLEL-PASSAGES.md)。哈佛本卷十一《断四季论》与天津本卷十《论滞色诀》二十格配法合，列次不同。《长短经》注另与《照胆经上》合。
 
 2026-12-29 续校　[大清广告与太清原序](RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md)同见十八字。赤色秋冬用字另有版本之异，与夏季一处检索文字的误读分列。
+
+2026-12-29 续校　[五部前书的名称和书目](RESEARCH-NOTE-187-YANSHANJI-AND-FOUR-OTHER-TITLES-IN-GONGDU.md)。石楷《燕山集》五卷旧目已见，《衡真》序「王氏風鑑」的题名起讫待定。

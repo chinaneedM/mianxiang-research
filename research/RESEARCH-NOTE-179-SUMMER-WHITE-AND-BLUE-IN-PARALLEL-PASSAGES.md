@@ -81,3 +81,5 @@ S-150 第 473 册第 110 幅中栏，卷 642《神相全编十二》先《辨面
 2026-12-29 续校　[大清广告与太清原序](RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md)同见十八字。赤色秋冬用字另有版本之异，与夏季一处检索文字的误读分列。
 
 2026-12-29 续校　[五色发于五脏原幅](RESEARCH-NOTE-183-FIVE-COLORS-FIVE-VISCERA-TWO-ORDERS-IN-ONE-VOLUME.md)。明本卷十幅 28 过版心后一行五句，北大本《太乙》卷三两次列举异序。陈氏「如云」仍不能定作对某本的逐句抄录。
+
+2026-12-29 续校　[《察相》容色夹注与管辂二客事](RESEARCH-NOTE-186-CHANGDUANJING-AND-THE-SOURCE-OF-FOUR-SEASONS.md)核四种本子同表而后文有异，复核大字一处、小字十七处「经曰」。

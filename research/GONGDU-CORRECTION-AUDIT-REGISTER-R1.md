@@ -268,6 +268,8 @@
 
 2026-12-29 续证　[卷二的十四题及卷一断点](RESEARCH-NOTE-184-TIEGUANDAO-FOURTEEN-HEADINGS-AND-THE-BREAK-AT-TIANTING.md)已核秦本第 49–50 幅《相头秘诀》与 39–42 相气。山林所在、头部起势与骨名路径仍分开。
 
+2026-12-29 续证　[光绪两次、民初一组书目](RESEARCH-NOTE-188-TIEGUANDAO-CONTENTS-AND-TWO-READINGS-OF-RED.md)给出重庆一册、四册两条及黄震南藏本的两种题署。没有据此回推山林原字。
+
 ## 五、后续审计优先清单
 
 - 山林、辅角、边城、日月角的相对位置；
@@ -560,6 +562,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 续证　[明本一行五句与太乙两种排列](RESEARCH-NOTE-183-FIVE-COLORS-FIVE-VISCERA-TWO-ORDERS-IN-ONE-VOLUME.md)。脏色配合相同，陈句每项多一色字，次序不同。另核[秦本相鼻两处又为](RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md)。
 
+2026-12-29 续证　[锦章卷目、秦本災字和今译补读](RESEARCH-NOTE-188-TIEGUANDAO-CONTENTS-AND-TWO-READINGS-OF-RED.md)。锦章卷目与秦本卷二十四项同序。秦本鼻段明作赤主火災，现代整理本原文亦主，今译补鼻红。
+
 ## 十八、案例 GCA-014｜王叔和难经的题署与鼻部归属
 
 [097 书目与正文审计](RESEARCH-NOTE-097-GCA-014-NANJING-MAIJING-ATTRIBUTION-AND-NOSE.md)。T/H：陈氏数字见证称王叔和难经，馆藏传统题署难经归秦越人、脉经归王叔和；原页、是否有脱误及陈氏实用版本待核，不能据题署确认真实作者。L/C：古医籍鼻与肺金命题可查；相家、丹家不同分类不可当同一实体机制。E：无现代效验。OPEN。
@@ -722,9 +726,14 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 续证　[《长短经》小字与夏白之后的夏黑](RESEARCH-NOTE-179-SUMMER-WHITE-AND-BLUE-IN-PARALLEL-PASSAGES.md)分查上篇同表、下篇近段，书名与断代待证。
 
+2026-12-29 续证　[容色下的经曰](RESEARCH-NOTE-186-CHANGDUANJING-AND-THE-SOURCE-OF-FOUR-SEASONS.md)按大字、小字与史例分开。文渊阁、抄本两部及商务本可核四季，宋刊缩图只到夹注位置。现有证据不能补题《照胆经》，《相经》仍属拟名。
+
 ## 四十二、案例 GCA-038｜水镜、柳庄、衡真与气化
 
 [三书逐层核查](RESEARCH-NOTE-176-EARLIER-COLOR-RULES-IN-SHUIJING-LIUZHUANG-AND-HENGZHEN.md)，[二十格与陈本百段](RESEARCH-NOTE-177-THREE-SEASONAL-VOCABULARIES-AND-THE-SAME-TWENTY-PAIRS.md)。T 300 作衡真相理，337 简称衡真。天津本门页为相理衡真。H 各校本与陈氏所指须分开。L 水镜气化血肉和衡真时至气化的对象有别。C 明举生克、兼参形时色、分别推断形令和令色是不同程度的证据。陈氏第二步与《论滞色诀》经换字后四季推读合二十格，实例合 96 / 100。E 无，计数只比所用字。
 
 2026-12-29 续证　[四季月与十八日](RESEARCH-NOTE-178-FOUR-EARTH-MONTHS-AND-EIGHTEEN-DAYS-IN-EACH-SEASON.md)所指时间各有层次，[两段夏青](RESEARCH-NOTE-179-SUMMER-WHITE-AND-BLUE-IN-PARALLEL-PASSAGES.md)据明本复核。形、色、令三者谁作两问的共同一项，另参[太清原文](RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md)。
 
+## 四十三、案例 GCA-039｜燕山集等五名与气化之评
+
+[四份书单与石楷木形四分](RESEARCH-NOTE-187-YANSHANJI-AND-FOUR-OTHER-TITLES-IN-GONGDU.md)。T 9 的四书不含燕山集，300 与 337 的五名两项交换，218 只见其中两名。H 燕山集有五卷旧目，石书与陈氏所见本仍须核对。L 木形之下的春夏秋冬与水形之下清浊动静并列，分类的四季不能直接改作观测的四季。C 周目明言生克、气色，可质疑从未涉及的宽解。是否兼有形令、令色两次分断，尚须正文。E 无。
