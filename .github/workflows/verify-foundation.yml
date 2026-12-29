@@ -55,3 +55,6 @@ jobs:
 
       - name: Verify supplement V digital witness structure
         run: python research/verify_gongdu_supplement_five.py
+
+      - name: Verify early five-relation textual comparison
+        run: python research/verify_early_relation_terms.py

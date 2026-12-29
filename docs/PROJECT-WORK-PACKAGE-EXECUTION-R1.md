@@ -34,16 +34,16 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[190 补遗第五六条和五形](../research/RESEARCH-NOTE-190-SIX-FIRE-COLOR-CLAUSES-AND-FIVE-FORMS.md) · [191 火土生克及我之宾主](../research/RESEARCH-NOTE-191-FIRE-EARTH-RELATIONS-AND-THE-SCOPE-OF-WO.md) · [192 燕山初集馆号与版本线索](../research/RESEARCH-NOTE-192-YANSHAN-CHUJI-ARCHIVE-CALL-NUMBER-AND-EDITION-LEADS.md) · [193 数学历史语义](../research/RESEARCH-NOTE-193-HISTORICAL-SHU-XUE-AND-ARITHMETIC-CLAIMS.md)。
+[194 五行休王原页与主宾](../research/RESEARCH-NOTE-194-EARLY-FIVE-RELATIONS-AND-REVERSED-CLAUSE-IN-WUXING-DAYI.md) · [195 木休与木囚](../research/RESEARCH-NOTE-195-CHANGXIA-MU-QIU-AND-MU-XIU-IN-WUXING-JINGJI.md) · [193 数学历史语义](../research/RESEARCH-NOTE-193-HISTORICAL-SHU-XUE-AND-ARITHMETIC-CLAIMS.md)。
 
-193 已核清代四库术数类数学的数字录文与晚清学科名词研究，陈氏医学数学丹经并列及运算话语分层；术语表增加M01–M05。190–192 Actions #469 成功。四库原页与S-001补遗原页访问受限，燕山馆号已证、正文未证。
+194–195 实核《五行大义》S-469第一册物理34–36、印25–27，四季十八日与季夏六月分用，休王表及解释原字；淮南子数字与大义25格结构对读，固定主语读法10格不合，陈氏同标签5格。五行精纪长夏木休/木囚数字异文待原图。193 Actions #470成功。S-001第313页重试仍受限。
 
-WP-002P 继续核准头、气色与早期书源。
-1. 优先恢复 S-001 311、313–314、234 及数学、变通秘法相关原页；校六条及五形总说、财/材、标点与语境。若原页仍不可取，维持数字证据等级。
-2. 按 305-0297 取得燕山初集官方详细馆目与原书图；核卷一五形生克、卷二气色及卷五起年。对渔古山房、乾隆乙卯候选独立查证。
-3. 四库卷108目标页截图与原名词表后补；继续追查旺相休囚死、火烧中堂语源，区分主体、时间、推论方向、量纲与证据层。阶段验收后自动衔接。
+WP-002P：继续早期相书与参照结构考据。
+1. 核五行大义卷五所引左慈相决、相秘决及相书，优先原页；五岳、三停、六府等名物位置、数字与转录疑字分层；查佐藤实2022论文原图及所据版本。
+2. 继续核 NLC 五行精纪第一册物理105图像及木休/木囚；五行大义解释段异本与校记。保留两种主宾解释。
+3. 重试 S-001 311、313–314、234；继续燕山初集305-0297官方馆目与卷一、二、五原页。未取得的正文不升级证据等级。阶段验收后衔接。
 
-用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
+用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
 ### WP-001｜项目启动与框架落地
 - 建立 README、连续性协议、当前状态和执行规范

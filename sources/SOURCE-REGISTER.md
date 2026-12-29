@@ -3092,6 +3092,8 @@ CiNii Books [横滨国立大学 BB00728035](<https://ci.nii.ac.jp/ncid/BB0072803
 
 NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC416-06jh007392-1892_五行大義_第1卷.pdf#page=55>) 印四六，甲乙经死气诸色后，礼记之前，青气如麦生至黑气。此引文可证该处标「相经」，不能充本表逐项复证。见 186。
 
+续核194：同一第一册 [物理34](<https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC416-06jh007392-1892_五行大義_第1卷.pdf#page=34>)、[35](<https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC416-06jh007392-1892_五行大義_第1卷.pdf#page=35>)、[36](<https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC416-06jh007392-1892_五行大義_第1卷.pdf#page=36>)，本轮实见印25–27。第35页四季十八日与季夏六月分用，35–36跨页休王五组，36解释所畏、所尅。未另计扫描版本，未获字节指纹。
+
 ## S-470｜孙殿起《贩书偶记》所录石楷《燕山集》
 
 [卷十至十二文件](<https://commons.wikimedia.org/wiki/File:SSID-13358347_販書偶記_卷10-12.pdf>) 著录借闲居、1936 年。[第 10 幅原图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/SSID-13358347_販書偶記_卷10-12.pdf/page10-500px-SSID-13358347_販書偶記_卷10-12.pdf.jpg>)，《乾元秘旨》下、《子平真诠》上。可核书名、五卷、暨阳石楷和康熙辛丑刊。见 187。
@@ -3167,6 +3169,22 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 ## S-488｜《公笃相法》量寿与变通秘法数字文字
 
 [原文和现代白话并列页面](https://libokang.com/zh-hans/classics/mianxiang/gongdu-s-methods-of-physiognomy/) 男格厄年法前2217行、变通秘法2893行。陈氏自述数学、医学、丹经与运算原则分别收录；现代译词与原文分层。与既有数字来源可能同底本，不计独立版本；S-001原页未回查。见193。
+
+## S-489｜京都大学《五行大义》卷二及平行数字见证
+
+[京都大学人文科学研究所域名全文](<https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_02_g.html>) 第15–17行第三论四时休王、另第十论相克；[维基卷二](https://zh.wikisource.org/zh-hant/五行大義/2) 行152及[识典卷二](https://www.shidianguji.com/zh/book/7471275350006169615/chapter/1l02f6sbjol60)。与S-446、469对照；京都及维基解释有刻字。数字文本不作新的原刻见证。
+
+## S-490｜《淮南子》地形训五组壮生老囚死数字文本
+
+[识典《淮南子注》卷四](https://www.shidianguji.com/zh/book/NGJ892411999013735109432/chapter/1llro9geg1d0j)、[HY1403卷四](https://www.shidianguji.com/zh/book/HY1403/chapter/1klrgn1dmnk84)，木壮水老起至水壮一组；[古今图书集成乾象典19卷转引](https://zh.wikisource.org/wiki/欽定古今圖書集成/曆象彙編/乾象典/第019卷) 同段。未取底本图像，引用链不重复计原本。见194。
+
+## S-491｜五行精纪卷七长夏木囚数字旁证
+
+[NLC892-411999013122-114408 第一册物理105](<https://upload.wikimedia.org/wikipedia/commons/8/87/NLC892-411999013122-114408_五行精紀_第1冊.pdf#page=105>) 提取层与[识典卷七](https://www.shidianguji.com/zh/book/NGJ892411999013122114408/chapter/1lmyja0dmtyyb)、[识典书页索引](https://www.shidianguji.com/zh/mid-page/7590885482264936458) 均作木囚。该PDF目标截图失败；与S-480木休保留两读。另[据韩版校对的现代转录](https://www.scribd.com/document/886706268/宋-廖中-五行精紀-據韓版古籍校對-簡) 自署页50同作囚，未核韩版影像。详195。
+
+## S-492｜佐藤实2022年《五行大义》相书研究
+
+[『五行大義』にみえる相書について](https://journal.otsuma.ac.jp/2022no32/2022_552.pdf)，《人间生活文化研究》No.32，印552起，标未同行评审综述。已实见印552、554、555（PDF物理1、3、4）；印557的四时休王机制据数字文字，目标图像失败。作者采用《佚存叢書》2003收本并参1998校注本，不作隋代书影见证。见194，续核卷五另札。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
