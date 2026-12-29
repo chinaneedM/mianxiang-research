@@ -58,3 +58,5 @@ S-318 筑波大学藏刻本的主标题为《大清神鑒》六卷，读音也�
 **后续取证顺序**　首查西安 04656 版心及两处浮签原叶，再查筑波卷一旧面、卷端、卷二三辅末尾与卷三家舍。若另见雍乾宫中进书档，须逐项记录书名、卷册、进书人、日期和正文可定位的宫中事例。仅有宫中藏印或一个「大」字，尚不能把陈氏两段合并定案。
 
 2026-12-29 续校　[行、取形和取象](RESEARCH-NOTE-152-XIANG-XING-LOOKING-LIKENESS-AND-ANALOGY-IN-TAIQING.md)与[成和子问答的篇界及鹅鸭对照](RESEARCH-NOTE-155-CHENGHEZI-ASKING-AFTER-FORM-AND-GOOSE-WALK.md)。脚短与行慢两项不足以区分《集成》所列两条。
+
+2026-12-29 续校　[大清广告与太清原序](RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md)同见十八字。赤色秋冬用字另有版本之异，与夏季一处检索文字的误读分列。

@@ -136,6 +136,11 @@ def main():
     assert [r["列举提前年数"] for r in era] == ["", "", "2|3", "12|10|8", "8|5|3"]
     assert [r["运限措辞"] for r in era] == ["多提后", "虽提后", "多正受", "多提前", "多提前"]
     check_supplement()
+    if __package__:
+        from .verify_distance_readings import verify as verify_distances
+    else:
+        from verify_distance_readings import verify as verify_distances
+    print(f"PASS: {len(verify_distances())} distance readings and SVG.")
     # Recheck the companion CSV, its links to method 3 and the rendered concordance.
     if __package__:
         from .verify_seasonal_color_terms import verify as verify_terms_by_season

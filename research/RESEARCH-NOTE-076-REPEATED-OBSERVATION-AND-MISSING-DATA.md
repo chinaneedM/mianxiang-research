@@ -60,3 +60,5 @@
 4. 真正试验须预先确定样本框、培训集与保留集、排除和停用标准、重复间隔及不确定性报告。同一人的多时点、多处所不能当作相互独立的人。未达到预定一致性时，复核词义与条件，再用保留材料重试。合成结果不作通过标准。
 
 [采样协议](../docs/FACE-REAL-PHOTO-SAMPLING-AND-CURATION-PROTOCOL-R1.md)及[空白登记模板](FACE-REAL-PHOTO-SAMPLE-REGISTER-TEMPLATE-R1.md)已补上记录位置。仍未启动真人采样或效验。
+
+2026-12-29 续校　[远近所看对象及两个「有色」之间的八字](RESEARCH-NOTE-182-THE-OBJECT-OF-DISTANT-VIEWING-AND-EIGHT-CHARS-IN-TIEGUANDAO.md)。秦本说气，陈氏第三章问此色，两种观察不合并。

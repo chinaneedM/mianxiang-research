@@ -245,3 +245,7 @@
 2026-12-29 续校　[全月指十二月的证据](RESEARCH-NOTE-166-THE-FOURTH-EARTH-MONTH-IN-A-SICHUAN-CALENDAR.md)，同参[卷十三春夏白莹色的四处例外](RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md)。
 
 2026-12-29 续校　[最忌与次忌的主语](RESEARCH-NOTE-172-SEASONAL-ORDER-AND-THE-SUBJECT-OF-KE-IN-THREE-VOLUMES.md)。五形中土形青腻一例连修饰字都相同。卷八最忌春、次忌夏，卷十三分释为春囚相、夏死死。卷十还另比较部位，三章不可拼成一张轻重表。
+
+2026-12-29 续校　[《铁关刀》同色异处与卷十的三个「躁」](RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md)补秦本卷一、二、四原幅。216 的两次列举和 179 的分条次序各存。印、印堂也分录。
+
+2026-12-29 续校　[大清广告与太清原序](RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md)同见十八字。赤色秋冬用字另有版本之异，与夏季一处检索文字的误读分列。

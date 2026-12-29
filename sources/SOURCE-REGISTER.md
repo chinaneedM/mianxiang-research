@@ -19,6 +19,7 @@
 - 2026-12-29 · 167、168 核 326–338，总说及 125 段逐形色时令入表，330 一相一因、332 相差时令也、338 囚气与吐气按原页。
 - 2026-12-29 · 172 核 190–191 白滑、白惨和红躁等原字，240 末与 241 首相接，卷十三同五行色题与五组最、次忌令各两段回查。
 - 2026-12-29 · 173–177 核 299 月波照胆偏重及皆舍形色，337 按语紧承二十五条，338 续说五关系。278–282 声形各项与他书对照，326–337 只从分释提取四季的时令字，保留春白、夏白异例。
+- 2026-12-29 · 180–182 复核 9、216–218、300、337 太清、大清；178、180–181、216 分读先后天。179 燥、191 躁，216 躁见三处，红五种两列次序异。
 - 当前已识别内容：
   - 目录涉及五官、四渎、十二宫、六府三才三停、五星、男女面痣、格推论、骨相图说、气色、纹相、寿夭、部位等多个模块
   - 卷一 9–10 批两说，卷二 32 批语明言至百会，卷五 105 另用「又有」。卷十 224、227–228 与卷十一 254 对天门的取段不同。详[064 天门分段及第七式](../research/RESEARCH-NOTE-064-GONGDU-SHANLIN-AND-BIANCHENG-INTERNAL-EVIDENCE.md)。
@@ -50,6 +51,8 @@
 
 - 2026-12-29 · S-001、S-041 续核（173）。陈本 298–299《古今用神要诀》第三条及 337–338《五行生化诀》第二十五条、末按。以两处「波」的同字形路径回查本 PDF 1–338，同一行左邻「月」者复核到 299、337 两处。此法不涵盖异体、换字体或跨行。S-041 所引《冥度》「骨形已见」「骨形未见」见 S-425 幅 12、S-426 幅 3。既录卷端「传本」「述」、末「校正」分见不同位置，详下。
 - 2026-12-29 · S-302、S-308、S-309 续核（173）。[浙本《总目》卷一〇九](<https://zh.wikisource.org/zh-hant/欽定四庫全書總目_(浙本)/卷109>)录文 263–266，《月波洞中记》题下二卷、转述晁氏一卷、宋刊说及九篇界线。[《通志略（二十）》幅 107](<https://upload.wikimedia.org/wikipedia/commons/4/46/NLC511-023031404017784-22952_通志略（二十）.pdf#page=107>)印一百〇五《艺文略第六》，实见右起第三行《月波洞中记》题及九篇小注，对[四库本卷六十八](<https://zh.wikisource.org/wiki/通志_(四庫全書本)/卷068>)录文 857–859，右邻唐举题署据影页归上条。[《宋史》卷二〇六](<https://zh.wikisource.org/wiki/宋史/卷206>)录文 617、720，分别为《月波洞中龟鉴》《月波洞中记》，相距多条，各一卷。
+
+- 2026-12-29 · S-001 续核（178）。对 166 的 34 处月名，再读 85、178、191、240、292、310、318、326–338。全 PDF 1–338 按正文「八」字一笔的绘制路径筛得 264 个候选位置，对照相邻文字及换行处，另看「十」字行末、「节」「季」「春」等字形候选。1、18 题名，65、178 一百八十日，292 十八岁，333 第十八条，337 十八盘。264 是字形候选数，不是「十八」的次数。字体不同、用别字、数字或图内文字均可能漏检，未据此断定不存在任何限制。
 
 ## S-002｜现代人群面部形态研究（待系统纳入）
 
@@ -378,6 +381,8 @@
 - 《相头秘诀》《相气秘诀》在维基文库／Ctext目录中列于卷二；不得未经原页核对就把其卷次结构回填到所有其他版本。
 - 用途：辅助研究《神相铁关刀》内部静态部位、骨相路径、骨性隆起、头部形态起势与气色理论的层级关系。
 - 限制：上述网站转录／现代整理文本可能同源或互相转载，不能视为多个独立版本；个别字存在异文或OCR疑误（如“金阙／金阂”“相观／相颧”），暂不静默统一。1925年本目录可证明篇名存在，但具体骨名文字仍需逐页核对扫描原文。
+
+2026-12-29 · 180、182 [维基繁体录文](<https://zh.wikisource.org/zh-hant/神相鐵關刀>) 本次 387–395 题相气至辨五官之气，394 无气有色即接永发不休，与 S-137 幅 40 异。614–626 相疾病生死，次序与卷次须对各本，秦本在卷一末。
 
 ## S-041｜《月波洞中记·冥度》骨法与骨气的区分
 
@@ -1420,6 +1425,10 @@
 
 - 2026-12-29 补核卷四物理89–91（印一至三）及卷二41（印七）直接截图；91明确见不必泥春属木定青色也。陈氏所引五色发于五脏的确切原篇待找，详095。37–40及44截图失败，未核其图。
 
+2026-12-29 · 180、182 复查同件 S-026。物理幅 [5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page5-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page6-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>) 目录。卷一 [30](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page30-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[31](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=31>)、[32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page32-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[33](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page33-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[34](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page34-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>) 印二十至二十四，相疾病生死、总诀到卷终，[35](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page35-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>) 卷二起。卷二 [37](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=37>)、[38](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=38>)、[39](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page39-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[40](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=40>)、[41](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page41-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[42](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page42-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[43](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page43-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[44](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=44>) 印三至十。39 相气，40 辨五官之气，42 相神，43 相眉。此补 095 所缺的物理 37–40、44。
+
+卷四 [89](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page89-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[90](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=90>)、[91](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=91>)、[92](<https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf#page=92>)、[93](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page93-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[94](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page94-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[95](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page95-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>)、[96](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page96-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>) 印一至八，相色、相掌色、月份、十二宫至气色诗，再转改额改发。90 可直接见赤在山根、两颧，91 三六九十二月属土，92 不拘一色又要扣准节令。缩略图与 PDF 是同一件。
+
 ## S-138｜台湾地区国家图书馆古籍影像检索入口
 
 - URL：https://rbook.ncl.edu.tw/NCLSearch/Search/Index/1
@@ -1531,6 +1540,10 @@
 
 - 2026-12-29 · S-150 续核（174）。《集成》473 册卷 645《照胆经上》第 [135](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page135-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>) 幅下栏「面生黑色」后的小字，四季各三月，夏白黄并列为相。[137](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page137-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>) 上栏唐举，中、下栏《定五行要诀》及二十五形。对[卷 645 录文](<https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第645卷>) 594–599、682、716–730。以书影分字号、篇题。
 
+- 2026-12-29 · S-150 及 174 所核《集成》474 册续核（178）。473 册[幅 5](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/5>)《论气色》交节与四季月，[幅 7](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/7>)下栏土形《秘诀》，对[卷 631](<https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第631卷>)录文 282–296、449–454。另见[幅 108](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/108>)下栏《又论四时气色》春黄紫木克土，[幅 117](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/117>)上栏《气色论》《断四季论》，与 160 同页。474 册[幅 6](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_474_(1700-1725).djvu/6>)中栏《六气》「每季各旺十八日」，对[卷 646](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第646卷>)录文 267–273。以上各幅均据原图复核。
+
+- 2026-12-29 · S-150 续核（179）。《集成》473 册艺术典卷 642《神相全编十二》原图 [108](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page108-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[109](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page109-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[110](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page110-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)。108 下栏春黄紫，109 上栏夏、秋，中栏接冬，110 中栏《辨四时诗》转下栏，夏白后接黄。对[卷 642 录文](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第642卷>) 337–346、457–474。卷 643《神相全编十三》原图 [117](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page117-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>) 上栏，对[卷 643 录文](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第643卷>) 405–409。卷 645《照胆经上》[135](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page135-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>) 下栏小字见 174。S-431 第 474 册卷 646《照胆经下》[8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Gujin_Tushu_Jicheng,_Volume_474_(1700-1725).djvu/page8-3840px-Gujin_Tushu_Jicheng,_Volume_474_(1700-1725).djvu.jpg>) 上中栏，对 S-339、S-405 同一秦本第 21、63–64 幅，出处同 174。
+
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
 - [影印件](https://upload.wikimedia.org/wikipedia/commons/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf#page=20)，Tianyige-330000-1705-0001055，49 页。著录清陆心源编、光绪刻本。PDF 5 右题金张行简撰、元薛延年注。
@@ -1573,6 +1586,10 @@
 
 - 2026-12-29 · S-158 续核（146）。秦慎安校《太清神鉴》[24](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=24>)、[25](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=25>)、[26](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=26>)，卷二印二至四。五露答跨 24–25。25 续五急、五藏、五恶杀及下篇，26 换题。与同人校的《照胆经》各存异文。
 
+- 2026-12-29 · S-158、S-253 续核（179）。《太清神鉴》卷三秦校 [59](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=59>) 印一七，丛书集成初编本 [41](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=41>) 印三五，四季旺相休囚和下接四季气色形状。夏青相、黑囚、白死以两图核准。
+
+- 2026-12-29 · S-158 续核（181）。秦慎安校《太清神鉴》[4](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=4>) 原序，[13](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=13>)、[14](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=14>) 卷一《神秘论》形体及双行注，[54](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=54>)、[55](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=55>) 卷三五藏所生，[59](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=59>) 五形本色及五色得地，[60](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=60>)、[61](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=61>) 黄色出没，[62](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=62>) 赤色出没，[65](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=65>)、[66](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=66>) 紫色出没、紫色吉凶歌，[68](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=68>) 卷三末，[69](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=69>)、[70](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=70>)、[71](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=71>) 卷四《论形》《五形》。各幅按同一文件计数，卷内印页另起。
+
 ## S-159｜台北 06582《神相全編》
 
 - [文件著录](https://commons.wikimedia.org/wiki/File:NCL-06582_神相全編.pdf)，306.5 06582，明末叶坊刊，十二卷六册。[扫描 581 页](https://upload.wikimedia.org/wikipedia/commons/1/14/NCL-06582_神相全編.pdf#page=142)。
@@ -1600,6 +1617,10 @@
 - 2026-12-29 · S-160 续核（164）。哈佛 53262204 第二册 [32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page32-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>)、[33](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page33-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>) 卷二《論聲》。第四册 [32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page32-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>)、[33](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page33-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>) 卷五《神異賦》，33 左版上缘缺损，只据可见部分记录「無韻」及破锣小字。
 
 - 2026-12-29 · S-160 续核（170）。哈佛 53262204 第二册 [32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page32-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>) 右版卷二《論五音》，「與形」两句在《論聲》题前。
+
+- 2026-12-29 · S-160 续核（178）。哈佛 53262204 《神相全编》第一册幅 [40](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page40-1280px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)至 [41](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page41-1280px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)《论气色》交节、天时、人身及五形生克。[42](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page42-1280px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)左半卷一题，[49](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page49-960px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)右半相五德配五行第三，[51](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page51-960px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)左末土定不移，[52](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page52-1920px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)右半《秘诀》小注丙丁、一季主事、十八日的圈点。第九册卷十一 [19](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Harvard_drs_53262204_神相全編_v.9卷之十一.pdf/page19-1920px-Harvard_drs_53262204_神相全編_v.9卷之十一.pdf.jpg>)左半《气色论》一行、鸡鸣、黄属土、十八日，[20](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Harvard_drs_53262204_神相全編_v.9卷之十一.pdf/page20-1920px-Harvard_drs_53262204_神相全編_v.9卷之十一.pdf.jpg>)右半青色、蚕丝、尘污及《断四季论》至左半。此两幅实见书影，补 163 的提取文字。
+
+- 2026-12-29 · S-160 续核（179）。[哈佛明刊第八册](<https://commons.wikimedia.org/wiki/File:Harvard_drs_53262204_神相全編_v.8卷之十.pdf>)卷十 [28](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Harvard_drs_53262204_神相全編_v.8卷之十.pdf/page28-960px-Harvard_drs_53262204_神相全編_v.8卷之十.pdf.jpg>)、[29](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Harvard_drs_53262204_神相全編_v.8卷之十.pdf/page29-960px-Harvard_drs_53262204_神相全編_v.8卷之十.pdf.jpg>)、[30](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Harvard_drs_53262204_神相全編_v.8卷之十.pdf/page30-960px-Harvard_drs_53262204_神相全編_v.8卷之十.pdf.jpg>)、[31](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Harvard_drs_53262204_神相全編_v.8卷之十.pdf/page31-960px-Harvard_drs_53262204_神相全編_v.8卷之十.pdf.jpg>)，第 28 幅右《又论四时气色》，第 29 幅右末起夏，左版有黄白、先吉后凶、先凶后吉及紫色等，第 30 幅右秋左冬，第 31 幅左换《辨色歌》。同书第九册卷十一 [19](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Harvard_drs_53262204_神相全編_v.9卷之十一.pdf/page19-1920px-Harvard_drs_53262204_神相全編_v.9卷之十一.pdf.jpg>)、[20](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Harvard_drs_53262204_神相全編_v.9卷之十一.pdf/page20-960px-Harvard_drs_53262204_神相全編_v.9卷之十一.pdf.jpg>) 印一八、一九，前幅左《气色论》，后幅右另题《断四季论》，左版秋冬后接歌。明本卷十《辨四时诗》一段未得原页，下文只据《集成》标明该段的色数。
 
 ## S-161｜宝翰楼《神相全編》卷三、五
 
@@ -1839,6 +1860,10 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 - 2026-12-29 · S-197 续核（153）。天津图书馆藏 NLC892-GBZX0301011729-283726 [《相理衡真》第一册](<https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf>) [10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page10-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)、[13](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page13-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)、[14](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page14-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)、[15](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page15-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)、[16](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page16-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)、[21](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page21-330px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)、[43](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page43-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)、[44](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page44-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)。10 道光十三年自序末，13–15 印一至三，16 转《抱朴子》，21 目录。43–44 印七、八杂论问答，分见「或曰麻衣云」及「相有變乎」。实见书影。
 
 2026-12-29 · 177 [第十册幅 27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page27-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)印二六《论滞色诀》，从春三月青色旺至冬白色休，按春夏秋冬逐项复核。
+
+- 2026-12-29 · S-197 续核（178）。与 176 同件，天津本《相理衡真》第十册 283795 [幅 27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page27-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)印二六《论滞色诀》四季五色及末行「且萬」，[幅 28](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page28-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)印二七右半「物皆從土生」至「皆以氣取之」及下题《气色心印赋》。据图读土及皆。
+
+- 2026-12-29 · S-197 续核（179）。天津藏道光十三年刻本《相理衡真》第十册 NLC892-GBZX0301011729-283795，[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page4-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)、[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page5-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page6-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)、[7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page7-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>) 印三至六，春末日数、夏「青／色」跨版心及白囚黑死，冬红赤、白相，接四季诗与气色形状。另 [27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page27-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>)、[28](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page28-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>) 印二六至二七，《论滞色诀》后换《气色心印赋》。幅 5 依所见 500 像素图放大读，保留异文。
 
 ## S-001-view178｜2026-12-29 页面服务返回件（访问标签，非独立来源编号）
 
@@ -2090,6 +2115,8 @@ NLC511-027032013020557-10338 [第 68–69 页](https://upload.wikimedia.org/wiki
 
 - 2026-12-29 · S-253 续核（140）。[物理 17](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=17>)印十一，卷二《杂说》上中下。[18](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=18>)印十二，接末句和夹注，次题《金书宝印上篇》。实见原图。
 
+- 2026-12-29 · S-253 续核（181）。《丛书集成初编》本 [43](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=43>) 印三七《赤色出没》囚秋死冬，[46](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=46>) 印四〇《紫色出没》及次题。两处均见原图。
+
 ## S-254｜秦琼、李密与僧一行的史传时间
 
 《旧唐书》数字本[卷六十八](https://zh.wikisource.org/wiki/舊唐書/卷68)、[卷一](https://zh.wikisource.org/wiki/舊唐書/卷1)、[卷一九一](https://zh.wikisource.org/zh-hant/舊唐書/卷191)。传记与本纪互核，未据原刻。检验 S-252 所叙三人同场的条件，详 117。
@@ -2156,6 +2183,8 @@ S-246 [四库本数字分片](<https://zh.wikisource.org/zh/篁墩文集/卷2>)�
 ## S-269｜文明书局《神相水镜集》上册 10337《相说》
 
 NLC511-027032013020557-10337 [封面](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=1>)、[7–9](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=7>)实见。与 S-252 下册 10338 同组，分文件，不另算一个版本。S-171 99042 的 3–6、9 与 99043 的 5、32，S-172 的 43059、43060 及 S-252 10338 其余核页详 128，沿用原号。S-174 同一数字本另用[卷二](<https://www.shidianguji.com/book/NA09068/chapter/1m69uyiox5m2x>)、[卷三附序](<https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uymjkr7s6>)、[卷四](<https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uyrxt56ai>)，附序未见页图。
+
+- 2026-12-29 · S-269 续核（179）。文明书局《神相水镜集》10337 卷一 [92](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf/page92-500px-NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf.jpg>)、[93](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf/page93-500px-NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf.jpg>)、[94](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf/page94-500px-NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf.jpg>)，印七八至八〇。《天干图》同页起春，93 春末夏例，94 秋冬。
 
 ## S-270｜王士禛《池北偶谈·日者》范氏名、字
 
@@ -2386,6 +2415,8 @@ CiNii [BA7470040X](<https://ci.nii.ac.jp/ncid/BA7470040X>)、[BD0510622X](<https
 [CADAL06056491 卷一至三](<https://commons.wikimedia.org/wiki/File:CADAL06056491_太清神鑑·卷一~卷三.djvu>)，153 幅。实见卷一第 [24](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page24-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>) 幅及卷二第 [47](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page47-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[48](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page48-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[49](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page49-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[50](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page50-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[51](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page51-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>) 幅。卷二第一叶正背、第二叶正背、第三叶正。50 有「已上三篇」双行小注，51 续《金书宝印》五露问答。与 S-157 的卷四至六分开定位。见 140。
 
 - 2026-12-29 · S-320 续核（146）。四库《太清神鉴》卷二 [50](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page50-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[51](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page51-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[52](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page52-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[53](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page53-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[54](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page54-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)，二背至四背，题上下篇处在 50 和 52。参 S-319 [卷二数字文字](<https://zh.wikisource.org/zh/太清神鑑_(四庫全書本)/卷2>)，取字据影像。
+
+- 2026-12-29 · S-320 续核（181）。四库本 CADAL06056491 幅 [2](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page2-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>) 卷签，[3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page3-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page4-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page5-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page6-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>) 提要、辑编与恭校年月，[7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page7-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page8-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[9](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page9-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>) 原序。末幅从右第三行末「太清」接第四行首神鑑及释名，与 S-451 对读。
 
 ## S-321｜四库本《玉管照神局》提要、卷上《袖里金》《杂论》
 
@@ -2767,6 +2798,8 @@ NLC416-13jh001258-42764 全 82 幅。[1](<https://upload.wikimedia.org/wikipedia
 
 2026-12-29 · 续校 169、171，详 S-416、419–424。卷三《论色》与《论六气五行诀法》计数有别。
 
+- 2026-12-29 · S-406 续核（179）。北大藏 CADAL02119800《太乙照神经》第三册 [67](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page67-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[68](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page68-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[69](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page69-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[70](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page70-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)、[71](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CADAL02119800_太乙照神經（三）.djvu/page71-500px-CADAL02119800_太乙照神經（三）.djvu.jpg>)，《论四季气色分十二天干》。67 春末色名青黄，68 夏黄白，69 秋右颧，70 冬黄赤囚白死，接 71。
+
 ## S-407｜《公笃相法》卷十三下的二十五条
 
 [劝学网卷十三下](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf29.html>)《五行生化诀》题下，页内第 64–90 行。核总说、二十五条的配对和两项分释。「一相一因」、三处配对反序、第三及第七条的春废夏囚均合 S-001。第十四条夏作「相羞时令也」，PDF 放大作「相差时令也」。本页另见土局「三六九全月」。比对范围限这些词句，不把同文计作另一个独立见证。见 167、168。
@@ -2924,6 +2957,46 @@ S-210 北大第一册幅 [91](<https://thumb.wikimedia.org/wikipedia/commons/thu
 ## S-443｜《相理衡真》卷十的五形气色喜忌与滞色两题
 
 同 S-197 第十册，幅 [26](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page26-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>) 第二十五叶右半中段另起《五形气色喜忌秘诀》，[27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page27-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>) 第二十六叶右半水形末接《论滞色诀》，[28](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf/page28-500px-NLC892-GBZX0301011729-283795_相理衡真_十卷_第10冊.pdf.jpg>) 次叶首接物皆从土生。五形喜忌与四时五色分题据图。见 176。
+
+## S-444｜《白虎通德论》五行篇的九十日
+
+《四部丛刊》0431 [幅 115](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0431-班固-白虎通德論-2-1.djvu/115>)，实见[原图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sibu_Congkan0431-班固-白虎通德論-2-1.djvu/page115-1280px-Sibu_Congkan0431-班固-白虎通德論-2-1.djvu.jpg>)右起第五至七行。木王七十二、土王四季各十八、合九十日为一时。下接「土所以王四季何」。[《白虎通》卷三](<https://zh.wikisource.org/zh-hant/白虎通/卷03>)可检。见 178。
+
+## S-445｜《魏书》正光历推五行用事日
+
+[卷一百七上《律历志》](<https://zh.wikisource.org/zh-hant/魏書/卷107上>)正光历录文 322，顺推季春土王、立夏及倒推四立土王。另实核[《集成》025 册幅 76](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_025_(1700-1725).djvu/76>)中栏「又一法求土王用事日」至下题「推沒滅」前的减数。后者为类书所收文字，未用作另一种历法。见 178。
+
+## S-446｜萧吉《五行大义》卷二分说四季与季夏
+
+[识典 CADAL02094362 卷二](<https://www.shidianguji.com/zh/book/CADAL02094362/chapter/1lcshns3dyz9l>)第四论相生，录文 47–52。「论生死所」末及「论四时休王」初，先辨卜筮与定位两种用法，后以六月土王另列一项。据录文，不据此校相书单字。见 178。
+
+## S-447｜李中梓《医宗必读》卷二的时脉与四季之末
+
+[识典 CADAL02093669 卷二](<https://www.shidianguji.com/zh/book/CADAL02093669/chapter/1lax14ngmauqr>)录文 132–146，对[《集成》所收《新著四言脉诀》](<https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpfcaxky6nsw>)录文 6–9、50–54。季末见正文，十八日见注。只按「犹如时脉」追查这个旧比喻，未据此判定两书有直接引录关系。见 178。
+
+## S-448｜缪之晋辑《大清时宪书笺释》卷一的四立与土王用事
+
+[识典 CADAL02094009 卷一](<https://www.shidianguji.com/zh/book/CADAL02094009/chapter/1lawnfd1jxulw>)录文 6–10 卷题，40 四立、四季月之节，426「节气所辖」所举项目与节、朔，958–962「土王用事王讀旺」。首句明作「四立前十八日」，下文复述录成「十八曰」，不据录文判传本异字。书中另说动土等事，未见此条指相法。见 178。
+
+## S-449｜商务印书馆本《长短经》卷一《察相第六》双行小字
+
+NLC416-06jh007345-1833 [国图转存著录](<https://commons.wikimedia.org/wiki/File:NLC416-06jh007345-1833_長短經.pdf>)题唐赵蕤撰，上海商务印书馆发行，民国二十六年。实图 [25](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page25-960px-NLC416-06jh007345-1833_長短經.pdf.jpg>)、[26](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page26-960px-NLC416-06jh007345-1833_長短經.pdf.jpg>) 印一七、一八。大字论骨法容色，双行小字首称「經曰」，接五色、四季，至魏管辂见二客。以图定春黄黑、夏白黄、秋青黄及冬黄赤。参[《察相第六》录文](<https://zh.wikisource.org/wiki/長短經/察相第六>)。所见印本和所题作者年代分开。详 179。
+
+## S-450｜《潜夫论》相列篇校语转引《长短经》
+
+[《相列》录文](<https://www.kepub.net/book/52137/10027>) 第 103 行〔二〕「時」字旧脱的校语，补字后引《长短经》察相篇注所引「相经」。[《潜夫论笺校正》检索对应章](<https://ctext.org/wiki.pl?chapter=655354&if=gb>)。校语归属据前一录文，未核《笺校正》印页。只辨引文层次，不以此证明王符、赵蕤见过今本《照胆经》。详 179。
+
+## S-451｜《申报》光绪十一年三月十五日《新出大清神鑒稟啓錦囊》
+
+[1885 年 4 月 29 日原报第 6 幅](<https://upload.wikimedia.org/wikipedia/commons/7/7a/Shenbao_1885-04-29.pdf#page=6>)、[本次实读的整幅图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Shenbao_1885-04-29.pdf/page6-960px-Shenbao_1885-04-29.pdf.jpg>)，中间一栏，上邻「詳註貿易」开头的售书广告，下邻新增筹饷捐例。横题右起第三字及正文开头均读大。对[数字转录](<https://zh.wikisource.org/zh-hant/申報/1885/04/29>) 418、420 及所链[影印档案](<https://archive.org/details/shenbao-1885.04-112>)。广告记书名、释名、售价与发售地，未见卷数、撰人、进书年月。见 181。
+
+## S-452｜《粤雅堂丛书》所收太清六卷的两个馆藏记录
+
+CiNii Books [横滨国立大学 BB00728035](<https://ci.nii.ac.jp/ncid/BB00728035>) 注下象鼻有丛书名，各卷末录「譚瑩生覆校」。[东京大学驹场 BB21175659](<https://ci.nii.ac.jp/ncid/BB21175659>) 列三编第二十四集，同治十三年跋，版心下有丛书名，卷末录「譚瑩玉生覆校」。对 S-318 [筑波大学 BA71142166](<https://ci.nii.ac.jp/ncid/BA71142166>) 注记。三条均为目录，覆校署字差一字，未合校。见 181。
+
+## S-453｜四库《太清神鉴》卷三色论至卷尾所见异文与限例
+
+[CADAL06066051 卷一至三](<https://commons.wikimedia.org/wiki/File:CADAL06066051_太清神鑑·卷一~卷三.djvu>) 共 153 幅。[3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page3-500px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>) 提要，[9](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page9-500px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>) 原序，与 S-320 对应幅次、行款相同，不另计一独立版本。[128](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page128-500px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>)、[129](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page129-960px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>)、[130](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page130-500px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>)、[131](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page131-500px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>) 《色论》、本色及得地，[135](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page135-500px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>) 黄色，[138](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page138-500px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>) 赤色，[146](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page146-500px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>) 紫色，[150](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page150-500px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>)、[151](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page151-500px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>)、[152](<https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADAL06066051_太清神鑑·卷一~卷三.djvu/page152-500px-CADAL06066051_太清神鑑·卷一~卷三.djvu.jpg>) 《定病气生死之诀》至卷三末。文字与 S-319 卷三互参，赤色秋冬据第 138 幅右起第五行。见 181。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

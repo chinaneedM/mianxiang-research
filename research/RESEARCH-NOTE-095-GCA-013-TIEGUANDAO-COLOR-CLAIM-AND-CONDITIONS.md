@@ -40,3 +40,5 @@ T：卷四三页及卷二一页直接见证，陈氏所引五色发于五脏的�
 [096](RESEARCH-NOTE-096-GCA-013-FIVE-COLOR-PARALLEL-TEXTS-AND-ATTRIBUTION.md)定位《神相全编》卷十、《太乙照神经》卷三及《集成》642的近义文字，并记录S-039全文检索无完全对应句。太乙同卷有红紫赤细分类，不能因类内多色即否定旧说。未定位陈引《铁关刀》原篇；不判误引，亦不将其他书当作其原句。
 
 2026-12-29 续校　与五色发于五脏分查，[三本论气色与生克](RESEARCH-NOTE-176-EARLIER-COLOR-RULES-IN-SHUIJING-LIUZHUANG-AND-HENGZHEN.md)、[同字不同位的二十格](RESEARCH-NOTE-177-THREE-SEASONAL-VOCABULARIES-AND-THE-SAME-TWENTY-PAIRS.md)，都不把四季用色等同于颜色只有一个来源。
+
+2026-12-29 续校　[《铁关刀》同色异处与卷十的三个「躁」](RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md)补秦本卷一、二、四原幅。216 的两次列举和 179 的分条次序各存。印、印堂也分录。

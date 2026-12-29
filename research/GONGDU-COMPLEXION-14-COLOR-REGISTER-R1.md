@@ -39,3 +39,7 @@
 不能借此从照片推定某人的健康、品格、处境或未来。古书内的气色解释与可测的光泽、颜色和观察差异分层存放。
 
 2026-12-29 续校　[全月指十二月的证据](RESEARCH-NOTE-166-THE-FOURTH-EARTH-MONTH-IN-A-SICHUAN-CALENDAR.md)，同参[卷十三春夏白莹色的四处例外](RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md)。
+
+2026-12-29 续校　[《铁关刀》同色异处与卷十的三个「躁」](RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md)补秦本卷一、二、四原幅。216 的两次列举和 179 的分条次序各存。印、印堂也分录。
+
+2026-12-29 续校　[远近所看对象及两个「有色」之间的八字](RESEARCH-NOTE-182-THE-OBJECT-OF-DISTANT-VIEWING-AND-EIGHT-CHARS-IN-TIEGUANDAO.md)。秦本说气，陈氏第三章问此色，两种观察不合并。

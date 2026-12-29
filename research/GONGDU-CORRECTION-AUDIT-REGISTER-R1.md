@@ -554,6 +554,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 补核 [126](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md)。216 如云至之类是也带举例语气。
 
+2026-12-29 续证　[同色异处与三个「躁」](RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md)据秦本卷一相疾病、卷二相气、卷四相色补图。山根与两颧皆可见赤，未证色的来处。[旺气和浮色](RESEARCH-NOTE-182-THE-OBJECT-OF-DISTANT-VIEWING-AND-EIGHT-CHARS-IN-TIEGUANDAO.md)分开「近看无」的对象，秦本印六的两次有色相隔八字，网本一并短去。
+
 ## 十八、案例 GCA-014｜王叔和难经的题署与鼻部归属
 
 [097 书目与正文审计](RESEARCH-NOTE-097-GCA-014-NANJING-MAIJING-ATTRIBUTION-AND-NOSE.md)。T/H：陈氏数字见证称王叔和难经，馆藏传统题署难经归秦越人、脉经归王叔和；原页、是否有脱误及陈氏实用版本待核，不能据题署确认真实作者。L/C：古医籍鼻与肺金命题可查；相家、丹家不同分类不可当同一实体机制。E：无现代效验。OPEN。
@@ -672,6 +674,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 [西安抄本、筑波刻本及分釐](RESEARCH-NOTE-139-DA-QING-TAI-QING-TITLES-AND-THE-XIAN-MANUSCRIPT.md)，[两道损失比例](RESEARCH-NOTE-142-RELATIVE-LOSS-EXAMPLES-AND-CONDITIONAL-DIRECTION.md)。T 陈本 9 太，216–217 大。H 有大字书目，未证雍乾新撰进献。L/C 若所指六卷《太清》，平民全未论已有反例，卷二亦有三辅合参。十万损两千和一百损十元均为假设，不能定可见程度。E 无。西安本浮签、筑波旧面及正文待原页。
 
+2026-12-29 续证　[1885 年《申报》同名广告与太清原序](RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md)十八字同。可证两题共用一段释名，不能径以六卷本代陈氏所述清宫事例。
+
 ## 三十四、案例 GCA-030｜袁柳庄三篇与同文归属
 
 [《杂论》与《杂说》](RESEARCH-NOTE-140-YUAN-ZALUN-THREE-CHAPTERS-AND-THE-YUGUAN-GLOSS.md)。T 由陈本 214–215 所论袁氏延伸。哈佛明本《神相全编》在卷七，S-320 卷二三篇末注回指上中下。H 《玉管》所指传本与归属未定。L/C 四渎次序、气与色的范围有异，不能从同文推定单一作者。E 无。此为引书归属的旁证，不作陈氏直接引用三篇的依据。
@@ -710,6 +714,11 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 [夏白、秋红和篇次](RESEARCH-NOTE-174-ZHAODAN-JING-FOUR-SEASONS-AND-NAME-OF-THE-BOOK.md)，[形声内外二十五组](RESEARCH-NOTE-175-ZHAODAN-TWENTY-FIVE-VOICE-FORM-PAIRS-AND-GONGDU.md)。T 上篇小字与下篇细说分记，夏火克白金、秋红火克金，互换了时令与色的地位。H 唐代说未证，龟卜同名另列。L 形声的内外、生月的月和发色之时各有主语。C 若指无实际生克例，现存本可反证。若指未见陈氏形令、令色两项分断，仅据这些段落不能反证。E 无。
 
+2026-12-29 续证　[《长短经》小字与夏白之后的夏黑](RESEARCH-NOTE-179-SUMMER-WHITE-AND-BLUE-IN-PARALLEL-PASSAGES.md)分查上篇同表、下篇近段，书名与断代待证。
+
 ## 四十二、案例 GCA-038｜水镜、柳庄、衡真与气化
 
 [三书逐层核查](RESEARCH-NOTE-176-EARLIER-COLOR-RULES-IN-SHUIJING-LIUZHUANG-AND-HENGZHEN.md)，[二十格与陈本百段](RESEARCH-NOTE-177-THREE-SEASONAL-VOCABULARIES-AND-THE-SAME-TWENTY-PAIRS.md)。T 300 作衡真相理，337 简称衡真。天津本门页为相理衡真。H 各校本与陈氏所指须分开。L 水镜气化血肉和衡真时至气化的对象有别。C 明举生克、兼参形时色、分别推断形令和令色是不同程度的证据。陈氏第二步与《论滞色诀》经换字后四季推读合二十格，实例合 96 / 100。E 无，计数只比所用字。
+
+2026-12-29 续证　[四季月与十八日](RESEARCH-NOTE-178-FOUR-EARTH-MONTHS-AND-EIGHTEEN-DAYS-IN-EACH-SEASON.md)所指时间各有层次，[两段夏青](RESEARCH-NOTE-179-SUMMER-WHITE-AND-BLUE-IN-PARALLEL-PASSAGES.md)据明本复核。形、色、令三者谁作两问的共同一项，另参[太清原文](RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md)。
+

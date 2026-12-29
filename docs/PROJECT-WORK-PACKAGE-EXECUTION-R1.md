@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[173 月波题名与九篇](../research/RESEARCH-NOTE-173-YUEBO-BOOK-TITLES-NINE-CHAPTERS-AND-THE-TWO-CRITICISMS.md) · [174 照胆上下篇](../research/RESEARCH-NOTE-174-ZHAODAN-JING-FOUR-SEASONS-AND-NAME-OF-THE-BOOK.md) · [175 声音形质内外](../research/RESEARCH-NOTE-175-ZHAODAN-TWENTY-FIVE-VOICE-FORM-PAIRS-AND-GONGDU.md) · [176 三书气化用例](../research/RESEARCH-NOTE-176-EARLIER-COLOR-RULES-IN-SHUIJING-LIUZHUANG-AND-HENGZHEN.md) · [177 同一关系与不同用字](../research/RESEARCH-NOTE-177-THREE-SEASONAL-VOCABULARIES-AND-THE-SAME-TWENTY-PAIRS.md)。
+[178 土月与十八日](../research/RESEARCH-NOTE-178-FOUR-EARTH-MONTHS-AND-EIGHTEEN-DAYS-IN-EACH-SEASON.md) · [179 夏白与夏青](../research/RESEARCH-NOTE-179-SUMMER-WHITE-AND-BLUE-IN-PARALLEL-PASSAGES.md) · [180 同色异处](../research/RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md) · [181 大清题名与太清异文](../research/RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md) · [182 远近所看和八字差](../research/RESEARCH-NOTE-182-THE-OBJECT-OF-DISTANT-VIEWING-AND-EIGHT-CHARS-IN-TIEGUANDAO.md)。
 
-173–177 分校 299 舍形色和 337 气化克制两评。旧书有生克实例，未据此认定早有陈氏两步全式。照胆五声二十五组联查陈本五十条。衡真四季二十格与陈氏时令项换字后合 96 / 100，木、火形春夏白莹四处仍异。两表、图及两项程序已复算，23 处试改均被识别。169–172 Actions 464 通过。
+178–182 校土月与十八日、两种四季用字及上下篇异文。《铁关刀》卷四赤见山根与两颧，卷二印六两个有色之间的八字影响句意。远近同答的观察对象不同，图表复核，11 处试改被识别，既有可见性五组测试通过。1885 年《申报》大清广告与太清原序十八字合。173–177 Actions 465 通过。
 
-WP-002P 续核土令、四季色例及第十卷与第十三卷同批书的不同评论。
+WP-002P 从《铁关刀》确切引文、卷二篇界与《长短经》注继续。
 
-1. 分开四季各十八日与三六九全月，核换令起止是否有据。比较四时色表的整段平行文字和夹注，特别查夏白、夏黑。
-2. 补《铁关刀》相气、相色、疾病篇实页。核陈本 216 形色用字、发于与散于的区别。另查大清与太清题名、书证。
-3. 回写勘误、旧札与出处，复核并查远端验收。
+1. 核明刊《神相全编》、北大本《太乙》五色发于五脏，兼查五岳异文与引用方向。以秦校本目录对卷二的十四篇起讫与网本次序，核「又为肺窍」「又为土星」。
+2. 追查《长短经》注能否证明《照胆经》的书名与时代。对读陈氏所列燕山集等其余五书，核书名、同名异书与版本。
+3. 更新校记、出处与自动核验，检查远端结果。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

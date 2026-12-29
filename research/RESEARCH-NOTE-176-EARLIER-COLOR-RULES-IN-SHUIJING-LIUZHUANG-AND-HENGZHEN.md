@@ -42,3 +42,9 @@ S-001 页 299《古今用神要诀》第三条评《月波经》《照胆经》�
 ## 四、可据此限定的说法
 
 把页 337 解作三书连气色生克的实例都没有，旧本反例已足。《柳庄》有按形减轻，《衡真》有色、时、形同条，比泛言生克更近。若把批评收窄到页 326 所说两半折衷，上举诸段尚未给出同一例的两项分断，也未见按此法铺成二十五条。这个限度只及所核诸段，不能据以断陈氏首创，亦不能用来证明相法应验。
+
+2026-12-29 续校　[季月与十八日](RESEARCH-NOTE-178-FOUR-EARTH-MONTHS-AND-EIGHTEEN-DAYS-IN-EACH-SEASON.md)分校明刊原页与历书。秦校《铁关刀》卷四印三另见三六九十二月属土，详[月份与同色异处](RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md)。
+
+2026-12-29 续校　[从夏白、夏青复查两套四季色例](RESEARCH-NOTE-179-SUMMER-WHITE-AND-BLUE-IN-PARALLEL-PASSAGES.md)。哈佛本卷十一《断四季论》与天津本卷十《论滞色诀》二十格配法合，列次不同。《长短经》注另与《照胆经上》合。
+
+2026-12-29 续校　[大清广告与太清原序](RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md)同见十八字。赤色秋冬用字另有版本之异，与夏季一处检索文字的误读分列。
