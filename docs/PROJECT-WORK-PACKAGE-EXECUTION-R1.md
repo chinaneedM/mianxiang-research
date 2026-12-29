@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[143 十卷与三十卷](../research/RESEARCH-NOTE-143-XINGXUE-DACHENG-TEN-OR-THIRTY-VOLUMES-IN-THE-CATALOGUES.md) · [144 袁氏父子与《人象赋》](../research/RESEARCH-NOTE-144-YUAN-FATHER-SON-RENXIANG-DACHENG-AND-RENXIANG-FU.md) · [145 雨中鸡与鹅行](../research/RESEARCH-NOTE-145-TWO-WITNESSES-GOOSE-WALK-AND-HOW-COUNTEREXAMPLES-WORK.md) · [146 麻衣、金书与照胆](../research/RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md) · [147 日目异写和日本图](../research/RESEARCH-NOTE-147-TEN-FACE-INDEX-RI-MU-AND-JAPANESE-FIVE-PHASE-LABELS.md)。
+[148 相人、季相与相待](../research/RESEARCH-NOTE-148-XIANG-REN-SYNTAX-OBJECTS-AND-CONTEXTS.md) · [149 《人象赋》说话人及366](../research/RESEARCH-NOTE-149-RENXIANG-FU-SPEAKER-SANCAI-AND-366-REGIONS.md) · [150 历史术语对读表](../research/RESEARCH-NOTE-150-INDEX-OF-HISTORICAL-TERMS-AND-TESTABLE-READINGS.md)。
 
-143–147 见两目录小计同而卷数异。核袁氏两书和《人象赋》异署，秦本两处鸡、鹅、尸，异序五露及十字面总目日、图说目。日本再刊图五种兼行配法不同。138–142 Actions 456 通过。
+148–150 核《非相》、两汉史文等整句语法。袁赋三本均作三百六十而又六，明本三寸与两本三才分存。篇末及同册后序支持袁忠彻。亲情两用例已核图。首批 8 词 48 条可按号、词、来源检索，11 项误改测试均被拦截。143–147 Actions 457 通过。
 
-WP-002P 续核古汉语词义和传本。
+WP-002P 转查明刊王氏图组、取象及心相。
 
-1. 从相人、形相、相待的整句看相的用法。核《人象赋》篇末说话人、陈敬宗后序、卷题三才或三寸。把历史术语、句法和观察定义分列，建立可查的首批索引。
-2. 找《相法无尽藏》带刊记本、同文异署及相与象的相关句例，回查陈公笃原页。继续查卷十所驳条目。
-3. 只公开考据成果、结构索引和测试。未得原页的版本留疑，禁止以面貌推断个人。
+1. 查王文洁《风鉴源理相法全书》各本图序、五行、年数和署款，对照陈钊与日本图。分开版本目录、图内字和后人转述。
+2. 查《太清》取象的明文，核《心相篇》正文、注文和陈氏再评，检查所举反例与原命题是否相符。
+3. 所有推断止于文字和图示证据，按阶段归档、测试与复核远端。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

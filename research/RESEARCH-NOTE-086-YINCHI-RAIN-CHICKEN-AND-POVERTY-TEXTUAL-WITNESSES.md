@@ -60,3 +60,5 @@ S-001 为 338 页用户底本，旧卷三笔记锚定物理 50–53。此次找�
 2026-12-29 续校　[131 《相理衡真》问答和赋文](RESEARCH-NOTE-131-XIANG-LI-HENG-ZHEN-TWO-PASSAGES-AND-SHI.md)。秦校首册 133 两处实为屍，检索字作虎。S-196 的 64、83 只作问答与赋文检索入口。
 
 2026-12-29 续校　[雨中鸡与鹅行两问](RESEARCH-NOTE-145-TWO-WITNESSES-GOOSE-WALK-AND-HOW-COUNTEREXAMPLES-WORK.md)已核 S-196 卷一 64、卷二 83 和 S-197 同段，背肩分存。問答中的另归一类须查辨别条件是否事先给出。
+
+2026-12-29 续校　[相的句法](RESEARCH-NOTE-148-XIANG-REN-SYNTAX-OBJECTS-AND-CONTEXTS.md)与[术语对读表](RESEARCH-NOTE-150-INDEX-OF-HISTORICAL-TERMS-AND-TESTABLE-READINGS.md)。两种总集的白诗及《水经注》所引王质事已见图，亲情指亲属有据。仍不能定相不出之句法。

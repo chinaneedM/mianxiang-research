@@ -62,3 +62,5 @@ S-001 第 52 页红字为「更有亲情相不出。只因形似雨中推。」�
 本次保留「原页实字／同句他本／陈氏自拟／本次释读／可推翻条件」。一旦出现早本的寒滞或形厚整句，重查 GCA-022。若能取得陈本早印的相、抬、推、雞整栏，先连读前后歌诀和注释再定。四处历史比喻均未提供现代行为、职业、健康或亲缘判断的效验。
 
 2026-12-29 续校　[雨中鸡与鹅行两问](RESEARCH-NOTE-145-TWO-WITNESSES-GOOSE-WALK-AND-HOW-COUNTEREXAMPLES-WORK.md)已核 S-196 卷一 64、卷二 83 和 S-197 同段，背肩分存。問答中的另归一类须查辨别条件是否事先给出。
+
+2026-12-29 续校　[相的句法](RESEARCH-NOTE-148-XIANG-REN-SYNTAX-OBJECTS-AND-CONTEXTS.md)与[术语对读表](RESEARCH-NOTE-150-INDEX-OF-HISTORICAL-TERMS-AND-TESTABLE-READINGS.md)。两种总集的白诗及《水经注》所引王质事已见图，亲情指亲属有据。仍不能定相不出之句法。

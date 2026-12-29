@@ -49,3 +49,5 @@ S-253 [《太清神鉴》卷二物理 18，印十二](<https://upload.wikimedia.
 2026-12-29 续校　[哈佛本卷七与四库本夹注](RESEARCH-NOTE-140-YUAN-ZALUN-THREE-CHAPTERS-AND-THE-YUGUAN-GLOSS.md)。三篇止于《金书宝印》题前。
 
 2026-12-29 续校　[麻衣篇、金书宝印和照胆经](RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md)查同文异题。五露次序不同，眼改排第二，神更露仍在五项收束之后。
+
+2026-12-29 续校　[语境索引](RESEARCH-NOTE-150-INDEX-OF-HISTORICAL-TERMS-AND-TESTABLE-READINGS.md)分存五露的对象、次序、否定词和自释。

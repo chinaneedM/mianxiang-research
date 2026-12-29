@@ -66,3 +66,5 @@ S-201《古今图书集成》艺术典第 637 卷，[3185 册物理 9](<https://
 2026-12-29 续校　[天津本卷九的喉与唇掀](RESEARCH-NOTE-137-WULU-THROAT-VOICE-AND-THE-SCOPE-OF-SHENLU.md)已见。S-196 本身仍须另查。
 
 2026-12-29 续校　[麻衣篇、金书宝印和照胆经](RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md)查同文异题。五露次序不同，眼改排第二，神更露仍在五项收束之后。
+
+2026-12-29 续校　[语境索引](RESEARCH-NOTE-150-INDEX-OF-HISTORICAL-TERMS-AND-TESTABLE-READINGS.md)分存五露的对象、次序、否定词和自释。

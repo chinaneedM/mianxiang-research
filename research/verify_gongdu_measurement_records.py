@@ -142,6 +142,12 @@ def main():
     else:
         from verify_gongdu_factor_pairs import verify as verify_pairs
     verify_pairs()
+    if __package__:
+        from .verify_historical_terms import verify as verify_terms
+    else:
+        from verify_historical_terms import verify as verify_terms
+    terms = verify_terms()
+    print(f'PASS: {len(terms)} historical term contexts and source references.')
     print("PASS: historical measurement records, relation clauses and bounded era label checks.")
 
 def check_supplement():

@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "143–147 见两目录小计同而卷数异。核袁氏两书和《人象赋》异署，秦本两处鸡、鹅、尸，异序五露及十字面总目日、图说目。日本再刊图五种兼行配法不同。138–142 Actions 456 通过。",
-    "next_work_package": "WP-002P 续核古汉语词义和传本。\n\n1. 从相人、形相、相待的整句看相的用法。核《人象赋》篇末说话人、陈敬宗后序、卷题三才或三寸。把历史术语、句法和观察定义分列，建立可查的首批索引。\n2. 找《相法无尽藏》带刊记本、同文异署及相与象的相关句例，回查陈公笃原页。继续查卷十所驳条目。\n3. 只公开考据成果、结构索引和测试。未得原页的版本留疑，禁止以面貌推断个人。"
+    "summary": "148–150 核《非相》、两汉史文等整句语法。袁赋三本均作三百六十而又六，明本三寸与两本三才分存。篇末及同册后序支持袁忠彻。亲情两用例已核图。首批 8 词 48 条可按号、词、来源检索，11 项误改测试均被拦截。143–147 Actions 457 通过。",
+    "next_work_package": "WP-002P 转查明刊王氏图组、取象及心相。\n\n1. 查王文洁《风鉴源理相法全书》各本图序、五行、年数和署款，对照陈钊与日本图。分开版本目录、图内字和后人转述。\n2. 查《太清》取象的明文，核《心相篇》正文、注文和陈氏再评，检查所举反例与原命题是否相符。\n3. 所有推断止于文字和图示证据，按阶段归档、测试与复核远端。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "143–147 见两目录小计同而卷数异。核袁氏两书和《人象赋》异署，秦本两处鸡、鹅、尸，异序五露及十字面总目日、图说目。日本再刊图五种兼行配法不同。138–142 Actions 456 通过。",
+  "last_completed_work_unit": "148–150 核《非相》、两汉史文等整句语法。袁赋三本均作三百六十而又六，明本三寸与两本三才分存。篇末及同册后序支持袁忠彻。亲情两用例已核图。首批 8 词 48 条可按号、词、来源检索，11 项误改测试均被拦截。143–147 Actions 457 通过。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -320,7 +320,8 @@
     "138–140 白鹤掌相残篇、一行相法原文、清宫进书及《玉管》所指杂说仍待查。西安古籍的两个表号分别保留。",
     "141–142 卷十情神、得二漏列与举例两读待早本。损失额示例无观测，不能据此设阈值。",
     "143–144 两淮本真实卷次和小计沿革未明。中大 04658 明抄本《人象大成》正文及莫棠跋待图。",
-    "145–147 问答背削肩下字及陈本相、擡、推仍待原刻。S-341 旧图初刊、卷三和 1792 刊记要核同本。"
+    "145–147 问答背削肩下字及陈本相、擡、推仍待原刻。S-341 旧图初刊、卷三和 1792 刊记要核同本。",
+    "148–150 《非相》篇首有无人字的宋元本尚须原页。袁赋部位 366 的计数范围、原表及《全编》卷七订下字未决。历史术语的句法、指称和观察方式分层记录。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -509,7 +510,10 @@
     "research/RESEARCH-NOTE-144-YUAN-FATHER-SON-RENXIANG-DACHENG-AND-RENXIANG-FU.md",
     "research/RESEARCH-NOTE-145-TWO-WITNESSES-GOOSE-WALK-AND-HOW-COUNTEREXAMPLES-WORK.md",
     "research/RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md",
-    "research/RESEARCH-NOTE-147-TEN-FACE-INDEX-RI-MU-AND-JAPANESE-FIVE-PHASE-LABELS.md"
+    "research/RESEARCH-NOTE-147-TEN-FACE-INDEX-RI-MU-AND-JAPANESE-FIVE-PHASE-LABELS.md",
+    "research/RESEARCH-NOTE-148-XIANG-REN-SYNTAX-OBJECTS-AND-CONTEXTS.md",
+    "research/RESEARCH-NOTE-149-RENXIANG-FU-SPEAKER-SANCAI-AND-366-REGIONS.md",
+    "research/RESEARCH-NOTE-150-INDEX-OF-HISTORICAL-TERMS-AND-TESTABLE-READINGS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -537,7 +541,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-022、024–027、030 增证。五露重排仍分眼和神，赋中连文不能拆作六项。十字面核五行、兼形和年数。转入整句语义、图表和原页再校。",
+    "WP-002P": "进行中。GCA-022、025、026 补证。新增可查的历史术语语境表及来源复核。续查王氏明刊、取象用例和陈氏对心相的再评。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

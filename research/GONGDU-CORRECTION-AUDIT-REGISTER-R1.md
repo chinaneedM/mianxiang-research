@@ -620,6 +620,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 续证　[雨中鸡与鹅行两问](RESEARCH-NOTE-145-TWO-WITNESSES-GOOSE-WALK-AND-HOW-COUNTEREXAMPLES-WORK.md)已核 S-196 卷一 64、卷二 83 和 S-197 同段，背肩分存。問答中的另归一类须查辨别条件是否事先给出。
 
+2026-12-29 续证　[相的句法](RESEARCH-NOTE-148-XIANG-REN-SYNTAX-OBJECTS-AND-CONTEXTS.md)与[术语对读表](RESEARCH-NOTE-150-INDEX-OF-HISTORICAL-TERMS-AND-TESTABLE-READINGS.md)。两种总集的白诗及《水经注》所引王质事已见图，亲情指亲属有据。仍不能定相不出之句法。
+
 ## 二十七、案例 GCA-023｜麻衣县名、县令与所著
 
 [黄州县名与宋人故事](RESEARCH-NOTE-132-MAYI-MACHENG-PLACE-NAME-AND-COUNTY-OFFICE.md)。T 陈本 9、46、212 明指邑名及任官。H 五代前后地志支持麻城，麻衣县和所据别传未证，宋人笔记另有称人的用法。唐代复县年份建中、大中待校。L 只考地名。C 任县令、别号、题书和传授分查。E 无关效验。
@@ -636,11 +638,15 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 续证　[两份六害表和赋中眉段](RESEARCH-NOTE-144-YUAN-FATHER-SON-RENXIANG-DACHENG-AND-RENXIANG-FU.md)。旋螺、粗浓在赋中同句，压眼、交连在后。不能拆成两份原书六项表。
 
+2026-12-29 续证　[三本同见旋螺、粗浓和压眼、交连](RESEARCH-NOTE-149-RENXIANG-FU-SPEAKER-SANCAI-AND-366-REGIONS.md)，赋中均无六害编号。
+
 ## 三十、案例 GCA-026｜袁珙籍贯与四库著录
 
 [鄞人、北平与存目](RESEARCH-NOTE-135-YUAN-GONG-ORIGINS-AND-SIKU-CATALOGUES.md)。T 陈本 9、214–215 与墓志、传记和目录对读。H 袁珙居鄞与到北方行在可兼存。子部术数类相关正收目录未见所称独立书。存目《古今识鉴》署袁忠彻，不能移给父亲。L 地域活动不能代籍贯。C 见帝、奉命、编书、收入与存目分查。E 无。
 
 2026-12-29 续证　[《星学大成》分卷](RESEARCH-NOTE-143-XINGXUE-DACHENG-TEN-OR-THIRTY-VOLUMES-IN-THE-CATALOGUES.md)对勘两份目录的五十三卷小计，三十卷列逐项合七十三。[《人象大成》及赋署](RESEARCH-NOTE-144-YUAN-FATHER-SON-RENXIANG-DACHENG-AND-RENXIANG-FU.md)区分袁氏父子、明抄本及《古今识鉴》另卷。
+
+2026-12-29 续证　[《人象赋》卷叶复核](RESEARCH-NOTE-149-RENXIANG-FU-SPEAKER-SANCAI-AND-366-REGIONS.md)。篇内先子、余与陈敬宗后序相合，支持袁忠彻。三处同计 366，所计范围待查。
 
 ## 三十一、案例 GCA-027｜十字面与一部定论
 

@@ -36,3 +36,5 @@ S-298 文件说明署明吴珫，明抄本、十一行、平馆藏书。S-299 �
 - 对「鬓发曲处」，发际只在起天中时出现。本段未说鬓曲，不能拿天中的锚点替山林作证。GCA-001 仍待直接写明所驳两说的旧本或同类图文对证。此处只核名位关系，不作人体判断。
 
 2026-12-29 续校　[《星学大成》分卷](RESEARCH-NOTE-143-XINGXUE-DACHENG-TEN-OR-THIRTY-VOLUMES-IN-THE-CATALOGUES.md)对勘两份目录的五十三卷小计，三十卷列逐项合七十三。[《人象大成》及赋署](RESEARCH-NOTE-144-YUAN-FATHER-SON-RENXIANG-DACHENG-AND-RENXIANG-FU.md)区分袁氏父子、明抄本及《古今识鉴》另卷。
+
+2026-12-29 续校　[《人象赋》](RESEARCH-NOTE-149-RENXIANG-FU-SPEAKER-SANCAI-AND-366-REGIONS.md)山林与法令只并举。[术语索引 S01–03](RESEARCH-NOTE-150-INDEX-OF-HISTORICAL-TERMS-AND-TESTABLE-READINGS.md)按参照词分读。
