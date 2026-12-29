@@ -73,3 +73,6 @@ jobs:
 
       - name: Verify bone-form and eye-clause page spans
         run: python research/verify_gongdu_bone_eye_page_spans.py
+
+      - name: Verify numbered historical volume six clause spans
+        run: python research/verify_gongdu_volume6_clause_spans.py

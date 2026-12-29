@@ -1913,6 +1913,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 续210–211：本轮实际取得103–114全12幅及115–118四幅，仍报178页；103骨相图说至114第34式、115卷六及117两篇接缝。103–114本次视图未见对应骨相图，34式标题及7式跨页可核；115–117目形十二条，117红题目相条解。未恢复原件字节、不提交私有图像或标识。
 
+续212：本轮实见119–136及137共19幅，仍报178页；119目相末与四露、120–121声音说/相神、121–124相神34、125–128眉相7+24及性情条解、128–131性情黑蓝层、131–134鼻10+19、134–136耳6+11、137卷七口相。和211前次115–118合为卷六连续页锚；不代表338原件字节复验，不提交图像或私有文件标识。
+
 ## S-198｜《相理衡真》早刻馆藏目录线索组
 
 [1833善成堂国图](https://www.guoxuedashi.com/shumu/778717dp.html)、[1850国图](https://www.guoxuedashi.com/shumu/722812mx.html)、[道光国图](https://www.guoxuedashi.com/shumu/818041os.html)、[1833上图](https://www.guoxuedashi.com/shumu/gj-1884514rh.html)、[1833陕图](https://www.guoxuedashi.com/shumu/gj-857011lz.html)、[1833吉林宝庆经纶堂](https://www.guoxuedashi.com/shumu/gj-2580493ef.html)、[1833民族图](https://www.guoxuedashi.com/shumu/885885cy.html)、[清北大宝庆经纶堂](https://www.guoxuedashi.com/shumu/3232730un.html)。第三方目录，非馆藏原页。八条候选的册数与版次详089；不能当八种独立文本。
@@ -3330,9 +3332,25 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [劝学网卷五下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf11.html)本轮实读文字及两个嵌图入口，行9第一式附图[11-1.jpg](https://www.quanxue.cn/qt_mingxiang/gongduxf/11-1.jpg)成功打开，侧向人物线描与额顶线条，无可定版本的刊记；行17第三式附图[11-2.jpg](https://www.quanxue.cn/qt_mingxiang/gongduxf/11-2.jpg)访问失败。另[Ctext卷五续](https://ctext.org/wiki.pl?chapter=529829&if=gb)及[2014繁体录文](https://www.nangwol.com/post/2886)，第6驄、第16云垒等数字读法候选。未证图版来源、底本或指纹，不计独立古本。见210。
 
+续213：本轮再次访问11-2图像链接失败，11-1沿用210既有见证；未取得其他图版或刊记。
+
 ## S-518｜《公笃相法》目形图说数字旁证
 
 [劝学网卷六上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf12.html)行5–25，目形十二条、内赀、神轮垣、外眦；[2014繁体录文](https://www.nangwol.com/post/2887)、[Ctext卷六](https://ctext.org/wiki.pl?chapter=452415&if=gb&remap=gb)用于定位。与S-194公开PDF文字层及S-001-view178本轮115–118图像分层。不得将转载数当版本数；第6条底本细字未定。见211。
+
+续212：卷六上数字文本[第25行起目相条解](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf12.html)，另[卷六下性情、鼻、耳](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf13.html)第3行性情条解、第90–92行鼻相审判官及后续编号，与本轮视图分层。
+
+## S-519｜武陵出版社《公篤相法》自身书目及零售版本日期
+
+[武陵出版社书号A543](https://woolin.com.tw/?action=productDetails&id=167)本轮见出版年1987、536页；[星侨书店](https://www.ncc.com.tw/books/goods.php?id=2102)同书号ISBN9789573512455、2024-12-01、538页；[三民作者检索](https://www.sanmin.com.tw/search?au=%E9%99%B3%E5%85%AC%E7%AF%A4)另有2008-02-01记录。与S-003、009的1997、2014及533页著录分存；未见版权页，不认定同一印次或原图版。见213。
+
+## S-520｜集文《公篤相法》1982／2012再版及网页全集目录
+
+[1982精装书目](https://www.chinyuan.com.tw/all_book/more?id=1698)、[2012平装ISBN](https://www.chinyuan.com.tw/all_book/more?id=4956)、[三民2012再版1128页](https://www.sanmin.com.tw/product/index/003491149)、[信发堂书目与全集目录](https://hsing-fa-tang.com.tw/book_detail.php?id=13311113212)行55–313（1982.03初版、2012.10再版一刷、ISBN9789570325775），骨相图说行178、卷首主题行63–127。2012具体日期零售入口有差异。目录线性网页与S-001卷次不必同排，未取实物图像，不重复计书系。见213。
+
+## S-521｜2014年国图第三季度送存清单ISBN9789570325775
+
+[2014-10-01送存图书清单报表PDF物理462附近](https://nclfile.ncl.edu.tw/nclhistory/public/Data/410110291271.pdf#page=462)，日期范围1030701–1030930，文字提取L19062记录ISBN9789570325775、题名公墓相法、陈公篤编著、再版、平装、全套、数量1。截图零起461访问失败，题名原字未证；ISBN与S-520相合仅作检索线索，不据此宣称已取得该书原件或开放馆藏。见213。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
