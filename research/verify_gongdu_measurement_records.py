@@ -130,7 +130,30 @@ def main():
     assert [r["列举后应年数"] for r in era] == ["15|10|8", "10|8|5", "2|3", "", ""]
     assert [r["列举提前年数"] for r in era] == ["", "", "2|3", "12|10|8", "8|5|3"]
     assert [r["运限措辞"] for r in era] == ["多提后", "虽提后", "多正受", "多提前", "多提前"]
+    check_supplement()
     print("PASS: historical measurement records, relation clauses and bounded era label checks.")
+
+def check_supplement():
+    """Text order and competing readings only. No age, person or outcome inputs."""
+    rows = read("GONGDU-SUPPLEMENT-SIX-CLAUSE-SEQUENCES-R1.csv")
+    assert [r["条"] for r in rows] == list(map(str, range(1, 13)))
+    assert [r["S001_PDF页"] for r in rows] == [
+        "315", "315", "315", "315–316", "316", "316", "316", "316–317", "317", "317", "317", "317–318"]
+    assert [r["栏义"] for r in rows] == ["条件"] * 6 + ["次序"] * 6
+    assert [r["序字"] for r in rows] == [""] * 6 + ["一二三"] * 3 + ["一三三"] + ["一二三"] * 2
+    assert [r["时向_只记应证及疑字处"] for r in rows] == (
+        ["前"] * 3 + ["后"] * 3 + ["前", "后", "前或后", "前|后", "后", "前"])
+    seq = [r["主类简记_依文序"] for r in rows]
+    assert seq == ["证傍正", "正证傍", "傍正证", "疑正傍", "傍证正", "正傍证",
+                   "正傍证", "傍正证", "证傍正", "傍证证", "正证傍", "证傍正"]
+    def balanced(block):
+        return all(set(t) == set("正傍证") for t in [*block, *zip(*block)])
+    assert balanced(seq[:3])
+    assert [x for x in "正傍证" if balanced([x + seq[3][1:], *seq[4:6]])] == ["证"]
+    assert not balanced(seq[6:9]) and not balanced(seq[9:12])
+    assert [len(set(t)) for t in zip(*seq[6:9])] == [3, 2, 2]
+    assert [len(set(t)) for t in zip(*seq[9:12])] == [3, 2, 3]
+
 
 if __name__ == "__main__":
     main()

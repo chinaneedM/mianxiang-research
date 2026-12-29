@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[120 六张分表与十二条复算](../research/RESEARCH-NOTE-120-GONGDU-WEIGHTS-AND-PARTIAL-SUMS-IN-THE-338-PAGE-COPY.md) · [121 三组、五时与七段古今](../research/RESEARCH-NOTE-121-GONGDU-ERA-PERMUTATIONS-AND-TIME-EXAMPLES-ORIGINAL-PAGES.md)。
+[122 晋阳与晋盗](../research/RESEARCH-NOTE-122-JINYANG-AND-JIN-THIEF-NARRATIVES-IN-HISTORICAL-CONTEXT.md) · [123 承浆与口角](../research/RESEARCH-NOTE-123-GONGDU-CHAPTER-GAP-CHENGJIANG-AND-RIJIAO.md) · [124 成绩与分母](../research/RESEARCH-NOTE-124-GONGDU-CLAIMS-OF-SUCCESS-DENOMINATORS-AND-EXCEPTIONS.md) · [125 补遗第六的重号](../research/RESEARCH-NOTE-125-GONGDU-SUPPLEMENT-SIX-ORDINALS-AND-CONDITIONAL-READINGS.md)。
 
-120–121 核 S-001 卷十二、十三原页。55 项、十二条及九段五时入表。285 实见形质十五或十，287 眼三十五与达摩之半各存分母。南岳组序验正逆，五时例数与适用条件分列。115–119 Actions 450 通过。
+122–125 对读晋阳和晋盗故事，核第六章承浆接卷九与第七章另见本。194 口疑日。成绩说的十一条是条件句，补遗第四 20 条有 25 处验者颇多。第六的两处疑文分案复算。120–121 Actions 451 通过。
 
-WP-002P 接续原件和历代引文。
+WP-002P 继续图式与引书。
 
-1. 追核 298 两则古事，区分原典、后世改写与陈氏用神论。复查 193–194 第七章接缝及日、口异文。
-2. 复看 216、219–239、241–242、250、253–255，按 GCA-012–018 更新本件原字、四系与图签。续核 300–315 成绩说及反例。原件及渲染图不上传。
-3. 追唐氏图源、铁关刀、水镜相法与水镜集异同、明刻目标原叶、相理衡真及银匙歌。暂缓教学、真人判断与医美。
+1. 对 216、219–239、241–242、250、253–255 新校整理原字，更新 GCA-012–018，核第二图式和考正图的层次，分别做 223、239、253 的图签索引及回验。
+2. 核 212–214 与 300 水镜及柳庄的断代所据，分清故事人物、托名与刊本。唐氏用本、铁关刀、相理衡真、银匙歌及明刻目标叶继续追。
+3. 338 页用户原件仅在本地查阅。保留疑字和不同读法，暂缓正式教学及个人判断。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

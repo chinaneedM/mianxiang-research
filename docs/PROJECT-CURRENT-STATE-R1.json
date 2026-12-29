@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "120–121 核 S-001 卷十二、十三原页。55 项、十二条及九段五时入表。285 实见形质十五或十，287 眼三十五与达摩之半各存分母。南岳组序验正逆，五时例数与适用条件分列。115–119 Actions 450 通过。",
-    "next_work_package": "WP-002P 接续原件和历代引文。\n\n1. 追核 298 两则古事，区分原典、后世改写与陈氏用神论。复查 193–194 第七章接缝及日、口异文。\n2. 复看 216、219–239、241–242、250、253–255，按 GCA-012–018 更新本件原字、四系与图签。续核 300–315 成绩说及反例。原件及渲染图不上传。\n3. 追唐氏图源、铁关刀、水镜相法与水镜集异同、明刻目标原叶、相理衡真及银匙歌。暂缓教学、真人判断与医美。"
+    "summary": "122–125 对读晋阳和晋盗故事，核第六章承浆接卷九与第七章另见本。194 口疑日。成绩说的十一条是条件句，补遗第四 20 条有 25 处验者颇多。第六的两处疑文分案复算。120–121 Actions 451 通过。",
+    "next_work_package": "WP-002P 继续图式与引书。\n\n1. 对 216、219–239、241–242、250、253–255 新校整理原字，更新 GCA-012–018，核第二图式和考正图的层次，分别做 223、239、253 的图签索引及回验。\n2. 核 212–214 与 300 水镜及柳庄的断代所据，分清故事人物、托名与刊本。唐氏用本、铁关刀、相理衡真、银匙歌及明刻目标叶继续追。\n3. 338 页用户原件仅在本地查阅。保留疑字和不同读法，暂缓正式教学及个人判断。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "120–121 核 S-001 卷十二、十三原页。55 项、十二条及九段五时入表。285 实见形质十五或十，287 眼三十五与达摩之半各存分母。南岳组序验正逆，五时例数与适用条件分列。115–119 Actions 450 通过。",
+  "last_completed_work_unit": "122–125 对读晋阳和晋盗故事，核第六章承浆接卷九与第七章另见本。194 口疑日。成绩说的十一条是条件句，补遗第四 20 条有 25 处验者颇多。第六的两处疑文分案复算。120–121 Actions 451 通过。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -287,7 +287,7 @@
     "306 交爻图未见，307 古法与前页自命是否同形未定。江案步态叙事未得事前原件。16、101 天与夭、48 不忠和三九四九待早本。",
     "柳庄卷上实见血白如粉，少汗与少年异文、口诀所据本及贵贱反转层次未定。见 077、078、080。",
     "正面注三读所从、陈本命门本篇的篇及无砖的砖、244 交关与 125 太阳用名、枯骨和湿灰的取比范围待核。",
-    "目录第七章气色断验秘诀在卷八末未接入。网络见七、十两种章号与另起的二十四条，须据连续原页核查。",
+    "085、123：目录第七章气色断验秘诀在卷八末未接，S-187 另见七、总说与右评，网络另有十。卷十另一组二十四条首尾不同，待早印连续书影。",
     "卷十 241 图三项未见单列签，242 命官、浊阙、玄武与分条有异。244、264 同引太阳，颜色限定不同。",
     "《银匙歌》亲戚／亲情、檯（台）／擡／相、鸡／推的具体版本与《公笃相法》原页读法未定；相理衡真1925本问答原页未查，数字丰脊／丰肩／鹅／鹑与内背／肉背不擅合。",
     "2026-12-29 先前 S-001 页面视图报 178 页，现已复得 338 页原文件并核同指纹。旧视图字节不明，不断为另一版本。旧待核 38、52、193–194、223、239、253 见 088，分段补校。",
@@ -311,7 +311,8 @@
     "GCA-019：陈氏卷一、三、十三数字文本见达摩五代复入，早期佛教史籍置达摩活动于北朝并记慧可在其灭化后天平初入邺；实际所据别传、陈本原印及五来相法最早版本待证。汉书相人二十四卷著录与传本分开。",
     "GCA-020：54返图增十四字自述与集成633卷完整21字旧见证有冲突，秦校125–129及陈本56–57实见分数与五眼序不同；陈氏实用七字本、早刻五法及原字待核。",
     "113–119：水镜五来正文已核到 1925 排印系统，康熙/乾隆早刻目标页未核。程氏序卷二十三已订，倪序和宋史984赐号仍据数字正文，未证实际师承或相诀作者。",
-    "115–119：S-001 实见 53–58，眊与耗、体与礼存异，陈氏所据简本及第五法取舍待核。1925 水镜五来正文实见，清早刻待核。秦琼问答若指张遂则年代不合。敦煌 P.3390 子题、P.2572 尾题原图及明刻目标叶待验。"
+    "115–119：S-001 实见 53–58，眊与耗、体与礼存异，陈氏所据简本及第五法取舍待核。1925 水镜五来正文实见，清早刻待核。秦琼问答若指张遂则年代不合。敦煌 P.3390 子题、P.2572 尾题原图及明刻目标叶待验。",
+    "122–125：晋阳与晋盗故事的中间文本未明，194 口疑日、315 堕谊疑应证、317 第一个第三疑第二均待早印。成绩说未见独立样本或命中分母。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -474,7 +475,11 @@
     "research/RESEARCH-NOTE-118-DUNHUANG-SCROLLS-AND-NINE-REGIONS.md",
     "research/RESEARCH-NOTE-119-CHENG-PREFACE-AND-RENXIANGBIAN-CHAPTER-EVIDENCE.md",
     "research/RESEARCH-NOTE-120-GONGDU-WEIGHTS-AND-PARTIAL-SUMS-IN-THE-338-PAGE-COPY.md",
-    "research/RESEARCH-NOTE-121-GONGDU-ERA-PERMUTATIONS-AND-TIME-EXAMPLES-ORIGINAL-PAGES.md"
+    "research/RESEARCH-NOTE-121-GONGDU-ERA-PERMUTATIONS-AND-TIME-EXAMPLES-ORIGINAL-PAGES.md",
+    "research/RESEARCH-NOTE-122-JINYANG-AND-JIN-THIEF-NARRATIVES-IN-HISTORICAL-CONTEXT.md",
+    "research/RESEARCH-NOTE-123-GONGDU-CHAPTER-GAP-CHENGJIANG-AND-RIJIAO.md",
+    "research/RESEARCH-NOTE-124-GONGDU-CLAIMS-OF-SUCCESS-DENOMINATORS-AND-EXCEPTIONS.md",
+    "research/RESEARCH-NOTE-125-GONGDU-SUPPLEMENT-SIX-ORDINALS-AND-CONDITIONAL-READINGS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -502,7 +507,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。复核 55 项分表、十二条、九段组序与五时原页，继续引文和图式审查。",
+    "WP-002P": "进行中。已查两周用典、卷八接缝、成绩及补遗次序。继续原图及引书。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
