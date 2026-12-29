@@ -85,3 +85,6 @@ jobs:
 
       - name: Verify historical Ta Qing names and contextual links
         run: python research/verify_taiqing_names_and_contextual_links.py
+
+      - name: Verify Ta Qing witness variants and purpose-specific axes
+        run: python research/verify_taiqing_variants_and_gongdu_axes.py

@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "218–219 实见S-253太清1939本物理19、20、22、24–26（印13、14、16、18–20）；承浆六题头与天子巷顿号七名候选，中央頦頥及正口商旅另列。基线121条为题头约束分组，3附见敏感性121–124，非实数。陈本既有原页12条称名关系分层索引，不改217/083。216–217 CI #483成功。S-158缺页与完整S-001仍未恢复。",
-    "next_work_package": "WP-002P：继续古代计数及陈氏名物校勘。\n1. 核S-253物理21、23、S-158物理31、34–38及S-320四库卷二原图；优先承浆天子巷、正口商旅、中央頦頥与中正辅角/辅骨，区分题头、分项、别名、编辑标点。无原图保持候选，不倒凑120。\n2. 按219关系表追S-001原件6、9–10、12、125、132、177、192–193、234–251、264、297等高清与字节；重点命门/俞门、日月角及三阳组名。保留气色50签、25条、45标称及流年索引的独立结构。\n3. 继续恢复176及179–338、集文武陵骨相图版、燕山初集及五行大义原页；公开转录仅作文字旁证。WP-002P不冻结。"
+    "summary": "220–221 对读S-319/S-525及新增守山阁S-526扫描文字层，9个名目异读；121题头约束基线去重121，混合两本单处替换才可得120，不当传本。受限视图本轮6、9–10、125、132、177共6幅；三阳三阴运限左右/气色上下，华盖别名/兼摄、年寿分合等8语境；低清日月角/俞门不裁定。218–219 CI #484成功；本轮太清目标截图仍失败，1939图沿用218旧记录。",
+    "next_work_package": "WP-002P：继续计数与部位参照校勘。\n1. 优先恢复S-001原始338页及176、179–194等缺页，定位高清177日月角及193俞门；按221上下文区别左右、上下、组名和子名，不全局替换。\n2. 核太清S-253物理21、23、S-158物理31、34–38及四库/守山阁原图；220的9条异读、218三附见继续保留，不从120倒凑。核守山阁第65册目标页及版本身份。\n3. 继续骨相早期图版、五行大义、燕山初集等尚未取得原页的独立任务；优先能推进主线的实际取证，重复访问失败不冒充新成果。WP-002P不冻结。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "218–219 实见S-253太清1939本物理19、20、22、24–26（印13、14、16、18–20）；承浆六题头与天子巷顿号七名候选，中央頦頥及正口商旅另列。基线121条为题头约束分组，3附见敏感性121–124，非实数。陈本既有原页12条称名关系分层索引，不改217/083。216–217 CI #483成功。S-158缺页与完整S-001仍未恢复。",
+  "last_completed_work_unit": "220–221 对读S-319/S-525及新增守山阁S-526扫描文字层，9个名目异读；121题头约束基线去重121，混合两本单处替换才可得120，不当传本。受限视图本轮6、9–10、125、132、177共6幅；三阳三阴运限左右/气色上下，华盖别名/兼摄、年寿分合等8语境；低清日月角/俞门不裁定。218–219 CI #484成功；本轮太清目标截图仍失败，1939图沿用218旧记录。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -360,7 +360,9 @@
     "S-158卷二总题120已取图，S-319十三横列数字108与中央13试计121；五个横列题头本轮秦校原图可核，另八个须原页/逐条校勘，不能据此定实体区域数。",
     "177图50签与流年名称6种9签字面交集，非位置映射；命门俞门、日月角、年寿、边城驿马等需逐处原书释名及高清图。",
     "太清1939本印19–20承浆横列六与天子巷顿号、另有中央頦頥及正口商旅；三处附见分项地位未定，121基线依题头，不能认实际区数。",
-    "陈氏图文名称关系12项已由既有札记建立，命门俞门和日月角仍疑读，明确同段释名不得全局合并；待原件高清及图文边界。"
+    "陈氏图文名称关系12项已由既有札记建立，命门俞门和日月角仍疑读，明确同段释名不得全局合并；待原件高清及图文边界。",
+    "太清天中轉角/輔角、中正輔角/輔骨等九位置数字异读，混合见证凑120不可；守山阁PDF文字层目标图未取。",
+    "三阳三阴运限左右、气色上下明分，左右视向与子部边界待证；日月角图签、命门/俞门尚未高清复核。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -621,7 +623,9 @@
     "research/RESEARCH-NOTE-216-HISTORICAL-REGION-COUNTS-AND-TAIQING-HEADER-ARITHMETIC.md",
     "research/RESEARCH-NOTE-217-COMPLEXION-AND-AGE-INDEX-LITERAL-NAME-COMPARISON.md",
     "research/RESEARCH-NOTE-218-TAIQING-ROW-NAMES-AND-THREE-AMBIGUOUS-SUBENTRIES.md",
-    "research/RESEARCH-NOTE-219-COMPLEXION-NAME-RELATION-EVIDENCE-GRAPH.md"
+    "research/RESEARCH-NOTE-219-COMPLEXION-NAME-RELATION-EVIDENCE-GRAPH.md",
+    "research/RESEARCH-NOTE-220-TAIQING-ROW-VARIANTS-AND-NAME-COUNT-SENSITIVITY.md",
+    "research/RESEARCH-NOTE-221-GONGDU-PURPOSE-SPECIFIC-YIN-YANG-AXES-AND-NAMING-LEVELS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -649,7 +653,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-001至039分题；218–219太清六幅1939原页、题头约束主名及三附见、陈本12语境关系索引；完整原件与早刻校勘待证。",
+    "WP-002P": "进行中。220–221完成太清数字异读计数反例及陈氏用途参照分层；原件及早本原页仍待。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
