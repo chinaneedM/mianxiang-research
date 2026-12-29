@@ -91,3 +91,6 @@ jobs:
 
       - name: Verify historical text and viewer side witness layers
         run: python research/verify_gongdu_side_witnesses.py
+
+      - name: Verify Wuxing Dayi copy locators and bibliographic witnesses
+        run: python research/verify_wuxing_dayi_copy_witnesses.py

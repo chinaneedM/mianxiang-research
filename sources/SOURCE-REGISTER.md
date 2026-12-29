@@ -3412,6 +3412,38 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [法海经藏卷九断富捷法](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/19/)及[劝学网](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf19.html)同见左兰台、右兰台；S-194公开PDF物理198提取层相容。[现代原文与白话页面](https://libokang.com/zh-hans/classics/mianxiang/gongdu-s-methods-of-physiognomy/)卷九首条原文保留两口角，白话作日角并有编者按；解释不是旧本原字。数字入口来源链未证，不计独立古本或原页。公开PDF198、209截图失败。见223。
 
+## S-528｜1699年元禄刊本大学馆藏定位
+
+[京都大学CiNii BB20232462](https://ci.nii.ac.jp/ncid/BB20232462)，卷五8-82||コ||6及247713D；[大阪大学BB21311462](https://ci.nii.ac.jp/ncid/BB21311462)，卷五00205950603、42及3丁；[国立民族学博物馆BB16284101](https://webfront2.nii.ac.jp/ncid/BB16284101)，存卷3–5及牧野漢/148.4/シヨウC197874293，续S-496旧纸本入口。均为书目层，非三个独立文本谱系，未取正文原图。见224。
+
+## S-529｜台北故宫《五行大义》传钞及进呈本目录
+
+[故觀014121](https://catalog.digitalarchives.tw/item/00/61/1e/d9.html)，日本觀棊生氏傳鈔古粘葉本、仅存卷五、墨笔题记；[故善005639–005643](https://catalog.digitalarchives.tw/item/00/12/61/b3.html)，清嘉庆间阮元进呈日本活字佚存丛书本五册。著录源国立故宫博物院古籍舆图检索系统。未见图、精确抄写年或实际校改，不据书目断传承。见224。
+
+## S-530｜《佚存丛书》及1804、1882具体馆藏扫描入口
+
+[国立公文书馆item592526](https://www.digital.archives.go.jp/item/en/592526)，370-0026-0006，题五行大義5；[早稻田大学イ04 00563 0002](https://www.wul.waseda.ac.jp/kotenseki/html/i04/i04_00563_0002/index.html)，1882重刊五卷二册；[华盛顿大学1804本扫描目录](https://commons.wikimedia.org/wiki/File:UW-BF1770.C5_H75_1804_五行大義_5卷.pdf)，德清许氏刊本、二册、180幅。公文书馆、早稻田页面展开及UW原PDF未能取得目标图。只核目录，不重复计S-496版种或新原页。见224。
+
+## S-531｜中村璋八1958年五行大义钞本、版本传流研究
+
+[JST书目](https://spc.jst.go.jp/cad/literatures/1730)，日本中国学会报第10集，印77–90，1958。[论文PDF](https://spc.jst.go.jp/cad/literatures/download/1730)本轮实见物理1、3、4、5（印77、79、80、81）；物理7、12、13截图失败。印77两唐志五行記，网页提取曾误新唐书五行大義；印80元弘相传、元禄及佚存本关系讨论，印81许宗彦嘉庆刊本及知不足斋、比较改定差异407处。数字与谱系属研究者统计和推测，不充古籍原图或本轮独立全本校勘。见224–225。
+
+## S-532｜清代中日船舶书籍回流与许宗彦校序旁证
+
+[松浦章《江戸時代唐船が中国へ持ち帰った日本書籍》PDF](https://kansai-u.repo.nii.ac.jp/record/12240/files/25_matsuura.pdf#page=12)印378文字层，引用洪亮吉及许宗彦1804序并讨论1801输入；目标截图失败。[湖海文传卷28许序](https://ctext.org/wiki.pl?chapter=876559&if=en)搜索可见活字误舛及校改数十字，直接展开失败。[CiNii BA83242612](https://ge.nii.ac.jp/ncid/BA83242612)所著录后跋1813鲍廷博、覆日本佚存丛书本（此馆藏卷1–4，卷5别书志）；[知不足斋丛书BB03332405](https://ge.nii.ac.jp/ncid/BB03332405)载三册卷五分册。书目、序言数字文、现代历史研究分存，未证许氏实际用本船次或具体相书引文改字。见224–225。
+
+## S-533｜两唐志、宋志、续日本纪及回流跋语题名比较
+
+[旧唐书卷47](https://zh.wikisource.org/zh-hant/舊唐書/卷47)、[四库卷047](https://zh.wikisource.org/wiki/舊唐書_(四庫全書本)/卷047)、[新唐书卷059](https://zh.wikisource.org/wiki/新唐書/卷059)两唐志均五行記五卷；[宋史卷206](https://zh.wikisource.org/wiki/宋史/卷206)598行萧古（一作吉）五行大义五卷，志159；[续日本纪卷20](https://zh.wikisource.org/zh-hant/續日本紀/卷第二十)183行天平宝字元年十一月癸未阴阳生书目；[佚存丛书卷10题后](https://www.shidianguji.com/zh/book/NGJ89241200000497723703/chapter/1lqy6kx96gppu)称唐宋志不著录；[四库未收书提要卷2](https://www.shidianguji.com/zh/book/CADAL02091227/chapter/1lmrqz8c8qdri)相应条。均数字文，非原刻实见；不得由题名同异判全本同异，未收书提要不误署为乾隆总目原条。见225。
+
+## S-534｜钱杭2022《五行大义》校定本馆藏书目
+
+[对外经贸大学图书馆书目](https://opac.uibe.edu.cn/opac/book/99618bf85daec990a8a24f48a37eae64)，中华书局2022，ISBN9787101158533，13、422页。馆目提要载1799佚存丛书初刻本为底本，3日本抄本、1日本刻本、5国内刊本参校。九种参校本不等于224九条具体藏件；本轮未读实际校勘记。见225。
+
+## S-535｜上海文明书局《五行大义》扫描候选
+
+[NLC416-12jh005334-45163](https://upload.wikimedia.org/wikipedia/commons/2/29/NLC416-12jh005334-45163_五行大義.pdf)，工具报122页，本轮实见物理1封面上海文明书局印行；卷五论人配五行文字层L2694起重漏严重，物理100–102目标截图失败（页次仅尝试候选），未获完整字节或指纹。不凭提取缺失断正文缺失或原字。见224。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
