@@ -7,6 +7,7 @@
 - 当前用途：首要核心底本，供目录核对、原文校勘、图示审查和理论拆分
 - 公开仓库状态：不复制原始 PDF
 - 2026-12-28 实测 338 页、102386595 字节，SHA-256 为 7cdf73b639a8d995d3ad086d013ed70afa967a1e42b6bdd449b6c87ad35974ad。旧 178 页为无文件指纹的工具返回值，不能据此断版。
+- 2026-12-29 恢复原始字节并复核上述三项一致。见札记 115 起。旧视图记录保留，不把返回页数当版本标识。
 - 当前已识别内容：
   - 目录涉及五官、四渎、十二宫、六府三才三停、五星、男女面痣、格推论、骨相图说、气色、纹相、寿夭、部位等多个模块
   - 卷一 9–10 批两说，卷二 32 批语明言至百会，卷五 105 另用「又有」。卷十 224、227–228 与卷十一 254 对天门的取段不同。详[064 天门分段及第七式](../research/RESEARCH-NOTE-064-GONGDU-SHANLIN-AND-BIANCHENG-INTERNAL-EVIDENCE.md)。
@@ -1913,11 +1914,55 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 
 ## S-246｜明人麻衣相法编纂序与书目
 
-[程敏政篁墩文集麻衣相法序](<https://www.shidianguji.com/book/SK2998/chapter/1m1htno1ynuh5>)、[卷二同篇](<https://zh.wikisource.org/zh/篁墩文集/卷2>)、[神相全编倪岳序](<https://www.shidianguji.com/book/SDZJ0174/chapter/1k2ktfcez3jfq>)、[明史卷74艺文三](<https://www.gushiwen.cn/guwen/bookv_23e40961ee51.aspx>)数字正文。鲍氏集刊、三篇相传题署、七卷著录；补既有S-087/088学术研究原文锚点，不作新发现首刊实物。详114。
+[程敏政篁墩文集卷二十三麻衣相法序](<https://www.shidianguji.com/book/SK2998/chapter/1m1htno1ynuh5>)、[网页分片卷2内卷二十三同篇](<https://zh.wikisource.org/zh/篁墩文集/卷2>)、[神相全编倪岳序](<https://www.shidianguji.com/book/SDZJ0174/chapter/1k2ktfcez3jfq>)、[明史卷74艺文三](<https://www.gushiwen.cn/guwen/bookv_23e40961ee51.aspx>)数字正文。鲍氏集刊、三篇相传题署、七卷著录；补既有S-087/088学术研究原文锚点，不作新发现首刊实物。详114。
 
 ## S-247｜希夷赐号叙述对读
 
 S-095[明本小序](<https://www.shidianguji.com/zh/book/NGJ89241199903149974518/chapter/1mk415hvk47qr>)数字太宗；[集成艺术典636卷](<https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第636卷>)神异赋序太祖；[宋史卷457陈摶传](<https://www.shidianguji.com/zh/book/LS0020/chapter/LS0020_1910>)、[长编卷25](<https://skqs.dazhishi.com/show_axyqxjwmdq.html>)数字文本记太宗时期984赐号。原刻未核，不以赐号吻合证明其他授业故事。详114。
+
+## S-248｜五法与总诀的整篇和片段
+
+S-089／145 [卷四](https://www.shidianguji.com/zh/book/NA09052/chapter/1m584rnfjlfd5)行 6–94、188、228、344–346，数字文本。S-087 [梁伟贤表一及比较](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_034_004_01_05.pdf#page=19)印 149、153、155，S-088 [佐藤实](https://journal.otsuma.ac.jp/documents/journal/2021no31/2021_461.pdf#page=7)印 467、469 注 4。《神相全编》参照用 1986 大孚排印本，不能直接代替明刻。[HY1392 目录](https://www.shidianguji.com/book/HY1392/chapter/1l7scsrnudag7)及[SDZJ0174 目录](https://www.shidianguji.com/book/SDZJ0174/chapter/1k2ktfcez3jfq)，与 S-159、160 尚未取得的目标书影分开。详 115。
+
+## S-249｜眊与耗
+
+S-146 [秦校 127](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=127)至 129 书影，[HY1392](https://www.shidianguji.com/book/HY1392/chapter/1mb90w4j332uh)、[SDZJ0174](https://www.shidianguji.com/book/SDZJ0174/chapter/1k2ktfl1gni89)同题转录。[异体字字典 B02852](https://dict.variants.moe.edu.tw/dictView.jsp?ID=64563)及[孟子离娄上 15](https://ctext.org/mengzi/li-lou-i/zhs)释字对照，非相书源流证据。详 115。
+
+## S-250｜陈本卷三原件复核
+
+S-001 物理 53–58，指纹一致。第 57 页放大核「体」「礼」「慈」。[卷三电子转录](https://ctext.org/wiki.pl?chapter=174917&if=en)检索层 91 行体、礼并存。实见文件与转录不增算两个独立本。详 115。
+
+## S-251｜《水镜集》卷三五来、变相正文
+
+S-244 [下册 10](<https://upload.wikimedia.org/wikipedia/commons/3/3f/NLC511-03030561-70311_神相水鏡集%28下冊%29.pdf#page=10>)、11、66–67、90–93。S-172 [43059 卷三](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_神相水鏡集_第1卷.pdf#page=10)及 [43060 刊记](https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_神相水鏡集_第2卷.pdf#page=61)实见。S-174 [数字卷三](https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uymjkr7s6)第 148–176、362–369 行，卷末次序有别。详 116。
+
+## S-252｜1930 再版《神相水镜集》卷三
+
+NLC511-027032013020557-10338 [第 68–69 页](https://upload.wikimedia.org/wikipedia/commons/b/b8/NLC511-027032013020557-10338_神相水鏡集_第2卷.pdf#page=68)，印五九、六〇秦琼问答，另核 10、11 与 154 版权页。文明书局，1925 年 12 月初版，1930 年 2 月再版，江甯秦慎安校勘。与 S-172 归同一出版系统。详 116、117。
+
+## S-253｜《太清神鉴》卷一相邻两段
+
+[丛书集成初编本](https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=13) NLC416-06jh007408-1829，PDF 13–14 印七八，77 刊记民国二十八年十二月。另见 S-158 [16–17](https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=16)。禽兽句及成和子统论。重编次序不能直接上推。详 116、117。
+
+## S-254｜秦琼、李密与僧一行的史传时间
+
+《旧唐书》数字本[卷六十八](https://zh.wikisource.org/wiki/舊唐書/卷68)、[卷一](https://zh.wikisource.org/wiki/舊唐書/卷1)、[卷一九一](https://zh.wikisource.org/zh-hant/舊唐書/卷191)。传记与本纪互核，未据原刻。检验 S-252 所叙三人同场的条件，详 117。
+
+## S-255｜法藏敦煌 P.2572 的目录、局部图与篇章分界
+
+[IDP](<https://idp.bl.uk/collection/051C1C6B7BA9884AB4129D2AA63ABDC1/>)、[Biblissima 法图著录](<https://iiif.biblissima.fr/collections/manifest/86e82a286463a8aac018561def71d060ed707223>)，原件号 Pelliot chinois 2572，数字标识 btv1b8302085j。[转载图6](<https://www.sohu.com/a/895983562_772510>)实见带号签局部的五官、六府、面部篇序。尾题184行和问答193–266行依目录，未实见该段。[Kohn 1986 印250页](<https://asianethnology.org/article/148538-a-textbook-of-physiognomy-the-tradition-of-the-_shenxiang-quanbian_/attachment/312448.pdf#page=24>)对照第29、35节。接 S-005、033，详118。
+
+## S-256｜法藏敦煌 P.3390 分图与九州位置对读
+
+[Commons 转 BnF 影像](<https://commons.wikimedia.org/wiki/File:Pelliot_chinois_3390_-_btv1b10097303b_(02_of_11).jpg>)，btv1b10097303b，替代件 R 34534。本轮看第01–07幅，标题与图有跨幅重叠。与 S-005 [郑、王《概述》印54页](<https://www.zinbun.kyoto-u.ac.jp/~takata/ILCDS/tongxun1.pdf#page=56>)及[王晶波《敦煌相书残卷P.3390号研究》](<https://pdf.fengshui86.com/pdf31/G313321.pdf#page=14>)检索层对读。另核 S-150 [473册107幅](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/107>)及[108幅](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/108>)与[《定九州气色吉凶》](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90ycqstts6>)数字文本。影像与目录不重复计为写卷，疑字、原色和区域边界待核。详118。
+
+## S-257｜梁伟贤全文、佐藤实篇目比较与人相编复核
+
+S-087 [梁伟贤《麻衣相法》版本初探全文](<https://ccsndb.ncl.edu.tw/nclccs/pdf/01_034_004_01_05.pdf>)，《汉学研究》34.4（2016），131–164。印 145–146 《麻衣相法序》年代推断，149、153、155 本次见论文页图，故宫 1882 卷三篇表与 1587 整篇缺载说。S-088 [佐藤实 2021](<https://journal.otsuma.ac.jp/documents/journal/2021no31/2021_461.pdf#page=7>)印 465、467、469–470。1587 判断承梁。补核 S-095 卷下相分七字法、S-098 卷首至卷六转录与 S-089 卷四阳性对照，各卷链接、实际字串与限制详 119。论文全文和转录检索均不增计独立古籍实物。
+
+## S-258｜程敏政麻衣相法序卷次与选本目录
+
+S-246 [四库本数字分片](<https://zh.wikisource.org/zh/篁墩文集/卷2>)行 752、776–778、809 所在为卷二十三，纠正误取网址为卷号。[识典单篇](<https://www.shidianguji.com/book/SK2998/chapter/1m1htno1ynuh5>)只核篇文。另见 [NAJDA-314-0035《篁墩程先生文粋》序・目録第 28 幅](<https://upload.wikimedia.org/wikipedia/commons/8/87/NAJDA-314-0035_篁墩程先生文粋_序・目録.pdf#page=28>)左页，卷十一序，丹溪、麻衣、雪心三题相连。直接图证限选本目录。编次、作序时间与鲍氏刊书时间分开，见 119。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

@@ -583,3 +583,7 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 二十四、案例 GCA-020｜相神七则增字自述及分数传本差异
 
 [112](RESEARCH-NOTE-112-GCA-020-DAMO-SEVEN-CLAUSES-AND-MEASUREMENT-VARIANTS.md) · [113](RESEARCH-NOTE-113-DAMO-WULAI-TITLE-COLLISION-AND-BUDDHIST-FIVE-EYES.md)。T：陈本54返图明确增十四字，S-150清汇编已有完整21字，秦校126原页亦见七条；秦校127–128面6身4、眼5额3余2，陈本56头面7肢体3，目5、四个1及合1。H：陈氏首次创作21字的宽解释有反证，所据七字简本、释语原创及早刻待核；民国两本不定直接传承。L/C：同名五来有不同正文，分数与词义各存证据层，不能定唯一模型。E：无个人效验。OPEN。
+
+### GCA-020 续核 · 2026-12-29
+
+[两组七则与眊、耗](RESEARCH-NOTE-115-DAMO-FIVE-METHODS-SEVEN-CLAUSES-AND-MAO.md)。S-001 原件 53–58 实见。秦校 127 目旁眊，陈本 56 耗及释语同向，未见作者明言改字。第五法与总诀第一不可合并，陈本此处无单列第五法题。T 可对校，H 所据版本仍待，E 无。[水镜五来、五眼](RESEARCH-NOTE-116-SHUIJING-FIVE-ORIGINS-FIVE-EYES-AND-CHANGE.md)及[取象句读](RESEARCH-NOTE-117-QUXIANG-PUNCTUATION-AND-YIXING-CHRONOLOGY.md)补同名与托名的辨识例，不转作个人归类。
