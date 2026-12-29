@@ -115,3 +115,6 @@ jobs:
 
       - name: Verify five-chart literal strings and local name links
         run: python research/verify_gongdu_five_chart_name_incidence.py
+
+      - name: Verify historical naming actions and scoped boundary constraints
+        run: python research/verify_gongdu_scoped_naming_actions.py

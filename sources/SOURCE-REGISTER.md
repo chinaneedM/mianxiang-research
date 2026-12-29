@@ -242,6 +242,8 @@
 
 续222–223：卷一十二宫第三条右损父左损母数字文与本轮13视图相容；网页十二宫图及六曜图图像链接本轮访问失败。偏斜条件不等于单侧部位。
 
+2026-12-30 续241：本轮[卷一十二宫](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf02.html)L72数字文以印堂称命宫；与C09及D11不同语境分存，不执行全局同义合并。
+
 ## S-021｜《钦定古今图书集成》艺术典卷632：六府、三才、三停异说
 
 - URL: https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第632卷
@@ -1945,6 +1947,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 续238：本轮请求176–177只返回177，仍报178页；复见图题及365/45文字，显示图小字不足以重定旧CSV，未恢复完整字节。无私有文件标识或原图提交。
 
+2026-12-30 续240–241：本轮请求物理239–241、193–194均返回无授权原始字节路径及读取失败，未取得后卷任何新图。旧126原件记录不降级，完整338字节未恢复，无私有文件标识入库。
+
 ## S-198｜《相理衡真》早刻馆藏目录线索组
 
 [1833善成堂国图](https://www.guoxuedashi.com/shumu/778717dp.html)、[1850国图](https://www.guoxuedashi.com/shumu/722812mx.html)、[道光国图](https://www.guoxuedashi.com/shumu/818041os.html)、[1833上图](https://www.guoxuedashi.com/shumu/gj-1884514rh.html)、[1833陕图](https://www.guoxuedashi.com/shumu/gj-857011lz.html)、[1833吉林宝庆经纶堂](https://www.guoxuedashi.com/shumu/gj-2580493ef.html)、[1833民族图](https://www.guoxuedashi.com/shumu/885885cy.html)、[清北大宝庆经纶堂](https://www.guoxuedashi.com/shumu/3232730un.html)。第三方目录，非馆藏原页。八条候选的册数与版次详089；不能当八种独立文本。
@@ -1968,6 +1972,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 [卷十中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf21.html)、[卷十一上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf23.html)，本轮核正文24条及12条编号、题名和边界词，与S-194公共PDF文字层对照；三幅嵌图20-1、20-2、23-1均未能读取，非书影见证。与既有数字本的传承关系未明，不能增加独立版本权重。详092。
 
 续239：本轮复核[卷十中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf21.html)考正部位气色合解、[卷十下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf22.html)各分条、[卷十一上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf23.html)危险部位条，与既有092、127索引及公开S-194文本比对。仅具体释名及范围文字，不作原图或医学证据。
+
+2026-12-30 续240–241：本轮复核[卷十中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf21.html)L42–65二十四条命名动作、L66作者七成自述；C12、18、22明确沿用，其他21有更名措辞。L44祖气天门明确区分，L46印堂元首灵合，L50山根旧称命宫。对[卷十下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf22.html)L5、7、9–10、12、16、19及[卷十一上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf23.html)L11、15、20、25、31核不同语境的范围文字；沿用126等旧页锚。仅本轮数字文字复核，未重取后卷原图，不将医相旧说视作现代事实。
 
 ## S-203｜老资料网《公篤相法》卷十一
 
