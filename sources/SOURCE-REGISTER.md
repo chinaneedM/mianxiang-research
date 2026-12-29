@@ -3082,6 +3082,8 @@ NLC416-06jh007345-1833 [国图转存著录](<https://commons.wikimedia.org/wiki/
 
 续227：[物理27](https://upload.wikimedia.org/wikipedia/commons/b/bb/NLC416-06jh007345-1833_長短經.pdf#page=27)当次搜索提取五官排序、四渎等字串错位/重复，与S-539不合，截图失败，不据定排印本原字。
 
+续228：本轮整PDF及物理27缩图访问失败，未升级五官排序提取层。
+
 ## S-450｜《潜夫论》相列篇校语转引《长短经》
 
 [《相列》录文](<https://www.kepub.net/book/52137/10027>) 第 103 行〔二〕「時」字旧脱的校语，补字后引《长短经》察相篇注所引「相经」。[《潜夫论笺校正》检索对应章](<https://ctext.org/wiki.pl?chapter=655354&if=gb>)。校语归属据前一录文，未核《笺校正》印页。只辨引文层次，不以此证明王符、赵蕤见过今本《照胆经》。详 179。
@@ -3123,6 +3125,8 @@ CiNii Books [横滨国立大学 BB00728035](<https://ci.nii.ac.jp/ncid/BB0072803
 ## S-459｜文渊阁本《长短经》提要、察相与反经
 
 文渊阁[第 849 册](<https://zh.wikisource.org/zh/Index:文淵閣四庫全書_0849冊.djvu>)原图 [7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page7-1280px-文淵閣四庫全書_0849冊.djvu.jpg>)、[20](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page20-1280px-文淵閣四庫全書_0849冊.djvu.jpg>)、[21](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page21-1280px-文淵閣四庫全書_0849冊.djvu.jpg>)、[24](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page24-1280px-文淵閣四庫全書_0849冊.djvu.jpg>)、[54](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page54-1280px-文淵閣四庫全書_0849冊.djvu.jpg>)，书脚依次 849–2、15、16、19、49。第 7 幅提要下栏推测注文作者，第 20 幅《察相》第六与四季，最左双行小字末字「魏」，第 21 幅接管辂二客及下一「经曰」，第 24 幅上半土主季夏，第 54 幅下半卷三《反经》第十三。[四库本卷一连读录文](<https://zh.wikisource.org/wiki/長短經_(四庫全書本)/卷1>) 125–127，用于统计正文与注内「經曰」次数，正文、小字及本条字形以图为据。见 186。
+
+续228：本轮从[第21幅配页](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0849冊.djvu/21)实际图像链接成功复见[书影](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page21-3840px-文淵閣四庫全書_0849冊.djvu.jpg>)，显示约696×976，书脚849–16。下半左版五官六府大字，双行小注可辨人中五；配页L129–136頰頥、兩行上等细笔待高清。[第22](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0849冊.djvu/22)、[第24](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0849冊.djvu/24)配页本轮可读，图像点击失败；24配页L112–117为五项季节脏腑配属，186既有图像另存。不重复计独立藏件，不把未校配页充原页。
 
 ## S-460｜抄本《长短经》07007 第一册
 
@@ -3467,6 +3471,20 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-539｜《长短经》察相五官、七门及四渎的数字文字对照
 
 [维基察相第六](https://zh.wikisource.org/zh-hant/長短經/察相第六)、[卷一](https://zh.wikisource.org/zh-hant/長短經/卷一)、[Ctext条38–43](https://ctext.org/wiki.pl?chapter=982197&if=en)搜索可见五官口鼻耳目人中、兩行上等六府、七门2+2+2+1；Ctext直接展开失败。维基入口及转载不按独立古本计数。现代[墨书院录文](https://www.moshuyuan.com/chapter/zibu/fan-jing/cha-xiang-di-liu.html)恒山作颊颐，保留数字读法，未核底本。与S-468、S-449区分提取层和原页，见227。
+
+续228：普通数字文[察相第六](https://zh.wikisource.org/wiki/長短經/察相第六)L165–178为五岳、五官、七门夹注，L279–286另列季节脏腑五项。S-459第21幅新实见书影、24配页与其分层。普通录文恒山頤和四库配页頰頥保留异读，不据同一网站的入口数判断版本。
+
+## S-540｜《荀子·天论》天官、五官及杨倞注
+
+[Ctext 天论段4](https://ctext.org/text.pl?if=gb&node=12513&remap=gb)及[四部丛刊本卷十一数字录文](https://zh.wikisource.org/zh-hant/荀子_(四部叢刊本)/卷第十一)，耳目鼻口形、心治五官，杨注官犹任也及五类功能。正文与注分层，未取原书影像，不把“形”作面部坐标或以旧说判断人格。见229。
+
+## S-541｜《针灸甲乙经》卷三及《素问》注中的人中位置词
+
+[维基甲乙经卷三](https://zh.wikisource.org/zh-hant/鍼灸甲乙經/卷三)、[识典SK1420面凡二十九穴第十](https://www.shidianguji.com/zh/book/SK1420/chapter/1m1jdilmnylgb)、[HY1625](https://www.shidianguji.com/zh/book/HY1625/chapter/1lmi9hou7rkn3)均见水沟在鼻柱下人中，另[识典素问卷三十一](https://www.shidianguji.com/zh/book/LSDZ0998/chapter/1mavl5w8eooi7)注层面中三与相应名称。只摘词义位置，不记录针刺、灸法或临床断语。未核原书图，点名、所在区域及相书五官名物分层。见229。
+
+## S-542｜人中名义的后出汇编与格物讨论
+
+[格致镜原四库卷十一数字文](https://zh.wikisource.org/zh-hans/格致镜原_(四库全书本)/卷011)引逸雅立人、七修类稿天地与九窍释义；[文渊阁1031册146配页](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1031冊.djvu/146)检索可见，直接展开失败。[几暇格物编数字文](https://ctext.org/wiki.pl?chapter=531867&if=gb)170–171讨论多种名义。引书、后出解释与身体实证分层；不采录动物形态主张为现代事实，不取图或定词源。见229。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

@@ -97,3 +97,6 @@ jobs:
 
       - name: Verify supplemental Wuxing locators and historical five-official lists
         run: python research/verify_wuxing_copy_supplement_and_five_officials.py
+
+      - name: Verify historical five-official context extension
+        run: python research/verify_five_official_context_extension.py

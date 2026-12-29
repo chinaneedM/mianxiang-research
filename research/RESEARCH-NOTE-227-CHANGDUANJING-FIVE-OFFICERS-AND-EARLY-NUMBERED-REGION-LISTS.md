@@ -30,3 +30,5 @@ S-468佐藤实2026年《長短経》察相篇考已由186登记，并非本轮�
 - 恒山在维基录文作頤，另有现代网页作颊颐、S-468当次PDF提取作顴頤；均保留字串层，不将提取差异定为古版本实证。古籍引文出处、注层与图示都须另核。
 
 新表[五官历史名单](GONGDU-FIVE-OFFICIAL-HISTORICAL-LISTS-R1.csv)仅核15个名物记录、原字/比较键及不同证据层，不包含历史断语或个人测量变量。目标原页继续按S-458、459、449等既有索引恢复；不据新的数字录文改变186的宋刊、正文与夹注的等级。
+
+> 续228–229：本轮取得S-459文渊阁第21幅显示书影，小注人中五可辨，另同篇24配页为五项配属；详[228](RESEARCH-NOTE-228-CHANGDUANJING-FIVE-OFFICERS-ANNOTATION-PAGE-ANCHOR.md)及[229](RESEARCH-NOTE-229-FIVE-OFFICERS-FUNCTIONS-AND-RENZHONG-LEXICAL-SCOPE.md)。旧15项原始名单保持，古字及注层年代待校。
