@@ -36,3 +36,5 @@ GCA-013维持OPEN。新增可复核阳性平行文本、限定的阴性全文检
 2026-12-29 续校　与五色发于五脏分查，[三本论气色与生克](RESEARCH-NOTE-176-EARLIER-COLOR-RULES-IN-SHUIJING-LIUZHUANG-AND-HENGZHEN.md)、[同字不同位的二十格](RESEARCH-NOTE-177-THREE-SEASONAL-VOCABULARIES-AND-THE-SAME-TWENTY-PAIRS.md)，都不把四季用色等同于颜色只有一个来源。
 
 2026-12-29 续校　[《铁关刀》同色异处与卷十的三个「躁」](RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md)补秦本卷一、二、四原幅。216 的两次列举和 179 的分条次序各存。印、印堂也分录。
+
+2026-12-29 续校　[五色发于五脏原幅](RESEARCH-NOTE-183-FIVE-COLORS-FIVE-VISCERA-TWO-ORDERS-IN-ONE-VOLUME.md)。明本卷十幅 28 过版心后一行五句，北大本《太乙》卷三两次列举异序。陈氏「如云」仍不能定作对某本的逐句抄录。

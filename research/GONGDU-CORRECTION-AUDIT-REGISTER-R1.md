@@ -266,6 +266,8 @@
 
 2026-12-29 续证　[明抄本方位原句](RESEARCH-NOTE-134-SANCAI-SHANLIN-ZHONGMEI-AND-FUJIAO.md)。S-298 第 9 页将重眉左右定为山林，辅角左右定为边地。左右句限定本行，不排除斜邻。第 15 页内题廣志，S-299 暂非独立见证。
 
+2026-12-29 续证　[卷二的十四题及卷一断点](RESEARCH-NOTE-184-TIEGUANDAO-FOURTEEN-HEADINGS-AND-THE-BREAK-AT-TIANTING.md)已核秦本第 49–50 幅《相头秘诀》与 39–42 相气。山林所在、头部起势与骨名路径仍分开。
+
 ## 五、后续审计优先清单
 
 - 山林、辅角、边城、日月角的相对位置；
@@ -556,6 +558,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 续证　[同色异处与三个「躁」](RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md)据秦本卷一相疾病、卷二相气、卷四相色补图。山根与两颧皆可见赤，未证色的来处。[旺气和浮色](RESEARCH-NOTE-182-THE-OBJECT-OF-DISTANT-VIEWING-AND-EIGHT-CHARS-IN-TIEGUANDAO.md)分开「近看无」的对象，秦本印六的两次有色相隔八字，网本一并短去。
 
+2026-12-29 续证　[明本一行五句与太乙两种排列](RESEARCH-NOTE-183-FIVE-COLORS-FIVE-VISCERA-TWO-ORDERS-IN-ONE-VOLUME.md)。脏色配合相同，陈句每项多一色字，次序不同。另核[秦本相鼻两处又为](RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md)。
+
 ## 十八、案例 GCA-014｜王叔和难经的题署与鼻部归属
 
 [097 书目与正文审计](RESEARCH-NOTE-097-GCA-014-NANJING-MAIJING-ATTRIBUTION-AND-NOSE.md)。T/H：陈氏数字见证称王叔和难经，馆藏传统题署难经归秦越人、脉经归王叔和；原页、是否有脱误及陈氏实用版本待核，不能据题署确认真实作者。L/C：古医籍鼻与肺金命题可查；相家、丹家不同分类不可当同一实体机制。E：无现代效验。OPEN。
@@ -577,6 +581,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 状态OPEN：反例及跨书候选已定位，早刻、216及陈氏四窍的具体原引待核。131视图报178页，不能覆盖338页S-001指纹。
 
 2026-12-29 补核 [126](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md)。216 丹书皆云所领与其后作者四窍综合说分开。
+
+2026-12-29 续证　[印二十的肺窍与土星](RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md)。旧书同篇已有两名，陈氏 234 另分三种关系，并称两名不足以证明其四窍解释。
 
 ## 二十、案例 GCA-016｜医家第二图式的文字传承与定位差异
 

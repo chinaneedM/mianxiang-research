@@ -138,3 +138,5 @@ Dclef卷三见：https://dclef.com/xuanxuedocs/神相铁关刀/003《神相铁�
 原先所称“PDF第5页目录与Commons Summary冲突”已修正：PDF第5页只是目录第一页，PDF第6页续页直接列有《相骨秘诀》。PDF第63页现可直接读取骨名正文。故《相骨秘诀》属于1925年NLC本卷三已确认；尚未完成的是该篇的精确篇界、整篇逐字校勘，以及与Wikisource、Ctext、Dclef、VR-D数字文本的逐项异文审查。
 
 详见research/RESEARCH-NOTE-022-1925-NLC-TOC-AND-BODY-DISCREPANCY-AUDIT.md。
+
+2026-12-29 续校　[卷二的十四题实页与天庭之后的断点](RESEARCH-NOTE-184-TIEGUANDAO-FOURTEEN-HEADINGS-AND-THE-BREAK-AT-TIANTING.md)。秦本相头在卷二 49–50，卷一位置说明与头部起势不同。

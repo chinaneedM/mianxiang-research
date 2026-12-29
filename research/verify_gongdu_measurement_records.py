@@ -137,6 +137,11 @@ def main():
     assert [r["运限措辞"] for r in era] == ["多提后", "虽提后", "多正受", "多提前", "多提前"]
     check_supplement()
     if __package__:
+        from .verify_tieguandao_order import verify as verify_chapter_order
+    else:
+        from verify_tieguandao_order import verify as verify_chapter_order
+    print(f"PASS: {len(verify_chapter_order())} Tieguandao headings.")
+    if __package__:
         from .verify_distance_readings import verify as verify_distances
     else:
         from verify_distance_readings import verify as verify_distances

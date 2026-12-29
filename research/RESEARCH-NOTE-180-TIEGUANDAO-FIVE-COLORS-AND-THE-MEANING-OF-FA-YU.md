@@ -45,3 +45,7 @@
 这批复查收窄了缺口。**秦本有同色异处的直接反例，仍未在所核诸段定位陈氏那五句连文。** 1925 年本不能代表陈氏阅读的全部早本，未取遍全书各处的眉批和夹注。五句的具体来源与书名归属继续待考。
 
 2026-12-29 续校　[远近所看对象及两个「有色」之间的八字](RESEARCH-NOTE-182-THE-OBJECT-OF-DISTANT-VIEWING-AND-EIGHT-CHARS-IN-TIEGUANDAO.md)。秦本说气，陈氏第三章问此色，两种观察不合并。
+
+2026-12-29 续校　[五色发于五脏原幅](RESEARCH-NOTE-183-FIVE-COLORS-FIVE-VISCERA-TWO-ORDERS-IN-ONE-VOLUME.md)。明本卷十幅 28 过版心后一行五句，北大本《太乙》卷三两次列举异序。陈氏「如云」仍不能定作对某本的逐句抄录。
+
+2026-12-29 续校　[秦本相鼻与陈氏三处解释](RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md)。前札所待陈本 216 原页已见。131 红燥与 234 枯燥、红赤躁绛分记。

@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[178 土月与十八日](../research/RESEARCH-NOTE-178-FOUR-EARTH-MONTHS-AND-EIGHTEEN-DAYS-IN-EACH-SEASON.md) · [179 夏白与夏青](../research/RESEARCH-NOTE-179-SUMMER-WHITE-AND-BLUE-IN-PARALLEL-PASSAGES.md) · [180 同色异处](../research/RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md) · [181 大清题名与太清异文](../research/RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md) · [182 远近所看和八字差](../research/RESEARCH-NOTE-182-THE-OBJECT-OF-DISTANT-VIEWING-AND-EIGHT-CHARS-IN-TIEGUANDAO.md)。
+[183 明本五句与太乙两序](../research/RESEARCH-NOTE-183-FIVE-COLORS-FIVE-VISCERA-TWO-ORDERS-IN-ONE-VOLUME.md) · [184 秦本卷二的十四题](../research/RESEARCH-NOTE-184-TIEGUANDAO-FOURTEEN-HEADINGS-AND-THE-BREAK-AT-TIANTING.md) · [185 鼻条两个又为](../research/RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md)。
 
-178–182 校土月与十八日、两种四季用字及上下篇异文。《铁关刀》卷四赤见山根与两颧，卷二印六两个有色之间的八字影响句意。远近同答的观察对象不同，图表复核，11 处试改被识别，既有可见性五组测试通过。1885 年《申报》大清广告与太清原序十八字合。173–177 Actions 465 通过。
+183–185 已核明刊五色发于五脏一行及《太乙》同卷两序。秦本《铁关刀》相头实在卷二 49–50，改正旧记。十四题实页与网页顺序联查，十一处试改均识别。鼻段同列肺窍、土星，秦本赤主与网页亦主分读。178–182 Actions 466 通过。
 
-WP-002P 从《铁关刀》确切引文、卷二篇界与《长短经》注继续。
+WP-002P 追考陈氏所列前书及举例能否复核。
 
-1. 核明刊《神相全编》、北大本《太乙》五色发于五脏，兼查五岳异文与引用方向。以秦校本目录对卷二的十四篇起讫与网本次序，核「又为肺窍」「又为土星」。
-2. 追查《长短经》注能否证明《照胆经》的书名与时代。对读陈氏所列燕山集等其余五书，核书名、同名异书与版本。
-3. 更新校记、出处与自动核验，检查远端结果。
+1. 复查《长短经》察相双行注的年代、版本及经曰所指。对校燕山集等五名的题署与书目，清末民初《铁关刀》版本实证。
+2. 回查 217、234 的损失比例、准头红赤与相反结果。限定原条适用条件和可观察的分界，避免事后选断。
+3. 回写问题清单及出处。核实原文，执行复算与远端检查。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

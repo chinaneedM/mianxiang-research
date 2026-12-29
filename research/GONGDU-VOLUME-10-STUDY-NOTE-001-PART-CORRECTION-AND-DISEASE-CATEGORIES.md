@@ -249,3 +249,5 @@
 2026-12-29 续校　[《铁关刀》同色异处与卷十的三个「躁」](RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md)补秦本卷一、二、四原幅。216 的两次列举和 179 的分条次序各存。印、印堂也分录。
 
 2026-12-29 续校　[大清广告与太清原序](RESEARCH-NOTE-181-DAQING-IN-SHENBAO-AND-TAIQING-IN-THE-PREFACE.md)同见十八字。赤色秋冬用字另有版本之异，与夏季一处检索文字的误读分列。
+
+2026-12-29 续校　[秦本相鼻与陈氏三处解释](RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md)。前札所待陈本 216 原页已见。131 红燥与 234 枯燥、红赤躁绛分记。

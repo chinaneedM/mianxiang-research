@@ -60,3 +60,5 @@ S-150 幅 113 目录及正文大题为《神相全编十三》。幅 117 上栏�
 2026-12-29 续校　[续查《太乙照神经》相邻两题](RESEARCH-NOTE-163-TAIYI-TWO-SIX-QI-SECTIONS-AND-ATTRIBUTION.md)。末句止水与可、不可有三种搭配，暂不删补。
 
 2026-12-29 续校　[北大本卷一图与卷三原幅](RESEARCH-NOTE-171-TAIYI-SIX-QI-FIGURES-AND-TWO-CHAPTERS-CHECKED-ON-THE-PAGE.md)核第一篇末「神衰血旺」、第二篇末无止水有可。图上方题字五列，口旁另有腾蛇。另看[《论色》只列五名的原页](RESEARCH-NOTE-169-SHEN-KUO-CHOOSING-IMAGES-AND-SIX-QI-IN-FIVE-NAMES.md)，勿与两篇连读。
+
+2026-12-29 续校　[五色发于五脏原幅](RESEARCH-NOTE-183-FIVE-COLORS-FIVE-VISCERA-TWO-ORDERS-IN-ONE-VOLUME.md)。明本卷十幅 28 过版心后一行五句，北大本《太乙》卷三两次列举异序。陈氏「如云」仍不能定作对某本的逐句抄录。

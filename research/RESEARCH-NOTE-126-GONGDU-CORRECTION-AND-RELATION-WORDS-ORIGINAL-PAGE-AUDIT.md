@@ -73,3 +73,5 @@
 2026-12-29 续校　[129 《五色》经文与唐氏两图](RESEARCH-NOTE-129-TANG-TWO-FIGURES-AND-LINGSHU-WUSE-PAGE-CORRECTION.md)。已核 S-206 重校本物理 117、120，S-208 商务缩印本卷八 88–89。陈本 220 将第三项写成阙之下，唐注 116 可接下极。唐本次图肾在颊下，陈文指两耳珠。陈本 223 另题考正，仍缺医家原图和早本。
 
 2026-12-29 续校　[《铁关刀》同色异处与卷十的三个「躁」](RESEARCH-NOTE-180-TIEGUANDAO-FIVE-COLORS-AND-THE-MEANING-OF-FA-YU.md)补秦本卷一、二、四原幅。216 的两次列举和 179 的分条次序各存。印、印堂也分录。
+
+2026-12-29 续校　[五色发于五脏原幅](RESEARCH-NOTE-183-FIVE-COLORS-FIVE-VISCERA-TWO-ORDERS-IN-ONE-VOLUME.md)。明本卷十幅 28 过版心后一行五句，北大本《太乙》卷三两次列举异序。陈氏「如云」仍不能定作对某本的逐句抄录。

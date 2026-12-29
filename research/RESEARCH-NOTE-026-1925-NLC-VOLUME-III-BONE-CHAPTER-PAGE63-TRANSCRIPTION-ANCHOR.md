@@ -109,3 +109,5 @@ PDF第65页原扫描直接可辨“今日之瘦者，未必他日不肥矣；今
 VR-D现代整理本的底本谱系和改字原则尚未查明。它可以帮助发现异文和理解现代译释，但不能代替1925年NLC扫描。Wikisource、Ctext、Dclef可能存在共享数字转录链，不能按网页数量视为多个独立版本。
 
 另已纠正1587年NCL-06591馆藏归属：该号对应台湾地区国家图书馆（National Central Library, Taiwan，NCL-TW），并非中国国家图书馆（NLC-CN）。详见研究札记041及来源台账S-079、S-125—S-129。
+
+2026-12-29 续校　[卷二的十四题实页与天庭之后的断点](RESEARCH-NOTE-184-TIEGUANDAO-FOURTEEN-HEADINGS-AND-THE-BREAK-AT-TIANTING.md)。秦本相头在卷二 49–50，卷一位置说明与头部起势不同。
