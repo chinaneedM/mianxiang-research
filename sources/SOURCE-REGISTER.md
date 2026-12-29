@@ -3080,6 +3080,8 @@ NLC416-06jh007345-1833 [国图转存著录](<https://commons.wikimedia.org/wiki/
 
 - 2026-12-29 · S-449 续核（186）。NLC416-06jh007345-1833 实图 [2](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page2-500px-NLC416-06jh007345-1833_長短經.pdf.jpg>)、[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page4-500px-NLC416-06jh007345-1833_長短經.pdf.jpg>)、[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page5-500px-NLC416-06jh007345-1833_長短經.pdf.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page6-500px-NLC416-06jh007345-1833_長短經.pdf.jpg>)、[7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page7-500px-NLC416-06jh007345-1833_長短經.pdf.jpg>)，第 2 幅《丛书集成初编》，第 4 幅说明据《读画斋丛书》本排印，5–6 为《四库全书提要》，7 序。[26](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NLC416-06jh007345-1833_長短經.pdf/page26-960px-NLC416-06jh007345-1833_長短經.pdf.jpg>) 印一八双行注四季与二客。S-450《潜夫论》所附校语只证引者称「相经」。另对 S-150《集成》473/135 下栏及 S-339、405 秦校同一文件第 21 幅，链接见 174、179。
 
+续227：[物理27](https://upload.wikimedia.org/wikipedia/commons/b/bb/NLC416-06jh007345-1833_長短經.pdf#page=27)当次搜索提取五官排序、四渎等字串错位/重复，与S-539不合，截图失败，不据定排印本原字。
+
 ## S-450｜《潜夫论》相列篇校语转引《长短经》
 
 [《相列》录文](<https://www.kepub.net/book/52137/10027>) 第 103 行〔二〕「時」字旧脱的校语，补字后引《长短经》察相篇注所引「相经」。[《潜夫论笺校正》检索对应章](<https://ctext.org/wiki.pl?chapter=655354&if=gb>)。校语归属据前一录文，未核《笺校正》印页。只辨引文层次，不以此证明王符、赵蕤见过今本《照胆经》。详 179。
@@ -3157,6 +3159,8 @@ CiNii Books [横滨国立大学 BB00728035](<https://ci.nii.ac.jp/ncid/BB0072803
 ## S-468｜佐藤实论《长短经》所引「经曰」
 
 佐藤実『長短経』察相篇考―宋代以前の相術テキストの視点から，《人間生活文化研究》36（2026），[大妻女子大学原刊 PDF](<https://journal.otsuma.ac.jp/2026no36/2026_682.pdf>)，刊标「査読無し」。实见印 683、687–689、696，即 PDF 2、6–8、15。683 说明所用四库本，687 列「经曰」次数，688 拟定书名并交代校文范围，689 校录由②至④，696 注四谈「富贵／贵贱」。见 186。
+
+续227：本轮复见同一论文[物理15](https://journal.otsuma.ac.jp/2026no36/2026_682.pdf#page=15)印696图像，受付2026-09-24、受理2026-11-07；物理1、8目标截图失败。五官/七门及其他文字仅按可见数字提取和S-539对照，非古籍原页。不重复登记此论文。
 
 ## S-469｜《五行大义》卷三「相经曰」所引色喻
 
@@ -3267,6 +3271,8 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 ## S-493｜五行大义卷五左慈相决、相秘决引文数字对读
 
 [京都大学卷五](<https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_05_g.html>)、[识典CADAL02094362](https://www.shidianguji.com/zh/book/CADAL02094362/chapter/1meo7mxtrv31v)、[识典佚存叢書](https://www.shidianguji.com/zh/book/NGJ89241200000497723703/chapter/1lqy6kx96gppu)、[识典CADAL01025957](https://www.shidianguji.com/book/CADAL01025957/chapter/1l3dfsii1g3s4)。京都读颐、六律；另有头、观相秘决等读。未取这些本子的目标原图，不按入口数计版本。见196。S-469第一册物理115提取见论人配五行起段，116–117目标截图失败。
+
+续226：[识典AMNL0019卷五](https://www.shidianguji.com/zh/book/AMNL0019/chapter/1m9z0i69aicz2) L75出现长段重复及目标引文缺漏，不作头／颐的独立见证；S-469物理116的搜索提取也有重漏。本轮目标图未获。
 
 ## S-494｜商务印书馆《五行大义（二）》卷五目标页
 
@@ -3443,6 +3449,24 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-535｜上海文明书局《五行大义》扫描候选
 
 [NLC416-12jh005334-45163](https://upload.wikimedia.org/wikipedia/commons/2/29/NLC416-12jh005334-45163_五行大義.pdf)，工具报122页，本轮实见物理1封面上海文明书局印行；卷五论人配五行文字层L2694起重漏严重，物理100–102目标截图失败（页次仅尝试候选），未获完整字节或指纹。不凭提取缺失断正文缺失或原字。见224。
+
+续226：本轮[Commons元数据](https://commons.wikimedia.org/wiki/File:NLC416-12jh005334-45163_五行大義.pdf)明确标秦慎安校勘、民国18年（1929）、文明书局、122页。物理99–102截图重试均失败，容器下载域名解析失败；未核版权页或新增图像。
+
+## S-536｜台图藏秦慎安校勘《五行大义》1926年著录
+
+[Commons正式扫描目录](https://commons.wikimedia.org/wiki/File:NTL-9900007914_五行大義.pdf)，国立台湾图书馆，文明、1926、120页、登记31111003624002。[PDF物理105入口](https://upload.wikimedia.org/wikipedia/commons/d/d2/NTL-9900007914_五行大義.pdf#page=105)搜索提取頭及大量重漏；L83、92许序唐宋志及校改数十字。物理6、105截图失败，不作原页或刊记复验，不据页数判断与S-535文字同异。见226。
+
+## S-537｜林敏胜2007年论文所引钱杭2001点校本
+
+[台湾人文及社会科学引文索引](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22A07067920%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search)，林敏勝《蕭吉〈五行大義〉的陰陽五行與空間分割思想》，《朝陽人文社會學刊》5:1，2007，1–49页。[正式PDF印34](https://ir.lib.cyut.edu.tw/bitstream/310901800/8850/1/001-%E8%95%AD%E5%90%89%EF%BC%8C%E4%BA%94%E8%A1%8C%E5%A4%A7%E7%BE%A9.pdf#page=34) L1154–1156、1164注102，恒山作頤，所引卷五页136；注5及书目明列钱杭2001上海书店本。印34截图失败，未见钱杭点校本原页，不据转引裁定早期校改。见226。
+
+## S-538｜许氏系统嘉庆序刊及卷五分册具体书志
+
+[NDL特2-1452，书志000007567067](https://ndlsearch.ndl.go.jp/books/R100000002-I000007567067)明确许宗彦校、嘉慶9序刊、2册25cm；[CiNii BB19241557](https://webfront2.nii.ac.jp/ncid/BB19241557)搜索目录东京大学东洋文化研究所六册及卷五[1]6402838152、[2]6402838160，对应S-496的1804序本旧目录。另[BB24375315聚合书志](https://ndlsearch.ndl.go.jp/books/R100000136-I1970304959903964969)著录嘉庆9序、24.7×15.8cm、出版者不明，不断同一版。目录证据，不计实见正文。见226。
+
+## S-539｜《长短经》察相五官、七门及四渎的数字文字对照
+
+[维基察相第六](https://zh.wikisource.org/zh-hant/長短經/察相第六)、[卷一](https://zh.wikisource.org/zh-hant/長短經/卷一)、[Ctext条38–43](https://ctext.org/wiki.pl?chapter=982197&if=en)搜索可见五官口鼻耳目人中、兩行上等六府、七门2+2+2+1；Ctext直接展开失败。维基入口及转载不按独立古本计数。现代[墨书院录文](https://www.moshuyuan.com/chapter/zibu/fan-jing/cha-xiang-di-liu.html)恒山作颊颐，保留数字读法，未核底本。与S-468、S-449区分提取层和原页，见227。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

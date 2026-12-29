@@ -94,3 +94,6 @@ jobs:
 
       - name: Verify Wuxing Dayi copy locators and bibliographic witnesses
         run: python research/verify_wuxing_dayi_copy_witnesses.py
+
+      - name: Verify supplemental Wuxing locators and historical five-official lists
+        run: python research/verify_wuxing_copy_supplement_and_five_officials.py
