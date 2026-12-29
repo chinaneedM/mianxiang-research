@@ -47,3 +47,5 @@ S-196 秦慎安校文明书局本。按 504 幅文件的翻页顺序，500 像�
 陈本明写「推」，又以肩过颈与耳压眉为对举。第 47、275 页给「鸡」提供本书内证。S-137 把雨中鸡与肉背尸行放在《一生穷》同一段，S-197 第一册却隔了新问，第二册两行相辨处也没有用鸡来定义鹅。鸡的校读有更多旁证，不等于三个传本有同样的观察法。仍需核陈氏早印的相、擡、推、雞及问答疑字。
 
 2026-12-29 续校　[行、取形和取象](RESEARCH-NOTE-152-XIANG-XING-LOOKING-LIKENESS-AND-ANALOGY-IN-TAIQING.md)与[成和子问答的篇界及鹅鸭对照](RESEARCH-NOTE-155-CHENGHEZI-ASKING-AFTER-FORM-AND-GOOSE-WALK.md)。脚短与行慢两项不足以区分《集成》所列两条。
+
+2026-12-29 续校　参[水镜、柳庄与衡真三种旧本](RESEARCH-NOTE-176-EARLIER-COLOR-RULES-IN-SHUIJING-LIUZHUANG-AND-HENGZHEN.md)，气化一词、实举生克、同例兼取三项与逐项分断须分开。

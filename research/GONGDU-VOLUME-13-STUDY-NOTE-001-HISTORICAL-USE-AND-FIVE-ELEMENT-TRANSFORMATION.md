@@ -323,3 +323,7 @@
 2026-12-29 续校　[128 人名、内题和断代](RESEARCH-NOTE-128-SHUIJING-NAMES-LAYERS-AND-DATING.md)。陈本 212–213、300 同参。卷三十名唐宋人物中九名可定位，郭子仪故事前的马进宝条已涉清初。蒋序录文另举成和子五来，与卷中达摩篇题分记。1929 所售《水镜相法》四本仅证题名和装数。
 
 2026-12-29 续校　[最忌与次忌的主语](RESEARCH-NOTE-172-SEASONAL-ORDER-AND-THE-SUBJECT-OF-KE-IN-THREE-VOLUMES.md)。五形中土形青腻一例连修饰字都相同。卷八最忌春、次忌夏，卷十三分释为春囚相、夏死死。卷十还另比较部位，三章不可拼成一张轻重表。
+
+2026-12-29 续校　299 与 337 两处的范围分查，见[《月波》题名与九篇](RESEARCH-NOTE-173-YUEBO-BOOK-TITLES-NINE-CHAPTERS-AND-THE-TWO-CRITICISMS.md)、[《照胆经》分季生克](RESEARCH-NOTE-174-ZHAODAN-JING-FOUR-SEASONS-AND-NAME-OF-THE-BOOK.md)和[时令、色二十格](RESEARCH-NOTE-177-THREE-SEASONAL-VOCABULARIES-AND-THE-SAME-TWENTY-PAIRS.md)。现存本有若干对应，陈氏所据本待考。
+
+2026-12-29 续校　参[水镜、柳庄与衡真三种旧本](RESEARCH-NOTE-176-EARLIER-COLOR-RULES-IN-SHUIJING-LIUZHUANG-AND-HENGZHEN.md)，气化一词、实举生克、同例兼取三项与逐项分断须分开。

@@ -138,6 +138,16 @@ def main():
     check_supplement()
     # Recheck the companion CSV, its links to method 3 and the rendered concordance.
     if __package__:
+        from .verify_seasonal_color_terms import verify as verify_terms_by_season
+    else:
+        from verify_seasonal_color_terms import verify as verify_terms_by_season
+    print(f"PASS: {len(verify_terms_by_season())} season/color pairs and 120 mappings.")
+    if __package__:
+        from .verify_zhaodan_voice_links import verify as verify_voice_links
+    else:
+        from verify_zhaodan_voice_links import verify as verify_voice_links
+    print(f"PASS: {len(verify_voice_links())} Zhaodan passages linked to 50 Gongdu clauses.")
+    if __package__:
         from .verify_gongdu_seasonal_clauses import verify as verify_seasons
     else:
         from verify_gongdu_seasonal_clauses import verify as verify_seasons

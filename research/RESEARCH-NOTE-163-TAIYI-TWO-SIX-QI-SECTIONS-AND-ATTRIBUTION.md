@@ -55,3 +55,5 @@ S-160 哈佛藏明刊《神相全编》第九册卷十一的提取文字，《�
 三处题头可分别记作《气色论》引一行、《水镜集》前篇题袁天纲、《太乙》卷三两题不列人名。后一组虽可据成段近文查来源，仍不能直接说刘学诚从哪个刊本删去谁的署名。要再向前追袁天纲一名，须在早于文明书局的《水镜集》里，对到含鸡鸣、平旦及七色的那一叶。书首有早序，不能代替这一叶。
 
 2026-12-29 续校　[北大本卷一图与卷三原幅](RESEARCH-NOTE-171-TAIYI-SIX-QI-FIGURES-AND-TWO-CHAPTERS-CHECKED-ON-THE-PAGE.md)核第一篇末「神衰血旺」、第二篇末无止水有可。图上方题字五列，口旁另有腾蛇。另看[《论色》只列五名的原页](RESEARCH-NOTE-169-SHEN-KUO-CHOOSING-IMAGES-AND-SIX-QI-IN-FIVE-NAMES.md)，勿与两篇连读。
+
+2026-12-29 续校　《照胆经》上下篇的不同说法，另查[面部五色与总论](RESEARCH-NOTE-174-ZHAODAN-JING-FOUR-SEASONS-AND-NAME-OF-THE-BOOK.md)、[声音与五形](RESEARCH-NOTE-175-ZHAODAN-TWENTY-FIVE-VOICE-FORM-PAIRS-AND-GONGDU.md)。

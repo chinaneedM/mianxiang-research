@@ -702,3 +702,14 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 续证　[分校乾韵与忽断](RESEARCH-NOTE-164-DRY-RESONANCE-ABRUPT-BREAK-AND-VOICE-ENDINGS.md)。声乾无韵含否定，未得将四字直接省成二字的同条书证。另查[角音与征音的断字](RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md)。
 
+## 四十、案例 GCA-036｜月波所指与舍形色
+
+[《月波洞中记》的九篇与卷数](RESEARCH-NOTE-173-YUEBO-BOOK-TITLES-NINE-CHAPTERS-AND-THE-TWO-CRITICISMS.md)，[所录书目题署](RESEARCH-NOTE-174-ZHAODAN-JING-FOUR-SEASONS-AND-NAME-OF-THE-BOOK.md)。T 299 合指月波、照胆，337 分称六朝、唐代。今本《月波洞中记》九篇明列形貌、气色，四时相生有例。H 两名是否同书、陈见何本、九篇之外何时附入均未定。赤乌二十年与改元记录冲突。L 「克陷」不能径充两行相克。C 若指此本，不载形色之评过宽。E 无。
+
+## 四十一、案例 GCA-037｜照胆所说气色生克
+
+[夏白、秋红和篇次](RESEARCH-NOTE-174-ZHAODAN-JING-FOUR-SEASONS-AND-NAME-OF-THE-BOOK.md)，[形声内外二十五组](RESEARCH-NOTE-175-ZHAODAN-TWENTY-FIVE-VOICE-FORM-PAIRS-AND-GONGDU.md)。T 上篇小字与下篇细说分记，夏火克白金、秋红火克金，互换了时令与色的地位。H 唐代说未证，龟卜同名另列。L 形声的内外、生月的月和发色之时各有主语。C 若指无实际生克例，现存本可反证。若指未见陈氏形令、令色两项分断，仅据这些段落不能反证。E 无。
+
+## 四十二、案例 GCA-038｜水镜、柳庄、衡真与气化
+
+[三书逐层核查](RESEARCH-NOTE-176-EARLIER-COLOR-RULES-IN-SHUIJING-LIUZHUANG-AND-HENGZHEN.md)，[二十格与陈本百段](RESEARCH-NOTE-177-THREE-SEASONAL-VOCABULARIES-AND-THE-SAME-TWENTY-PAIRS.md)。T 300 作衡真相理，337 简称衡真。天津本门页为相理衡真。H 各校本与陈氏所指须分开。L 水镜气化血肉和衡真时至气化的对象有别。C 明举生克、兼参形时色、分别推断形令和令色是不同程度的证据。陈氏第二步与《论滞色诀》经换字后四季推读合二十格，实例合 96 / 100。E 无，计数只比所用字。

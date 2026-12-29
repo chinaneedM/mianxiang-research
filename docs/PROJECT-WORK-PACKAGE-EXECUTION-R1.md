@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[169 沈括取象与朱雀草火](../research/RESEARCH-NOTE-169-SHEN-KUO-CHOOSING-IMAGES-AND-SIX-QI-IN-FIVE-NAMES.md) · [170 宫人与声音](../research/RESEARCH-NOTE-170-GONG-PERSON-AND-FIVE-TONES-IN-THE-REN-LUN-ANNOTATION.md) · [171 图内腾蛇与两题原页](../research/RESEARCH-NOTE-171-TAIYI-SIX-QI-FIGURES-AND-TWO-CHAPTERS-CHECKED-ON-THE-PAGE.md) · [172 忌令的主语](../research/RESEARCH-NOTE-172-SEASONAL-ORDER-AND-THE-SUBJECT-OF-KE-IN-THREE-VOLUMES.md)。
+[173 月波题名与九篇](../research/RESEARCH-NOTE-173-YUEBO-BOOK-TITLES-NINE-CHAPTERS-AND-THE-TWO-CRITICISMS.md) · [174 照胆上下篇](../research/RESEARCH-NOTE-174-ZHAODAN-JING-FOUR-SEASONS-AND-NAME-OF-THE-BOOK.md) · [175 声音形质内外](../research/RESEARCH-NOTE-175-ZHAODAN-TWENTY-FIVE-VOICE-FORM-PAIRS-AND-GONGDU.md) · [176 三书气化用例](../research/RESEARCH-NOTE-176-EARLIER-COLOR-RULES-IN-SHUIJING-LIUZHUANG-AND-HENGZHEN.md) · [177 同一关系与不同用字](../research/RESEARCH-NOTE-177-THREE-SEASONAL-VOCABULARIES-AND-THE-SAME-TWENTY-PAIRS.md)。
 
-169–172 复核沈括青龙取象、赋注宫人、北大本《太乙》六气图与卷三原页。图内口旁有腾蛇，《论色》仅列五名。重句跳读可解释十八字差，仍留异文。卷八五组时令与卷十三十段复算，七次误改均拦截。166–168 Actions 463 通过。
+173–177 分校 299 舍形色和 337 气化克制两评。旧书有生克实例，未据此认定早有陈氏两步全式。照胆五声二十五组联查陈本五十条。衡真四季二十格与陈氏时令项换字后合 96 / 100，木、火形春夏白莹四处仍异。两表、图及两项程序已复算，23 处试改均被识别。169–172 Actions 464 通过。
 
-WP-002P 核卷十三 337 页对旧相书的评价。
+WP-002P 续核土令、四季色例及第十卷与第十三卷同批书的不同评论。
 
-1. 分别复核《月波经》与《照胆经》的题名、年代、气色和生克。逐格复核《照胆经》五声人、内外生克与陈氏五十条。
-2. 查《水镜》《柳庄》《衡真》是否已有气化的文字或与卷十三同式的判法，区别泛称、明确关系、完整两步及逐条表格。
-3. 更新证据审计表与相关旧札，复算、交叉核字并检查远端结果。
+1. 分开四季各十八日与三六九全月，核换令起止是否有据。比较四时色表的整段平行文字和夹注，特别查夏白、夏黑。
+2. 补《铁关刀》相气、相色、疾病篇实页。核陈本 216 形色用字、发于与散于的区别。另查大清与太清题名、书证。
+3. 回写勘误、旧札与出处，复核并查远端验收。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

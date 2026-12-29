@@ -42,3 +42,5 @@
 [复算与例外清单](verify_gongdu_seasonal_clauses.py)只核录文和结构。若研究现实观察，需另立样本、分类与测量条件、盲法、结果和基线。本表没有这些数据。
 
 2026-12-29 续校　[最忌与次忌的主语](RESEARCH-NOTE-172-SEASONAL-ORDER-AND-THE-SUBJECT-OF-KE-IN-THREE-VOLUMES.md)。五形中土形青腻一例连修饰字都相同。卷八最忌春、次忌夏，卷十三分释为春囚相、夏死死。卷十还另比较部位，三章不可拼成一张轻重表。
+
+2026-12-29 续校　分别查[三书春夏秋冬二十格](RESEARCH-NOTE-177-THREE-SEASONAL-VOCABULARIES-AND-THE-SAME-TWENTY-PAIRS.md)。五字对应在陈本第二项分释合 96 / 100，四处白莹色仍保留异读。

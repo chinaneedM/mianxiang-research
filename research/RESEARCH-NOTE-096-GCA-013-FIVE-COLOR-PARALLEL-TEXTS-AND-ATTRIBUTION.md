@@ -32,3 +32,5 @@
 GCA-013维持OPEN。新增可复核阳性平行文本、限定的阴性全文检索、早印本路径，未定位陈氏所称《铁关刀》的具体版本及原句。无个体健康、身份、财富或寿命推断。
 
 2026-12-29 续校　[北大本卷一图与卷三原幅](RESEARCH-NOTE-171-TAIYI-SIX-QI-FIGURES-AND-TWO-CHAPTERS-CHECKED-ON-THE-PAGE.md)核第一篇末「神衰血旺」、第二篇末无止水有可。图上方题字五列，口旁另有腾蛇。另看[《论色》只列五名的原页](RESEARCH-NOTE-169-SHEN-KUO-CHOOSING-IMAGES-AND-SIX-QI-IN-FIVE-NAMES.md)，勿与两篇连读。
+
+2026-12-29 续校　与五色发于五脏分查，[三本论气色与生克](RESEARCH-NOTE-176-EARLIER-COLOR-RULES-IN-SHUIJING-LIUZHUANG-AND-HENGZHEN.md)、[同字不同位的二十格](RESEARCH-NOTE-177-THREE-SEASONAL-VOCABULARIES-AND-THE-SAME-TWENTY-PAIRS.md)，都不把四季用色等同于颜色只有一个来源。

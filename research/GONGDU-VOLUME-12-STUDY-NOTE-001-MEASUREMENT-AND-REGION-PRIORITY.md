@@ -278,3 +278,5 @@
 2026-12-29 续校　[四肢异文图与忽断的时间参照](RESEARCH-NOTE-162-FOUR-LIMBS-AND-VOICE-WHAT-CHANGES-WITHIN-AN-UTTERANCE.md)。120「二出于亶中者」，二为次序，亶中与 286 身体表相合。卷十二第七类为带煞。早期摘要中的二中、带笋据原页改正。
 
 2026-12-29 续校　[逐形核对五十条结语](RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md)。形克音一列在前五类为得、后五类为减，原段次也能复现方向。未见由程度词换算分数的定值。
+
+2026-12-29 续校　旧书所说内外跟着声与形走。[《照胆经下》二十五项](RESEARCH-NOTE-175-ZHAODAN-TWENTY-FIVE-VOICE-FORM-PAIRS-AND-GONGDU.md)按主宾逐条对陈氏五十条，生月另记。

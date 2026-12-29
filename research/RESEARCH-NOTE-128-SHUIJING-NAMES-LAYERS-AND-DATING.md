@@ -55,3 +55,5 @@ S-174 卷三末附序给 116 增添了一条直接线索。第 500、503、507�
 - **明代另本待证。** S-275《明史》卷九十八《艺文三》「已上星相」前见《古今识鉴》《麻衣相法》《人相编》。该卷录文检「水鏡、水鑑、水鑒、水镜、水鉴」无命中。另以「水鏡相法／水镜相法」「明刊」「司馬徽」「水鏡集」交叉检索，未取得明刻同题相书的原叶。清修史志非明代藏书全目。应继续找益新书目对应的四本石印书首尾，再查是否有明刊本实署司马徽。未获前保留这两处空缺。
 
 2026-12-29 续校　[麻衣县名](RESEARCH-NOTE-132-MAYI-MACHENG-PLACE-NAME-AND-COUNTY-OFFICE.md) · [柳庄五露六害](RESEARCH-NOTE-133-LIUZHUANG-WULU-LIUHAI-AND-GONGDU-PARAPHRASE.md) · [重眉左右](RESEARCH-NOTE-134-SANCAI-SHANLIN-ZHONGMEI-AND-FUJIAO.md) · [袁氏与四库](RESEARCH-NOTE-135-YUAN-GONG-ORIGINS-AND-SIKU-CATALOGUES.md) · [十字面](RESEARCH-NOTE-136-XIANGLIHENGZHEN-TEN-FACE-TITLES-AND-SINGLE-PART-CLAIMS.md) · [五露各说](RESEARCH-NOTE-137-WULU-THROAT-VOICE-AND-THE-SCOPE-OF-SHENLU.md)。
+
+2026-12-29 续校　参[水镜、柳庄与衡真三种旧本](RESEARCH-NOTE-176-EARLIER-COLOR-RULES-IN-SHUIJING-LIUZHUANG-AND-HENGZHEN.md)，气化一词、实举生克、同例兼取三项与逐项分断须分开。

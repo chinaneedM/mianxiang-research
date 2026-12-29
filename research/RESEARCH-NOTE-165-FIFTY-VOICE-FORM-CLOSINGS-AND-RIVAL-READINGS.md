@@ -53,3 +53,5 @@
 2026-12-29 续校　[卷十三五行两步的复算](RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md)。把两利三不利直接移给卷十二，形克音一列仍有五处不合。
 
 2026-12-29 续校　[按色称宫人与商音配土形](RESEARCH-NOTE-170-GONG-PERSON-AND-FIVE-TONES-IN-THE-REN-LUN-ANNOTATION.md)。金为土子与陈本土形得减讨论的结果不同。
+
+2026-12-29 续校　旧书所说内外跟着声与形走。[《照胆经下》二十五项](RESEARCH-NOTE-175-ZHAODAN-TWENTY-FIVE-VOICE-FORM-PAIRS-AND-GONGDU.md)按主宾逐条对陈氏五十条，生月另记。
