@@ -19,3 +19,5 @@ S-540《荀子·天论》数字正文列耳、目、鼻、口、形，称天官�
 ## 三、交付
 
 [GONGDU-FIVE-OFFICIAL-CONTEXT-EXTENSION-R1.csv](GONGDU-FIVE-OFFICIAL-CONTEXT-EXTENSION-R1.csv)是227的补充语境表；不修改旧15项原始录入。自动验收区分四个明确称名体系和一个附注配属体系、旧/新图像与数字层、严格字串及比较键。它不验证传统说法，不形成个体判断规则。后续获取早期相书夹注、荀子和医籍原页，尤其核《五行大义》卷三、卷五不同传本的称名与边界。
+
+> 续230：秦校照胆经检索文字及集成配页有保寿官人中/眉异文线索，另铁关刀同一数字入口两套名单，详[230](RESEARCH-NOTE-230-ZHAODAN-BAOSHOU-VARIANT-AND-TIEGUANDAO-PARALLEL-LISTS.md)。本札25项语境索引保持，另建异文表，不重新计算或倒推线性传承。

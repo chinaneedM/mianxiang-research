@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "228–229 成功从S-459文渊阁849册第21幅配页取得显示书影，五官六府大字与小注人中五可辨；配页頰頥、兩行上等保留疑字，22/24图本轮未取。24配页及186旧记录证同篇另有季节脏腑五项（非明题五官）；荀子天官、甲乙、长短经两语境、陈氏共25项分类记录，严格共同鼻目耳，有限口相关键再加一。补医籍人中区域/水沟点名及后世词源数字旁证，不裁鼻人中断句。226–227 CI #488通过。",
-    "next_work_package": "WP-002P：继续早期相书原图、名物与证据关系。\n1. 228第21幅已有书影，优先核高清小字、宋刊S-458对应夹注、07007/07008抄本、商务S-449物理27及四库22/24；重点恒山頰頥/顴頤/頤、兩行上及七门，区分图像和配页。\n2. 229按分类目的继续核荀子、甲乙经及五行大义卷三鼻人中、卷五相秘决原页，追224/226藏件及钱杭校记；不按五项数量或口相关键推定传承或空间等价。\n3. 继续S-001完整338页及176、179–194等缺口、燕山初集305-0297及骨相原始图版。若同一入口再失败，转独立文献任务，保留未决证据。WP-002P不冻结。"
+    "summary": "230–231 复见文渊阁849册21幅；秦校照胆S-339物理37检索层人中保寿官、中一作眉，集成473册139幅未校配页相应异文；铁关刀同一数字入口耳日口鼻眉与口鼻耳目人中两名单。七门五语境分为相秘决数目对应及长短经、照胆两见证、铁关刀具名2+2+2+1候选，关/阙/鬥、年寿/年脊、一庭保留；不认定七窍等价。6条官名及5条七门见证入库，目标高清图失败。228–229 CI #489成功。",
+    "next_work_package": "WP-002P：继续早期相书原图、名物和引文证据。\n1. 优先核秦校照胆S-339物理37印35、集成S-150幅139及铁关刀S-026卷四目标原页；校人中/眉异文的版面和作用范围、七门关阙鬥及年寿年脊、六府两行上/两上/两眉上。用具体图像验证共文，不以网站数证明承袭。\n2. 继续S-459幅21高清、22及宋刊抄本目标夹注；按224/226藏件定位五行大义卷五相秘决与卷三鼻人中、钱杭校记。七门与七窍、七星的关系保留为历史候选，不构造未经原文支持的逐项映射。\n3. S-001原始338页、176及179–194缺口、燕山初集和骨相早期图版继续取证；重复入口失败时转向可独立核实的研究。WP-002P不冻结。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "228–229 成功从S-459文渊阁849册第21幅配页取得显示书影，五官六府大字与小注人中五可辨；配页頰頥、兩行上等保留疑字，22/24图本轮未取。24配页及186旧记录证同篇另有季节脏腑五项（非明题五官）；荀子天官、甲乙、长短经两语境、陈氏共25项分类记录，严格共同鼻目耳，有限口相关键再加一。补医籍人中区域/水沟点名及后世词源数字旁证，不裁鼻人中断句。226–227 CI #488通过。",
+  "last_completed_work_unit": "230–231 复见文渊阁849册21幅；秦校照胆S-339物理37检索层人中保寿官、中一作眉，集成473册139幅未校配页相应异文；铁关刀同一数字入口耳日口鼻眉与口鼻耳目人中两名单。七门五语境分为相秘决数目对应及长短经、照胆两见证、铁关刀具名2+2+2+1候选，关/阙/鬥、年寿/年脊、一庭保留；不认定七窍等价。6条官名及5条七门见证入库，目标高清图失败。228–229 CI #489成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -370,7 +370,9 @@
     "S-537 2007论文引用2001钱杭本页136作頤，未取原论文印34或钱杭原页，校改根据待证；秦校1926/1929两藏件仅书目区别，未核实际刊记。",
     "长短经察相数字五官有人中，六府兩行上等候选原字及夹注范围、恒山異文待原页；199鼻人中断句不据此强行裁定。",
     "文渊阁849册21幅本轮可辨人中五及夹注层，頰頥/顴頤/頤及兩行上细笔未定；宋刊及抄本目标夹注待高清原页。",
-    "五类名物语境中严格共同鼻目耳，口相关键非区域等价；《五行大义》鼻人中断句仍待各本，不从名单补齐。"
+    "五类名物语境中严格共同鼻目耳，口相关键非区域等价；《五行大义》鼻人中断句仍待各本，不从名单补齐。",
+    "照胆秦校物理37检索层人中保寿官、中一作眉，与集成139幅未校配页相容；须高清核异文的版面层、原字和作用范围，不据此定具体改订年代。",
+    "七门相秘决仅数目对应；长短经、照胆及铁关刀具名候选，关/阙/鬥、年寿/年脊/一庭保留，七窍与七星逐项关系未证。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -641,7 +643,9 @@
     "research/RESEARCH-NOTE-226-WUXING-DAYI-HEAD-CHIN-WITNESS-LAYERS-AND-XU-EDITION-LOCATORS.md",
     "research/RESEARCH-NOTE-227-CHANGDUANJING-FIVE-OFFICERS-AND-EARLY-NUMBERED-REGION-LISTS.md",
     "research/RESEARCH-NOTE-228-CHANGDUANJING-FIVE-OFFICERS-ANNOTATION-PAGE-ANCHOR.md",
-    "research/RESEARCH-NOTE-229-FIVE-OFFICERS-FUNCTIONS-AND-RENZHONG-LEXICAL-SCOPE.md"
+    "research/RESEARCH-NOTE-229-FIVE-OFFICERS-FUNCTIONS-AND-RENZHONG-LEXICAL-SCOPE.md",
+    "research/RESEARCH-NOTE-230-ZHAODAN-BAOSHOU-VARIANT-AND-TIEGUANDAO-PARALLEL-LISTS.md",
+    "research/RESEARCH-NOTE-231-SEVEN-GATES-NAMED-REGIONS-AND-NUMERICAL-CORRESPONDENCE.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -669,7 +673,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。228–229取得长短经五官夹注书影及同篇五项配属、五官功能义与人中词义分层；早本、高清疑字和完整陈氏原件仍待。",
+    "WP-002P": "进行中。230–231增加照胆保寿官异读与铁关刀同书名单、七门数目及具名语境索引；早本原页及完整陈氏底本未恢复。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

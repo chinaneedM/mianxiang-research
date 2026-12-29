@@ -100,3 +100,6 @@ jobs:
 
       - name: Verify historical five-official context extension
         run: python research/verify_five_official_context_extension.py
+
+      - name: Verify historical official-name variants and seven-gate witnesses
+        run: python research/verify_historical_official_and_gate_witnesses.py

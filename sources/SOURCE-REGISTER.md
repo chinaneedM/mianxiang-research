@@ -2606,6 +2606,8 @@ S-304 所用同一文件 NLC511-027032013020028-15178。核[分册说明](<https
 
 2026-12-29 · 175 核下卷《五聲》[74](<https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/NLC416-13jh001258-42764_照膽經.pdf/page74-500px-NLC416-13jh001258-42764_照膽經.pdf.jpg>)、[75](<https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/NLC416-13jh001258-42764_照膽經.pdf/page75-500px-NLC416-13jh001258-42764_照膽經.pdf.jpg>)、[76](<https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/NLC416-13jh001258-42764_照膽經.pdf/page76-500px-NLC416-13jh001258-42764_照膽經.pdf.jpg>)、[77](<https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/NLC416-13jh001258-42764_照膽經.pdf/page77-330px-NLC416-13jh001258-42764_照膽經.pdf.jpg>)，印三六至三九。77 仅用 330 像素宽页读结构，不据它校定封号。76 得火形续有比和、百里及夏月。该[扫描件的检索入口](<https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC416-13jh001258-42764_照膽經.pdf#page=75>)当次 1120、1122 行重出木生火等字，须依影页。
 
+续230–231：物理37印35搜索文字见五官六府及七门正、人中保寿官、中一作眉、两颐上；本轮截图和缩图均失败。详S-543，与S-150幅139配页分层。
+
 ## S-340｜《太乙照神经》第二册《杂论》三篇及《总论篇》
 
 [CADAL02119799 第二册](<https://commons.wikimedia.org/wiki/File:CADAL02119799_太乙照神經（二）.djvu>)，122 幅，文件著录清刘学诚辑。实见第 [4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page4-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page6-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>) 幅目录、卷二题，第 [107](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page107-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[108](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page108-330px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[109](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page109-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[110](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page110-250px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[111](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page111-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[112](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page112-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[113](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page113-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[114](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page114-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>) 幅自《神气论》《动静论》至《何知歌》换题处。参[识典卷二](<https://www.shidianguji.com/zh/book/CADAL02119798/chapter/1lmcq90f5czle>)提取行 303–316。识典全书入口编号尾数 798，所读第二册影像编号尾数 799。未定刊年，未据辑者名推为各篇作者。见 146。
@@ -3128,6 +3130,8 @@ CiNii Books [横滨国立大学 BB00728035](<https://ci.nii.ac.jp/ncid/BB0072803
 
 续228：本轮从[第21幅配页](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0849冊.djvu/21)实际图像链接成功复见[书影](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/文淵閣四庫全書_0849冊.djvu/page21-3840px-文淵閣四庫全書_0849冊.djvu.jpg>)，显示约696×976，书脚849–16。下半左版五官六府大字，双行小注可辨人中五；配页L129–136頰頥、兩行上等细笔待高清。[第22](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0849冊.djvu/22)、[第24](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0849冊.djvu/24)配页本轮可读，图像点击失败；24配页L112–117为五项季节脏腑配属，186既有图像另存。不重复计独立藏件，不把未校配页充原页。
 
+续230–231：[849册21幅配页](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0849冊.djvu/21)本轮复见相同图像及L129–135，七门原录两姦门、两闕门、两命门、一庭中；小字仍未最终定本。[22幅配页](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0849冊.djvu/22)L104–105续三才日月、三停，图像点击失败。图像同件不重复计原本。
+
 ## S-460｜抄本《长短经》07007 第一册
 
 [NCL-07007_01 著录](<https://commons.wikimedia.org/wiki/File:NCL-07007_01_長短經.pdf>)，索书号 7007，著录全四册。实图 [26](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/NCL-07007_01_長短經.pdf/page26-1280px-NCL-07007_01_長短經.pdf.jpg>)、[27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/NCL-07007_01_長短經.pdf/page27-960px-NCL-07007_01_長短經.pdf.jpg>)，26 吴王濞事下小字，27 右版大字骨法、容色，双行小字四季至管辂事，俱起、无宅、流魄。未据索书号推测抄年。见 186。
@@ -3272,11 +3276,15 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 
 续199：本轮实见PDF物理9、印560原图，明确以卷三论配藏府说明五官五候并区分引文与作者释读。印555中另有卷五指称，与S-469原图不合，以卷三实际篇定位为准。见199。
 
+续231：正式论文2022印555的数字文字层提出七门是否为七窍的候选解释，非古籍明确等名；与具名七门诸文对读，不据此建立现代坐标。
+
 ## S-493｜五行大义卷五左慈相决、相秘决引文数字对读
 
 [京都大学卷五](<https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_05_g.html>)、[识典CADAL02094362](https://www.shidianguji.com/zh/book/CADAL02094362/chapter/1meo7mxtrv31v)、[识典佚存叢書](https://www.shidianguji.com/zh/book/NGJ89241200000497723703/chapter/1lqy6kx96gppu)、[识典CADAL01025957](https://www.shidianguji.com/book/CADAL01025957/chapter/1l3dfsii1g3s4)。京都读颐、六律；另有头、观相秘决等读。未取这些本子的目标原图，不按入口数计版本。见196。S-469第一册物理115提取见论人配五行起段，116–117目标截图失败。
 
 续226：[识典AMNL0019卷五](https://www.shidianguji.com/zh/book/AMNL0019/chapter/1m9z0i69aicz2) L75出现长段重复及目标引文缺漏，不作头／颐的独立见证；S-469物理116的搜索提取也有重漏。本轮目标图未获。
+
+续231：[京都卷五L66](https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_05_g.html)明确七门配七星，未逐项列门名；与S-459和S-543具名七门分开，未得早本卷五图。
 
 ## S-494｜商务印书馆《五行大义（二）》卷五目标页
 
@@ -3485,6 +3493,14 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-542｜人中名义的后出汇编与格物讨论
 
 [格致镜原四库卷十一数字文](https://zh.wikisource.org/zh-hans/格致镜原_(四库全书本)/卷011)引逸雅立人、七修类稿天地与九窍释义；[文渊阁1031册146配页](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1031冊.djvu/146)检索可见，直接展开失败。[几暇格物编数字文](https://ctext.org/wiki.pl?chapter=531867&if=gb)170–171讨论多种名义。引书、后出解释与身体实证分层；不采录动物形态主张为现代事实，不取图或定词源。见229。
+
+## S-543｜《照胆经》五官六府、七门正的特定页文字旁证
+
+[S-339/405同件PDF物理37](<https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC416-13jh001258-42764_照膽經.pdf#page=37>)印35的搜索提取见人中保寿官、中一作眉、两眉上、两颐上及眉头两关门、年寿一庭中；本轮整PDF仅得82页元数据无可读正文，物理37截图及960/500缩图失败。[集成卷645](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第645卷)及[473册139幅配页](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/139) L164–174保留人中一作眉、鬥门、年脊及两颧上；配页未校对，图像点击失败。仅特定篇章数字定位，不新增古本数量、原页或文件散列。见230–231。
+
+## S-544｜《神相铁关刀》五官、六府及七门的不同篇数字录文
+
+[维基全文](https://zh.wikisource.org/zh-hant/神相鐵關刀)相面秘诀耳日口鼻眉、五官大府口鼻耳目人中；[Ctext卷四](https://ctext.org/wiki.pl?chapter=440418&if=en)搜索条97–104六府两上、两府辅角、两颧衡上，七门二议及一庭。Ctext直接展开失败。[原文白话页面](https://libokang.com/zh-hant/classics/mianxiang/the-iron-gate-blade-of-divine-physiognomy/)保留两上但译释为额上左右两处，释译不算古籍正文。与S-120/512同题数字入口及S-026/137既有秦校扫描见证分层。本轮S-026全PDF只取122页元数据，目标物理页未定位；不算已核1925本目标正文。见230–231。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
