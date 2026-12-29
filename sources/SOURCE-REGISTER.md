@@ -244,6 +244,8 @@
 - 内容：引《灵台秘诀》六府定义：上二府自辅角至天仓，中二府自命门至虎耳，下二府自腮骨至地阁；另载三才额、鼻、颏及三停发际至眉、眉至准头、准头至地阁。
 - 用途：作为传统相书比较材料，不替代《公笃相法》自己的边界。
 
+续198：[卷632](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第632卷)数字录文416–426行五岳、目河口淮；479行下二府本轮作肩骨（旧登记腮骨不静默改为原字），485行并列两种面部范围，504行另有身三停。原图待核。
+
 ## S-022｜《鬼谷子神奇相法全书》六府与三停转录
 
 - URL: https://www.cafengshuinet.com/m/show_detail.php?id=1162
@@ -2434,6 +2436,8 @@ CiNii [BA7470040X](<https://ci.nii.ac.jp/ncid/BA7470040X>)、[BD0510622X](<https
 
 本次另复用 S-158 秦慎安校勘本原图，[物理 2](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=2>)题字，[17–18](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=17>)四民、贫贱与寿夭，[33](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=33>)外男，[40–42](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=40>)三辅学堂，[57](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=57>)家舍。印页随卷另起，与西安抄本页码各记。
 
+续198：[四库卷二](https://zh.wikisource.org/zh-hant/太清神鑑_(四庫全書本)/卷2)第128–131行五岳、四渎、五官六府，目淮口河、頷/顴、目上/辅角/颧骨；S-158秦校物理38印16的提取有頰及輔頰，截图失败。见198。
+
 ## S-320｜四库本《太清神鉴》卷一《袖里金》夹注及卷二《杂说》三篇
 
 [CADAL06056491 卷一至三](<https://commons.wikimedia.org/wiki/File:CADAL06056491_太清神鑑·卷一~卷三.djvu>)，153 幅。实见卷一第 [24](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page24-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>) 幅及卷二第 [47](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page47-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[48](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page48-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[49](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page49-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[50](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page50-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[51](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page51-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>) 幅。卷二第一叶正背、第二叶正背、第三叶正。50 有「已上三篇」双行小注，51 续《金书宝印》五露问答。与 S-157 的卷四至六分开定位。见 140。
@@ -3094,6 +3098,8 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 
 续核194：同一第一册 [物理34](<https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC416-06jh007392-1892_五行大義_第1卷.pdf#page=34>)、[35](<https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC416-06jh007392-1892_五行大義_第1卷.pdf#page=35>)、[36](<https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC416-06jh007392-1892_五行大義_第1卷.pdf#page=36>)，本轮实见印25–27。第35页四季十八日与季夏六月分用，35–36跨页休王五组，36解释所畏、所尅。未另计扫描版本，未获字节指纹。
 
+续199：本轮实见同一[NLC第一册物理64](<https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC416-06jh007392-1892_五行大義_第1卷.pdf#page=64>)卷三印五五，左侧见此名五官、相書亦名五候、以鼻人中為一官、主心、餘並同，图像鼻字不同于检索提取真人中。物理65截图失败，后续诸说据S-500数字正文。未另计原刻或新指纹。
+
 ## S-470｜孙殿起《贩书偶记》所录石楷《燕山集》
 
 [卷十至十二文件](<https://commons.wikimedia.org/wiki/File:SSID-13358347_販書偶記_卷10-12.pdf>) 著录借闲居、1936 年。[第 10 幅原图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/SSID-13358347_販書偶記_卷10-12.pdf/page10-500px-SSID-13358347_販書偶記_卷10-12.pdf.jpg>)，《乾元秘旨》下、《子平真诠》上。可核书名、五卷、暨阳石楷和康熙辛丑刊。见 187。
@@ -3190,6 +3196,8 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 
 续197：复见物理1、3（印552、554）原图，当前PDF文字层31、33行作鍾武隷，206–211行作頤、六律，故撤回196「鍾武謙」差异的肯定结论，本轮提取未重现头、八卦异常。印564注8–9文字层1098–1101明确报告底本觀相秘決、頭，作者据诸本改相秘決、頤；注11记眼口四渎互换。印556及564目标截图仍失败，注释只核文字层。未改历史引文，见197。
 
+续199：本轮实见PDF物理9、印560原图，明确以卷三论配藏府说明五官五候并区分引文与作者释读。印555中另有卷五指称，与S-469原图不合，以卷三实际篇定位为准。见199。
+
 ## S-493｜五行大义卷五左慈相决、相秘决引文数字对读
 
 [京都大学卷五](<https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_05_g.html>)、[识典CADAL02094362](https://www.shidianguji.com/zh/book/CADAL02094362/chapter/1meo7mxtrv31v)、[识典佚存叢書](https://www.shidianguji.com/zh/book/NGJ89241200000497723703/chapter/1lqy6kx96gppu)、[识典CADAL01025957](https://www.shidianguji.com/book/CADAL01025957/chapter/1l3dfsii1g3s4)。京都读颐、六律；另有头、观相秘决等读。未取这些本子的目标原图，不按入口数计版本。见196。S-469第一册物理115提取见论人配五行起段，116–117目标截图失败。
@@ -3205,6 +3213,22 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 ## S-496｜《五行大义》日藏多版本书目对照
 
 NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%E4%BA%94%E8%A1%8C%E5%A4%A7%E7%BE%A95%E5%8D%B7%22&size=20)所见1799跋、1804序、1882重刊佚存丛书、1699存3卷；[1804序本](https://ndlsearch.ndl.go.jp/books/R100000136-I1970304959817557037)、[1699存3卷](https://ndlsearch.ndl.go.jp/books/R100000136-I1971430859771675418)、[1899序武进盛氏重雕本](https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484886370830)，后者封面里著录光绪丁酉（1897）依日本佚存叢書本重雕，区分序年与刊记。仅书目，不算实见正文。见197。
+
+## S-497｜《月波洞中记》河岳普通录文与四库本数字异文
+
+[普通维基卷上](https://zh.wikisource.org/wiki/月波洞中記/卷上)、[Ctext卷上](https://ctext.org/wiki.pl?chapter=300687&if=en)河岳均作順為恆嶽；S-425[四库全览](https://zh.wikisource.org/zh-hant/月波洞中記_(四庫全書本)/全覽)作頥，余五岳及四渎对应同。本轮S-425幅17、18图像请求失败，页次为候选。数字异文不当独立原刻；见198。
+
+## S-498｜《神相全编》与《太清神鉴》分篇数字旁证
+
+[识典SDZJ0174四渎](https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfinb0bae)目河口淮；[HY1392六府论法](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90w1l6jyn8)下二府肩骨至地阁；[SDZJ0174十观](https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfcez9icm)三停原词及上停长少年忙、下停长老吉祥；[CSSG068卷一网页](https://www.shidianguji.com/zh/book/CSSG068/chapter/1kxrl92qnfghe)载五岳、四渎、六府等，对应S-319四库卷二128–134行。网页篇次与卷端分存，不能按同题认原图。见198。
+
+## S-499｜《针灸甲乙经》卷一五脏六腑官数字录文
+
+[维基文库卷01](https://zh.wikisource.org/wiki/針灸甲乙經/卷01)五脏六腑官第四；五官鼻、目、口唇、舌、耳与五脏旧配属。仅历史术语对照，不当作现代医学或临床证据。未见本轮原书图。见199。
+
+## S-500｜《五行大义》卷三论配藏府的平行数字录文
+
+[京都大学卷三](https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_03_g.html)第31行，五官五候、鼻人中及脾心肺各有异说；[识典CADAL01025957](https://www.shidianguji.com/zh/book/CADAL01025957/chapter/1l3dfs96mwbhy)标点作鼻、人中；[CZBZZ173卷三](https://www.shidianguji.com/zh/book/CZBZZ173/chapter/1kxs2rz09q78b)不分。与S-469物理64本轮原图及65未取图分级。见199。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

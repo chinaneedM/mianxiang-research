@@ -58,3 +58,6 @@ jobs:
 
       - name: Verify early five-relation textual comparison
         run: python research/verify_early_relation_terms.py
+
+      - name: Verify historical region mappings
+        run: python research/verify_historical_region_mappings.py

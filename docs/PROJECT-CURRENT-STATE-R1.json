@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "197 重核佐藤实2022论文印552、554原图及印564注8–9文字，确认观相秘决→相秘决、头→颐为作者校改；纠正196钟武謙及本轮提取差异的肯定表述。新增NDL 1699元禄本pid14488304正式公开目录，1799、1804、1882、1899候选分列。196 Actions #472成功；旧刊原图仍未取。",
-    "next_work_package": "WP-002P：继续五岳四渎、三停六府、五官五候的跨书原义研究。\n1. 核月波洞中记河岳、太清神鉴、神相全编相应篇，分别记录頥/順、頷、頦与眼口四渎倒置，六府及三停不同空间层。\n2. 核五行大义卷三论配藏府原页及甲乙经五官与相书五候，区分鼻人中、其他脏腑对应和后世官名；核1699旧刊图像及卷五校记仍未决。\n3. 继续五行精纪、S-001、燕山初集和四库卷108原页取证；若图像仍不可得，保持证据等级。"
+    "summary": "198–199 完成五岳五段25项、四渎三段12项数字结构对读，目口河淮互换；六府骨名与跨度、三停区域与全身分层。实见S-469卷三物理64印55及佐藤论文印560，五官/五候、鼻人中及不同脏腑配属分层；37项表和核验入库。197 Actions #473成功。卷五旧刊及补遗原页仍受限。",
+    "next_work_package": "WP-002P：继续相术核心术语与前代文献源流。\n1. 优先复核S-425河岳頥/順原图、S-158物理38与S-320卷二五岳六府原图、S-021六府论肩/腮及三停口诀相反字句；取得版次页锚后再考虑图示。另核S-469物理65和《甲乙经》底本，五候鼻人中主宾和五官名单保留竞争解释。\n2. 追取NDL特2-1453分册清单与卷五原图，核引书题名、颐/头/顶、六律及卷二休王解释；续查五行精纪物理105木休/囚。\n3. 继续恢复S-001 311、313–314、234、卷一五官六府；并查燕山初集305-0297、四库卷108。未取原图保持等级，不把数字结构核验作历史规则效验。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "197 重核佐藤实2022论文印552、554原图及印564注8–9文字，确认观相秘决→相秘决、头→颐为作者校改；纠正196钟武謙及本轮提取差异的肯定表述。新增NDL 1699元禄本pid14488304正式公开目录，1799、1804、1882、1899候选分列。196 Actions #472成功；旧刊原图仍未取。",
+  "last_completed_work_unit": "198–199 完成五岳五段25项、四渎三段12项数字结构对读，目口河淮互换；六府骨名与跨度、三停区域与全身分层。实见S-469卷三物理64印55及佐藤论文印560，五官/五候、鼻人中及不同脏腑配属分层；37项表和核验入库。197 Actions #473成功。卷五旧刊及补遗原页仍受限。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -342,7 +342,9 @@
     "S-469五行大义印27所畏为死、所尅为囚与表列在固定当王主语读法下10格不合；原书异本与主语转换、传抄颠倒的竞争解释待证。",
     "五行精纪长夏木休/木囚数字异文，NLC抄本第一册物理105提取文字作囚，原图访问失败；保留原读。",
     "五行大义卷五左慈相决及相秘决五岳配置、颐/头/顶、权、六律原页待核；佐藤实2022印554原图与数字提取有实质差异，印564校记目标图未取，作者归属须独立证据。",
-    "197 新增NDL元禄12本特2-1453、pid14488304及父pid14486667，正式目录公开但阅读器/manifest不可取；1799、1804、1882、1899各本具体原页待核。"
+    "197 新增NDL元禄12本特2-1453、pid14488304及父pid14486667，正式目录公开但阅读器/manifest不可取；1799、1804、1882、1899各本具体原页待核。",
+    "四库月波河岳頥/普通录文順；太清秦校38提取頰/四库顴、輔頰/輔角；六府肩骨/腮骨与三停口诀相反，原图待核。",
+    "S-469物理64原图已证鼻人中、五候；其断句、同鼻肺位置关系及物理65诸说原图待核。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -581,7 +583,9 @@
     "research/RESEARCH-NOTE-194-EARLY-FIVE-RELATIONS-AND-REVERSED-CLAUSE-IN-WUXING-DAYI.md",
     "research/RESEARCH-NOTE-195-CHANGXIA-MU-QIU-AND-MU-XIU-IN-WUXING-JINGJI.md",
     "research/RESEARCH-NOTE-196-EARLY-FIVE-PEAKS-SIX-FU-AND-SATO-READING-LAYERS.md",
-    "research/RESEARCH-NOTE-197-SATO-EMENDATIONS-AND-GENROKU-EDITION-CATALOG.md"
+    "research/RESEARCH-NOTE-197-SATO-EMENDATIONS-AND-GENROKU-EDITION-CATALOG.md",
+    "research/RESEARCH-NOTE-198-FIVE-PEAKS-FOUR-RIVERS-AND-REGION-SCHEME-VARIANTS.md",
+    "research/RESEARCH-NOTE-199-FIVE-OFFICERS-FIVE-OBSERVATIONS-AND-ORGAN-CORRESPONDENCE.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -609,7 +613,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-001至039分题；196–197早期相书引文及主动校改已分层；元禄本官方目录已取，古籍卷五原页未取。",
+    "WP-002P": "进行中。GCA-001至039分题；197–199校改、1699馆目、五岳四渎六府三停、五官五候及直接卷三图像分层；关键原刻及公笃补遗待取。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
