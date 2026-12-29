@@ -7,9 +7,9 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 TABLE = BASE / 'HISTORICAL-TERM-CONTEXTS-R1.csv'
 HEADER = '编号 检索词 来源 作品与篇章 版本或文本年代 幅页定位 层次 短句或词组 句法或结构 本处释读 异读及限制 对读编号 札记'.split()
-GROUPS = {'X': 17, 'Q': 5, 'H': 3, 'L': 7, 'J': 4, 'S': 3, 'F': 6, 'B': 3}
+GROUPS = {'X': 17, 'Q': 5, 'H': 3, 'L': 7, 'J': 4, 'S': 3, 'F': 6, 'B': 3, 'M': 5}
 TERMS = {'X': '相', 'Q': '亲情', 'H': '寒', 'L': '露', 'J': '六害',
-         'S': '山林', 'F': '分', 'B': '部位'}
+         'S': '山林', 'F': '分', 'B': '部位', 'M': '数学'}
 
 def need(condition, label):
     if not condition:
@@ -79,6 +79,11 @@ def verify(table=TABLE):
     for key, src in zip(('B01', 'B02', 'B03'), ('S-336', 'S-160', 'S-356')):
         need(db[key]['来源'] == src and db[key]['短句或词组'] == '均部位三百六十而又六',
              key + ' 部位总数或版本误置')
+    math_layers = {'M01': '目录定义', 'M02': '目录分类', 'M03': '术语史研究', 'M04': '作者自述数字旁证', 'M05': '运算话语对照'}
+    math_sources = {'M01': 'S-485', 'M02': 'S-485', 'M03': 'S-487', 'M04': 'S-488', 'M05': 'S-488'}
+    for key, layer in math_layers.items():
+        need(db[key]['层次'] == layer and db[key]['来源'] == math_sources[key], key + ' 数学语境证据层次错置')
+    need(db['M05']['短句或词组'] == '加减乘除' and '短句未出现数学二字' in db['M05']['异读及限制'], '运算话语不得充作数学原词证据')
     return db
 
 def main():

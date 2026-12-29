@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "190–192 已以数字旁证核补遗第五三色六条、五形顺位及六条反有利益分支；区分原书页锚与本轮未读原页。234、240–241、326–338 宾主及简化假设反证入表，早期五行标签另核。日本公文书馆2022公告第66页直核燕山初集305-0297；1721、1795刊本与江户写本分列。上一批186–189 Actions通过。",
-    "next_work_package": "WP-002P 继续核准头、气色与早期书源。\n1. 优先恢复 S-001 311、313–314、234 原页；校六条及五形总说字词、棺财/棺材。若不能恢复，维持数字证据等级并转独立取证。\n2. 按 305-0297 取得《燕山初集》官方详细馆目与原书图；核卷一五形生克、卷二气色及卷五起年。对渔古山房、乾隆乙卯候选独立查证。\n3. 追查陈氏数学的实际语义及前代旺相休囚死、火烧中堂语源，区分同一术语的主体、观察时间、推论方向。阶段验收后自动衔接。"
+    "summary": "193 已核清代四库术数类数学的数字录文与晚清学科名词研究，陈氏医学数学丹经并列及运算话语分层；术语表增加M01–M05。190–192 Actions #469 成功。四库原页与S-001补遗原页访问受限，燕山馆号已证、正文未证。",
+    "next_work_package": "WP-002P 继续核准头、气色与早期书源。\n1. 优先恢复 S-001 311、313–314、234 及数学、变通秘法相关原页；校六条及五形总说、财/材、标点与语境。若原页仍不可取，维持数字证据等级。\n2. 按 305-0297 取得燕山初集官方详细馆目与原书图；核卷一五形生克、卷二气色及卷五起年。对渔古山房、乾隆乙卯候选独立查证。\n3. 四库卷108目标页截图与原名词表后补；继续追查旺相休囚死、火烧中堂语源，区分主体、时间、推论方向、量纲与证据层。阶段验收后自动衔接。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "190–192 已以数字旁证核补遗第五三色六条、五形顺位及六条反有利益分支；区分原书页锚与本轮未读原页。234、240–241、326–338 宾主及简化假设反证入表，早期五行标签另核。日本公文书馆2022公告第66页直核燕山初集305-0297；1721、1795刊本与江户写本分列。上一批186–189 Actions通过。",
+  "last_completed_work_unit": "193 已核清代四库术数类数学的数字录文与晚清学科名词研究，陈氏医学数学丹经并列及运算话语分层；术语表增加M01–M05。190–192 Actions #469 成功。四库原页与S-001补遗原页访问受限，燕山馆号已证、正文未证。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -337,7 +337,8 @@
     "燕山集卷五首年辛亥须原本，王氏鉴是否即王氏风鉴，兰陵集、相法须知、相法捷要的相书题叶及卷端未定。",
     "准头 249「两倍童之」疑重，棺财运两处与补遗发棺材运的比较、反例先决条件与结果时限待核。",
     "补遗第五原页本轮无法读取或物化；六条数字旁证与五形顺序已核，S-001 311、313–314 的分行疑字、财/材及五形与六条组合范围待高清原页。",
-    "日本国立公文书馆2022公告第66页列燕山初集305-0297；当前官方详细目录、写本卷端、卷五起年、1721渔古山房与1795乾隆本原书仍待证。"
+    "日本国立公文书馆2022公告第66页列燕山初集305-0297；当前官方详细目录、写本卷端、卷五起年、1721渔古山房与1795乾隆本原书仍待证。",
+    "四库卷108数学定义数字录文已核、目标页图像访问失败；清末数学名词表原件未读，陈氏数学的局部词义及全书同异、直接承袭来源仍待原页与上下文审查。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -571,7 +572,8 @@
     "research/RESEARCH-NOTE-189-TWO-READINGS-OF-THE-EXCEPTION-AT-BAOQUE.md",
     "research/RESEARCH-NOTE-190-SIX-FIRE-COLOR-CLAUSES-AND-FIVE-FORMS.md",
     "research/RESEARCH-NOTE-191-FIRE-EARTH-RELATIONS-AND-THE-SCOPE-OF-WO.md",
-    "research/RESEARCH-NOTE-192-YANSHAN-CHUJI-ARCHIVE-CALL-NUMBER-AND-EDITION-LEADS.md"
+    "research/RESEARCH-NOTE-192-YANSHAN-CHUJI-ARCHIVE-CALL-NUMBER-AND-EDITION-LEADS.md",
+    "research/RESEARCH-NOTE-193-HISTORICAL-SHU-XUE-AND-ARITHMETIC-CLAIMS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -599,7 +601,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-001 至 039 分题复核；补遗第五数字结构、三章宾主、燕山初集官方馆号已核；原页接口受限及早本正文仍待查。",
+    "WP-002P": "进行中。GCA-001至039分题复核；补遗第五、三章宾主、燕山初集官方馆号及数学历史语义已分层记录；S-001及四库原页与早本正文待取。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
