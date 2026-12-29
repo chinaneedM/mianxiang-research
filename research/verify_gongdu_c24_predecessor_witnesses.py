@@ -30,7 +30,7 @@ def verify():
     assert all(m[18][k]=="-" for k in fields)
     w=read("GONGDU-C24-PREDECESSOR-NAME-WITNESSES-R1.csv")
     assert [r["编号"] for r in w]==[f"E{i:02d}" for i in range(1,16)]
-    assert len({r["考正条号"] for r in w})==12
+    assert len({r["考正条号"] for r in w})==13
     assert {r["考正条号"] for r in w}<={r["条号"] for r in old}
     assert [r["证据性质"] for r in w if r["考正条号"]=="C19"]==["旧赋词组","旧注报告的竞争释义","旧注竞争解释"]
     assert w[1]["证据性质"]=="既有词组" and "两眉" in w[1]["限制"]
