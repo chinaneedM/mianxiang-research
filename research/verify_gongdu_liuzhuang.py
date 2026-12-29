@@ -2,6 +2,7 @@
 import csv
 from pathlib import Path
 import sys
+import xml.etree.ElementTree as ET
 
 FILE = Path(__file__).with_name("GONGDU-LIUZHUANG-RED-GROUPS-R1.csv")
 FIELDS = "编号 红字页 批语页 题眼简记 光绪款二册 秦校本 大达本 旧本对读 陈本分层 检索词".split()
@@ -56,7 +57,27 @@ def check(rows):
     return rows
 
 
+def check_figure(root):
+    """Compare both sets of conditions in each row of the L39 reading diagram."""
+    expected = [
+        ["扫叶山房", "S-385   二册 93", "四肢", "乾", "一年", "四肢", "潤", "二年"],
+        ["秦慎安校本", "S-189   145", "四肢", "乾", "一年", "四肢", "闊", "二年"],
+        ["大达本", "S-102   71", "四肢", "乾枯", "一年", "四肢", "潤", "一年"],
+        ["陈本 · 红字诀文", "S-001   101", "四肢", "干", "一年", "四肢", "润", "二年"],
+        ["陈本 · 黑字批语", "S-001   101", "手足", "干枯", "未列", "手足", "润泽", "未列"],
+    ]
+    svg = "{http://www.w3.org/2000/svg}"
+    groups = root.findall(svg + "g")
+    if [group.get("id") for group in groups] != [f"w{i}" for i in range(1, 6)]:
+        raise ValueError("L39 missing or reordered witness")
+    for group, target in zip(groups, expected):
+        if [t.text for t in group.findall(svg + "text")] != target:
+            raise ValueError("L39 " + group.get("id"))
+
+
 def verify():
+    chart = FILE.parent.parent / "assets/research/liuzhuang-limbs-text-and-time-r1.svg"
+    check_figure(ET.parse(chart).getroot())
     with FILE.open(encoding="utf-8", newline="") as f:
         return check(list(csv.DictReader(f)))
 

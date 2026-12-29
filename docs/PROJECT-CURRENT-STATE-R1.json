@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "156–158 已按陈本 97–102 逐组对读三种旧本，45 组有页码与可检索简记。GCA-032 拆眼黑、神黑及拟改神浮，GCA-033 旧本已有朝上及女条主寿。12 次误改检查通过。151–155 Actions 459 通过。",
-    "next_work_package": "WP-002P 续核不同书名下的相同文句及归属。\n\n1. 追查承浆、四肢和声音的观察部位及期限。复核同年不同山房的版式，比较正文、夹注、批评。\n2. 核《气色论》一行和袁天纲题下七色引语的起止及异文。复核陈本卷五所述袁珙生平，检查姚广孝墓志原页、续文及不同荐主。\n3. 阶段对读完成后接下一组待查争议，保留支撑和反例，逐次复核远端。"
+    "summary": "159–162 核两家光绪款三处行款，校四肢闊潤及一、二年。校读图五次误改均拦截。卷六复核亶中，卷十二带煞。七色句有一行引语及袁天纲题下近文。袁珙墓志核至实图 795–797，引荐与答话异说分列。156–158 Actions 460 通过。",
+    "next_work_package": "WP-002P 续查六气法及十种声音。\n\n1. 对照《太乙照神经》同段引名、前后篇和图版。追踪声乾、声断与韵的平行用例。\n2. 对读卷六与卷十二十类声音，逐项核 50 处形音关系，检验五行的方向能否解释增减。只复核文本结构，不给人计分。\n3. 比对同书其他五行表，检验通用解释是否有反例。交叉链接，复核自动检查和远端回读。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "156–158 已按陈本 97–102 逐组对读三种旧本，45 组有页码与可检索简记。GCA-032 拆眼黑、神黑及拟改神浮，GCA-033 旧本已有朝上及女条主寿。12 次误改检查通过。151–155 Actions 459 通过。",
+  "last_completed_work_unit": "159–162 核两家光绪款三处行款，校四肢闊潤及一、二年。校读图五次误改均拦截。卷六复核亶中，卷十二带煞。七色句有一行引语及袁天纲题下近文。袁珙墓志核至实图 795–797，引荐与答话异说分列。156–158 Actions 460 通过。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -323,7 +323,8 @@
     "145–147 问答背削肩下字及陈本相、擡、推仍待原刻。S-341 旧图初刊、卷三和 1792 刊记要核同本。",
     "148–150 《非相》篇首有无人字的宋元本尚须原页。袁赋部位 366 的计数范围、原表及《全编》卷七订下字未决。历史术语的句法、指称和观察方式分层记录。",
     "151–155 王书与日本十图的直接关系、希夷篇撰者及陈氏另据本未定。太清八物书序不可径配。《稗编》已见四库录文，万历同卷原叶待查。",
-    "156–158 陈本 99 嘴后空字、神黑的成因、女条淫孤的文本出处、老来耳白唇下索与紫等仍待早本。四肢一、二年分校。"
+    "156–158 陈本 99 嘴后空字、神黑的成因、女条淫孤的文本出处、老来耳白唇下索与紫等仍待早本。四肢一、二年分校。",
+    "159–162 两家光绪款印次、声忽断与乾韵对应、一行七色引语终点、袁氏父子异事与荐主均未定。正文「言未上」暂存。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -523,7 +524,11 @@
     "research/RESEARCH-NOTE-155-CHENGHEZI-ASKING-AFTER-FORM-AND-GOOSE-WALK.md",
     "research/RESEARCH-NOTE-156-LIUZHUANG-45-RED-GROUPS-THREE-EDITIONS-AND-COMMENTARY.md",
     "research/RESEARCH-NOTE-157-LIUZHUANG-EYES-TEXT-AND-COMMENTARY-VARIANTS.md",
-    "research/RESEARCH-NOTE-158-LIFE-STAGES-EYEBROW-HAIR-AND-THE-RETURN-OF-EARLIER-READINGS.md"
+    "research/RESEARCH-NOTE-158-LIFE-STAGES-EYEBROW-HAIR-AND-THE-RETURN-OF-EARLIER-READINGS.md",
+    "research/RESEARCH-NOTE-159-LIUZHUANG-LIMBS-VOICE-AND-CHENGJIANG-IN-TWO-1889-PRINTS.md",
+    "research/RESEARCH-NOTE-160-YIXING-SEVEN-COLORS-YUAN-TIANGANG-SIX-QI-AND-QUOTATION-BOUNDARIES.md",
+    "research/RESEARCH-NOTE-161-YUAN-GONG-RECOMMENDERS-ITINERARY-AND-FATHER-SON-DIALOGUES.md",
+    "research/RESEARCH-NOTE-162-FOUR-LIMBS-AND-VOICE-WHAT-CHANGES-WITHIN-AN-UTTERANCE.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -551,7 +556,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。至 GCA-033。卷五 45 组可检索，转异文、归属及史传复核。",
+    "WP-002P": "进行中。至 GCA-035。四肢两句、三种声音时间参照已对读。续核五音五形的增减关系。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

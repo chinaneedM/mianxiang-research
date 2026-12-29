@@ -648,6 +648,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 续证　[《人象赋》卷叶复核](RESEARCH-NOTE-149-RENXIANG-FU-SPEAKER-SANCAI-AND-366-REGIONS.md)。篇内先子、余与陈敬宗后序相合，支持袁忠彻。三处同计 366，所计范围待查。
 
+2026-12-29 续证　[鄞、京与行在](RESEARCH-NOTE-161-YUAN-GONG-RECOMMENDERS-ITINERARY-AND-FATHER-SON-DIALOGUES.md)核姚署墓志实图 795–797。引荐者有金忠与姚广孝两说。仰山答者作忠彻，不能径移为父。
+
 ## 三十一、案例 GCA-027｜十字面与一部定论
 
 [逐图复查](RESEARCH-NOTE-136-XIANGLIHENGZHEN-TEN-FACE-TITLES-AND-SINGLE-PART-CLAIMS.md)。T 陈本 215–216 与 S-197 第二册 2–10 对上八名，陈列日月，天津本有王圆。H 底本未定。L 宽对形名不等于图义一致。C 第三册 35 容许有时据一部，也明禁拘泥。参看、给定权重、可复算是三个问题。E 无。
@@ -661,6 +663,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 [卷十和卷十三](RESEARCH-NOTE-138-YIXING-TEXTS-LI-CHUNFENG-AND-THE-WHITE-CRANE-PALM.md)。T 陈本 211、212、299。H S-308 相法目录有一行《杂相歌》，S-309 一行撰论。未见署名可确认为张遂的相法遗文。L 量手指与掌上排年月日时有别。C 增补、始创、留文分开。E 无。李淳风所增白鹤本待核。
 
 2026-12-29 续证　[《稗编》卷六十六](RESEARCH-NOTE-155-CHENGHEZI-ASKING-AFTER-FORM-AND-GOOSE-WALK.md)又见一行禅师之名。须分其所引语和全篇归署。
+
+2026-12-29 续证　[七色引语](RESEARCH-NOTE-160-YIXING-SEVEN-COLORS-YUAN-TIANGANG-SIX-QI-AND-QUOTATION-BOUNDARIES.md)确证相书有「一行禅师曰」所领一句。S-269 袁天纲题下亦见近文，未定张遂原著。
 
 ## 三十三、案例 GCA-029｜清宫进献与程度判断
 
@@ -676,6 +680,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 [篇文、按语和另卷评论](RESEARCH-NOTE-153-CHEN-TUAN-XINXIANG-TEXT-AND-GONGDU-REPORT.md)。T 陈本 78 称古人常言，213 称希夷开篇四字，92 实以心者貌之根起。H 陈抟赐号可核，今篇署名不能由此证实。L 《青箱》逐心生属所引谚语，陈弘谋从心生属按语，均不补入篇首。C 陈氏所举救命、全节、保名有自己的设问和反例，宜归入其解释。E 无。
 
+2026-12-29 续证　[明本赐号一段](RESEARCH-NOTE-159-LIUZHUANG-LIMBS-VOICE-AND-CHENGJIANG-IN-TWO-1889-PRINTS.md)可追溯太祖赐号说的一种相书来源，同页注文别写白云。
+
 ## 三十六、案例 GCA-032｜眼黑、神黑与神浮
 
 [《柳庄诀》45 组表](RESEARCH-NOTE-156-LIUZHUANG-45-RED-GROUPS-THREE-EDITIONS-AND-COMMENTARY.md) L21，[眼黑与神浮](RESEARCH-NOTE-157-LIUZHUANG-EYES-TEXT-AND-COMMENTARY-VARIANTS.md)。T 陈本 99 红字眼黑，黑字回述神黑再拟神浮。秦 143、大达 71、重庆 103 都有眼黑。H 所据本不明。L 眼部、神采、浮动不可合为同一观察。C 「颇验」与紧接着提出的疑问都要保留。E 无。主、十、百无一成须随本记录，未见计数。
@@ -683,3 +689,11 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 三十七、案例 GCA-033｜眉生毫和女老不落发
 
 [三条连续的陈批](RESEARCH-NOTE-158-LIFE-STAGES-EYEBROW-HAIR-AND-THE-RETURN-OF-EARLIER-READINGS.md)。T 陈本 99，光绪款二册 46、秦 143–144、大达 71。H 朝上与女条主寿在旧书已有，朝下及红字淫孤所据待查。L 条件改变，耳、唇分断或并断未决。C 陈批与所录相反而与旧本有合处，不宜概括为全盘否定或首创。E 无。
+
+## 三十八、案例 GCA-034｜无髯、四肢和期限
+
+[两家光绪款、秦本与大达本](RESEARCH-NOTE-159-LIUZHUANG-LIMBS-VOICE-AND-CHENGJIANG-IN-TWO-1889-PRINTS.md)，[四肢校读图](RESEARCH-NOTE-162-FOUR-LIMBS-AND-VOICE-WHAT-CHANGES-WITHIN-AN-UTTERANCE.md)。T 陈本 100 无髯又坑陷，与夹注所释部位、正文唇再紫和他书承浆深纹分列。101 润二年，大达润一年，秦闊二年。H 两种藏板款的行款合，板片未定。L 宽与润各需不同观察。C 「亦平常」及富说不确只在批语，不将红字年限补入。E 无。
+
+## 三十九、案例 GCA-035｜声忽断与乾韵
+
+[声音与旧注](RESEARCH-NOTE-159-LIUZHUANG-LIMBS-VOICE-AND-CHENGJIANG-IN-TWO-1889-PRINTS.md)，[声音的三种时间参照](RESEARCH-NOTE-162-FOUR-LIMBS-AND-VOICE-WHAT-CHANGES-WITHIN-AN-UTTERANCE.md)。T 陈本 102 前后各有声忽，旧本后句乾韵。H 所据旧本未明。L 一句之内未尽而断有 282 同书例，平日之变须另有参照。C 281 不聚有近文，单项不能区分。E 无。

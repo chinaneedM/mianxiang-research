@@ -32,6 +32,12 @@
 
 - 2026-12-29 · 156、158 对读　卷五 97–102《柳庄诀》，按红黑相接分 45 组。97、100、101 末三组批语在下页才开始，98 汗条批语跨到 99。100 放大见髟下冉，录髯。102 批鱼尾后另起公笃曰。只入索引与校记。
 
+- 2026-12-29 · S-001 续核（159）。物理 100 页首红字承浆无髯，黑字另论色。101 红字四肢干、润，黑字手足干枯、润泽。102 红字两「声忽」及黑字两「尚不为」。仅据本项目文件核字。
+
+- 2026-12-29 · S-001 续核（161）。《公笃相法》物理 9、102、214。102 篇末「公笃曰」放大复核「望」「任」两字，另两处只作同书语义对照。
+
+- 2026-12-29 · 162 续核　120–121 声音说尾声、亶中与换题。278–282 十类题目与首句，286 亶中。原字保留撕与嘶、燥与躁。102「声忽急燥」「声忽断」均对回黑字，101 四肢条校读图有批语另栏。
+
 ## S-002｜现代人群面部形态研究（待系统纳入）
 
 初步公开文献线索：
@@ -1033,6 +1039,8 @@
 
 - 2026-12-29 · 156、158 对读　[70](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=70>)、[71](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=71>)、[72](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=72>)。大达本印五八至六〇。71 唇紫，女老不落发主大寿，四肢乾枯、四肢潤下均读一年。
 
+- 2026-12-29 · S-102、S-189 续核（159）。大达本[第 71 幅](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=71>)印五九，放大「四肢乾枯」至「四肢潤」一栏，两个「年」字各在一横后。秦校本[第 145 幅](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=145>)印一二七，四肢乾、闊，分别为一、二年。均据页图。
+
 ## S-103｜光绪十五年《柳庄相法》相关本男女面痣图及卷下口诀
 
 - 扫描文件：NLC892-GBZX0301014460-272078《袁柳庄先生神相全编》二卷第一册。
@@ -1046,6 +1054,8 @@
 - 续核　[NLC892-GBZX0301014460-272079 第二册](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=19) 19 右内题署明柳莊袁忠徹秘傳。图像文件页署袁忠復撰，标天津圖書館。卷上一册 13 右实署袁忠復。卷内有异，见 080。内题、目录责任者与数字化标识分开。45–47 卷下《秘傳口訣》见 077、078。
 
 - 2026-12-29 · 156、158 对读　[45](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=45>)、[46](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=46>)、[47](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=47>)、[48](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=48>)。光绪十五年校经山房旭记款第二册。按卷下题和句首复核次序，45 左末「俱」接 46 右首。46 跨版心女老不落发句，47 四肢条，48 老少多睡至鱼尾。缩图不据以独定漫漶字。
+
+- 2026-12-29 · S-103 续核（159）。NLC892-GBZX0301014460-272078、272079《袁柳莊先生神相全編》第一册 [2](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf/page2-500px-NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf.jpg>)、[3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf/page3-500px-NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf.jpg>)、[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf/page4-500px-NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf.jpg>) 光绪十五年、校经山房旭记藏板、序题与总目。第二册 [46](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf/page46-500px-NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf.jpg>)、[47](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf/page47-500px-NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf.jpg>)、[48](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf/page48-500px-NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf.jpg>) 合摄，对 S-385 第二册 91–96。实见三处换栏、换叶位置。
 
 ## S-104｜复旦大学文史研究院段志强《看脸时代》
 
@@ -1470,6 +1480,8 @@
 
 - 2026-12-29 续验二册 43–44 悲容、醉愁与寿根注，73–74《金锁赋》面大眉寒与形彩。首册 132–134《总诀第三》屍字两见。实页及转录差异见 130、131。
 
+- 2026-12-29 · 159 续核　国图 NLC416-12jh002690-44092 [第二卷文件](<https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44092_麻衣相法_第2卷.pdf>)著录文明书局民国十四年（1925）本。实见 [46](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf/page46-330px-NLC416-12jh002690-44092_麻衣相法_第2卷.pdf.jpg>)，版边印《麻衣相法》卷四、四五。放海及承浆各有「註云」，中隔道路与宫室。与 S-160 第四册 24–25 同文处只作平行校读。见 159。
+
 ## S-147｜《欽定古今圖書集成》第3184册，艺术典卷六百三十六
 
 - [NLC892-411999021002-92809 扫描](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC892-411999021002-92809_欽定古今圖書集成_第3184冊.pdf#page=54)共90页。第54页左「山林在郊外髮際之間」。夹注详[札记051](../research/RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)。
@@ -1561,6 +1573,8 @@
 - 2026-12-29 · S-160 续核（149）。哈佛 53262204《神相全编》第五册 [25](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page25-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[26](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page26-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page27-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[28](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page28-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[29](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page29-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[30](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page30-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[31](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page31-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page32-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)，实见卷七卷题、《人象赋》篇首至收篇及《通玄赋》换题。25 三寸，26 三百六十而又六、额小三极，29 山林，30 项胸，32 先子、余、悬车。另核[第六册](<https://commons.wikimedia.org/wiki/File:Harvard_drs_53262204_神相全編_v.6卷之八.pdf>) [2](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Harvard_drs_53262204_神相全編_v.6卷之八.pdf/page2-960px-Harvard_drs_53262204_神相全編_v.6卷之八.pdf.jpg>) 卷八《论手》前，柳庄袁忠彻订正。与卷七「订」下疑字分记。
 
 - 2026-12-29 · S-160 续核（153）。哈佛 53262204《神相全编》[第三册](<https://commons.wikimedia.org/wiki/File:Harvard_drs_53262204_神相全編_v.3卷之三、卷之四.pdf>)卷四 [26](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Harvard_drs_53262204_神相全編_v.3卷之三、卷之四.pdf/page26-960px-Harvard_drs_53262204_神相全編_v.3卷之三、卷之四.pdf.jpg>)、[27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Harvard_drs_53262204_神相全編_v.3卷之三、卷之四.pdf/page27-960px-Harvard_drs_53262204_神相全編_v.3卷之三、卷之四.pdf.jpg>)、[28](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Harvard_drs_53262204_神相全編_v.3卷之三、卷之四.pdf/page28-960px-Harvard_drs_53262204_神相全編_v.3卷之三、卷之四.pdf.jpg>)。26 胸乳，27 右版《相心》题下「麻衣」，左版《詳三十六善養心要訣》，28 右版续列，左版转《相臍》。实见书影。
+
+- 2026-12-29 · S-160 续核（159）。哈佛 53262204《神相全编》第二册卷二 [32](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page32-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>)、[33](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf/page33-960px-Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf.jpg>)《論五音》《論聲》及另题《聽聲篇》署许负，乾湿与声、气先后在 33 右版。第四册卷五 [2](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page2-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>)、[24](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page24-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>)、[25](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Harvard_drs_53262204_神相全編_v.4卷之五.pdf/page25-960px-Harvard_drs_53262204_神相全編_v.4卷之五.pdf.jpg>)《神異賦有序》卷首及放海、承浆两处。2 左版叙赐号，大字希夷先生、小字白云先生。第六册卷八 [34](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Harvard_drs_53262204_神相全編_v.6卷之八.pdf/page34-960px-Harvard_drs_53262204_神相全編_v.6卷之八.pdf.jpg>)、[35](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Harvard_drs_53262204_神相全編_v.6卷之八.pdf/page35-960px-Harvard_drs_53262204_神相全編_v.6卷之八.pdf.jpg>)《論四肢》至《相毛》。均实见页图。
 
 ## S-161｜宝翰楼《神相全編》卷三、五
 
@@ -2236,9 +2250,13 @@ NLC403-312001075153-9073 [物理 4，版心三](<https://upload.wikimedia.org/wi
 
 《皇明文衡》卷一百，[识典篇次](<https://www.shidianguji.com/zh/book/NA11801/chapter/1m8o63lt6b09v>)。文渊阁四库全书 1374 册[793](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1374冊.djvu/793>)、[794](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1374冊.djvu/794>)、[795](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1374冊.djvu/795>)配页录文。未校，不作实见志石。见 135。
 
+- 2026-12-29 · S-300 续核（161）。文渊阁《四库全书》1374 册。本次实取 djvu 图片 [793](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/文淵閣四庫全書_1374冊.djvu/page793-1280px-文淵閣四庫全書_1374冊.djvu.jpg>)、[794](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/文淵閣四庫全書_1374冊.djvu/page794-1280px-文淵閣四庫全書_1374冊.djvu.jpg>) 分别印 1374–788、789，前者仍属卷九十九，后者卷端题「明文衡卷一百」。墓志原图在 [795](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/文淵閣四庫全書_1374冊.djvu/page795-1280px-文淵閣四庫全書_1374冊.djvu.jpg>)、[796](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/文淵閣四庫全書_1374冊.djvu/page796-1280px-文淵閣四庫全書_1374冊.djvu.jpg>)、[797](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/文淵閣四庫全書_1374冊.djvu/page797-1280px-文淵閣四庫全書_1374冊.djvu.jpg>) 印 1374–790 至 792，依次见篇题署名、陈宗问行状与鄞城西，潜邸聘见至赴行在，忠彻北巡、戴良传、铭辞与换篇。135 所据网页配页的 793–795 为录文序号，复查图时应另用这里的图链。另比[四库本卷一百](<https://zh.wikisource.org/wiki/明文衡_(四庫全書本)/卷100>)、[识典《皇明文衡》卷一百](<https://www.shidianguji.com/zh/book/NA11801/chapter/1m8o63lt6b09v>)录文。此次实见的是文集书影，未见原志石。
+
 ## S-301｜《明史》袁珙传与鄞地
 
 [卷二九九](<https://zh.wikisource.org/zh-hans/明史/卷299>)袁珙、子忠彻，[卷四十四](<https://zh.wikisource.org/zh-hant/明史/卷44>)宁波府鄞县条。点校录文，籍贯、世居与受召地点分别核。见 135。
+
+- 2026-12-29 · S-301 续核（161）。《明史》维基文库点校录文 [卷145](<https://zh.wikisource.org/zh-hant/明史/卷145>)、[卷150](<https://zh.wikisource.org/zh-hant/明史/卷150>)、[卷299](<https://zh.wikisource.org/zh-hant/明史/卷299>)，分别查姚广孝传、金忠传、袁珙传及子忠彻附传。[卷5](<https://zh.wikisource.org/zh-hant/明史/卷5>)、[卷6](<https://zh.wikisource.org/zh-hant/明史/卷6>) 核洪武十三年之藩北平、即位后纪年、永乐初改称北京及永乐七至八年北巡进出。[卷40](<https://zh.wikisource.org/zh-hant/明史/卷40>)、[卷44](<https://zh.wikisource.org/zh-hant/明史/卷44>) 核京师、南京、宁波府鄞。[卷8](<https://zh.wikisource.org/zh-hant/明史/卷8>) 洪熙元年五月仁宗崩，与前引姚传记永乐十六年卒对看。
 
 ## S-302｜浙本《钦定四库全书总目》卷一〇九及一一一
 
@@ -2400,9 +2418,13 @@ S-304 所用同一文件 NLC511-027032013020028-15178。核[分册说明](<https
 
 - 2026-12-29 · S-336 续核（149）。国图 76032《古今识鉴》第四册 [15](<https://upload.wikimedia.org/wikipedia/commons/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf#page=15>) 左版第七至九栏三才及数字换栏，[16](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf/page16-960px-NLC892-411999022468-76032_古今識鑒_第4冊.pdf.jpg>) 右版额小二极及眉段，[19](<https://upload.wikimedia.org/wikipedia/commons/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf#page=19>) 项胸肩背，[20](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf/page20-1920px-NLC892-411999022468-76032_古今識鑒_第4冊.pdf.jpg>) 左版先子、余、悬车，[21](<https://upload.wikimedia.org/wikipedia/commons/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf#page=21>) 卷九终及曾孙袁大纯校刊、后序题，[22](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf/page22-960px-NLC892-411999022468-76032_古今識鑒_第4冊.pdf.jpg>) 左版柳庄为忠彻先尊，[23](<https://upload.wikimedia.org/wikipedia/commons/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf#page=23>) 尚宝公受命博采、先帝遗命，[24](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf/page24-960px-NLC892-411999022468-76032_古今識鑒_第4冊.pdf.jpg>) 陈敬宗署景泰二年夏六月既望。以上实见书影。互参 S-337 卷九及 S-338 卷七录文，录文不另计版本。
 
+- 2026-12-29 · S-336 续核（161）。国图 76032《古今識鑒》第四册卷八 [3](<https://upload.wikimedia.org/wikipedia/commons/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf#page=3>) 右版庭玉、左版忠彻，[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf/page4-960px-NLC892-411999022468-76032_古今識鑒_第4冊.pdf.jpg>) 左版方国珍、方明敏等，[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf/page6-960px-NLC892-411999022468-76032_古今識鑒_第4冊.pdf.jpg>) 左版茹氏与姚氏相接处及[同幅大图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf/page6-1920px-NLC892-411999022468-76032_古今識鑒_第4冊.pdf.jpg>)。「忠徹應召」「仰山」「爾代父來」「忠徹答曰」及「咲而不答」均据书影。
+
 ## S-337｜《古今识鉴》卷八、九及《善本书室藏书志》异本
 
 识典 [CADAL02055513 卷八](<https://www.shidianguji.com/zh/book/CADAL02055513/chapter/1l86u7l2g5r1y>) 9–31、42，[7531707725915357224 卷九](<https://www.shidianguji.com/zh/book/7531707725915357224/chapter/1l83nxt79qqzm>) 7–10。书号不同，分别比对，不拼成同一册。[《善本书室藏书志》卷十七](<https://www.shidianguji.com/book/CADAL02091370/chapter/1lhh1gnj8bqqi>) 230–233 录八卷本，提及天一阁本四卷有赋、所见八卷无赋。均为数字录文。见 144。
+
+- 2026-12-29 · S-337 续核（161）。[识典《古今识鉴》卷八](<https://www.shidianguji.com/zh/book/CADAL02055513/chapter/1l86u7l2g5r1y>)本次网页行 15–17、31–33。方明敏、茹氏、姚广孝。第 33 行「娷廣孝」的姓氏以 S-336 第 6 幅另核。
 
 ## S-338｜《人象赋》的两组署名
 
@@ -2568,6 +2590,8 @@ S-158 [秦校本幅 19](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC
 
 识典 [SDZJ0532 卷七](<https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kve46kb3dsek>)。数字页 7–126《陈希夷风鉴歌》，127–155《总论》起首、来有五，155–184 飞走、牛马与分说四形，197–235 薄相至听言，236–264 三十六善等，265 起《识人赋》。字形有空缺，列举禽兽数处有明显识别疑点，只对可辨的成串文句和篇次。卷次取内题。另核[同书卷五](<https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kve46fobyfy7>)数字页 33–43 鹅形步缓及分条、75–85 鸡鸭二形。鹤条与鸭条间穿插他题和图位，不按数码次序复原原叶上下栏。见 155。
 
+- 2026-12-29 · S-376 续核（161）。另查 SDZJ0532 [卷十二《國朝》](<https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kg32y7btgw7v>)第 11、45 行的太宗潜邸、仰山问答。与 S-377 所用末款同一网页，今仅比正文录文，未按「道行」「慶春」「忠澈」「中徹」另立异人异寺。
+
 ## S-377｜《人相全编》卷首与崇祯甲申梓行款的数字记录
 
 同一 SDZJ0532 [卷首](<https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kjni31tt065f>)首题《风鉴统会人相全编》，《补图心传相法首篇》下录「潭陽陳王我梓」。[卷十二末《国朝》](<https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kg32y7btgw7v>)内侍王安后，卷终题前录「崇禎甲申歲孟夏月，積善堂陳玉我梓行」。王、玉照录，不立二人。参 Wang Xing [牛津大学 2017 年博士论文题录](<https://ora.ox.ac.uk/objects/uuid%3Ab6da1b53-e50d-425e-97b3-4f77eb071580>)及[全文](<https://ora.ox.ac.uk/objects/uuid%3Ab6da1b53-e50d-425e-97b3-4f77eb071580/files/m2ab478943086409a3d722e1311338112>)页 338 图 10 题注及注 711，另记 1644 年积善堂本并指卷十二 35。只用题注互参，未见该本字款原图，未核两者同一印本。见 155。
@@ -2599,6 +2623,54 @@ S-158 秦慎安校本幅 [19](<https://upload.wikimedia.org/wikipedia/commons/6/
 ## S-384｜文明书局《柳莊相法（下）》另件的《秘傳口訣》篇首
 
 [书目及原件 NLC511-03030559-70286](<https://commons.wikimedia.org/wiki/File:NLC511-03030559-70286_柳莊相法(下).pdf>)，著录秦慎安、上海文明书局、1925 年 12 月，77 幅。核第 [65](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/NLC511-03030559-70286_柳莊相法(下).pdf/page65-500px-NLC511-03030559-70286_柳莊相法(下).pdf.jpg>)、[66](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/NLC511-03030559-70286_柳莊相法(下).pdf/page66-500px-NLC511-03030559-70286_柳莊相法(下).pdf.jpg>) 幅印一二二、一二三。66 篇题、篇首说解及页末「自然術幾於化矣」可与 S-189 141 对位。后接正文页未取到，不据此断定两件同一实物，也不把第 66 幅以后的字句计入异文见证。见 157。
+
+## S-385｜扫叶山房《柳莊相法》光绪十五年款二册
+
+CNTS-00047977977 [第一册](<https://commons.wikimedia.org/wiki/File:CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf>)、[第二册](<https://commons.wikimedia.org/wiki/File:CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf>)。第一册 [1](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf/page1-500px-CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf/page3-500px-CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf/page4-500px-CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf/page5-500px-CNTS-00047977977_1_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)，光绪十五年春初新镌，扫叶山房题款，序题与乾隆甲申序末、总目。第二册 [91](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page91-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[92](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page92-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[93](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page93-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[94](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page94-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[95](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page95-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)、[96](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page96-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)，依次核男子头偏、承浆、四肢、骨如三条、乾韵、男人所忌。93 后项跨栏「四／肢潤二年主富」。据卷内文字著录，文件名「柳主猿」不作署名。与 S-103 对应三叶行款合，未判印次。见 159。
+
+## S-386｜《集成·神相全编十三》一行七色句、上下篇界
+
+S-150 第 473 册幅 [113](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/113>)实见卷六百四十三目录与正文题。幅 [117](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/117>)及[直图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page117-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)，上栏自黑气歌末，经《气色论》《断四季论》至下题。对[卷六百四十三录文](<https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第643卷>)，配页与合卷均把引号断在「圓如」后。实见原图下一行首字「珠」。见 160。
+
+## S-387｜《稗编》卷六十六《气色论》七色、青黄分条和春三月
+
+续 155，[四库本《稗编》卷六十六](<https://zh.wikisource.org/wiki/稗編_(四庫全書本)/卷066>)录文 164–169，自《六反》后《气色论》至《隆准龙颜》。另对[同本全览三](<https://zh.wikisource.org/zh-hant/稗編_(四庫全書本)/全覽3>) 469–472。查一行禅师曰、正身端坐、青色和黄色两次「色初起」及春例末「之類」。同一系统，不重计。此次未取到此段万历刻本原叶。见 160。
+
+## S-388｜《神相全编》《人相全编》一行七色与青接蚕丝
+
+[识典 HY1392《气色论》](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90yfwpo084>)数字页第 8 行至尘污，另有[《断四季论》](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90yfwpocv8>)按春夏秋冬列四例。[SDZJ0532《人相全编》卷九](<https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kve46oawb6z7>)第 48–50 行，「氣色論」在上段之末，49 末另起「斷四季論」。同见「立身端正」及蚕丝属青的次序。后者开头有「黄亦白」「平曰」等可疑字，不据以校前者或原图。此书甲申梓行款见 155。见 160。
+
+## S-389｜《集成》青黄出没分条与《太清神鉴》对读
+
+S-150 第 473 册幅 [120](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/120>)中栏《青色出没》，见铜青。幅 [122](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/122>)已换卷六百四十四，下栏《黄色出没》见蚕吐丝。以上据图。对[《太清神鉴》四库本卷三](<https://zh.wikisource.org/wiki/太清神鑑_(四庫全書本)/卷3>)录文 129、131 同题两条。只校譬喻配色，不把它们续入一行引语。见 160。
+
+## S-390｜《神相水镜集》卷一袁天纲六气法与另题六气
+
+S-269 文明书局 10337 幅 [108](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=108>)、[109](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=109>)、[110](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=110>)、[111](<https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC511-027032013020557-10337_神相水鏡集_第1卷.pdf#page=111>)，印九四至九七。实见篇首、正身端正、分青黄、神血内外、另题六气及论卧。对 S-171 99042 幅 [109](<https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=109>)六气之法图、[111](<https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=111>)「斑」起的续页，两图实见。中间幅 [110](<https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=110>)检索提成「正身端坐」，未取得该幅影像，暂不据此立异文。S-174 [卷一录文](<https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uydj8233i>)880–899 可互检，「不亘之前」等不采用。见 160。
+
+## S-391｜宋志同卷另有《金歌气色秘录》，《阙书目》原条和按语
+
+[《宋史》卷二〇六点校录文](<https://zh.wikisource.org/zh-hant/宋史_(維基文庫點校本)/卷206>)697–699 及 724–726。核《呼龙经》后「一行撰論」所系，兼查《中定声气骨法》后另一卷《金歌气色秘录》。同卷为 138 用本复核，不作新目录。[识典《观古堂书目丛刻》所收《宋秘书省续编到四库阙书目》卷二](<https://www.shidianguji.com/zh/book/NGJ892001929162317368/chapter/1lvuurivvo9bn>)4087 相法，4136–4140《析微秘章》后《金歌气色诀》及「辉按」，4158–4162 刘虚白学堂相法后一行杂相歌。按语中「金歌」后的顿号仅见网页句读，不以此断书名是一种还是两种。见 160。
+
+## S-392｜戴良《袁廷玉传》的行踪和方明敏段
+
+[《九靈山房集》四，NLC511-023031404030001-37276](<https://commons.wikimedia.org/wiki/File:NLC511-023031404030001-37276_九靈山房集_四.pdf>)，商务印书馆民国二十四年本，实见卷十七 [64](<https://upload.wikimedia.org/wikipedia/commons/4/4b/NLC511-023031404030001-37276_九靈山房集_四.pdf#page=64>)、[66](<https://upload.wikimedia.org/wikipedia/commons/4/4b/NLC511-023031404030001-37276_九靈山房集_四.pdf#page=66>)、[68](<https://upload.wikimedia.org/wikipedia/commons/4/4b/NLC511-023031404030001-37276_九靈山房集_四.pdf#page=68>) 印二六〇、二六二、二六四。首见袁廷玉名珙、家鄞、东海、西浙，次见回鄞及方氏，末见论赞。另核[四库本卷二十七](<https://zh.wikisource.org/wiki/九靈山房集_(四庫全書本)/卷27>)录文第 130–131 行「由閩海道鄞」「會於上虞」「廷玉回鄞」，参[《明文海》卷四一五](<https://zh.wikisource.org/wiki/明文海_(四庫全書本)/卷415>)第 124–126 行。两种卷次分记，商务本 65 未取到图，上虞一句据录文。见 161。
+
+## S-393｜姚广孝入燕邸的御制神道碑传文与实录卒条
+
+《钦定日下旧闻考》卷一三二 [14](<https://upload.wikimedia.org/wikipedia/commons/c/c6/NLC403-312001063956-3651_欽定日下舊聞考_卷一百三十二.pdf#page=14>)、[15](<https://upload.wikimedia.org/wikipedia/commons/c/c6/NLC403-312001063956-3651_欽定日下舊聞考_卷一百三十二.pdf#page=15>)，版心十四、十五。14 右先引《明宣宗实录》宣德元年五月刻碑事，另起「明成祖御製姚少師神道碑」，左半洪武十五年宗泐举至京师，庆寿寺、事藩邸与谋议，15 右半结尾标《明成祖御製集》。据清编传文书影，未据碑拓。另参[《日下旧闻》卷三十](<https://www.shidianguji.com/zh/book/7515354593551712308/chapter/1l9wziadvzjg2>)录文 16–22 和[《明太宗实录》卷一九八](<https://www.shicihui.com/zh-tw/book/mingtaizongshilu/115026>)永乐十六年三月戊寅卒条录文 37。两项后出网页均未作影印本。见 161。
+
+## S-394｜陆粲《庚巳编》卷一袁珙条
+
+《紀錄彙編》本 [5](<https://upload.wikimedia.org/wikipedia/commons/9/95/NLC416-06jh008340-2332_庚巳編.pdf#page=5>)、[8](<https://upload.wikimedia.org/wikipedia/commons/9/95/NLC416-06jh008340-2332_庚巳編.pdf#page=8>)、[9](<https://upload.wikimedia.org/wikipedia/commons/9/95/NLC416-06jh008340-2332_庚巳編.pdf#page=9>)、[10](<https://upload.wikimedia.org/wikipedia/commons/9/95/NLC416-06jh008340-2332_庚巳編.pdf#page=10>) 印一、四、五、六。5 卷端署陆粲，总卷次为一百六十四。8 袁太常珙起至「龍」字，9 首「掌無肉也」下有双行小字，末至「尚寶」，10 首接「卿」，另题「登科先兆」。据原图。参[维基文库卷一](<https://zh.wikisource.org/zh-hant/庚巳編/卷01>)第 167 行，录文在掌无肉与更使详视之间未列该双行。见 161。
+
+## S-395｜焦竑《国朝献征录》卷七十，墓志叙文与续接故事
+
+[《國朝獻徵錄》卷之七十](<https://zh.wikisource.org/zh/國朝獻徵錄/卷之七十>)网页行 367–371。370 自永乐八年卒接至提戴良，371 自「袁太常珙相術之妙」至忠彻官职。以 S-300、672 两部影印本界定相合段落。本条用录文，未据此断言原刻有分段符号、附段有无小题或直接依据哪一版本。见 161。
+
+## S-396｜嘉靖《宁波府志》卷四十一金忠荐袁廷玉
+
+[国图 NLC892-411999018701-25104 第四十册](<https://commons.wikimedia.org/wiki/File:NLC892-411999018701-25104_嘉靖寧波府志_第40冊.pdf>)，著录明嘉靖刻本，卷四十一、四十二。实见 [5](<https://upload.wikimedia.org/wikipedia/commons/d/df/NLC892-411999018701-25104_嘉靖寧波府志_第40冊.pdf#page=5>)、[6](<https://upload.wikimedia.org/wikipedia/commons/d/df/NLC892-411999018701-25104_嘉靖寧波府志_第40冊.pdf#page=6>)。5 左版陆昂后起袁廷玉，末「已又受相術於奉化」，6 右版首接吴国才，接金忠当戍赵州及「忠遂薦廷玉」，跨左版入肆和还宫。另对识典 [NGJ89241199901859325421](<https://www.shidianguji.com/zh/book/NGJ89241199901859325421/chapter/1lmm76da3ry1v>)行 25–26 与 [HY4717](<https://www.shidianguji.com/zh/book/HY4717/chapter/1ky9fnvddfj7z>)行 31–36，两份数字录文不与原图计成三项独立见证。见 161。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

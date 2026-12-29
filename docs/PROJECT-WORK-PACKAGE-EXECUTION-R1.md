@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[156 柳庄诀45组](../research/RESEARCH-NOTE-156-LIUZHUANG-45-RED-GROUPS-THREE-EDITIONS-AND-COMMENTARY.md) · [157 眼黑和神黑](../research/RESEARCH-NOTE-157-LIUZHUANG-EYES-TEXT-AND-COMMENTARY-VARIANTS.md) · [158 朝上及不落发](../research/RESEARCH-NOTE-158-LIFE-STAGES-EYEBROW-HAIR-AND-THE-RETURN-OF-EARLIER-READINGS.md)。
+[159 承浆、四肢和声音](../research/RESEARCH-NOTE-159-LIUZHUANG-LIMBS-VOICE-AND-CHENGJIANG-IN-TWO-1889-PRINTS.md) · [160 一行七色和袁氏六气](../research/RESEARCH-NOTE-160-YIXING-SEVEN-COLORS-YUAN-TIANGANG-SIX-QI-AND-QUOTATION-BOUNDARIES.md) · [161 谁荐袁珙](../research/RESEARCH-NOTE-161-YUAN-GONG-RECOMMENDERS-ITINERARY-AND-FATHER-SON-DIALOGUES.md) · [162 声音的时间参照](../research/RESEARCH-NOTE-162-FOUR-LIMBS-AND-VOICE-WHAT-CHANGES-WITHIN-AN-UTTERANCE.md)。
 
-156–158 已按陈本 97–102 逐组对读三种旧本，45 组有页码与可检索简记。GCA-032 拆眼黑、神黑及拟改神浮，GCA-033 旧本已有朝上及女条主寿。12 次误改检查通过。151–155 Actions 459 通过。
+159–162 核两家光绪款三处行款，校四肢闊潤及一、二年。校读图五次误改均拦截。卷六复核亶中，卷十二带煞。七色句有一行引语及袁天纲题下近文。袁珙墓志核至实图 795–797，引荐与答话异说分列。156–158 Actions 460 通过。
 
-WP-002P 续核不同书名下的相同文句及归属。
+WP-002P 续查六气法及十种声音。
 
-1. 追查承浆、四肢和声音的观察部位及期限。复核同年不同山房的版式，比较正文、夹注、批评。
-2. 核《气色论》一行和袁天纲题下七色引语的起止及异文。复核陈本卷五所述袁珙生平，检查姚广孝墓志原页、续文及不同荐主。
-3. 阶段对读完成后接下一组待查争议，保留支撑和反例，逐次复核远端。
+1. 对照《太乙照神经》同段引名、前后篇和图版。追踪声乾、声断与韵的平行用例。
+2. 对读卷六与卷十二十类声音，逐项核 50 处形音关系，检验五行的方向能否解释增减。只复核文本结构，不给人计分。
+3. 比对同书其他五行表，检验通用解释是否有反例。交叉链接，复核自动检查和远端回读。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

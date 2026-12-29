@@ -36,3 +36,5 @@
 2026-12-29 续校　[128 人名、内题和断代](RESEARCH-NOTE-128-SHUIJING-NAMES-LAYERS-AND-DATING.md)。陈本 212–213、300 同参。卷三十名唐宋人物中九名可定位，郭子仪故事前的马进宝条已涉清初。蒋序录文另举成和子五来，与卷中达摩篇题分记。1929 所售《水镜相法》四本仅证题名和装数。
 
 2026-12-29 续校　[一行题名和白鹤掌相](RESEARCH-NOTE-138-YIXING-TEXTS-LI-CHUNFENG-AND-THE-WHITE-CRANE-PALM.md)。李淳风和一行的名下均能查到相法类书目，未据此认定正文真伪。
+
+2026-12-29 续校　[《气色论》七色句与六气法](RESEARCH-NOTE-160-YIXING-SEVEN-COLORS-YUAN-TIANGANG-SIX-QI-AND-QUOTATION-BOUNDARIES.md)。署名及引语的截止位置分开记录。
