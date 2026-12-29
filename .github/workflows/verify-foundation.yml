@@ -67,3 +67,6 @@ jobs:
 
       - name: Verify historical three-stops reference schemes
         run: python research/verify_three_stops_schemes.py
+
+      - name: Verify Baoque historical term contexts
+        run: python research/verify_baoque_term_witnesses.py
