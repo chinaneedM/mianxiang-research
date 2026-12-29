@@ -1616,6 +1616,8 @@
 
 续209：秦校物理92末字文字提取仍須、106身体三停段截图失败，原字未定。不重复计本轮图像。
 
+续216：本轮实见同一秦校PDF物理26、27、28、29、30、32、33（印4–8、10–11），26总题面部一百二十位及正文百二十之部，27中央13，28天中8，29天庭8，30司空8，32山根10，33年上10。31及34–38截图失败；不据部分秦校图断四库本全部字形，不新增实物或指纹。
+
 ## S-159｜台北 06582《神相全編》
 
 - [文件著录](https://commons.wikimedia.org/wiki/File:NCL-06582_神相全編.pdf)，306.5 06582，明末叶坊刊，十二卷六册。[扫描 581 页](https://upload.wikimedia.org/wikipedia/commons/1/14/NCL-06582_神相全編.pdf#page=142)。
@@ -1917,6 +1919,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 续214–215：本轮实际返回137–175、177–178共41幅，171–176和176–178两次范围均漏176，单页读取失败（另一次无授权原字节路径）。137卷七起，175起末编号，177卷八起；176留缺，不以数字旁证替原图。卷七22篇、非私密部位110编号、10条称名语境入库；不提交用户图像或私有文件标识。
 
+续216–217：同名文件再检索，176单页读取内部错误；本轮未重取177或191–193图，相关读点、数字与页锚沿用083/207前次原图记录，未恢复338字节。
+
 ## S-198｜《相理衡真》早刻馆藏目录线索组
 
 [1833善成堂国图](https://www.guoxuedashi.com/shumu/778717dp.html)、[1850国图](https://www.guoxuedashi.com/shumu/722812mx.html)、[道光国图](https://www.guoxuedashi.com/shumu/818041os.html)、[1833上图](https://www.guoxuedashi.com/shumu/gj-1884514rh.html)、[1833陕图](https://www.guoxuedashi.com/shumu/gj-857011lz.html)、[1833吉林宝庆经纶堂](https://www.guoxuedashi.com/shumu/gj-2580493ef.html)、[1833民族图](https://www.guoxuedashi.com/shumu/885885cy.html)、[清北大宝庆经纶堂](https://www.guoxuedashi.com/shumu/3232730un.html)。第三方目录，非馆藏原页。八条候选的册数与版次详089；不能当八种独立文本。
@@ -2180,6 +2184,8 @@ NLC511-027032013020557-10338 [第 68–69 页](https://upload.wikimedia.org/wiki
 ## S-256｜法藏敦煌 P.3390 分图与九州位置对读
 
 [Commons 转 BnF 影像](<https://commons.wikimedia.org/wiki/File:Pelliot_chinois_3390_-_btv1b10097303b_(02_of_11).jpg>)，btv1b10097303b，替代件 R 34534。本轮看第01–07幅，标题与图有跨幅重叠。与 S-005 [郑、王《概述》印54页](<https://www.zinbun.kyoto-u.ac.jp/~takata/ILCDS/tongxun1.pdf#page=56>)及[王晶波《敦煌相书残卷P.3390号研究》](<https://pdf.fengshui86.com/pdf31/G313321.pdf#page=14>)检索层对读。另核 S-150 [473册107幅](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/107>)及[108幅](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/108>)与[《定九州气色吉凶》](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90ycqstts6>)数字文本。影像与目录不重复计为写卷，疑字、原色和区域边界待核。详118。
+
+续216：王晶波2004《敦煌相书残卷P.3390号研究》[印10（PDF物理15）](<https://pdf.fengshui86.com/pdf31/G313321.pdf#page=15>)文字层比较七十余、121、128，并说明P.3390实际见三十余名称，120为结构估计；本轮目标截图失败，不能当成写卷或论文原页复证。
 
 ## S-257｜梁伟贤全文、佐藤实篇目比较与人相编复核
 
@@ -2469,6 +2475,8 @@ CiNii [BA7470040X](<https://ci.nii.ac.jp/ncid/BA7470040X>)、[BD0510622X](<https
 续198：[四库卷二](https://zh.wikisource.org/zh-hant/太清神鑑_(四庫全書本)/卷2)第128–131行五岳、四渎、五官六府，目淮口河、頷/顴、目上/辅角/颧骨；S-158秦校物理38印16的提取有頰及輔頰，截图失败。见198。
 
 续206：[四库卷五数字录文](https://zh.wikisource.org/zh-hant/太清神鑑_(四庫全書本)/卷5)117行末端頰，与S-253印56实见頦不同；全览241行卷六另有身三停。四库目标抄本原图未取。
+
+续216：[四库卷二](https://zh.wikisource.org/wiki/太清神鑑_(四庫全書本)/卷2)119–126行中央十三位及十三横列题头8、8、8、9、8、10、10、10、8、8、8、6、7；横列题头合108，加中央13为121。数字层试算，不称逐条实点，见216。
 
 ## S-320｜四库本《太清神鉴》卷一《袖里金》夹注及卷二《杂说》三篇
 
@@ -3357,6 +3365,14 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-522｜《公笃相法》卷七公开分篇数字旁证
 
 [劝学网卷七上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf14.html)行3起口相、5口北岳、14沟洫，及额颧等篇；[卷七中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf15.html)网页髭相题作条愣，与当前145页红题候选条解分存；[卷七下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf16.html)行114中国各地重要取法、120颏地阁北岳、130三者名六府、153末第二十四条。数字文仅作篇章和名物定位，来源链未证，不以末段补作物理176原图，不记录群体相貌评价。见214–215。
+
+## S-523｜《论衡·自纪》人面色部七十有余及语境
+
+[四部丛刊系数字录文](https://www.shidianguji.com/zh/book/SBCK093/chapter/SBCK093_117)、[维基自纪](https://zh.wikisource.org/wiki/論衡/85)頰肌；[Ctext自纪](https://ctext.org/lunheng/zi-ji/zh)頰股。上下文为著述明晰比喻，非逐项目录。[NLC511-11107168-65251商务学生国学丛书](<https://upload.wikimedia.org/wikipedia/commons/6/6c/NLC511-11107168-65251_論衡.pdf#page=176>)物理176印46提取层，目标截图失败。只核数字层，不将原书成功数字视为现代数据。见216。
+
+## S-524｜陈氏卷八与卷十二用途区分数字旁证
+
+[Ctext卷八](https://ctext.org/wiki.pl?chapter=402863&if=gb)、[法海经藏卷八图后](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/11/)、[祖师馆卷十二统率篇](https://zushiguan.com/en/kanxiang-ku/%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95-%E9%99%88%E5%85%AC%E7%AC%83/%E4%B8%8B%E7%AF%87%E5%8D%B7%E5%8D%81%E4%BA%8C%EF%BC%9A%E6%B5%8B%E9%87%8F%E6%B4%BB%E6%B3%95%E8%AF%A6%E8%A7%A3.html)有name称、Female格等网页混字，不能据此改原书。与S-001既有177/288记录及S-194同段对读，数字入口不计独立古本，见217。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

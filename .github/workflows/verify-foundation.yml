@@ -79,3 +79,6 @@ jobs:
 
       - name: Verify historical volume seven anchors and naming layers
         run: python research/verify_gongdu_volume7_spans.py
+
+      - name: Verify historical region count and literal naming comparison
+        run: python research/verify_historical_region_count_and_names.py
