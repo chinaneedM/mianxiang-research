@@ -76,3 +76,6 @@ jobs:
 
       - name: Verify numbered historical volume six clause spans
         run: python research/verify_gongdu_volume6_clause_spans.py
+
+      - name: Verify historical volume seven anchors and naming layers
+        run: python research/verify_gongdu_volume7_spans.py

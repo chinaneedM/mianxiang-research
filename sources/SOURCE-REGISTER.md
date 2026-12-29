@@ -1915,6 +1915,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 续212：本轮实见119–136及137共19幅，仍报178页；119目相末与四露、120–121声音说/相神、121–124相神34、125–128眉相7+24及性情条解、128–131性情黑蓝层、131–134鼻10+19、134–136耳6+11、137卷七口相。和211前次115–118合为卷六连续页锚；不代表338原件字节复验，不提交图像或私有文件标识。
 
+续214–215：本轮实际返回137–175、177–178共41幅，171–176和176–178两次范围均漏176，单页读取失败（另一次无授权原字节路径）。137卷七起，175起末编号，177卷八起；176留缺，不以数字旁证替原图。卷七22篇、非私密部位110编号、10条称名语境入库；不提交用户图像或私有文件标识。
+
 ## S-198｜《相理衡真》早刻馆藏目录线索组
 
 [1833善成堂国图](https://www.guoxuedashi.com/shumu/778717dp.html)、[1850国图](https://www.guoxuedashi.com/shumu/722812mx.html)、[道光国图](https://www.guoxuedashi.com/shumu/818041os.html)、[1833上图](https://www.guoxuedashi.com/shumu/gj-1884514rh.html)、[1833陕图](https://www.guoxuedashi.com/shumu/gj-857011lz.html)、[1833吉林宝庆经纶堂](https://www.guoxuedashi.com/shumu/gj-2580493ef.html)、[1833民族图](https://www.guoxuedashi.com/shumu/885885cy.html)、[清北大宝庆经纶堂](https://www.guoxuedashi.com/shumu/3232730un.html)。第三方目录，非馆藏原页。八条候选的册数与版次详089；不能当八种独立文本。
@@ -3351,6 +3353,10 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-521｜2014年国图第三季度送存清单ISBN9789570325775
 
 [2014-10-01送存图书清单报表PDF物理462附近](https://nclfile.ncl.edu.tw/nclhistory/public/Data/410110291271.pdf#page=462)，日期范围1030701–1030930，文字提取L19062记录ISBN9789570325775、题名公墓相法、陈公篤编著、再版、平装、全套、数量1。截图零起461访问失败，题名原字未证；ISBN与S-520相合仅作检索线索，不据此宣称已取得该书原件或开放馆藏。见213。
+
+## S-522｜《公笃相法》卷七公开分篇数字旁证
+
+[劝学网卷七上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf14.html)行3起口相、5口北岳、14沟洫，及额颧等篇；[卷七中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf15.html)网页髭相题作条愣，与当前145页红题候选条解分存；[卷七下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf16.html)行114中国各地重要取法、120颏地阁北岳、130三者名六府、153末第二十四条。数字文仅作篇章和名物定位，来源链未证，不以末段补作物理176原图，不记录群体相貌评价。见214–215。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

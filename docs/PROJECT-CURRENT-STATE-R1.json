@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "212–213 实见S-001-view178 119–137共19幅，与211前次115–118接合；卷六目相14、四露4、相神34、眉7+24、鼻10+19、耳6+11，共129编号新增页索引（含前次目相117–118），另12目形；性情条解128–131、137起卷七。核武陵出版社1987/536页著录与旧1997说、集文2012再版1128页目录及2014送存清单ISBN题名提取异常，未得原件图版。210–211 CI #480成功。",
-    "next_work_package": "WP-002P：继续陈氏自身部位与图版考据。\n1. 用212新页次索引与211的12条分别核跨卷名物、部位/形态/状态及解释层；按可见视图137–178核卷七口相及身相名物，先定位篇界及分条，不把旧断语用于现实个人。\n2. 213补充集文1982/2012与武陵1987等版本入口；追版权页、实际骨相图说及图版，11-2仍未取，优先可核版次和前后页；未取证不复原原图。\n3. 继续恢复S-001原件338页及后卷265、311、313–314；S-194仅文字旁证。前代相书及秦简、五行大义、燕山初集等原图未决继续按证据等级。WP-002P不冻结。"
+    "summary": "214–215 本轮实见S-001-view178 137–175、177–178共41幅；176两次范围返回漏页、单页失败。建卷七22篇、非私密部位110编号、10条本书称名索引。137口北岳/170颏地阁北岳、140颧权及中府、171边城骨两颧两腮六府、137沟洫下半节/142人中功能分层。214修正旧篇页；数字末段不替176原页。212–213 CI #481成功。",
+    "next_work_package": "WP-002P：继续陈氏部位定义与原件恢复。\n1. 优先重取176、完整338页原件及后卷卷十、十一、十三的北岳、地阁、地库、六府、沟洫等具体语境；利用215索引对读，不把异名硬并或把公开转录当原图。\n2. 已有137–175及177–178页锚，续核卷八气色45部位图、颜色章节与时间词，和075–076及083、088既有证据去重；先核图签清晰度及原字，不据传统说判断真人健康或命运。\n3. 继续213集文/武陵实物版权页与骨相图版、前代六府三停原图、五行大义与燕山初集；访问失败保留证据等级。WP-002P不冻结。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "212–213 实见S-001-view178 119–137共19幅，与211前次115–118接合；卷六目相14、四露4、相神34、眉7+24、鼻10+19、耳6+11，共129编号新增页索引（含前次目相117–118），另12目形；性情条解128–131、137起卷七。核武陵出版社1987/536页著录与旧1997说、集文2012再版1128页目录及2014送存清单ISBN题名提取异常，未得原件图版。210–211 CI #480成功。",
+  "last_completed_work_unit": "214–215 本轮实见S-001-view178 137–175、177–178共41幅；176两次范围返回漏页、单页失败。建卷七22篇、非私密部位110编号、10条本书称名索引。137口北岳/170颏地阁北岳、140颧权及中府、171边城骨两颧两腮六府、137沟洫下半节/142人中功能分层。214修正旧篇页；数字末段不替176原页。212–213 CI #481成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -354,7 +354,9 @@
     "太清卷五CSSG068/CMHJH080等頰、SK1613及CADAL01036331頦、秦校提取須、现代录颌分层；四库06066052/06056492与守山阁08000354图像未获得，版本关系及字形未决。",
     "S-001-view178物理103–114本轮未见34式对应图，115转卷六；劝学网第一式附图可见但来源不明，第三式图未取得；不据受限视图断338原件或初印本缺图。",
     "卷五6驄/驴与16垒/簪、卷六第6内赀原页细字待高清；三垣一轮空间关系及现代结构不得直接指定。",
-    "集文2012再版1128页目录与338页文件目录排列有差异，网页多列/编排待实物；武陵出版社1987年536页与旧1997/533页、2024/538页等著录异，版权页及实际骨相图未核。2014送存清单ISBN9789570325775题名提取作公墓相法，图像未得。"
+    "集文2012再版1128页目录与338页文件目录排列有差异，网页多列/编排待实物；武陵出版社1987年536页与旧1997/533页、2024/538页等著录异，版权页及实际骨相图未核。2014送存清单ISBN9789570325775题名提取作公墓相法，图像未得。",
+    "本轮受限视图137–175、177–178可见，176两次范围漏返及单页失败；卷七第二十四条末仅公开数字旁证，不能称全卷原页已验。",
+    "陈本137口北岳/170颏北岳、140颧权及中府、171三组六府均为局部文献定义；各卷使用范围、几何边界及传承未定。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -609,7 +611,9 @@
     "research/RESEARCH-NOTE-210-THIRTY-FOUR-BONE-FORMS-TEXT-PAGE-AND-MISSING-PLATE-AUDIT.md",
     "research/RESEARCH-NOTE-211-TWELVE-EYE-CLAUSES-AND-OBSERVATION-REFERENCE-LAYERS.md",
     "research/RESEARCH-NOTE-212-GONGDU-VOLUME-SIX-SECTION-SPANS-AND-OBSERVATION-LAYERS.md",
-    "research/RESEARCH-NOTE-213-GONGDU-PRINTED-EDITION-CATALOG-AND-ILLUSTRATION-LEADS.md"
+    "research/RESEARCH-NOTE-213-GONGDU-PRINTED-EDITION-CATALOG-AND-ILLUSTRATION-LEADS.md",
+    "research/RESEARCH-NOTE-214-GONGDU-VOLUME-SEVEN-SECTION-SPANS-AND-VIEW-GAP.md",
+    "research/RESEARCH-NOTE-215-GONGDU-INTERNAL-NORTHERN-PEAK-AND-SIX-FU-NAMING-CONTEXTS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -637,7 +641,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-001至039分题；212–213卷六完整受限视图编号审计及集文、武陵版本目录与送存线索；图版及原件身份未证。",
+    "WP-002P": "进行中。GCA-001至039分题；214–215卷七22篇、110编号及10条称名索引，176缺页、338原件与早期图版未复原。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

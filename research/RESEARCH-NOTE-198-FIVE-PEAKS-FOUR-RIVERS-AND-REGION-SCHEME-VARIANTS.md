@@ -47,3 +47,5 @@ S-021同卷《三才三停论》先列发际到印堂、山根到准头、人中
 [历史山岳河流映射表](GONGDU-HISTORICAL-REGION-MAPPINGS-R1.csv)分别录五段五岳（25条）和三段四渎（12条），原山名及部位字保留，参照列只作比较键。自动核验37条字面结构及目口互换，不检验相术效验，也不声称图像定位精度。三停、六府因空间词和多义问题仍以本札竞争解释分列，不启动正式底板。
 
 > 续核203（2026-12-29）：本札肩/腮问题须与[054](RESEARCH-NOTE-054-MIGRATION-PALACE-SIX-RESIDENCES-AND-SHANLIN.md)、[065](RESEARCH-NOTE-065-SHUIJINGJI-REGION-GRID-AND-AGES.md)、[066](RESEARCH-NOTE-066-SEIGI-EDITORIAL-CHANGES-AND-SHANLIN.md)既有原页记录合读。1587及明刻18794等见肩；1602另作額；1807正义明确报告旧读肩/閣而改为虎耳/庫。此为此前札记关联遗漏，非本轮首次取得旧页。[203统一见证表](RESEARCH-NOTE-203-SIX-FU-ENDPOINT-WITNESS-AND-EDITORIAL-CHANGE-INDEX.md)区分前次原图、编辑校记、数字录文与白话译释。
+
+> 续215（2026-12-29）：陈氏自身137口北岳/170颏地阁北岳并存，140明确颧与权的本段别名、171列三组六府。详[215](RESEARCH-NOTE-215-GONGDU-INTERNAL-NORTHERN-PEAK-AND-SIX-FU-NAMING-CONTEXTS.md)，不据晚出名物校改前代原字或统一几何坐标。
