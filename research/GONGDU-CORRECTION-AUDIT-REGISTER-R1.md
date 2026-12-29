@@ -538,6 +538,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 状态：OPEN，传世文字反证已定位，原图及早本待核。
 
+2026-12-29 补核 [126](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md)。219–220 原页见阙之下及余考，陈氏转述层与所按原典仍须逐字分开。
+
 ## 十七、案例 GCA-013｜铁关刀的五色归类与陈氏反驳
 
 [095 原页与条件反例](RESEARCH-NOTE-095-GCA-013-TIEGUANDAO-COLOR-CLAIM-AND-CONDITIONS.md)。T：1925本89–91卷四及41卷二直见，91明确不拘泥春木青色；216陈氏所引五色发于五脏尚缺具体出处。H：1925本不能替陈氏实用早本。L：色、气、部位和时间限定分开。C：颜色类别、排他因果、多个子类是不同命题。E：无效验。状态OPEN，不以局部反例断言原句全书不存在。
@@ -546,9 +548,13 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 [096 平行文本](RESEARCH-NOTE-096-GCA-013-FIVE-COLOR-PARALLEL-TEXTS-AND-ATTRIBUTION.md)：《神相全编》卷十、《太乙照神经》卷三及《集成》642均有五色配属近句；太乙另分红紫赤。S-039数字全文检索未获陈引完全对应句，不足以证明所有《铁关刀》传本无此说。保留共有说概述、误记题名、异版三种解释。OPEN。
 
+2026-12-29 补核 [126](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md)。216 如云至之类是也带举例语气。
+
 ## 十八、案例 GCA-014｜王叔和难经的题署与鼻部归属
 
 [097 书目与正文审计](RESEARCH-NOTE-097-GCA-014-NANJING-MAIJING-ATTRIBUTION-AND-NOSE.md)。T/H：陈氏数字见证称王叔和难经，馆藏传统题署难经归秦越人、脉经归王叔和；原页、是否有脱误及陈氏实用版本待核，不能据题署确认真实作者。L/C：古医籍鼻与肺金命题可查；相家、丹家不同分类不可当同一实体机制。E：无现代效验。OPEN。
+
+2026-12-29 补核 [126](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md)。216、219、223、233 同一本四处确作王叔和难经，书目疑点仍存。
 
 ## 十九、案例 GCA-015｜丹家鼻属水的引述与四窍结构论证
 
@@ -564,17 +570,25 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 状态OPEN：反例及跨书候选已定位，早刻、216及陈氏四窍的具体原引待核。131视图报178页，不能覆盖338页S-001指纹。
 
+2026-12-29 补核 [126](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md)。216 丹书皆云所领与其后作者四窍综合说分开。
+
 ## 二十、案例 GCA-016｜医家第二图式的文字传承与定位差异
 
 [100 版本与实见题名页](RESEARCH-NOTE-100-TANG-YIJING-PRINT-LINEAGE-AND-PRIMARY-TITLE-PAGES.md) · [101 十一项文字对照](RESEARCH-NOTE-101-GCA-016-TANG-GONGDU-SECOND-FACE-CHART-TEXT-CROSSWALK.md)。T：以陈氏第二图式11项为键，唐氏望形察色数字正文对照，4项名义相符、1项近似、3项定位词有别、3项边界待定；三焦为唐注补配，不能回填古经。H：两图确切所据版本及是否改绘待原页，不能凭引唐语确定第二图来源。L：文字锚点与图上坐标分开。C：不将古经、唐注、陈氏转述及现代人体知识混为一谈。E：无现代医学或个体效验。OPEN。
+
+2026-12-29 补核 [126](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md)。220 医家二图式两处王系已核，223 另起考正图，不能互代。
 
 ## 二十一、案例 GCA-017｜肺俞引述的部位疑误
 
 [102](RESEARCH-NOTE-102-GCA-017-FEISHU-TEXTUAL-LOCATION-AND-TONGREN-EDITION.md)。T：陈氏考正6数字正文两肘之扇骨中，灵枢背腧、针灸大成卷六及WHO BL13均列背部；焦／椎异读分存。H：陈氏原页、扇骨用义和所引铜人图未核；不判陈氏本人误引已决。L：背俞位置不可直接移作两眉位置。C：穴位存在不推出面部专属观察或因果联系。E：无效验。OPEN。
 
+2026-12-29 补核 [126](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md)。224–225 扇骨当中及取自背部与 229 扇骨中铜人图引述均已核，两处原书皆有两肘。
+
 ## 二十二、案例 GCA-018｜六经总图的配属与层次
 
 [103](RESEARCH-NOTE-103-GCA-018-SIX-CHANNELS-CLASSIFICATION-AND-MINGMEN.md)，[六组文字CSV](GONGDU-SIX-CHANNELS-TEXT-CROSSWALK-R1.csv)。T：12个文字键中11名义相合，手少阳陈氏作命门，灵枢及针灸大成作三焦。H：素问热论已有经名，仲景发明一语可有阐发义；陈氏所称仲景总图出处未证，唐氏三焦命门说为候选。L/C：六病证、十二经脉、作者总管和现代解剖不可互换；第二图式印堂应肺，考正5印堂应心，各存篇章。E：无效验。OPEN。
+
+2026-12-29 补核 [126](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md)。220 手少阳命门、221–223 六经末句原字与页码已核。
 
 ## 二十三、案例 GCA-019｜达摩五代复入与相书年代归属
 

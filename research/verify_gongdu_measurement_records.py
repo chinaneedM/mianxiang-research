@@ -50,6 +50,7 @@ def main():
     rel = read("GONGDU-SIX-CHANNELS-RELATION-CLAUSES-R1.csv")
     assert [r["entry"] for r in rel] == [f"Q{i:02d}" for i in range(1, 7)]
     assert Counter(r["末句组合型"] for r in rel) == {"A": 4, "B": 2}
+    assert [r["S001_末句页"] for r in rel] == ["221", "221", "222", "222", "222", "223"]
     for r in rel:
         a = r["末句组合型"] == "A"
         assert r["末句手侧关系"] == ("正系|通过系" if a else "正系|连带系")
@@ -58,6 +59,10 @@ def main():
     assert [r["entry"] for r in c24] == [f"C{i:02d}" for i in range(1, 25)]
     assert sum(len(set(r["opening_relation_words"].split("|"))) for r in c24) == 38
     assert sum("|" in r["opening_relation_words"] for r in c24) == 10
+    assert [int(r["S001_条首页"]) for r in c24] == [
+        227, 227, 227, 228, 228, 229, 229, 230, 230, 231, 231, 232,
+        232, 233, 234, 234, 235, 235, 236, 236, 237, 237, 238, 238]
+    assert c24[16]["opening_relation_words"] == "连带系"
     # An explicitly hypothetical independent combination reading of paragraph 5.
     sums = Counter(map(sum, product([15, 20], [15, 20], [15, 20], [5, 10])))
     assert sums == {50: 1, 55: 4, 60: 6, 65: 4, 70: 1}

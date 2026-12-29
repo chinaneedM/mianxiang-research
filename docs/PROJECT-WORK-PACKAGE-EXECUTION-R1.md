@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[122 晋阳与晋盗](../research/RESEARCH-NOTE-122-JINYANG-AND-JIN-THIEF-NARRATIVES-IN-HISTORICAL-CONTEXT.md) · [123 承浆与口角](../research/RESEARCH-NOTE-123-GONGDU-CHAPTER-GAP-CHENGJIANG-AND-RIJIAO.md) · [124 成绩与分母](../research/RESEARCH-NOTE-124-GONGDU-CLAIMS-OF-SUCCESS-DENOMINATORS-AND-EXCEPTIONS.md) · [125 补遗第六的重号](../research/RESEARCH-NOTE-125-GONGDU-SUPPLEMENT-SIX-ORDINALS-AND-CONDITIONAL-READINGS.md)。
+[126 卷十引书及四系原页](../research/RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md) · [127 三图 96 处题签](../research/RESEARCH-NOTE-127-GONGDU-THREE-CHARTS-LABEL-CENTERS-AND-MISSING-KEYS.md)。
 
-122–125 对读晋阳和晋盗故事，核第六章承浆接卷九与第七章另见本。194 口疑日。成绩说的十一条是条件句，补遗第四 20 条有 25 处验者颇多。第六的两处疑文分案复算。120–121 Actions 451 通过。
+126–127 实见陈本卷十、十一。核 GCA-012–018 及六经、考正二十四条。两颧与三焦在四处用四词。223、239、253 三图题签 39、39、18 处，校图时图面左右与文中左右分开。122–125 Actions 452 通过。
 
-WP-002P 继续图式与引书。
+WP-002P 接续书影与引书。
 
-1. 对 216、219–239、241–242、250、253–255 新校整理原字，更新 GCA-012–018，核第二图式和考正图的层次，分别做 223、239、253 的图签索引及回验。
-2. 核 212–214 与 300 水镜及柳庄的断代所据，分清故事人物、托名与刊本。唐氏用本、铁关刀、相理衡真、银匙歌及明刻目标叶继续追。
-3. 338 页用户原件仅在本地查阅。保留疑字和不同读法，暂缓正式教学及个人判断。
+1. 复看 212–214、300 水镜及柳庄断代，追相书内所举人名和序跋。核唐宗海面图与原经，重查《灵枢》扫描页码。已做的 223、239、253 题签索引与早图分开。
+2. 继续 38、52 疑文，早刻水镜、铁关刀、相理衡真、银匙歌及明刻目标原叶。以新增直接证据为先。
+3. S-001 及渲染原图仍仅本地使用，暂缓正式教学、医美与个人推断。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

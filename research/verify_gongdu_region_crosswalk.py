@@ -29,6 +29,20 @@ def main():
     assert valid - grouped["C"] == {"D11", "L5", "L7", "T1", "T2"}
     assert Counter(x[0] for x in grouped["H"]) == {"D": 7, "L": 4, "T": 2}
     assert {r["entry"] for r in records if r["scheme"] == "C" and not r["disease_ids"]} == {"C01", "C07", "C13", "C19"}
+    openings = load("GONGDU-C24-RELATION-WORD-INDEX-R1.csv")
+    assert [(r["entry"], r["S001_条首页"]) for r in records[:24]] == [
+        (r["entry"], r["S001_条首页"]) for r in openings]
+    assert [r["S001_条首页"] for r in records[24:]] == ["254"] * 6 + ["255"] * 6
+    second = load("TANG-GONGDU-SECOND-FIGURE-TEXT-CROSSWALK-R1.csv")
+    assert [r["id"] for r in second] == [f"M{i:02}" for i in range(1, 12)]
+    assert all(r["S001_第二图式页"] == "220" for r in second)
+    assert all(r["S001_关系原字"] == ("王系" if r["id"] in {"M02", "M11"} else "正系")
+               for r in second)
+    if __package__:
+        from .verify_gongdu_figure_labels import verify
+    else:
+        from verify_gongdu_figure_labels import verify
+    verify()
     print("PASS: 24 correction rows, 27 disease keys, 12 danger rows; text links only.")
 
 if __name__ == "__main__":

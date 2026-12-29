@@ -34,3 +34,5 @@ T：六组文字均已定位；12名称比较11同1异。H：仲景总图绘制�
 下一步：在S-229独立馆藏中定位卷六、七、八图版，核陈氏216、219–223、239、250、253原页及六经总图。遇文件访问失败，保留明确范围，转向可取得的独立文本，不重复声称图像已见。
 
 [105](RESEARCH-NOTE-105-SIX-CHANNELS-RELATION-CLAUSES-AND-WEIGHT-BOUNDARY.md)新增前文及末句分层索引，Q01–04与Q05–06的通过/连带交换。Q02–06前文足侧仍有正系，不能只按末句给对象全局定类。
+
+2026-12-29 续校 [126 原字](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md) · [127 图签](RESEARCH-NOTE-127-GONGDU-THREE-CHARTS-LABEL-CENTERS-AND-MISSING-KEYS.md)。220、221 复见手少阳命门。图中文字中心仅供检索，不标人体边界。

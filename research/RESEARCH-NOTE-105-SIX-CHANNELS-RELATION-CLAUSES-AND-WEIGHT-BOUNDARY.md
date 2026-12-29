@@ -24,3 +24,5 @@
 ## 四、当前可确定的界线
 
 四系可作历史文本的多关系字段；未找到可复核的统一数值映射或从24条唯一推出加减乘除的规则。不将关联术语画作真实人体管道；不从历史条文推断个体健康、身份或命运。具体词义、作者图源、原页待校。
+
+2026-12-29 续校 [126 原字](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md) · [127 图签](RESEARCH-NOTE-127-GONGDU-THREE-CHARTS-LABEL-CENTERS-AND-MISSING-KEYS.md)。六经末句分列 221、222、223 三页。图中文字中心仅供检索，不标人体边界。

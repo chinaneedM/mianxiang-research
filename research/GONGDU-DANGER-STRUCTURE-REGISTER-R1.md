@@ -9,7 +9,7 @@
 2. 命门（听宫之后、耳窍外突处；传统位置语，不指定现代耳屏或穴位）
 3. 天门（额角、山林、边城）
 4. 后卫（山根）
-5. 屏藩（两颧／国印；公开文字层校正，原图待复核）
+5. 屏藩（两颧／国印，S-001 第254页原字已核）
 6. 交关（三阳、上眼皮）
 7. 三阴（两目下方）
 8. 宝仓（人中）
@@ -70,3 +70,5 @@
 `research/GONGDU-15-FORM-QUALITY-REGISTER-R1.md`。
 
 2026-12-29：新增[092三套文字体系对照](RESEARCH-NOTE-092-GONGDU-24-27-12-REGION-SCHEME-CROSSWALK.md)及[36行CSV](GONGDU-24-12-REGION-CROSSWALK-R1.csv)。危险12条涉及疾厄13个编号（死亡7、流连4、暂时2），并非死亡类11条同义清单。223、239、253截图与网页嵌图均未取得；只核文字，不生成坐标。
+
+2026-12-29 续校 [126 原字](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md) · [127 图签](RESEARCH-NOTE-127-GONGDU-THREE-CHARTS-LABEL-CENTERS-AND-MISSING-KEYS.md)。253 页元武、三阴各一对。图中文字中心仅供检索，不标人体边界。

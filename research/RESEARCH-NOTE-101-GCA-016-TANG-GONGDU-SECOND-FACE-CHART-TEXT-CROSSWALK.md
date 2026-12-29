@@ -33,3 +33,5 @@ T：11个陈氏文字条目有双入口，唐氏注有对应段，至少三项�
 状态OPEN。待核唐氏117/120及早印本对应页，陈氏卷十医家两图（219–220前后），同时查223、239、253考正/危险图；先核题名与图内标记，再对11条逐项确定同名、邻接、不同或缺签。100的4页题名及总目书影不等于正文图已核。
 
 2026-12-29续核：[103](RESEARCH-NOTE-103-GCA-018-SIX-CHANNELS-CLASSIFICATION-AND-MINGMEN.md)将本记M01印堂应肺、M02山根应心与作者自己的考正C05印堂应心、C06两眉应肺分层登记。第二图式的转述不等于作者自订部位；第三图式的十二名称也须另存。未获原图，故不改变本表11项分类。
+
+2026-12-29 续校 [126 原字](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md) · [127 图签](RESEARCH-NOTE-127-GONGDU-THREE-CHARTS-LABEL-CENTERS-AND-MISSING-KEYS.md)。S-001 220 两处王系已核，另九处正系。图中文字中心仅供检索，不标人体边界。
