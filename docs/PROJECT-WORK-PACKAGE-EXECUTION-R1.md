@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[138 一行、李淳风和白鹤](../research/RESEARCH-NOTE-138-YIXING-TEXTS-LI-CHUNFENG-AND-THE-WHITE-CRANE-PALM.md) · [139 太清与大清](../research/RESEARCH-NOTE-139-DA-QING-TAI-QING-TITLES-AND-THE-XIAN-MANUSCRIPT.md) · [140 杂论三篇与玉管](../research/RESEARCH-NOTE-140-YUAN-ZALUN-THREE-CHAPTERS-AND-THE-YUGUAN-GLOSS.md) · [141 四取二跨卷对照图](../research/RESEARCH-NOTE-141-SIX-PAIRS-IN-THREE-VOLUMES-AND-THE-MISSING-PAIR.md) · [142 损失金额和比例](../research/RESEARCH-NOTE-142-RELATIVE-LOSS-EXAMPLES-AND-CONDITIONAL-DIRECTION.md)。
+[143 十卷与三十卷](../research/RESEARCH-NOTE-143-XINGXUE-DACHENG-TEN-OR-THIRTY-VOLUMES-IN-THE-CATALOGUES.md) · [144 袁氏父子与《人象赋》](../research/RESEARCH-NOTE-144-YUAN-FATHER-SON-RENXIANG-DACHENG-AND-RENXIANG-FU.md) · [145 雨中鸡与鹅行](../research/RESEARCH-NOTE-145-TWO-WITNESSES-GOOSE-WALK-AND-HOW-COUNTEREXAMPLES-WORK.md) · [146 麻衣、金书与照胆](../research/RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md) · [147 日目异写和日本图](../research/RESEARCH-NOTE-147-TEN-FACE-INDEX-RI-MU-AND-JAPANESE-FIVE-PHASE-LABELS.md)。
 
-138–142 复查唐人题名、清宫说和三篇夹注。订卷九两篇题及文卧武卧。31 条配对按三卷读法复核，得二五组，未补第六。七项变异测试被拒。132–137 Actions 455 通过。
+143–147 见两目录小计同而卷数异。核袁氏两书和《人象赋》异署，秦本两处鸡、鹅、尸，异序五露及十字面总目日、图说目。日本再刊图五种兼行配法不同。138–142 Actions 456 通过。
 
-WP-002P 续查同文异署与传本原页。
+WP-002P 续核古汉语词义和传本。
 
-1. 查《星学大成》十卷与三十卷、《人象大成》和《古今识鉴》的卷次及袁氏父子署名。再对《杂论》麻衣篇与《金书宝印》。
-2. 查天津本《相理衡真》卷一问答和卷二赋文，追雨中鸡、鹅行和反例。回查明刊及清刻对应文字，辨认版本链。
-3. 不用转载入口数替代版本数，未定疑字保留。仅发布校记与索引，不公开私人底本或推断个人。
+1. 从相人、形相、相待的整句看相的用法。核《人象赋》篇末说话人、陈敬宗后序、卷题三才或三寸。把历史术语、句法和观察定义分列，建立可查的首批索引。
+2. 找《相法无尽藏》带刊记本、同文异署及相与象的相关句例，回查陈公笃原页。继续查卷十所驳条目。
+3. 只公开考据成果、结构索引和测试。未得原页的版本留疑，禁止以面貌推断个人。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

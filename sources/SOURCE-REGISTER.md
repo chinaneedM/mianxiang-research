@@ -14,6 +14,7 @@
 - 2026-12-29 续查 9、38、47–48、52、212–214、275–276、300。校天、亲情及毛、彩，重查水镜所举唐宋人。219–220 对唐氏重校图。见 128–130。
 - 2026-12-29 · 132–137 复核物理 9、46、60、212、214–216。陈氏转述、陈氏自解和对应传本逐项分列。
 - 2026-12-29 · 138–142 复验 9、200–205、211–212、216–218、283–285、299。卷九红题《变通秘法》《卧相说》，文卧、武卧。第 217 页一处情神。引书题太、大两字分录。
+- 2026-12-29 札记 144–147。第 52 页亲情条、214–215 页五露与六害、215 页十字面甲字初运二十年，补核卷外图说和异署，不改原文。
 - 当前已识别内容：
   - 目录涉及五官、四渎、十二宫、六府三才三停、五星、男女面痣、格推论、骨相图说、气色、纹相、寿夭、部位等多个模块
   - 卷一 9–10 批两说，卷二 32 批语明言至百会，卷五 105 另用「又有」。卷十 224、227–228 与卷十一 254 对天门的取段不同。详[064 天门分段及第七式](../research/RESEARCH-NOTE-064-GONGDU-SHANLIN-AND-BIANCHENG-INTERNAL-EVIDENCE.md)。
@@ -1483,6 +1484,8 @@
 
 - 2026-12-29 补[卷六三六](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第636卷>)录文所见夭、山根及[第 61 幅配页](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/61>)形彩，后者未校。这里均限录文层，详 130。
 
+- 2026-12-29 · S-150 续核（146）。《集成》473 册影印本第 [78](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page78-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[79](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page79-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>) 幅，卷 639 下栏至次幅上栏，袁与麻衣两题及《贵贱相法》。第 [131](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page131-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[133](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page133-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[136](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page136-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[137](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page137-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>) 幅，卷 645《照胆经上》卷端、两处风土段、《论异形篇》《论风土刻应篇》《辨形》。另参[维基文库卷 645](<https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第645卷>)、[识典 GJTS17 卷 645](<https://www.shidianguji.com/zh/book/GJTS17/chapter/1me7ghcjbgdo3>)。两平台录文仅助定位。原图 136 下栏五急题后见空白，旁有小字，以秦校本对读。卷 639 的 S-323 两处录文与本次所核书影分层记录。
+
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
 - [影印件](https://upload.wikimedia.org/wikipedia/commons/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf#page=20)，Tianyige-330000-1705-0001055，49 页。著录清陆心源编、光绪刻本。PDF 5 右题金张行简撰、元薛延年注。
@@ -1521,6 +1524,8 @@
 
 - 2026-12-29 · S-158 续核（140）。秦慎安校本[物理 24](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=24>)卷二印二，实见《杂说下篇》末夹注、下一题及五露答。
 
+- 2026-12-29 · S-158 续核（146）。秦慎安校《太清神鉴》[24](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=24>)、[25](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=25>)、[26](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC416-13jh001253-42698_太清神鑒.pdf#page=26>)，卷二印二至四。五露答跨 24–25。25 续五急、五藏、五恶杀及下篇，26 换题。与同人校的《照胆经》各存异文。
+
 ## S-159｜台北 06582《神相全編》
 
 - [文件著录](https://commons.wikimedia.org/wiki/File:NCL-06582_神相全編.pdf)，306.5 06582，明末叶坊刊，十二卷六册。[扫描 581 页](https://upload.wikimedia.org/wikipedia/commons/1/14/NCL-06582_神相全編.pdf#page=142)。
@@ -1536,6 +1541,8 @@
 - 2026-12-29 [第八册卷十](<https://commons.wikimedia.org/wiki/File:Harvard_drs_53262204_%E7%A5%9E%E7%9B%B8%E5%85%A8%E7%B7%A8_v.8%E5%8D%B7%E4%B9%8B%E5%8D%81.pdf>)著录44页，明刊范围1465–1620；直链PDF访问失败，未定位又论四时气色原页。详096。
 
 - 2026-12-29 · S-160 续核（140）。[哈佛 53262204 第五册](<https://commons.wikimedia.org/wiki/File:Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf>)，实见第 [25](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page25-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[44](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page44-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[45](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page45-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[46](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page46-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>) 页，卷六终至卷七首、《动静论》与袁柳庄、麻衣两个《杂论》。本册卷端列陈抟秘传、袁忠彻订正，不能移作每篇撰者。
+
+- 2026-12-29 · S-160 续核（146）。哈佛明本第五册 [46](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page46-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[47](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page47-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)、[48](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf/page48-960px-Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf.jpg>)，卷七麻衣《杂论》全段及两侧篇界。
 
 ## S-161｜宝翰楼《神相全編》卷三、五
 
@@ -1730,6 +1737,10 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 - 2026-12-29 检索层 935–945、1552–1561 为两处不同段落，第 64、83 页均为检索入口。另见 131。
 
+- 2026-12-29 续核（145）。Commons 原页图可逐页翻读。[64](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC416-13jh001904-46790_相理衡真.pdf/page64-500px-NLC416-13jh001904-46790_相理衡真.pdf.jpg>)、[65](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC416-13jh001904-46790_相理衡真.pdf/page65-500px-NLC416-13jh001904-46790_相理衡真.pdf.jpg>)、[82](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC416-13jh001904-46790_相理衡真.pdf/page82-500px-NLC416-13jh001904-46790_相理衡真.pdf.jpg>)、[83](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC416-13jh001904-46790_相理衡真.pdf/page83-500px-NLC416-13jh001904-46790_相理衡真.pdf.jpg>)。卷一印二六答雨中雞、卷二印七豐背鵝行与肉背尸行。两处旧录戶另存检索层，其余册页未由此回填。
+
+- 2026-12-29 续核卷二物理 85–91（印九至十五）。总目日，释文及图说目。由与甲的年数在同一印页，图隔页。各页入口见 147。
+
 ## S-197｜天津图书馆藏《相理衡真》十卷，道光十三年刻本扫描入口
 
 - 第1册：https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301011729-283726_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC1%E5%86%8A.pdf
@@ -1743,6 +1754,10 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 - 2026-12-29 续核（136）。通过 Commons 分页实见第二册 [2 卷端](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page2-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)至[10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page10-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)，上栏十图见 [3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page3-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page4-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page5-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page6-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page7-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page8-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)、[9](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page9-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)。第三册 283728 [35 下栏《部位面圖補遺》](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/NLC892-GBZX0301011729-283728_相理衡真_十卷_第3冊.pdf/page35-500px-NLC892-GBZX0301011729-283728_相理衡真_十卷_第3冊.pdf.jpg>)。图题与上文相核，所称未读正文是此前情况。刊年据题录。
 
 - 2026-12-29 · S-197 续核（137）。天津图书馆[第九册 283794](<https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf>)著录清道光十三年刻，37 幅。实见[物理 2 卷端](<https://commons.wikimedia.org/w/index.php?page=2&title=File:NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf>)及[22 印二一](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf/page22-500px-NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf.jpg>)、[23 印二二](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf/page23-500px-NLC892-GBZX0301011729-283794_%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F_%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf.jpg>)下栏《五露捷徑》《五露歌》，经 Commons 翻页取得 500 像素预览。总列喉结，分说结喉。目录年不代原刊记，其余册和同题后本仍分核。
+
+- 2026-12-29 续核（145）。第一册 [57](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page57-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)–[58](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page58-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)，印二一至二二。第二册 [10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page10-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)–[11](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf/page11-500px-NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf.jpg>)下栏，印九至十。已见巨商、雨中鸡、鹅行、虎形的问答顺序和赋中回首句。
+
+- 2026-12-29 见第一册[幅 2](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page2-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)题虚虚子著、樵云居藏板，[幅 4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page4-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)及[幅 7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page7-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)序末两署道光十三年，[幅 8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page8-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)起自序，[幅 10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page10-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)末署道光十三年癸巳小阳月。[幅 11](<https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf/page11-500px-NLC892-GBZX0301011729-283726_相理衡真_十卷_第1冊.pdf.jpg>)起凡例。分记牌记、序年和馆录刻年，未用其一代另两者。见 147。
 
 ## S-001-view178｜2026-12-29 页面服务返回件（访问标签，非独立来源编号）
 
@@ -2117,6 +2132,8 @@ NLC416-09jh000641-29518，[封面](<https://upload.wikimedia.org/wikipedia/commo
 
 [2010 年 12 月 7 日「豐肩鵝行」](https://tianma09.blogspot.com/2010/12/blog-post_07.html)引问答，[2011 年 8 月「肉背屍行」](https://tianma09.blogspot.com/2011/08/blog-post_18.html)转指前条。同一博客的引文与索引，未交代底本。只记现代引法，不增加古本证据。见 131。
 
+- 续核[2011 年 10 月汇页十字面条](https://tianma09.blogspot.com/2011/10/?m=0)，王圓日月風。无底页信息，不用来改古本。见 147。
+
 ## S-285｜《隋书》永安郡麻城条
 
 [《隋书》卷三十一](<https://zh.wikisource.org/wiki/隋書/卷31>)，永安郡下麻城，录文 1298，信安与开皇十八年改名。用于上溯县名，不据此断同一县署延续不迁。见 132。
@@ -2267,17 +2284,105 @@ CiNii [BA7470040X](<https://ci.nii.ac.jp/ncid/BA7470040X>)、[BD0510622X](<https
 
 [CADAL06056491 卷一至三](<https://commons.wikimedia.org/wiki/File:CADAL06056491_太清神鑑·卷一~卷三.djvu>)，153 幅。实见卷一第 [24](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page24-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>) 幅及卷二第 [47](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page47-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[48](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page48-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[49](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page49-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[50](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page50-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[51](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page51-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>) 幅。卷二第一叶正背、第二叶正背、第三叶正。50 有「已上三篇」双行小注，51 续《金书宝印》五露问答。与 S-157 的卷四至六分开定位。见 140。
 
+- 2026-12-29 · S-320 续核（146）。四库《太清神鉴》卷二 [50](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page50-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[51](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page51-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[52](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page52-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[53](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page53-500px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)、[54](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CADAL06056491_太清神鑑·卷一~卷三.djvu/page54-960px-CADAL06056491_太清神鑑·卷一~卷三.djvu.jpg>)，二背至四背，题上下篇处在 50 和 52。参 S-319 [卷二数字文字](<https://zh.wikisource.org/zh/太清神鑑_(四庫全書本)/卷2>)，取字据影像。
+
 ## S-321｜四库本《玉管照神局》提要、卷上《袖里金》《杂论》
 
 [CADAL06066050 卷上至下](<https://commons.wikimedia.org/wiki/File:CADAL06066050_玉管照神局·卷上~卷下.djvu>)，176 幅。实见提要第 [3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page3-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page4-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[5](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page5-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page6-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>) 幅，卷上第 [24](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page24-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[25](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page25-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>) 幅《袖里金》，第 [47](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page47-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>) 至 [55](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page55-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>) 幅通读《杂论》并核下一题。另查识典 SK1612 [上](<https://www.shidianguji.com/zh/book/SK1612/chapter/1l9megvkm43dm>)、[中](<https://www.shidianguji.com/zh/book/SK1612/chapter/1l9meh9lc2q06>)、[下](<https://www.shidianguji.com/zh/book/SK1612/chapter/1l9mehcaui87v>)数字录文。未认定为此文件逐字转录。见 140。
+
+- 2026-12-29 · S-321 续核（146）。四库《玉管照神局》卷上 [13](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page13-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[14](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page14-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[17](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page17-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[18](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page18-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[19](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page19-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)，《风鉴》题及神、气、色。[21](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page21-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[22](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page22-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>) 三尖五露跨幅。[27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page27-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[28](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page28-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[29](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page29-960px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[30](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page30-250px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>) 相歌、《洞玄经杂断歌》、杨氏相论。[37](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page37-250px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[46](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page46-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)《通仙录》题及五短五露。[57](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page57-250px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>)、[70](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CADAL06066050_玉管照神局·卷上~卷下.djvu/page70-500px-CADAL06066050_玉管照神局·卷上~卷下.djvu.jpg>) 卷中卷题与风土段。
 
 ## S-322｜十万卷楼丛书本《玉管照神局》卷上《杂论》
 
 [CADAL01024433](<https://commons.wikimedia.org/wiki/File:CADAL01024433_十萬卷樓叢書·玉管照神局.djvu>)，180 幅，著录陆心源辑、归安陆氏。实见第 [43](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/CADAL01024433_十萬卷樓叢書·玉管照神局.djvu/page43-500px-CADAL01024433_十萬卷樓叢書·玉管照神局.djvu.jpg>)、[44](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/CADAL01024433_十萬卷樓叢書·玉管照神局.djvu/page44-500px-CADAL01024433_十萬卷樓叢書·玉管照神局.djvu.jpg>)、[51](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/CADAL01024433_十萬卷樓叢書·玉管照神局.djvu/page51-330px-CADAL01024433_十萬卷樓叢書·玉管照神局.djvu.jpg>) 幅篇题、起句与换题，43 题字印淡。另查识典本号[上](<https://www.shidianguji.com/zh/book/CADAL01024433/chapter/1lab5zr4qy9tf>)、[中](<https://www.shidianguji.com/zh/book/CADAL01024433/chapter/1lab5zvdmeyib>)、[下](<https://www.shidianguji.com/zh/book/CADAL01024433/chapter/1lab5zx9j1pv6>)录文，与 S-321 分文件记录，不计独立源流。见 140。
 
+- 2026-12-29 · S-322 续核（146）。十万卷楼丛书本《玉管照神局》第 [12](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/CADAL01024433_十萬卷樓叢書·玉管照神局.djvu/page12-250px-CADAL01024433_十萬卷樓叢書·玉管照神局.djvu.jpg>)、[13](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/CADAL01024433_十萬卷樓叢書·玉管照神局.djvu/page13-250px-CADAL01024433_十萬卷樓叢書·玉管照神局.djvu.jpg>)、[14](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/CADAL01024433_十萬卷樓叢書·玉管照神局.djvu/page14-250px-CADAL01024433_十萬卷樓叢書·玉管照神局.djvu.jpg>)、[25](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/CADAL01024433_十萬卷樓叢書·玉管照神局.djvu/page25-250px-CADAL01024433_十萬卷樓叢書·玉管照神局.djvu.jpg>) 幅。浙淮配明、三光五泽及三尖五露歌的官兵次序。
+
 ## S-323｜《古今图书集成》艺术典卷六三九《神相全编九》
 
 [维基文库卷六三九](<https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第639卷>)目录及《袁柳莊雜論上篇》至《麻衣雜論》，另查[识典 GJTS17 同卷](<https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdl28euh4i>)。仅用两处录文定位同一汇编篇序，具体异字据 S-160 实页另核。见 140。
+
+## S-324｜景印文渊阁第三册《总目》卷一〇九原图
+
+[全书本底本说明](<https://zh.wikisource.org/wiki/欽定四庫全書總目_(四庫全書本)>)、[卷一〇九录文](<https://zh.wikisource.org/wiki/欽定四庫全書總目_(四庫全書本)/子部/卷109>)。另逐幅打开配页的图像，幅 [366](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0003冊.djvu/366>)、[367](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0003冊.djvu/367>)、[370](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0003冊.djvu/370>)，页脚 3–361、3–362、3–365，核《星学大成》题、采进注、卷序、小计。另见 [357](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0003冊.djvu/357>)、[361](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0003冊.djvu/361>) 核前组《易林》四卷与五部二十五卷。供复核的[第九项直图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/文淵閣四庫全書_0003冊.djvu/page366-1280px-文淵閣四庫全書_0003冊.djvu.jpg>)。见 143。
+
+## S-325｜景印文渊阁第六册《简明目录》十四部原图
+
+[底本说明](<https://zh.wikisource.org/wiki/欽定四庫全書簡明目錄_(四庫全書本)>)明记第六册。幅 [194](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0006冊.djvu/194>)、[195](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0006冊.djvu/195>)、[196](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0006冊.djvu/196>)，页脚 6–187 至 6–189，三幅图像实见。核[三十卷直图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/文淵閣四庫全書_0006冊.djvu/page195-1280px-文淵閣四庫全書_0006冊.djvu.jpg>)和[五十三卷直图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/文淵閣四庫全書_0006冊.djvu/page196-1280px-文淵閣四庫全書_0006冊.djvu.jpg>)。与 S-303 为配页、合卷关系，录文未校状态不等于书影缺失。见 143。
+
+## S-326｜《总目》浙本录文的版本说明与刊本源流讨论
+
+S-302 所用站点[浙本首页](<https://zh.wikisource.org/wiki/欽定四庫全書總目_(浙本)>)第 129 行，[版本信息及拟校体例](<https://zh.wikisource.org/wiki/Talk:欽定四庫全書總目_(浙本)>)第 113–115、133–149 行。仅作网站文字来源和拟校计划说明。[SSID-11564459 卷一〇八至一〇九](<https://commons.wikimedia.org/wiki/File:SSID-11564459_欽定四庫全書總目_第108-109卷.pdf>)只核文件条目。夏长朴[《四库全书总目》「浙本出于殿本」说的再检讨](<https://scholars.lib.ntu.edu.tw/server/api/core/bitstreams/dc563eab-2d0e-40ae-af2c-2e78ea2c1864/content#page=33>)，《台大中文学报》40，2013，249–290 页，参摘要与第五节，区分刊本、阁本及校刊用本。见 143。
+
+## S-327｜识典标作粤本的《总目》同组录文
+
+[SK0000B 子部十九](<https://www.shidianguji.com/zh/book/SK0000B/chapter/1kthxgqap6bec>)第 158–162、193–195 行，万民英、两淮盐政采进、十卷分列与五十三卷。用录文比照，未据此定粤本刊印年代。见 143。
+
+## S-328｜商务印书馆本《四库全书总目提要》命书相书之属
+
+S-304 所用同一文件 NLC511-027032013020028-15178。核[分册说明](<https://commons.wikimedia.org/wiki/File:NLC511-027032013020028-15178_四庫全書總目提要_第21卷.pdf>)著录商务印书馆、民国二十年四月。另看实页 [39](<https://upload.wikimedia.org/wikipedia/commons/c/c2/NLC511-027032013020028-15178_四庫全書總目提要_第21卷.pdf#page=39>)、[43](<https://upload.wikimedia.org/wikipedia/commons/c/c2/NLC511-027032013020028-15178_四庫全書總目提要_第21卷.pdf#page=43>)，印三十五、三十九，核十卷及小计。此编号只增加定位，不作另一版本重复计证。见 143。
+
+## S-329｜另印《钦定四库全书简明目录》卷十一
+
+[SSID-11564477 转存信息](<https://commons.wikimedia.org/wiki/File:SSID-11564477_欽定四庫全書簡明目錄_第6-11卷.pdf>)未标印年。实见物理 [124](<https://upload.wikimedia.org/wikipedia/commons/4/4a/SSID-11564477_欽定四庫全書簡明目錄_第6-11卷.pdf#page=124>)、[125](<https://upload.wikimedia.org/wikipedia/commons/4/4a/SSID-11564477_欽定四庫全書簡明目錄_第6-11卷.pdf#page=125>)、[126](<https://upload.wikimedia.org/wikipedia/commons/4/4a/SSID-11564477_欽定四庫全書簡明目錄_第6-11卷.pdf#page=126>)、[127](<https://upload.wikimedia.org/wikipedia/commons/4/4a/SSID-11564477_欽定四庫全書簡明目錄_第6-11卷.pdf#page=127>)，第 125 幅中部十卷，第 126 幅右部小计五十三卷，第 127 幅卷末题十一。同组 SSID-11564476 [题名](<https://upload.wikimedia.org/wikipedia/commons/8/8f/SSID-11564476_欽定四庫全書簡明目錄_第1-5卷.pdf#page=1>)、阮元记 [2](<https://upload.wikimedia.org/wikipedia/commons/8/8f/SSID-11564476_欽定四庫全書簡明目錄_第1-5卷.pdf#page=2>)、[3](<https://upload.wikimedia.org/wikipedia/commons/8/8f/SSID-11564476_欽定四庫全書簡明目錄_第1-5卷.pdf#page=3>)。不从序跋年代断定现本印年。见 143。
+
+## S-330｜文渊阁《星学大成》的书目、册次和印页
+
+[中文古籍联合目录 rb0010178](<https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=7f3b6435e5c34370a40ca6d1269bc335fDE0MDAyNA2.EYY4WuXIh75_NJnvoH0reBsFIc6mVeUE_Njh42jAxsE_&page=&sourceWhereString=&whereString=IChDcmVhdGVyX05hbWUgbGlrZSAnJeiQrOawkeiLsSUnIG9yIERvY3VtZW50X1dyaXRlciBsaWtlICcl6JCs5rCR6IuxJScgb3IgSm91cm5hbF9Xcml0ZXIgbGlrZSAnJeiQrOawkeiLsSUnICkg0.kCozK1ger_VDKjWLmYeI3_nb0xMenmNBgvJUAAV7WaE_>)，题星学大成三十卷，版本清乾隆间写文渊阁四库全书本，总册数二十二，现藏故宫博物院图书文献馆。对[景印第八〇九册第 5 幅](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0809冊.djvu/5>)《本册目次》实图，末题明万民英、起二八五。见 143。
+
+## S-331｜《星学大成》三十卷本书前提要与卷次
+
+[书前提要、原序、凡例前引及三十卷入口](<https://zh.wikisource.org/zh-hant/星學大成_(四庫全書本)>)，录文 113–152 行。另见[识典 SK1609 提要](<https://www.shidianguji.com/zh/book/SK1609/chapter/1kg7b8ycgk6x6>)。逐卷读卷首录文，重点复核[四](<https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷04>)、[十](<https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷10>)、[十三](<https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷13>)、[二十二](<https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷22>)、[二十三](<https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷23>)、[二十四](<https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷24>)、[二十五](<https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷25>)、[二十六](<https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷26>)及 S-303 卷三十。只核卷题与篇次，不作全文校勘。见 143。
+
+## S-332｜《国家珍贵古籍题跋丛刊》总目录的中山大学《人象大成》
+
+[东方书店所附总目物理 22](<https://www.toho-shoten.co.jp/cbook/478937_list.pdf#page=22>)，原图 04658《人象大成》不分卷、袁忠徹等撰、明抄本、四册、莫棠跋、中山大學圖書館（2712）。与 S-317 全国名录物理 218 同号。括号内保留原数，未当作页码。未见跋文与书内原叶。见 144。
+
+## S-333｜《文澜学报》所载四册《人象大成》及莫楚生
+
+浙江省立图书馆编，[《文瀾學報》浙江省文献展览会专号书目](<https://commons.wikimedia.org/wiki/File:SSID-13852458_文瀾學報_第3-4期_浙江省文獻展覽會專號.pdf>)著录 1937 年。[提取入口 174](<https://upload.wikimedia.org/wikipedia/commons/3/3c/SSID-13852458_文瀾學報_第3-4期_浙江省文獻展覽會專號.pdf#page=174>)检索行 4020–4023，题、册数、跋者和「象作相」。未得原图，页锚不作物理页保证，著录版本用语及所引跋文待核。史丽君[《莫棠未刊题跋辑释》首段](<https://oss.clcn.net.cn/bjgujibaohu/Editor/server/upload/uploadfiles/2016-01-11-49b0928e96-3ac8-4a7c-91ba-4b5a9457129d.pdf#page=1>)提取行 6–12，莫棠字楚生，贵州独山人。该文只核名字。见 144。
+
+## S-334｜天一阁书目中的《人象大成》及引序
+
+[《天一閣書目》NAJDA-297-0088 分册 5，检索入口 33](<https://upload.wikimedia.org/wikipedia/commons/1/15/NAJDA-297-0088_天一閣書目5.pdf#page=33>)提取行 970，题首识作八，序文有「人象大成」，称一册钞本。另比识典[《天一阁见存书目》卷七](<https://www.shidianguji.com/book/NGJ89241199902102366123/chapter/1lmyitj57b6eb>) 895–899，灵棋经、增删卜易后，见明袁忠彻撰、不著卷数、存一卷。两处未核原图。见 144。
+
+## S-335｜袁忠彻《符臺外集》所载《大成》序
+
+天一阁 [330000-1705-0004426 书目](<https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0004426_符臺外集二卷_明袁忠徹撰_清抄本.pdf>)，清抄本二卷二册。[序文提取入口 45](<https://upload.wikimedia.org/wikipedia/commons/c/cc/Tianyige-330000-1705-0004426_符臺外集二卷_明袁忠徹撰_清抄本.pdf#page=45>)，向前接行 924–926，续行 931–944。题头识作人家，序内称人象，父名、同编姓名和尾署亦有误识。本次按连续文意与 S-334 引序、S-336 自序对照，不作逐字定本。见 144。
+
+## S-336｜国图《古今識鑒》景泰二年自序、卷八与卷九原图
+
+- NLC892-411999022468，[第 1 册著录](<https://commons.wikimedia.org/wiki/File:NLC892-411999022468-75976_古今識鑒_第1冊.pdf>)与[第 4 册著录](<https://commons.wikimedia.org/wiki/File:NLC892-411999022468-76032_古今識鑒_第4冊.pdf>)同记袁大纯、明嘉靖六年（1527）刻本。年份据书目，未以序年断刊年。
+- 75976 [物理 4](<https://upload.wikimedia.org/wikipedia/commons/e/e4/NLC892-411999022468-75976_古今識鑒_第1冊.pdf#page=4>)左版潜邸、敕纂、人象大成、归于，接[5](<https://upload.wikimedia.org/wikipedia/commons/e/e4/NLC892-411999022468-75976_古今識鑒_第1冊.pdf#page=5>)右版秘府、归老、八卷及左版纪年署名。[6](<https://upload.wikimedia.org/wikipedia/commons/e/e4/NLC892-411999022468-75976_古今識鑒_第1冊.pdf#page=6>)目录起。
+- 76032 [物理 3](<https://upload.wikimedia.org/wikipedia/commons/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf#page=3>)卷八，庭玉与太宗、仁宗，忠彻与宣宗。[5](<https://upload.wikimedia.org/wikipedia/commons/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf#page=5>)李景隆、徐辉祖、许方、陶凯各条题袁柳庄。[15](<https://upload.wikimedia.org/wikipedia/commons/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf#page=15>)左版卷第九《人象賦》四明袁忠徹著，配三才、列八卦以配九州、部位三百六十而又六。以上各见图，续文眉段改用另本录文。见 144。
+
+## S-337｜《古今识鉴》卷八、九及《善本书室藏书志》异本
+
+识典 [CADAL02055513 卷八](<https://www.shidianguji.com/zh/book/CADAL02055513/chapter/1l86u7l2g5r1y>) 9–31、42，[7531707725915357224 卷九](<https://www.shidianguji.com/zh/book/7531707725915357224/chapter/1l83nxt79qqzm>) 7–10。书号不同，分别比对，不拼成同一册。[《善本书室藏书志》卷十七](<https://www.shidianguji.com/book/CADAL02091370/chapter/1lhh1gnj8bqqi>) 230–233 录八卷本，提及天一阁本四卷有赋、所见八卷无赋。均为数字录文。见 144。
+
+## S-338｜《人象赋》的两组署名
+
+陈元龙编[《御定历代赋汇》人事](<https://www.shidianguji.com/zh/book/SK3297/chapter/1leqqscp0gu2n>) 7–10 署袁忠徹。复用《神相全编》[SDZJ0174 卷七](<https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfqkji2hx>)与[HY1392 卷七](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90wjgydlhv>) 6–19，卷署含柳莊袁忠徹，篇署袁柳莊。以上为录文。S-150 [第 473 册第 74 幅配页](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/74>)、[页图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng%2C_Volume_473_%281700-1725%29.djvu/page74-1920px-Gujin_Tushu_Jicheng%2C_Volume_473_%281700-1725%29.djvu.jpg>)，《艺术典》六百三十九卷，上栏目录与篇题可见袁柳莊人象賦，细字用配页录文。S-295 [卷上](<https://www.shidianguji.com/zh/book/NA09051/chapter/1m69tr1ab4dft>) 656–659 永乐百问首问。见 144。
+
+## S-339｜《照胆经》秦慎安校本卷上异形、风土两篇
+
+[馆藏转存文件 NLC416-13jh001258-42764](<https://commons.wikimedia.org/wiki/File:NLC416-13jh001258-42764_照膽經.pdf>)，著录民国十四年（1925），82 页。原图[物理 3](<https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC416-13jh001258-42764_照膽經.pdf#page=3>)卷上首题，第 [24](<https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/NLC416-13jh001258-42764_照膽經.pdf/page24-500px-NLC416-13jh001258-42764_照膽經.pdf.jpg>) 页印二二左末题《论异形篇》，[25](<https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC416-13jh001258-42764_照膽經.pdf#page=25>) 印二三见五露、五急阙记及五恶杀，[26](<https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/NLC416-13jh001258-42764_照膽經.pdf/page26-500px-NLC416-13jh001258-42764_照膽經.pdf.jpg>)、[27](<https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/NLC416-13jh001258-42764_照膽經.pdf/page27-500px-NLC416-13jh001258-42764_照膽經.pdf.jpg>) 印二四至二五见风土、唐举及改题。各与 S-150 卷 645 对照。未以两者为互相独立的古本。见 146。
+
+## S-340｜《太乙照神经》第二册《杂论》三篇及《总论篇》
+
+[CADAL02119799 第二册](<https://commons.wikimedia.org/wiki/File:CADAL02119799_太乙照神經（二）.djvu>)，122 幅，文件著录清刘学诚辑。实见第 [4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page4-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page6-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>) 幅目录、卷二题，第 [107](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page107-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[108](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page108-330px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[109](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page109-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[110](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page110-250px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[111](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page111-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[112](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page112-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[113](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page113-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>)、[114](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CADAL02119799_太乙照神經（二）.djvu/page114-500px-CADAL02119799_太乙照神經（二）.djvu.jpg>) 幅自《神气论》《动静论》至《何知歌》换题处。参[识典卷二](<https://www.shidianguji.com/zh/book/CADAL02119798/chapter/1lmcq90f5czle>)提取行 303–316。识典全书入口编号尾数 798，所读第二册影像编号尾数 799。未定刊年，未据辑者名推为各篇作者。见 146。
+
+## S-341｜长谷部言人论文所刊《相法無盡藏》十字面图
+
+[《人類學雜誌》59 卷 9 号目录](https://www.jstage.jst.go.jp/browse/ase1911/59/9/_contents/-char/ja)，1944 年 311–318 页，[DOI](https://doi.org/10.1537/ase1911.59.311)。题《我國の人相學に於ける十字面と龍鼻》，依目录及 313 页眉读鼻。实见 [312 图](https://www.jstage.jst.go.jp/article/ase1911/59/9/59_9_311/_pdf#page=2)、[313 转述](https://www.jstage.jst.go.jp/article/ase1911/59/9/59_9_311/_pdf#page=3)、[314 比较表](https://www.jstage.jst.go.jp/article/ase1911/59/9/59_9_311/_pdf#page=4)。312 是旧图再刊，313 所述卷三之文仍需按旧本核校。见 147。
+
+## S-342｜能化堂《相法無盡藏》著录的刊年和序年
+
+CiNii [BB2013221X](https://ci.nii.ac.jp/ncid/BB2013221X) 多田希眞述，见返题多田太洞先生著述，录卷末刊记寛政四年壬子仲夏。[BA72294137](https://ci.nii.ac.jp/ncid/BA72294137) 缺卷二至五，系年据自序。[弘前大学图书馆公开目录](https://kokusho.nijl.ac.jp/page/list-hirosaki.html) 中 100376415、100376416 两号分别为 W148–135、W148–87，未凭题名定为同版。见 147。
+
+## S-343｜《管輅神相秘傅》十字诀的网页用字
+
+[维基文库本文](https://zh.wikisource.org/zh-hant/管輅神相秘傅)「面有十字訣」下列目用，接分说亦有目、用。网页标题从傅。所据版本未核，不取署名作年代依据。见 147。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

@@ -36,3 +36,5 @@ A 天津本卷一完整影像及刊记；B 吉林宝庆经纶堂本或国家图�
 2026-12-29 续校　[131 《相理衡真》问答和赋文](RESEARCH-NOTE-131-XIANG-LI-HENG-ZHEN-TWO-PASSAGES-AND-SHI.md)。秦校首册 133 两处实为屍，检索字作虎。S-196 的 64、83 只作问答与赋文检索入口。
 
 2026-12-29 续校　S-197 已能翻到实页。见[卷二与卷三](RESEARCH-NOTE-136-XIANGLIHENGZHEN-TEN-FACE-TITLES-AND-SINGLE-PART-CLAIMS.md)、[卷九五露](RESEARCH-NOTE-137-WULU-THROAT-VOICE-AND-THE-SCOPE-OF-SHENLU.md)。此前未见正文只记旧进度。
+
+2026-12-29 续校　[十字面总目与日本图](RESEARCH-NOTE-147-TEN-FACE-INDEX-RI-MU-AND-JAPANESE-FIVE-PHASE-LABELS.md)核秦校本总目日、图说目。日本再刊图十名同序，五种单行相合、另五名配法有异。

@@ -47,3 +47,5 @@ S-253 [《太清神鉴》卷二物理 18，印十二](<https://upload.wikimedia.
 由此先把传统书里的「五露」作为同名条目分书存放。还须另查每条对露一项、数项、全项是否有同类判断，以及陈公笃见到的是哪一版。表中各行是传本文字，不是六份人群证据。
 
 2026-12-29 续校　[哈佛本卷七与四库本夹注](RESEARCH-NOTE-140-YUAN-ZALUN-THREE-CHAPTERS-AND-THE-YUGUAN-GLOSS.md)。三篇止于《金书宝印》题前。
+
+2026-12-29 续校　[麻衣篇、金书宝印和照胆经](RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md)查同文异题。五露次序不同，眼改排第二，神更露仍在五项收束之后。

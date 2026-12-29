@@ -44,3 +44,5 @@ S-001 第 215 页称《四库全书》选载袁柳庄相法一册，接着说达
 本条只判断文献和履历，不据人物籍贯推测技法、人格或水平，也不据朝廷任用证明其方法有效。
 
 2026-12-29 续校　S-304 第 2 幅实印上海图书馆藏书，已修正原先从数字文件编号推馆藏的错误。另见[袁氏杂论卷次实核](RESEARCH-NOTE-140-YUAN-ZALUN-THREE-CHAPTERS-AND-THE-YUGUAN-GLOSS.md)。
+
+2026-12-29 续校　[《星学大成》分卷](RESEARCH-NOTE-143-XINGXUE-DACHENG-TEN-OR-THIRTY-VOLUMES-IN-THE-CATALOGUES.md)对勘两份目录的五十三卷小计，三十卷列逐项合七十三。[《人象大成》及赋署](RESEARCH-NOTE-144-YUAN-FATHER-SON-RENXIANG-DACHENG-AND-RENXIANG-FU.md)区分袁氏父子、明抄本及《古今识鉴》另卷。

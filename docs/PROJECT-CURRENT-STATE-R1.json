@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "138–142 复查唐人题名、清宫说和三篇夹注。订卷九两篇题及文卧武卧。31 条配对按三卷读法复核，得二五组，未补第六。七项变异测试被拒。132–137 Actions 455 通过。",
-    "next_work_package": "WP-002P 续查同文异署与传本原页。\n\n1. 查《星学大成》十卷与三十卷、《人象大成》和《古今识鉴》的卷次及袁氏父子署名。再对《杂论》麻衣篇与《金书宝印》。\n2. 查天津本《相理衡真》卷一问答和卷二赋文，追雨中鸡、鹅行和反例。回查明刊及清刻对应文字，辨认版本链。\n3. 不用转载入口数替代版本数，未定疑字保留。仅发布校记与索引，不公开私人底本或推断个人。"
+    "summary": "143–147 见两目录小计同而卷数异。核袁氏两书和《人象赋》异署，秦本两处鸡、鹅、尸，异序五露及十字面总目日、图说目。日本再刊图五种兼行配法不同。138–142 Actions 456 通过。",
+    "next_work_package": "WP-002P 续核古汉语词义和传本。\n\n1. 从相人、形相、相待的整句看相的用法。核《人象赋》篇末说话人、陈敬宗后序、卷题三才或三寸。把历史术语、句法和观察定义分列，建立可查的首批索引。\n2. 找《相法无尽藏》带刊记本、同文异署及相与象的相关句例，回查陈公笃原页。继续查卷十所驳条目。\n3. 只公开考据成果、结构索引和测试。未得原页的版本留疑，禁止以面貌推断个人。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "138–142 复查唐人题名、清宫说和三篇夹注。订卷九两篇题及文卧武卧。31 条配对按三卷读法复核，得二五组，未补第六。七项变异测试被拒。132–137 Actions 455 通过。",
+  "last_completed_work_unit": "143–147 见两目录小计同而卷数异。核袁氏两书和《人象赋》异署，秦本两处鸡、鹅、尸，异序五露及十字面总目日、图说目。日本再刊图五种兼行配法不同。138–142 Actions 456 通过。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -289,9 +289,9 @@
     "正面注三读所从、陈本命门本篇的篇及无砖的砖、244 交关与 125 太阳用名、枯骨和湿灰的取比范围待核。",
     "085、123：目录第七章气色断验秘诀在卷八末未接，S-187 另见七、总说与右评，网络另有十。卷十另一组二十四条首尾不同，待早印连续书影。",
     "卷十 241 图三项未见单列签，242 命官、浊阙、玄武与分条有异。244、264 同引太阳，颜色限定不同。",
-    "《银匙歌》S-001 第 52 页亲情、相、推已核。亲情可指亲属，前两字未必异义。鸡有内外证，相、擡之先后与文法未决。相理衡真 1925 本两段只定位检索文字，待原图。见 130–131。",
+    "《银匙歌》S-001 第 52 页亲情相推。亲情可指亲属，相与擡来源待定。S-196 第 64、83 页已核图，雨中雞及肉背尸行不从检索层。见 130、131、145。",
     "S-001 338 页原件已核同指纹。088 的 38、52、193–194、223、239、253 均已核。服务旧视图 178 页字节不明，不断为另一版本。",
-    "S-197 天津图书馆本已见第二册十字面、第三册部位面图补遗、第九册五露，刊记和 198–199 版本关系待证。见 136–137。",
+    "S-197 天津本第一册题樵云居藏板，道光十三年自序原页已核，印次及 S-198、199 关系未明。见 136–137、145、147。",
     "亲情亦见 S-146。第 47 页气寒与 275 神带寒均用不愁似愁，重分缘由待查。见 130。",
     "092、126–127：250 已核两颧，前卫、命宫、天真等跨篇界线未定。239 中勾陈未见独签，机枢暂疑。223 鼻翼图右与正文膈膜待校。",
     "GCA-012：商务缩印本《五色》实在物理 89，唐重校 116 注释下极为阙下。陈本 220 反驳的具体范围未明。见 129。",
@@ -315,10 +315,12 @@
     "122–125：晋阳与晋盗故事的中间文本未明，194 口疑日、315 堕谊疑应证、317 第一个第三疑第二均待早印。成绩说未见独立样本或命中分母。",
     "GCA-021：清初马进宝故事可约束所在文字层，四册《水镜相法》与四卷《水镜集》是否同书仍未定。赵普、马超及三才九流待核。",
     "GCA-022：陈氏寒滞和形厚拟改待早本支持。形彩可作让步句，秦本另有面大眉寒，见 130。",
-    "132–135 麻衣县名与别传未证，五露、六害所据传本待考。《星学大成》十、三十与总计五十三须核目录原叶。",
-    "136–137 天津本王、圆两图与陈列日、月不能强配。陈氏所引五露同列眉、眼神光等条件的传本未定。",
+    "132–135 麻衣县与县令未证，五露、六害所据本未定。《星学大成》十、三十与小计五十三均已核目录原图。见 143。",
+    "136–137 天津本图王、圆，陈列日、月。秦本总目与图不一，见 147。两部旧书五露项可大致对齐，异序，仍缺神光说原本。见 146。",
     "138–140 白鹤掌相残篇、一行相法原文、清宫进书及《玉管》所指杂说仍待查。西安古籍的两个表号分别保留。",
-    "141–142 卷十情神、得二漏列与举例两读待早本。损失额示例无观测，不能据此设阈值。"
+    "141–142 卷十情神、得二漏列与举例两读待早本。损失额示例无观测，不能据此设阈值。",
+    "143–144 两淮本真实卷次和小计沿革未明。中大 04658 明抄本《人象大成》正文及莫棠跋待图。",
+    "145–147 问答背削肩下字及陈本相、擡、推仍待原刻。S-341 旧图初刊、卷三和 1792 刊记要核同本。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -502,7 +504,12 @@
     "research/RESEARCH-NOTE-139-DA-QING-TAI-QING-TITLES-AND-THE-XIAN-MANUSCRIPT.md",
     "research/RESEARCH-NOTE-140-YUAN-ZALUN-THREE-CHAPTERS-AND-THE-YUGUAN-GLOSS.md",
     "research/RESEARCH-NOTE-141-SIX-PAIRS-IN-THREE-VOLUMES-AND-THE-MISSING-PAIR.md",
-    "research/RESEARCH-NOTE-142-RELATIVE-LOSS-EXAMPLES-AND-CONDITIONAL-DIRECTION.md"
+    "research/RESEARCH-NOTE-142-RELATIVE-LOSS-EXAMPLES-AND-CONDITIONAL-DIRECTION.md",
+    "research/RESEARCH-NOTE-143-XINGXUE-DACHENG-TEN-OR-THIRTY-VOLUMES-IN-THE-CATALOGUES.md",
+    "research/RESEARCH-NOTE-144-YUAN-FATHER-SON-RENXIANG-DACHENG-AND-RENXIANG-FU.md",
+    "research/RESEARCH-NOTE-145-TWO-WITNESSES-GOOSE-WALK-AND-HOW-COUNTEREXAMPLES-WORK.md",
+    "research/RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md",
+    "research/RESEARCH-NOTE-147-TEN-FACE-INDEX-RI-MU-AND-JAPANESE-FIVE-PHASE-LABELS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -530,7 +537,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。GCA-028–030 核古书题名、同文与归属。31 条配对校验并入历史数据检查。",
+    "WP-002P": "进行中。GCA-022、024–027、030 增证。五露重排仍分眼和神，赋中连文不能拆作六项。十字面核五行、兼形和年数。转入整句语义、图表和原页再校。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

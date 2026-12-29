@@ -36,3 +36,5 @@ S-195 两个短页点「查看完整内容」均到[同一长页](https://www.sh
 下一次优先对读卷一「巨商」与「虎形五等」之间、卷二「问贵在额」与「三番回首」之间两段书影。每段分列正文、注文、机器读值。此处只讨论书中文字与解释，未据外形判断人的经济状况。
 
 2026-12-29 续校　S-197 已能翻到实页。见[卷二与卷三](RESEARCH-NOTE-136-XIANGLIHENGZHEN-TEN-FACE-TITLES-AND-SINGLE-PART-CLAIMS.md)、[卷九五露](RESEARCH-NOTE-137-WULU-THROAT-VOICE-AND-THE-SCOPE-OF-SHENLU.md)。此前未见正文只记旧进度。
+
+2026-12-29 续校　[雨中鸡与鹅行两问](RESEARCH-NOTE-145-TWO-WITNESSES-GOOSE-WALK-AND-HOW-COUNTEREXAMPLES-WORK.md)已核 S-196 卷一 64、卷二 83 和 S-197 同段，背肩分存。問答中的另归一类须查辨别条件是否事先给出。

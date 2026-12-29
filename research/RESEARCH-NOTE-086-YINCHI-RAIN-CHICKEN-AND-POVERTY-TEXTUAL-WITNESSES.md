@@ -58,3 +58,5 @@ S-001 为 338 页用户底本，旧卷三笔记锚定物理 50–53。此次找�
 2026-12-29 续校　[130 亲情、寒与陈氏拟改](RESEARCH-NOTE-130-COLD-TERMS-QINQING-AND-EDITORIAL-CONJECTURES.md)。S-001 338 页原件第 52 页实核亲情、相、推。亲情在古文中有指亲属义，和亲戚未必语义相斥。鸡可据外本及陈本互证，未决动词及讹误层次。
 
 2026-12-29 续校　[131 《相理衡真》问答和赋文](RESEARCH-NOTE-131-XIANG-LI-HENG-ZHEN-TWO-PASSAGES-AND-SHI.md)。秦校首册 133 两处实为屍，检索字作虎。S-196 的 64、83 只作问答与赋文检索入口。
+
+2026-12-29 续校　[雨中鸡与鹅行两问](RESEARCH-NOTE-145-TWO-WITNESSES-GOOSE-WALK-AND-HOW-COUNTEREXAMPLES-WORK.md)已核 S-196 卷一 64、卷二 83 和 S-197 同段，背肩分存。問答中的另归一类须查辨别条件是否事先给出。

@@ -618,6 +618,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 [130 亲情、寒与陈氏拟改](RESEARCH-NOTE-130-COLD-TERMS-QINQING-AND-EDITORIAL-CONJECTURES.md)。T 在第 47、48 页明见恐、疑。S-146 二册 73 的前四字面大眉寒，与陈本面有寒毛并列保存。74 亦作形彩，定与亦另校。H 同句寒滞、形厚的先行版本待证。L 面、眉、毛、形及光彩不可互换。C 虽与亦可成让步，词义相反未必是抄误。E 无独立效验。立字形和解释两项待查，不据作者怀疑改底本。
 
+2026-12-29 续证　[雨中鸡与鹅行两问](RESEARCH-NOTE-145-TWO-WITNESSES-GOOSE-WALK-AND-HOW-COUNTEREXAMPLES-WORK.md)已核 S-196 卷一 64、卷二 83 和 S-197 同段，背肩分存。問答中的另归一类须查辨别条件是否事先给出。
+
 ## 二十七、案例 GCA-023｜麻衣县名、县令与所著
 
 [黄州县名与宋人故事](RESEARCH-NOTE-132-MAYI-MACHENG-PLACE-NAME-AND-COUNTY-OFFICE.md)。T 陈本 9、46、212 明指邑名及任官。H 五代前后地志支持麻城，麻衣县和所据别传未证，宋人笔记另有称人的用法。唐代复县年份建中、大中待校。L 只考地名。C 任县令、别号、题书和传授分查。E 无关效验。
@@ -626,17 +628,25 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 [柳庄问答](RESEARCH-NOTE-133-LIUZHUANG-WULU-LIUHAI-AND-GONGDU-PARAPHRASE.md) · [喉、声、神露](RESEARCH-NOTE-137-WULU-THROAT-VOICE-AND-THE-SCOPE-OF-SHENLU.md)。T 60 并称柳庄、衡真，214 只驳柳庄。S-102、189 问答只展开四组，眼不露光，唇不露掀。S-197 卷九五露有唇掀及喉。H S-253 另列眉，未见所指传本按陈氏次序列全。L 名物、露法、程度和齐备条件分录。C 部位重叠不保证同义，亦不能仅由上句已有五官判下句一定是五岳。E 无。待查五组俱全的早本。
 
+2026-12-29 续证　[麻衣篇、金书宝印和照胆经](RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md)查同文异题。五露次序不同，眼改排第二，神更露仍在五项收束之后。
+
 ## 二十九、案例 GCA-025｜六害眉、亲义与解释层
 
 [第四节六害条与两组异字](RESEARCH-NOTE-133-LIUZHUANG-WULU-LIUHAI-AND-GONGDU-PARAPHRASE.md)。T 陈本 46、214–215，S-189 第 149–150 页跨页补足第六项。眉新亲又和眉心亲义两组分存，六项次序有别。H 所据柳庄本及传抄关系未定。L 眉的描述没有统一边界。C 一种解释分列征象，一种解释所称后果，未必互斥。E 无。
+
+2026-12-29 续证　[两份六害表和赋中眉段](RESEARCH-NOTE-144-YUAN-FATHER-SON-RENXIANG-DACHENG-AND-RENXIANG-FU.md)。旋螺、粗浓在赋中同句，压眼、交连在后。不能拆成两份原书六项表。
 
 ## 三十、案例 GCA-026｜袁珙籍贯与四库著录
 
 [鄞人、北平与存目](RESEARCH-NOTE-135-YUAN-GONG-ORIGINS-AND-SIKU-CATALOGUES.md)。T 陈本 9、214–215 与墓志、传记和目录对读。H 袁珙居鄞与到北方行在可兼存。子部术数类相关正收目录未见所称独立书。存目《古今识鉴》署袁忠彻，不能移给父亲。L 地域活动不能代籍贯。C 见帝、奉命、编书、收入与存目分查。E 无。
 
+2026-12-29 续证　[《星学大成》分卷](RESEARCH-NOTE-143-XINGXUE-DACHENG-TEN-OR-THIRTY-VOLUMES-IN-THE-CATALOGUES.md)对勘两份目录的五十三卷小计，三十卷列逐项合七十三。[《人象大成》及赋署](RESEARCH-NOTE-144-YUAN-FATHER-SON-RENXIANG-DACHENG-AND-RENXIANG-FU.md)区分袁氏父子、明抄本及《古今识鉴》另卷。
+
 ## 三十一、案例 GCA-027｜十字面与一部定论
 
 [逐图复查](RESEARCH-NOTE-136-XIANGLIHENGZHEN-TEN-FACE-TITLES-AND-SINGLE-PART-CLAIMS.md)。T 陈本 215–216 与 S-197 第二册 2–10 对上八名，陈列日月，天津本有王圆。H 底本未定。L 宽对形名不等于图义一致。C 第三册 35 容许有时据一部，也明禁拘泥。参看、给定权重、可复算是三个问题。E 无。
+
+2026-12-29 续证　[十字面总目与日本图](RESEARCH-NOTE-147-TEN-FACE-INDEX-RI-MU-AND-JAPANESE-FIVE-PHASE-LABELS.md)核秦校本总目日、图说目。日本再刊图十名同序，五种单行相合、另五名配法有异。
 
 ## 三十二、案例 GCA-028｜一行遗文和李淳风白鹤掌相
 
@@ -649,3 +659,6 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 三十四、案例 GCA-030｜袁柳庄三篇与同文归属
 
 [《杂论》与《杂说》](RESEARCH-NOTE-140-YUAN-ZALUN-THREE-CHAPTERS-AND-THE-YUGUAN-GLOSS.md)。T 由陈本 214–215 所论袁氏延伸。哈佛明本《神相全编》在卷七，S-320 卷二三篇末注回指上中下。H 《玉管》所指传本与归属未定。L/C 四渎次序、气与色的范围有异，不能从同文推定单一作者。E 无。此为引书归属的旁证，不作陈氏直接引用三篇的依据。
+
+2026-12-29 续证　[麻衣篇、金书宝印和照胆经](RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md)查同文异题。五露次序不同，眼改排第二，神更露仍在五项收束之后。
+
