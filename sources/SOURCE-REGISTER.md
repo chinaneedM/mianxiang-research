@@ -1618,6 +1618,8 @@
 
 续216：本轮实见同一秦校PDF物理26、27、28、29、30、32、33（印4–8、10–11），26总题面部一百二十位及正文百二十之部，27中央13，28天中8，29天庭8，30司空8，32山根10，33年上10。31及34–38截图失败；不据部分秦校图断四库本全部字形，不新增实物或指纹。
 
+续218：秦校物理31、34–38目标截图重试仍失败，本轮S-253原图不充秦校原页。
+
 ## S-159｜台北 06582《神相全編》
 
 - [文件著录](https://commons.wikimedia.org/wiki/File:NCL-06582_神相全編.pdf)，306.5 06582，明末叶坊刊，十二卷六册。[扫描 581 页](https://upload.wikimedia.org/wikipedia/commons/1/14/NCL-06582_神相全編.pdf#page=142)。
@@ -2173,6 +2175,8 @@ NLC511-027032013020557-10338 [第 68–69 页](https://upload.wikimedia.org/wiki
 
 续206：本轮实见同一丛书集成初编本[物理62](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=62>)、[63](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=63>)卷五印56–57，论面部眉間、鼻準、準人中至頦，跨页续至论眉部；[物理72](<https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=72>)卷六印66，三停后明确又云身三停。PDF截图原页确认，未下载整文件或计算新指纹。
 
+续218：本轮实见1939丛书集成初编本[物理19–20](https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=19)、[22](https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=22)、[24–26](https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC416-06jh007408-1829_太清神鑒.pdf#page=24)，印13、14、16、18、19、20。印20天子巷后有顿号；印19家食后商旅另句；印14地阁后頦頥连文。印16中正輔骨与四库輔角分存。物理21、23截图失败。未下载整文件或取新指纹，详218。
+
 ## S-254｜秦琼、李密与僧一行的史传时间
 
 《旧唐书》数字本[卷六十八](https://zh.wikisource.org/wiki/舊唐書/卷68)、[卷一](https://zh.wikisource.org/wiki/舊唐書/卷1)、[卷一九一](https://zh.wikisource.org/zh-hant/舊唐書/卷191)。传记与本纪互核，未据原刻。检验 S-252 所叙三人同场的条件，详 117。
@@ -2477,6 +2481,8 @@ CiNii [BA7470040X](<https://ci.nii.ac.jp/ncid/BA7470040X>)、[BD0510622X](<https
 续206：[四库卷五数字录文](https://zh.wikisource.org/zh-hant/太清神鑑_(四庫全書本)/卷5)117行末端頰，与S-253印56实见頦不同；全览241行卷六另有身三停。四库目标抄本原图未取。
 
 续216：[四库卷二](https://zh.wikisource.org/wiki/太清神鑑_(四庫全書本)/卷2)119–126行中央十三位及十三横列题头8、8、8、9、8、10、10、10、8、8、8、6、7；横列题头合108，加中央13为121。数字层试算，不称逐条实点，见216。
+
+续218：本轮对卷二119–126行数字文按题头约束分组，121主名候选及頦頥、商旅、天子巷三附见另列；不是独立于题头的实数。与S-525数字层及S-253实见页分级。
 
 ## S-320｜四库本《太清神鉴》卷一《袖里金》夹注及卷二《杂说》三篇
 
@@ -3373,6 +3379,10 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-524｜陈氏卷八与卷十二用途区分数字旁证
 
 [Ctext卷八](https://ctext.org/wiki.pl?chapter=402863&if=gb)、[法海经藏卷八图后](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/11/)、[祖师馆卷十二统率篇](https://zushiguan.com/en/kanxiang-ku/%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95-%E9%99%88%E5%85%AC%E7%AC%83/%E4%B8%8B%E7%AF%87%E5%8D%B7%E5%8D%81%E4%BA%8C%EF%BC%9A%E6%B5%8B%E9%87%8F%E6%B4%BB%E6%B3%95%E8%AF%A6%E8%A7%A3.html)有name称、Female格等网页混字，不能据此改原书。与S-001既有177/288记录及S-194同段对读，数字入口不计独立古本，见217。
+
+## S-525｜《太清神鉴》守山阁丛书卷二数字分条旁证
+
+[识典CADAL08000354卷二](https://www.shidianguji.com/zh/book/CADAL08000354/chapter/1lab58hbumia7)，文字层第19–37行，承浆横列六而荒邱后见天子巷、另有欽庫；正口家食之后见商旅。与S-319数字录文及S-253本轮原页分层，未直接取得守山阁原图，不计独立古本或由标点断最早原文。见218。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

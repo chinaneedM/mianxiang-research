@@ -82,3 +82,6 @@ jobs:
 
       - name: Verify historical region count and literal naming comparison
         run: python research/verify_historical_region_count_and_names.py
+
+      - name: Verify historical Ta Qing names and contextual links
+        run: python research/verify_taiqing_names_and_contextual_links.py
