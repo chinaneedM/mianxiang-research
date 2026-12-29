@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[148 相人、季相与相待](../research/RESEARCH-NOTE-148-XIANG-REN-SYNTAX-OBJECTS-AND-CONTEXTS.md) · [149 《人象赋》说话人及366](../research/RESEARCH-NOTE-149-RENXIANG-FU-SPEAKER-SANCAI-AND-366-REGIONS.md) · [150 历史术语对读表](../research/RESEARCH-NOTE-150-INDEX-OF-HISTORICAL-TERMS-AND-TESTABLE-READINGS.md)。
+[151 王氏十字明图](../research/RESEARCH-NOTE-151-WANG-WENJIE-MING-TEN-FACE-PANELS-AND-METAL-WOOD-VERSUS-WATER.md) · [152 取形取象](../research/RESEARCH-NOTE-152-XIANG-XING-LOOKING-LIKENESS-AND-ANALOGY-IN-TAIQING.md) · [153 希夷心相](../research/RESEARCH-NOTE-153-CHEN-TUAN-XINXIANG-TEXT-AND-GONGDU-REPORT.md) · [154 乾马和震龙](../research/RESEARCH-NOTE-154-SHUOGUA-HORSE-DRAGON-MANG-AND-TAIQING-ANIMAL-ORDER.md) · [155 鹅行鹅形](../research/RESEARCH-NOTE-155-CHENGHEZI-ASKING-AFTER-FORM-AND-GOOSE-WALK.md)。
 
-148–150 核《非相》、两汉史文等整句语法。袁赋三本均作三百六十而又六，明本三寸与两本三才分存。篇末及同册后序支持袁忠彻。亲情两用例已核图。首批 8 词 48 条可按号、词、来源检索，11 项误改测试均被拦截。143–147 Actions 457 通过。
+151–155 核王氏明刊十图、目字配属与甲字两数。陈氏卷十所称希夷篇首四字与卷五所收不合，另校《青箱》、弘谋按语及宋廷赐号。取形、取象以《太清》原页、《说卦》八兽图及《稗编》同文互校，鹅鸭异名同具脚短行慢。148–150 Actions 458 通过。
 
-WP-002P 转查明刊王氏图组、取象及心相。
+WP-002P 转入卷五《柳庄诀》逐组对读。
 
-1. 查王文洁《风鉴源理相法全书》各本图序、五行、年数和署款，对照陈钊与日本图。分开版本目录、图内字和后人转述。
-2. 查《太清》取象的明文，核《心相篇》正文、注文和陈氏再评，检查所举反例与原命题是否相符。
-3. 所有推断止于文字和图示证据，按阶段归档、测试与复核远端。
+1. 分开 97–102 诀文、逐条黑字和篇末总论，列全部起讫及秦本、大达本页位，抽查光绪款本。比对本内批语与旧书同文，单列脱字、转述和疑改。
+2. 复核眼、发、四肢、声音等会改变条件的差异，查一行七气所引句界。把时间变化与静态特征分开。
+3. 续做可查回原页的索引、差错测试和远端验收。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

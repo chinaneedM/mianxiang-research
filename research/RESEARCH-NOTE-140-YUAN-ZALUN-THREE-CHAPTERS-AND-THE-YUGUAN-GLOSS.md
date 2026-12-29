@@ -61,3 +61,5 @@ S-305 指出未能从所见《玉管》核出，又判袁珙署名为托名。�
 2026-12-29 续校　[麻衣篇、金书宝印和照胆经](RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md)查同文异题。五露次序不同，眼改排第二，神更露仍在五项收束之后。
 
 2026-12-29 续校　[《人象赋》卷叶复核](RESEARCH-NOTE-149-RENXIANG-FU-SPEAKER-SANCAI-AND-366-REGIONS.md)。篇内先子、余与陈敬宗后序相合，支持袁忠彻。三处同计 366，所计范围待查。
+
+2026-12-29 续校　[《稗编》卷六十六的篇界](RESEARCH-NOTE-155-CHENGHEZI-ASKING-AFTER-FORM-AND-GOOSE-WALK.md)。总论、五露、气色分题，须查引文起止。

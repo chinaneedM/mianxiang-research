@@ -239,3 +239,5 @@
 [雨中鸡与鹅行两问](RESEARCH-NOTE-145-TWO-WITNESSES-GOOSE-WALK-AND-HOW-COUNTEREXAMPLES-WORK.md)已核 S-196 卷一 64、卷二 83 和 S-197 同段，背肩分存。問答中的另归一类须查辨别条件是否事先给出。[麻衣篇、金书宝印和照胆经](RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md)查同文异题。五露次序不同，眼改排第二，神更露仍在五项收束之后。
 
 [十字面总目与日本图](RESEARCH-NOTE-147-TEN-FACE-INDEX-RI-MU-AND-JAPANESE-FIVE-PHASE-LABELS.md)核秦校本总目日、图说目。日本再刊图十名同序，五种单行相合、另五名配法有异。
+
+2026-12-29 续校　[篇首、谚语与陈氏所举三例](RESEARCH-NOTE-153-CHEN-TUAN-XINXIANG-TEXT-AND-GONGDU-REPORT.md)分层记录。卷五 92 实际篇首与卷十 213 所说四字不同。

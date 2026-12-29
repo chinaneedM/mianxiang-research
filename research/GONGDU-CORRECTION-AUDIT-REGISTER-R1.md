@@ -654,9 +654,13 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 续证　[十字面总目与日本图](RESEARCH-NOTE-147-TEN-FACE-INDEX-RI-MU-AND-JAPANESE-FIVE-PHASE-LABELS.md)核秦校本总目日、图说目。日本再刊图十名同序，五种单行相合、另五名配法有异。
 
+2026-12-29 续证　[万历款王氏卷一](RESEARCH-NOTE-151-WANG-WENJIE-MING-TEN-FACE-PANELS-AND-METAL-WOOD-VERSUS-WATER.md)核十图与道光本同序。明本目字金木，秦校本两处金水。甲字图说的二十五年与二十六岁有起止之别。
+
 ## 三十二、案例 GCA-028｜一行遗文和李淳风白鹤掌相
 
 [卷十和卷十三](RESEARCH-NOTE-138-YIXING-TEXTS-LI-CHUNFENG-AND-THE-WHITE-CRANE-PALM.md)。T 陈本 211、212、299。H S-308 相法目录有一行《杂相歌》，S-309 一行撰论。未见署名可确认为张遂的相法遗文。L 量手指与掌上排年月日时有别。C 增补、始创、留文分开。E 无。李淳风所增白鹤本待核。
+
+2026-12-29 续证　[《稗编》卷六十六](RESEARCH-NOTE-155-CHENGHEZI-ASKING-AFTER-FORM-AND-GOOSE-WALK.md)又见一行禅师之名。须分其所引语和全篇归署。
 
 ## 三十三、案例 GCA-029｜清宫进献与程度判断
 
@@ -668,3 +672,6 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-29 续证　[麻衣篇、金书宝印和照胆经](RESEARCH-NOTE-146-FROM-MAYI-ZALUN-TO-JINSHU-BAOYIN-AND-ZHAODAN-JING.md)查同文异题。五露次序不同，眼改排第二，神更露仍在五项收束之后。
 
+## 三十五、案例 GCA-031｜希夷篇首与相由心变
+
+[篇文、按语和另卷评论](RESEARCH-NOTE-153-CHEN-TUAN-XINXIANG-TEXT-AND-GONGDU-REPORT.md)。T 陈本 78 称古人常言，213 称希夷开篇四字，92 实以心者貌之根起。H 陈抟赐号可核，今篇署名不能由此证实。L 《青箱》逐心生属所引谚语，陈弘谋从心生属按语，均不补入篇首。C 陈氏所举救命、全节、保名有自己的设问和反例，宜归入其解释。E 无。

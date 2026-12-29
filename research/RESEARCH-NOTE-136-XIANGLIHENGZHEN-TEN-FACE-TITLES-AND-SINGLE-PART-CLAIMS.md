@@ -50,3 +50,5 @@ S-197 著录道光十三年（1833）刻。由 Commons 逐页翻到下列公开�
 陈公笃称「清初」。这里只能据书目说所核本为道光年间的著录，不能从后刻年份判定全部条文始成于哪一年。以上是两种论法及其引述范围的审计，无资料可从图名推出个人的寿命、财产或社会地位。
 
 2026-12-29 续校　[十字面总目与日本图](RESEARCH-NOTE-147-TEN-FACE-INDEX-RI-MU-AND-JAPANESE-FIVE-PHASE-LABELS.md)核秦校本总目日、图说目。日本再刊图十名同序，五种单行相合、另五名配法有异。
+
+2026-12-29 续校　[明刊王氏十图及金木、金水之异](RESEARCH-NOTE-151-WANG-WENJIE-MING-TEN-FACE-PANELS-AND-METAL-WOOD-VERSUS-WATER.md)。
