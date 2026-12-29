@@ -34,15 +34,15 @@
 
 ### 2026-12-29 恢复入口 · WP-002P
 
-[115 两组七则与眊耗](../research/RESEARCH-NOTE-115-DAMO-FIVE-METHODS-SEVEN-CLAUSES-AND-MAO.md) · [116 水镜五来及变相](../research/RESEARCH-NOTE-116-SHUIJING-FIVE-ORIGINS-FIVE-EYES-AND-CHANGE.md) · [117 取象句读与年代](../research/RESEARCH-NOTE-117-QUXIANG-PUNCTUATION-AND-YIXING-CHRONOLOGY.md) · [118 敦煌相书图位](../research/RESEARCH-NOTE-118-DUNHUANG-SCROLLS-AND-NINE-REGIONS.md) · [119 程序卷次及版本](../research/RESEARCH-NOTE-119-CHENG-PREFACE-AND-RENXIANGBIAN-CHAPTER-EVIDENCE.md)。
+[120 六张分表与十二条复算](../research/RESEARCH-NOTE-120-GONGDU-WEIGHTS-AND-PARTIAL-SUMS-IN-THE-338-PAGE-COPY.md) · [121 三组、五时与七段古今](../research/RESEARCH-NOTE-121-GONGDU-ERA-PERMUTATIONS-AND-TIME-EXAMPLES-ORIGINAL-PAGES.md)。
 
-115–119 复得 S-001 原件，338 页、102386595 字节及 SHA-256 与台账吻合。复核 53–58，订「佛眼慈」及程氏序卷二十三，明辨眊与耗。水镜五来篇1925正文、1930取象问答已见，敦煌图位与麻衣版本另核。112–114 Actions 449 通过。
+120–121 核 S-001 卷十二、十三原页。55 项、十二条及九段五时入表。285 实见形质十五或十，287 眼三十五与达摩之半各存分母。南岳组序验正逆，五时例数与适用条件分列。115–119 Actions 450 通过。
 
-WP-002P 续查原件与传本。
+WP-002P 接续原件和历代引文。
 
-1. 338 页原件现可核。优先复读 283–287 和 295–298，校第三法第 4、5、8 条及第四、五法名词，抵折乘除、时代条件分别验。更新表与检查。
-2. 复看 193–194、216、219–223、239、250、253，结合 088、098–105 及 GCA-012–018，先核原页再定图式。原件与渲染图不上传。
-3. S-159、160 明刻与安永本卷四原叶、清早刻水镜、敦煌 P.2572 尾题与 P.3390 疑字、唐氏图源、相理衡真及银匙歌仍待。暂缓正式教学、医美及真人预测。
+1. 追核 298 两则古事，区分原典、后世改写与陈氏用神论。复查 193–194 第七章接缝及日、口异文。
+2. 复看 216、219–239、241–242、250、253–255，按 GCA-012–018 更新本件原字、四系与图签。续核 300–315 成绩说及反例。原件及渲染图不上传。
+3. 追唐氏图源、铁关刀、水镜相法与水镜集异同、明刻目标原叶、相理衡真及银匙歌。暂缓教学、真人判断与医美。
 
 本次用户要求阶段验收后自动转入下一阶段，直至手动停止。按此指示，第四节第一项仅作阶段保存点。每个阶段核对来源、变更文件及远端 HEAD、tree、Actions。有独立可做的工作就继续。其余条目及研究边界不变。下文旧记录保留作沿革，最新状态以本节和状态 JSON 为准。
 

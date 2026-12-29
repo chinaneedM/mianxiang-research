@@ -13,6 +13,18 @@ def main():
     weights = read("GONGDU-MEASUREMENT-WEIGHT-TRANSCRIPTION-R1.csv")
     expected = {"F1": (4, 100), "F2": (4, 100), "F4A": (2, 100),
                 "F4H": (12, 70), "F4B": (18, 30), "F5": (15, 100)}
+    # Each sequence follows its own table. A balanced swap would evade a sum-only check.
+    transcriptions = {
+        "F1": "形质25 精神25 气色25 声音25",
+        "F2": "形质30 精神25 气色30 声音15",
+        "F4A": "头面至颈项70 颈项下全身30",
+        "F4H": ("两目24 印堂7 上停全额10 两眉6 中岳6 两颧6 水星4 两耳2 人中2 "
+                "牙齿1 发鬓1 法令两腮合项1"),
+        "F4B": ("两手3 两足2 股肱2 两乳2 脐腹2 亶中2 颈项2 玉茎3 谷道1 腰臀2 背脊2 "
+                "腋毛1 少胁1 两膝1 两肩1 螺骨1 肘骨1 足踵1"),
+        "F5": ("两目35 印堂10 中岳8 两眉8 两颧8 人中4 天仓4 地库4 水星4 牙齿3 "
+               "两耳4 泪堂3 发鬓2 法令2 两腮1"),
+    }
     groups = defaultdict(list)
     for r in weights:
         groups[r["scheme"]].append(r)
@@ -20,14 +32,21 @@ def main():
     for key, (n, total) in expected.items():
         g = groups[key]
         assert len(g) == n
+        assert " ".join(r["label"] + r["points"] for r in g) == transcriptions[key], key
         assert [int(r["index"]) for r in g] == list(range(1, n+1))
         assert {int(r["declared_total"]) for r in g} == {total}
         assert sum(int(r["points"]) for r in g) == total
         assert len({r["label"] for r in g}) == n
+        page = {"F1": "283", "F2": "283", "F4A": "286", "F4H": "286",
+                "F4B": "286", "F5": "287"}[key]
+        assert {r["S001_PDF页"] for r in g} == {page}
     fifth = {r["label"]: int(r["points"]) for r in groups["F5"]}
     assert fifth["两颧"] == 8 and fifth["发鬓"] == 2 and "两额" not in fifth
     fourth = {r["label"]: int(r["points"]) for r in groups["F4H"]}
     assert fourth["发鬓"] == 1 and fourth["法令两腮合项"] == 1
+    assert fourth["两颧"] == 6 and fourth["两目"] == 24 and fifth["两目"] == 35
+    assert fourth["两目"] * 100 != fifth["两目"] * 70
+    assert fourth["印堂"] * 100 == fifth["印堂"] * 70
     rel = read("GONGDU-SIX-CHANNELS-RELATION-CLAUSES-R1.csv")
     assert [r["entry"] for r in rel] == [f"Q{i:02d}" for i in range(1, 7)]
     assert Counter(r["末句组合型"] for r in rel) == {"A": 4, "B": 2}
@@ -46,29 +65,38 @@ def main():
     assert [r["entry"] for r in clauses] == [f"M3-{i:02d}" for i in range(1, 13)]
     assert Counter(r["算术类型"] for r in clauses) == {
         "完整列项": 5, "合并分值": 1, "部分小计": 2, "直接总值": 3, "符号约束": 1}
-    # Fixed, text-only arithmetic checks; not rules for assessing a person.
-    examples = [
-        ([30], [25], [15], [20, 25, 30]),
-        ([30], [25], [15], [10, 20]),
-        ([20, 25], [15, 20], [15], [20]),
-        ([20, 25], [20], [20], [10]),
-        ([15, 20], [15, 20], [15, 20], [5, 10]),
-        ([20, 25], [20, 25]),
+    # Read in paragraph order. "|" selects an alternative within a term.
+    # The last two rows represent partial sums; the pair counts are not multipliers.
+    assert [r["S001_PDF页"] for r in clauses] == (
+        ["284"] * 3 + ["284–285"] + ["285"] * 5 + ["285–286", "286", "286"])
+    assert [r["配对数_择一"] for r in clauses] == [""] * 6 + ["2", "3"] + [""] * 4
+    assert [r["原文明列总分条件"] for r in clauses] == [
+        "", "", "70–80", "60–70", "50–60", "", "35–45", "", "20或25", "10或15", "0", "负值未定"]
+    terms = [
+        "30+25+15+30|25|20", "30+25+15+20|10", "25|20+20|15+15+20",
+        "25|20+20+20+10", "20|15+20|15+20|15+10|5", "25|20+25|20", "20|15+25", "15|10+20",
     ]
-    for i, choices in enumerate(examples):
-        vals = list(map(sum, product(*choices)))
-        row = clauses[i]
-        assert set(map(int, row["列项可见值或小计或直接总值"].split("|"))) == set(vals)
-        assert int(row["独立组合次数_仅明列列项"]) == len(vals)
-        bounds = row["原文明列总分条件"]
-        if bounds:
-            low, high = map(int, bounds.split("–"))
+    assert [r["明列分量_按文序"] for r in clauses] == terms + [""] * 4
+    column = "列项可见值或小计或直接总值"
+    assert [r[column] for r in clauses[8:]] == ["20|25", "10|15", "0", ""]
+    for i, row in enumerate(clauses):
+        if i < 8:
+            choices = [list(map(int, a.split("|"))) for a in row["明列分量_按文序"].split("+")]
+            vals = list(map(sum, product(*choices)))
+            assert row[column] == "|".join(map(str, sorted(set(vals))))
+            if i == 4:
+                assert Counter(vals) == sums
+        if i < 6:
+            assert int(row["独立组合次数_仅明列列项"]) == len(vals)
+        else:
+            assert not row["独立组合次数_仅明列列项"]
+        if i in (2, 3, 4):
+            low, high = map(int, row["原文明列总分条件"].split("–"))
             assert sum(not low <= v <= high for v in vals) == int(row["超明列区间次数_假设检验"])
-    for i in (6, 7):
-        assert clauses[i]["算术类型"] == "部分小计"
-        assert clauses[i]["独立组合次数_仅明列列项"] == ""
-        assert clauses[i]["超明列区间次数_假设检验"] == ""
-    assert clauses[11]["列项可见值或小计或直接总值"] == ""
+        else:
+            assert not row["超明列区间次数_假设检验"]
+    assert [r[column] for r in clauses[6:8]] == ["40|45", "30|35"]
+    assert all(r["算术类型"] == "部分小计" for r in clauses[6:8])
     # Check only abstract historical labels and completeness, not ages or predictions.
     era_group = read("GONGDU-ERA-GROUP-CLAUSES-R1.csv")
     assert [r["entry"] for r in era_group] == [f"R{i:02d}" for i in range(1, 10)]
@@ -77,12 +105,17 @@ def main():
     assert [r["entry"] for r in era_group if r["过渡明示置换"]] == ["R02"]
     assert [r["entry"] for r in era_group if r["乱时明示置换"]] == ["R02", "R03", "R04"]
     assert {r["乱时明示置换"] for r in era_group if r["乱时明示置换"]} == {"3|2|1"}
+    assert [r["S001_PDF页"] for r in era_group] == [
+        "295–296", "296", "296", "296–297", "297", "297", "297–298", "298", "298"]
+    assert [r["过渡新一至三所对应旧组"] for r in era_group] == ["", "3|1|2"] + [""] * 7
     # The only explicit transitional permutation.
     assert era_group[1]["过渡明示置换"] == "2|3|1"
     def compose(a, b):
         return tuple(a[x - 1] for x in b)
     identity = (1, 2, 3)
     reverse, cycle = (3, 2, 1), (2, 3, 1)
+    inverse = tuple(map(int, era_group[1]["过渡新一至三所对应旧组"].split("|")))
+    assert compose(cycle, inverse) == compose(inverse, cycle) == identity
     assert compose(reverse, reverse) == identity
     assert compose(cycle, compose(cycle, cycle)) == identity
     assert compose(cycle, cycle) != reverse
@@ -93,6 +126,10 @@ def main():
     assert "形格" in era[1]["尤多项"].split("|")
     assert "形格之眉目" in era[3]["尤多项"].split("|")
     assert "精神" in era[4]["尤多项"].split("|")
+    assert [r["S001_PDF页"] for r in era] == ["303", "303–304"] + ["304"] * 3
+    assert [r["列举后应年数"] for r in era] == ["15|10|8", "10|8|5", "2|3", "", ""]
+    assert [r["列举提前年数"] for r in era] == ["", "", "2|3", "12|10|8", "8|5|3"]
+    assert [r["运限措辞"] for r in era] == ["多提后", "虽提后", "多正受", "多提前", "多提前"]
     print("PASS: historical measurement records, relation clauses and bounded era label checks.")
 
 if __name__ == "__main__":

@@ -168,8 +168,10 @@
 1. 极盛；
 2. 次盛；
 3. 一治一乱；
-4. 次乱；
-5. 极乱。
+4. 极乱，
+5. 次乱。
+
+据 S-001 第 304 页改正旧录末两项倒序。
 
 其核心观点：
 - 极盛时期重视厚重、和蕴、神态、声音，强调内在稳定和持久发展；
@@ -319,3 +321,5 @@
 2026-12-29续审：[108](RESEARCH-NOTE-108-MEASUREMENT-OPERATIONS-AND-REPRODUCIBILITY-GATES.md)核补遗第一至四数字文本，分用合用及辨认困难不能替代明确操作定义；统率倍半、轻重、四系不擅合。避免事后选择方案解释失败，原页待核。
 
 2026-12-29续核：[109](RESEARCH-NOTE-109-ERA-GROUP-TRANSFORMATION-SCOPE-AUDIT.md)九段组序逐条区分明列、反用与援引；南岳轮转不推广全书。[110](RESEARCH-NOTE-110-FIVE-ERA-STATES-AND-INNER-OUTER-CATEGORY-BOUNDARY.md)五种时代重点项与内外二类分存；骨质不能自动立为独立第五柱。[111](RESEARCH-NOTE-111-GCA-019-DAMO-CHRONOLOGY-AND-ATTRIBUTED-TEXTS.md)达摩复入年代疑点另立GCA-019，书目与传本分层。原页及适用条件仍待核，未构建个人预测模型。
+
+2026-12-29 复核 [121](RESEARCH-NOTE-121-GONGDU-ERA-PERMUTATIONS-AND-TIME-EXAMPLES-ORIGINAL-PAGES.md)。九段组序和五时原页已查。次盛一条区分发达与安享，早晚不可合为一个结果。

@@ -587,3 +587,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ### GCA-020 续核 · 2026-12-29
 
 [两组七则与眊、耗](RESEARCH-NOTE-115-DAMO-FIVE-METHODS-SEVEN-CLAUSES-AND-MAO.md)。S-001 原件 53–58 实见。秦校 127 目旁眊，陈本 56 耗及释语同向，未见作者明言改字。第五法与总诀第一不可合并，陈本此处无单列第五法题。T 可对校，H 所据版本仍待，E 无。[水镜五来、五眼](RESEARCH-NOTE-116-SHUIJING-FIVE-ORIGINS-FIVE-EYES-AND-CHANGE.md)及[取象句读](RESEARCH-NOTE-117-QUXIANG-PUNCTUATION-AND-YIXING-CHRONOLOGY.md)补同名与托名的辨识例，不转作个人归类。
+
+2026-12-29 续校 [120](RESEARCH-NOTE-120-GONGDU-WEIGHTS-AND-PARTIAL-SUMS-IN-THE-338-PAGE-COPY.md)。第 285 页第八条明列 15 或 10。两颧、发鬓原字已核。第 287 页的眼 35/100 和所引达摩之半各有分母，卷三两层乘积即使同为 35%，所指全身与面部仍不同。

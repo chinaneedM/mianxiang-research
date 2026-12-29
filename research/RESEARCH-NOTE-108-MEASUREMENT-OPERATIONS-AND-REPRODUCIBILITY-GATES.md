@@ -30,3 +30,5 @@
 下一步重点核原页第283–287、卷十三补遗及第295–298轻重条文，记录真正明示的系数和操作对象，区分直接规定、作者例举和研究者假设；不制作真人评分器、临床或预测工具。
 
 [109](RESEARCH-NOTE-109-ERA-GROUP-TRANSFORMATION-SCOPE-AUDIT.md)及[110](RESEARCH-NOTE-110-FIVE-ERA-STATES-AND-INNER-OUTER-CATEGORY-BOUNDARY.md)继续区分明确置换和未明示语义，三组与五时代、四柱/内外相各存用途；没有将时代状态转换成个人权重。
+
+2026-12-29 续校见 [120 原件复算](RESEARCH-NOTE-120-GONGDU-WEIGHTS-AND-PARTIAL-SUMS-IN-THE-338-PAGE-COPY.md)。S-001 物理 283–287 已实见，两颧、发鬓及第八条十五或十可定于此本。无区间的条目现把超界次数留空。补遗第一至第二及第三、第四开头的原页核对见 [121](RESEARCH-NOTE-121-GONGDU-ERA-PERMUTATIONS-AND-TIME-EXAMPLES-ORIGINAL-PAGES.md)。

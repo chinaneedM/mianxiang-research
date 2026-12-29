@@ -32,3 +32,5 @@
 新增自动检查 [verify_gongdu_measurement_records.py](verify_gongdu_measurement_records.py)只核历史转录的分母、行数、关键名词、前后语境标签及上述假设算术，不接收真人资料、不输出个人分值或任何结果预测。明确区分工程完整性与学术真实性。
 
 [107 十二条扩展审计](RESEARCH-NOTE-107-THIRD-MEASUREMENT-METHOD-CLAUSE-ARITHMETIC-AUDIT.md)进一步核第4条超界候选、7–8小计、9–12直接总值/未定量，保留第8条数字异文；[108](RESEARCH-NOTE-108-MEASUREMENT-OPERATIONS-AND-REPRODUCIBILITY-GATES.md)核补遗运算语义。106的独立组合假设不是实际评分方案。
+
+2026-12-29 续校见 [120 原件复算](RESEARCH-NOTE-120-GONGDU-WEIGHTS-AND-PARTIAL-SUMS-IN-THE-338-PAGE-COPY.md)。S-001 物理 283–287 已实见，两颧、发鬓及第八条十五或十可定于此本。无区间的条目现把超界次数留空。
