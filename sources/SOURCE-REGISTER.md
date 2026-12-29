@@ -1560,6 +1560,8 @@
 
 - 2026-12-29 · S-150 续核（179）。《集成》473 册艺术典卷 642《神相全编十二》原图 [108](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page108-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[109](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page109-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[110](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page110-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)。108 下栏春黄紫，109 上栏夏、秋，中栏接冬，110 中栏《辨四时诗》转下栏，夏白后接黄。对[卷 642 录文](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第642卷>) 337–346、457–474。卷 643《神相全编十三》原图 [117](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page117-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>) 上栏，对[卷 643 录文](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第643卷>) 405–409。卷 645《照胆经上》[135](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page135-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>) 下栏小字见 174。S-431 第 474 册卷 646《照胆经下》[8](<https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Gujin_Tushu_Jicheng,_Volume_474_(1700-1725).djvu/page8-3840px-Gujin_Tushu_Jicheng,_Volume_474_(1700-1725).djvu.jpg>) 上中栏，对 S-339、S-405 同一秦本第 21、63–64 幅，出处同 174。
 
+续200：本轮实见同一473册[幅21](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page21-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[幅22](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page22-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)、[幅23](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page23-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)，对应索引10L、11R、11L；[配页22](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/22)及[配页23](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/23)未校对。21底图、22六府图及论、23三才三停论续及身相三停。肩/腮目标字所在行已定位，缩图细笔仍待高清；不另算版本或新字节指纹。
+
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
 - [影印件](https://upload.wikimedia.org/wikipedia/commons/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf#page=20)，Tianyige-330000-1705-0001055，49 页。著录清陆心源编、光绪刻本。PDF 5 右题金张行简撰、元薛延年注。
@@ -3229,6 +3231,18 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-500｜《五行大义》卷三论配藏府的平行数字录文
 
 [京都大学卷三](https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_03_g.html)第31行，五官五候、鼻人中及脾心肺各有异说；[识典CADAL01025957](https://www.shidianguji.com/zh/book/CADAL01025957/chapter/1l3dfs96mwbhy)标点作鼻、人中；[CZBZZ173卷三](https://www.shidianguji.com/zh/book/CZBZZ173/chapter/1kxs2rz09q78b)不分。与S-469物理64本轮原图及65未取图分级。见199。
+
+## S-501｜《鬼谷子神奇相法全书》六府数字旁证与《十观》
+
+[Ctext 鬼谷子神奇相法全书](https://ctext.org/wiki.pl?chapter=665923&if=en) 第402–405条，下二府作腮骨，和S-021、S-498肩骨异读，未证底本；[识典HY1392十观](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90vtf4lick)第16行，上停长少年忙，下停长老吉祥，另明确不可一体而断。只作数字语境，见200。
+
+## S-502｜《方言》卷十头面部方言词组
+
+[维基卷十](https://zh.wikisource.org/zh-hant/方言/卷十)、[Ctext带注第十](https://ctext.org/wiki.pl?chapter=850046&if=en)第35–36段，頷、頤、頜的地域称谓及頟、顏、顙等；[识典另一录文](https://www.shidianguji.com/zh/book/NGJ892412000002778139096/chapter/1lvw6pem436kq)同处作領，原页待核。仅数字文及语义旁证，不计原书影像。见201。
+
+## S-503｜教育部《异体字字典》北岳部位候选字
+
+台湾学术网路十四版（正式七版）2024：[頤 A04557](https://dict.variants.moe.edu.tw/dictView.jsp?ID=50366&q=1)异体列頥；[頷 A04554](https://dict.variants.moe.edu.tw/dictView.jsp?ID=50332)、[頦 B05673](https://dict.variants.moe.edu.tw/dictView.jsp?ID=75218&la=0)、[頜 B05678](https://dict.variants.moe.edu.tw/dictView.jsp?ID=75239&powerMode=2)相关古义与现代义。词书为整理性证据，未取各引书原刻页，不能用于断相书几何位置。见201。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
