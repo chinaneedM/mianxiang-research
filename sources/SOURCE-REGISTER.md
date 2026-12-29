@@ -1570,6 +1570,8 @@
 
 续203：本轮从[配页22图像链接](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/22)复见缩图及未校配页146行肩骨；直接高清图下载失败，未裁定细字。与054/065/066既有原页记录合索引，不新增实物或指纹。
 
+续236：[473册10幅配页](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/10)、[11幅](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/11)本轮实际点击图像成功，显示约567×1000。10下栏十三部位图及总歌开端，11上栏总歌续、中栏流年图及歌，下栏其他歌诀；配页未校，小图细签不能全数定字。不新增版本。
+
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
 - [影印件](https://upload.wikimedia.org/wikipedia/commons/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf#page=20)，Tianyige-330000-1705-0001055，49 页。著录清陆心源编、光绪刻本。PDF 5 右题金张行简撰、元薛延年注。
@@ -1715,6 +1717,8 @@ NLC 15jh007760，[99042](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC
 
 续234：本轮重新成功取得[99042物理16](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=16)印二十三部位總要圖、[17](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=17)印一十三部位總論原图。17明确120总关、额五鼻四下四与海口；16中轴水星及一侧密集横列，另一侧分散题签，不认图上完全左右复制。18、19截图与16宽1920缩图失败，未下载字节或新增版本。
 
+续236–237：本轮截图[物理16](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=16)（印二）及[物理17](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf#page=17)（卷一印一）实见。16显示800×1332，四行分簇仅初步候选，未逐字定名或全图计数；17三主名组5/4/4、后接名5/4/5。物理18–19截图、16高清缩图及容器原件下载失败；不计新版本或字节散列。
+
 ## S-172｜神相水鏡集，文明书局下册
 
 NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_神相水鏡集_第1卷.pdf)、[43060](https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_神相水鏡集_第2卷.pdf#page=61)，93、62 页。文件题第1、2卷，实际下册卷三、四起。第二件 61 页刊记 1925 年 12 月，未与上册作同一馆藏号处理。
@@ -1734,6 +1738,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 - 2026-12-29 · S-174 续核（164）。识典 [NA09068 卷二](<https://www.shidianguji.com/book/NA09068/chapter/1m69uyiox5m2x>)提取行 194、209 助检「有声无音无韵」「无商则乾」。194 所标「郭林宗曰」未用来补 S-297 篇首，两处不计为两份独立古本。
 
 - 2026-12-29 · S-174 续核（170）。识典 [NA09068 卷二](<https://www.shidianguji.com/book/NA09068/chapter/1m69uyiox5m2x>)提取行 202、204、206–209 供核段落。「官人」「木為上財」分别与 S-171、297 对读，未判定录文底本。
+
+续236–237：[卷一数字文](https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uydj8233i)L38–50总论主名及照應/弔動，末组四主名接五名，L54–83总歌。第2图链接本轮点击失败；旧065图像记录不降级。不据数字文补成已见高清图。
 
 ## S-175｜神相全編正義，国文研
 

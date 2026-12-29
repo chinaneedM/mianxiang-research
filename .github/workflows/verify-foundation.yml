@@ -109,3 +109,6 @@ jobs:
 
       - name: Verify thirteen-region comparisons and historical celestial units
         run: python research/verify_thirteen_region_and_celestial_units.py
+
+      - name: Verify historical diagram cluster candidates and group relations
+        run: python research/verify_shuijing_diagram_group_relations.py
