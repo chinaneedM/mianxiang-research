@@ -3278,6 +3278,8 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 
 续231：正式论文2022印555的数字文字层提出七门是否为七窍的候选解释，非古籍明确等名；与具名七门诸文对读，不据此建立现代坐标。
 
+续232–233：本轮重新实见正式论文PDF物理3、4（印554、555）图像，554引用数目段及文子引文九星、360，555七窍、股肱八节具体解释及十二德的候选/未明状态；物理5截图失败。现代引文及释义不充古籍原图。
+
 ## S-493｜五行大义卷五左慈相决、相秘决引文数字对读
 
 [京都大学卷五](<https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_05_g.html>)、[识典CADAL02094362](https://www.shidianguji.com/zh/book/CADAL02094362/chapter/1meo7mxtrv31v)、[识典佚存叢書](https://www.shidianguji.com/zh/book/NGJ89241200000497723703/chapter/1lqy6kx96gppu)、[识典CADAL01025957](https://www.shidianguji.com/book/CADAL01025957/chapter/1l3dfsii1g3s4)。京都读颐、六律；另有头、观相秘决等读。未取这些本子的目标原图，不按入口数计版本。见196。S-469第一册物理115提取见论人配五行起段，116–117目标截图失败。
@@ -3285,6 +3287,8 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 续226：[识典AMNL0019卷五](https://www.shidianguji.com/zh/book/AMNL0019/chapter/1m9z0i69aicz2) L75出现长段重复及目标引文缺漏，不作头／颐的独立见证；S-469物理116的搜索提取也有重漏。本轮目标图未获。
 
 续231：[京都卷五L66](https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_05_g.html)明确七门配七星，未逐项列门名；与S-459和S-543具名七门分开，未得早本卷五图。
+
+续232–233：京都卷五L61–66确有文子、淮南子、素问后接左慈相决和相秘决；L63九星及360日/节，L66十一组数目对应，原录三亭、三材、八節取八風。L57论诸官另有五官六府官职语境。不把该排列当逐项空间表或直接承袭证明。
 
 ## S-494｜商务印书馆《五行大义（二）》卷五目标页
 
@@ -3498,9 +3502,31 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [S-339/405同件PDF物理37](<https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC416-13jh001258-42764_照膽經.pdf#page=37>)印35的搜索提取见人中保寿官、中一作眉、两眉上、两颐上及眉头两关门、年寿一庭中；本轮整PDF仅得82页元数据无可读正文，物理37截图及960/500缩图失败。[集成卷645](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第645卷)及[473册139幅配页](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/139) L164–174保留人中一作眉、鬥门、年脊及两颧上；配页未校对，图像点击失败。仅特定篇章数字定位，不新增古本数量、原页或文件散列。见230–231。
 
+续232：同件物理37原PDF截图、330px缩图及S-150幅139图像点击仍失败，配页L174具名七门、L180八极以鼻望八方，未校文字层保留。
+
 ## S-544｜《神相铁关刀》五官、六府及七门的不同篇数字录文
 
 [维基全文](https://zh.wikisource.org/zh-hant/神相鐵關刀)相面秘诀耳日口鼻眉、五官大府口鼻耳目人中；[Ctext卷四](https://ctext.org/wiki.pl?chapter=440418&if=en)搜索条97–104六府两上、两府辅角、两颧衡上，七门二议及一庭。Ctext直接展开失败。[原文白话页面](https://libokang.com/zh-hant/classics/mianxiang/the-iron-gate-blade-of-divine-physiognomy/)保留两上但译释为额上左右两处，释译不算古籍正文。与S-120/512同题数字入口及S-026/137既有秦校扫描见证分层。本轮S-026全PDF只取122页元数据，目标物理页未定位；不算已核1925本目标正文。见230–231。
+
+## S-545｜《灵枢》邪客、经别人体与天地数目对应数字正文
+
+[四库本卷10邪客第七十一](https://zh.wikisource.org/zh-hans/靈樞經_(四庫全書本)/卷10)天有六律、人有六府，十日手十指、九州九窍、十二月十二节，并列岁365日人360节；[集注](https://zh.wikisource.org/zh-hant/黃帝內經靈樞集注)相应文字，[现代条列版](https://jicheng.tw/tcm/book/靈樞_條列版/index.html)有365节数字异读，底本关系未证。[经别第十一](https://zh.wikisource.org/zh-hant/黃帝內經/靈樞第三卷)十二类数目对应。仅历史词义与数目比较，不收治疗说法，不认原刻图。见232–233。
+
+## S-546｜《灵枢》九针论的一至九法数及七窍、八节语境
+
+[Ctext九鍼论](https://ctext.org/huangdi-neijing/jiu-zhen-lun/zh)、[四部丛刊本卷十二数字录文](https://zh.wikisource.org/zh-hant/黃帝素問靈樞經_(四部叢刊本)/卷第十二)、[识典SDZJ0097卷23](https://www.shidianguji.com/zh/book/SDZJ0097/chapter/1k2krlyim8she)明确一至九法天、地、人、时、音、律、星、风、野；[卷十二数字正文](https://zh.wikisource.org/zh/黃帝內經/靈樞第十二卷)及[九针论数字文](https://www.zhongyidianji.com/books/huang-di-nei-jing/jiu-zhen-lun/)后文星与七窍、风与股肱八节。Ctext目标find访问失败；不把多个录文算原刻见证，不记针法或效验。见232。
+
+## S-547｜《淮南子·精神训》与《文子·九守》的身体天地类比
+
+[淮南子精神训](https://zh.wikisource.org/zh-hant/淮南子/精神訓)、[识典四部丛刊系数字录文](https://www.shidianguji.com/book/SBCK089/chapter/1j713d47j8667_17)四时五行九解、366日与366节；[Ctext文子九守相似段落](https://ctext.org/text.pl?if=gb&node=58523&show=parallel)360日、360节及与淮南子平行文。与S-493卷五L63九星、360及L65合引分层，不据共文定抄录方向；未取目标原页。见233。
+
+## S-548｜《春秋繁露·人副天数》同篇360节及366小节
+
+[卷13点校本数字录文](https://zh.wikisource.org/zh/春秋繁露_(維基文庫點校本)/卷13)第五十六，同篇前段360节、后段366小节、12大节分；[Ctext平行检索](https://ctext.org/text.pl?if=gb&node=23023&show=parallel)后段，[崇文书局汇刻书第17册PDF物理28](<https://upload.wikimedia.org/wikipedia/commons/8/8b/NCPSSD-71019167_崇文書局匯刻書_第十七冊.pdf#page=28>)后段提取文字可见，截图失败，非原页校勘。不同数及节/小节/大节分不合并；不据此定实际解剖数。见233。
+
+## S-549｜《素问·气穴论》365及不同计数对象
+
+[Ctext气穴论](https://ctext.org/huangdi-neijing/qi-xue-lun/zh)、[维基素问第十五卷](https://zh.wikisource.org/wiki/黃帝內經/素問第十五卷)第58篇，气穴365应一岁，另孙络与谿谷穴会各365。只登记历史计数名称，不收临床技术或操作；未取原页，不把穴、节、面相部位等同。见233。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

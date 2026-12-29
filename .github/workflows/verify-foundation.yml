@@ -103,3 +103,6 @@ jobs:
 
       - name: Verify historical official-name variants and seven-gate witnesses
         run: python research/verify_historical_official_and_gate_witnesses.py
+
+      - name: Verify historical numerical correspondences and count objects
+        run: python research/verify_historical_number_correspondences.py
