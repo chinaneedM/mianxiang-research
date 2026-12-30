@@ -1,0 +1,13 @@
+id,source,physical_page,scope,unit,denominator,object,status
+N01,S-194,272;283,four_pillars_equal,评价分,100,形质;精神;气色;声音,fixed_weights
+N02,S-194,283,four_pillars_alternative,评价分,100,四大柱轻重变法,fixed_weights
+N03,S-194,286,whole_body_form_quality,评价分,100,头面与身体分配,fixed_weights
+N04,S-194,286,head_subtable,评价分,70,头面分表,nested_subtable
+N05,S-194,286,body_subtable,评价分,30,身体分表,nested_subtable
+N06,S-194,287,face_form_quality,评价分,100,独立面部表,fixed_weights
+N07,S-194,273–276,fifteen_quality_terms,方向词,未明,十五品级与增减描述,qualitative
+N08,S-194,90–91;318,mixed_form_amount,分;半;多寡,未明,兼形主客与轻重,unresolved_measure
+N09,S-194,7–8,starting_year_numbers,岁,不适用,定根起运数及兼形算例,time_quantity
+N10,S-194,156–157;289;292,time_offset,岁,不适用,加推与定根进运及傍受,time_quantity
+N11,S-194,333–334,seasonal_color,关系标签,不适用,形令与令色两步关系,relational
+N12,S-194,326,sixteen_qualifiers,词项数,16,清浊真伪等分辨词项,enumeration

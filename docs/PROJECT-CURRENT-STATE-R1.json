@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "367–368。S-194物15、85–91、318、326页图实见；25组形色方向索引、水青相克而化原字；五个局部克向、两耳金木/两耳金与目木、半与四分及微量口径分查。接#530成功。",
-    "next_work_package": "WP-002P继续：核卷十二测量活法及卷一、七起运数，追查五形轻重分数是否有明确定义，区分形色、局部、兼体和形令色；查旧相书五形赋的水青关系词。S-001原件、文兴堂、S-170/S-211早本与S-489/S-652原页仍待。",
+    "summary": "369–370。S-194卷十二及相关跨卷页图复核，12类计量口径、15品两序7处位置变化；水青克字与333–334青腻形令色、衡真数字混色语境分存。接#531成功。",
+    "next_work_package": "WP-002P继续：核S-001及早印水青同位字、S-443卷十26–28目标叶与S-150对应图；回查326后形令色两步关系及前代《五形赋》，明确同段证据与参照对象；五形计量分母未获，遇无新证据先封存此子议题，恢复早期水镜和文兴堂校勘。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "367–368。S-194物15、85–91、318、326页图实见；25组形色方向索引、水青相克而化原字；五个局部克向、两耳金木/两耳金与目木、半与四分及微量口径分查。接#530成功。",
+  "last_completed_work_unit": "369–370。S-194卷十二及相关跨卷页图复核，12类计量口径、15品两序7处位置变化；水青克字与333–334青腻形令色、衡真数字混色语境分存。接#531成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -415,7 +415,8 @@
     "361–362：S-194公开排本已核67、68、69、70、318–320，非S-001原始字节。S-650/S-146本轮书影仍失败；S-651物110、S-210物25仅缓存提取，主/王及源流待原页。三形相匀三步顺位的前代同段先例未获。",
     "363–364：S-171物56原印主已核；原书目录题1925，不能据此直接证明1922前该段已刊。S-170、S-211早本目标叶与S-397/S-651待图。卷十三35条计数已核；生克制化和两种第一生数语境待细审，个人形质比例无可复核计量定义。",
     "365–366：S-194公开排本页图支持20对文本锚，摘要分类为本轮研究者编码；S-489扶抑相克与S-652制生则化/制则生化仅数字文，异文早本及直接传承未证。四形关系方向不能推出制化判据。",
-    "367–368：S-194物86水形青色明作相克而化，标准配属水生木，旧版及作者同语境待校；物90一半或四分、91多寡和微量缺分母与测量判据。物15与88耳、目配属不同，口/地阁同水而对象不同，89外五行未逐项配属。"
+    "367–368：S-194物86水形青色明作相克而化，标准配属水生木，旧版及作者同语境待校；物90一半或四分、91多寡和微量缺分母与测量判据。物15与88耳、目配属不同，口/地阁同水而对象不同，89外五行未逐项配属。",
+    "369–370：S-194物273总述与273–276正文十五品集合相同但7处位置变化，勿赋分。90/318的兼形分与286/287部位权重无共同量纲证据。水青克字仍存；333–334另有限定色和时令，S-195数字青黑/青的字句待S-443原页（本轮直链及缩图失败）。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -825,7 +826,9 @@
     "research/RESEARCH-NOTE-365-TWENTY-DIRECTED-FORM-PAIRS-AND-ANALOGY-CHANGES.md",
     "research/RESEARCH-NOTE-366-SHENG-KE-ZHI-HUA-RELATIONAL-AND-PROCESS-LAYERS.md",
     "research/RESEARCH-NOTE-367-VOLUME-FOUR-FORM-COLOR-TWENTY-FIVE-RELATIONS-AND-WATER-WOOD.md",
-    "research/RESEARCH-NOTE-368-FIVE-LOCAL-CONTROLS-AND-UNRESOLVED-COMPONENT-MEASURES.md"
+    "research/RESEARCH-NOTE-368-FIVE-LOCAL-CONTROLS-AND-UNRESOLVED-COMPONENT-MEASURES.md",
+    "research/RESEARCH-NOTE-369-MEASUREMENT-DENOMINATORS-AND-FIFTEEN-QUALITY-ORDERS.md",
+    "research/RESEARCH-NOTE-370-WATER-GREEN-COLOR-AND-OBSERVATION-TIME-CROSSWITNESSES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -853,7 +856,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "367–368完成卷四形色25项、局部五克及多寡词审计；水青异文与量纲未决，未冻结。",
+    "WP-002P": "369–370完成计量口径与十五品两序复核，水青跨文本分层；五形成分定义及早本字证仍未决，未冻结。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

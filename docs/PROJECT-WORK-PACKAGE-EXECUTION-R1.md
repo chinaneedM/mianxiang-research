@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[369 测量分母与十五品两序](../research/RESEARCH-NOTE-369-MEASUREMENT-DENOMINATORS-AND-FIFTEEN-QUALITY-ORDERS.md) · [370 水青与形令色分层](../research/RESEARCH-NOTE-370-WATER-GREEN-COLOR-AND-OBSERVATION-TIME-CROSSWITNESSES.md)。
+
 [367 卷四形色25项](../research/RESEARCH-NOTE-367-VOLUME-FOUR-FORM-COLOR-TWENTY-FIVE-RELATIONS-AND-WATER-WOOD.md) · [368 局部五克及多寡计量](../research/RESEARCH-NOTE-368-FIVE-LOCAL-CONTROLS-AND-UNRESOLVED-COMPONENT-MEASURES.md)。
 
 [365 二十个有序兼形对读](../research/RESEARCH-NOTE-365-TWENTY-DIRECTED-FORM-PAIRS-AND-ANALOGY-CHANGES.md) · [366 生克制化语义层](../research/RESEARCH-NOTE-366-SHENG-KE-ZHI-HUA-RELATIONAL-AND-PROCESS-LAYERS.md)。
@@ -48,9 +50,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-367–368。S-194物15、85–91、318、326页图实见；25组形色方向索引、水青相克而化原字；五个局部克向、两耳金木/两耳金与目木、半与四分及微量口径分查。接#530成功。
+369–370。S-194卷十二及相关跨卷页图复核，12类计量口径、15品两序7处位置变化；水青克字与333–334青腻形令色、衡真数字混色语境分存。接#531成功。
 
-WP-002P继续：核卷十二测量活法及卷一、七起运数，追查五形轻重分数是否有明确定义，区分形色、局部、兼体和形令色；查旧相书五形赋的水青关系词。S-001原件、文兴堂、S-170/S-211早本与S-489/S-652原页仍待。
+WP-002P继续：核S-001及早印水青同位字、S-443卷十26–28目标叶与S-150对应图；回查326后形令色两步关系及前代《五形赋》，明确同段证据与参照对象；五形计量分母未获，遇无新证据先封存此子议题，恢复早期水镜和文兴堂校勘。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

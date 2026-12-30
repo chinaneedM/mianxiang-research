@@ -28,3 +28,5 @@
 ## 寒品跨卷限定（2026-12-29）
 
 卷二金锁批注与卷十二第九品各可数十一类，但卷二单列气寒、以身寒概括动作，卷十二改见举止带寒并另述身带寒。卷二的愁态表达在卷十二神带寒出现，不能据此确定有意并项。雨中鸡两见作形寒譬喻。仅历史术语对照；不得重计、套算或据照片推断人格、经济、健康。详[091](RESEARCH-NOTE-091-HAN-CROSS-VOLUME-TERM-AND-CHAPTER-GAP.md)，公开PDF文字层，原图未复核。
+
+> 2026-12-31 续核 [369](RESEARCH-NOTE-369-MEASUREMENT-DENOMINATORS-AND-FIFTEEN-QUALITY-ORDERS.md)：S-194物273–276实见正文条次与本表相合；273总述的前八项另有次序，集合相同但7处位置变化。新增[两序表](GONGDU-FIFTEEN-QUALITY-ORDER-CROSSWALK-R1.csv)，不赋数字等级。非S-001原文件复得。

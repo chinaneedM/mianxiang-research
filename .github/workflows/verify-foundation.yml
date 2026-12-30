@@ -205,3 +205,6 @@ jobs:
 
       - name: Verify volume four historical form-color and local relation layers
         run: python -B research/verify_gongdu_volume4_relation_layers.py
+
+      - name: Verify historical numeric scopes and fifteen quality orders
+        run: python -B research/verify_gongdu_numeric_scope_and_quality_order.py
