@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "371–372。1925文明书局两件柳庄物69印53实见木少金多，对NA09051水少；新增天一阁道光本目录。S-150第473册5幅原图及周学海数字引文15色词对照，S-001返回178页视图86与S-194克字一致。接#532成功。",
-    "next_work_package": "WP-002P继续：回归早期水镜S-170/S-211与文兴堂S-650原叶，三脱三疑六役及五形主客同段校勘；天一阁道光柳庄S-654目标叶、NA09051底版、周学海S-655及S-443目标图待有新入口后核。五形成分分母和水青异文暂开放封存，不重复同源转载。",
+    "summary": "373–374。S-170国书新版IIIF清单成功取得，末号173与旧174幅待配准；1752/1756约篇问难篇分册年款目录；故宫424聚盛堂水镜及重刊术藏74/75/77/79替代路线。无新增目标正文图。接#533成功。",
+    "next_work_package": "WP-002P继续：按新版S-170目录100/102/103–105/173及五行正文回图，核宝历二年与六年分册关系；优先找聚盛堂水镜与重刊术藏74、75、79原叶、早期麻衣版本；旧入口无新证据不重复。若原页仍不可取，转入现有独立版本中可直接核查的下一纠正条，保留三脱及五形主客未决。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "371–372。1925文明书局两件柳庄物69印53实见木少金多，对NA09051水少；新增天一阁道光本目录。S-150第473册5幅原图及周学海数字引文15色词对照，S-001返回178页视图86与S-194克字一致。接#532成功。",
+  "last_completed_work_unit": "373–374。S-170国书新版IIIF清单成功取得，末号173与旧174幅待配准；1752/1756约篇问难篇分册年款目录；故宫424聚盛堂水镜及重刊术藏74/75/77/79替代路线。无新增目标正文图。接#533成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -417,7 +417,8 @@
     "365–366：S-194公开排本页图支持20对文本锚，摘要分类为本轮研究者编码；S-489扶抑相克与S-652制生则化/制则生化仅数字文，异文早本及直接传承未证。四形关系方向不能推出制化判据。",
     "367–368：S-194物86水形青色明作相克而化，标准配属水生木，旧版及作者同语境待校；物90一半或四分、91多寡和微量缺分母与测量判据。物15与88耳、目配属不同，口/地阁同水而对象不同，89外五行未逐项配属。",
     "369–370：S-194物273总述与273–276正文十五品集合相同但7处位置变化，勿赋分。90/318的兼形分与286/287部位权重无共同量纲证据。水青克字仍存；333–334另有限定色和时令，S-195数字青黑/青的字句待S-443原页（本轮直链及缩图失败）。",
-    "371–372：S-189与S-653物69印53同木少金多且栏次相同，NA09051录水少，早本待证。S-654道光三卷目录可见、PDF与2/3缩图失败。S-150第5幅15色词实见，S-655数字引文同词并题神相全编，目标叶未读。S-001仅178页视图86，原始字节未复得；水青克字待早印，分母暂封存未决。"
+    "371–372：S-189与S-653物69印53同木少金多且栏次相同，NA09051录水少，早本待证。S-654道光三卷目录可见、PDF与2/3缩图失败。S-150第5幅15色词实见，S-655数字引文同词并题神相全编，目标叶未读。S-001仅178页视图86，原始字节未复得；水青克字待早印，分母暂封存未决。",
+    "373–374：S-170新版manifest首末canvas1/173，旧CODH174幅；新目录100标宝历二年，整体著录六年。S-656/657为目录层，物件及分册刊记待原图；S-650物40及聚盛堂目标图仍受阻，S-658/659仅丛书目录与起页，不得定新异文或同版。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -831,7 +832,9 @@
     "research/RESEARCH-NOTE-369-MEASUREMENT-DENOMINATORS-AND-FIFTEEN-QUALITY-ORDERS.md",
     "research/RESEARCH-NOTE-370-WATER-GREEN-COLOR-AND-OBSERVATION-TIME-CROSSWITNESSES.md",
     "research/RESEARCH-NOTE-371-LIUZHUANG-FIVE-ELEMENT-VERSE-WOOD-AND-WATER-VARIANTS.md",
-    "research/RESEARCH-NOTE-372-FORM-COLOR-TRIPLES-AND-ZHOU-XUEHAI-QUOTATION.md"
+    "research/RESEARCH-NOTE-372-FORM-COLOR-TRIPLES-AND-ZHOU-XUEHAI-QUOTATION.md",
+    "research/RESEARCH-NOTE-373-SHUIJING-JAPANESE-CATALOGUE-DATES-AND-IIIF-LOCATORS.md",
+    "research/RESEARCH-NOTE-374-ALTERNATIVE-FACSIMILE-ROUTES-FOR-GONGDU-MAYI-SHUIJING.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -859,7 +862,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "371–372取得柳庄两件1925印页及集成图证，医籍引文数字层；五形分母、水青疑字子议题暂封存未决，主线继续。",
+    "WP-002P": "373–374：早期水镜分册年款和新版IIIF定位，追加替代影印入口；目标原页仍待，主线不冻结。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

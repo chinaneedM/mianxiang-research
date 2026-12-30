@@ -1894,6 +1894,8 @@
 
 [国文研书志 200013982](https://codh.rois.ac.jp/pmjt/book/200013982/) · [IIIF](https://codh.rois.ac.jp/pmjt/book/200013982/manifest.json)。54-303-1～5，五册 174 幅，宝历六年。刊记 173 左，读图、总论和宫位见 [065 水镜集](../research/RESEARCH-NOTE-065-SHUIJINGJI-REGION-GRID-AND-AGES.md)。引用图号从 1 计。
 
+2026-12-31 续核373：[国书数据库](https://kokusho.nijl.ac.jp/biblio/200013982?ln=en)五册宝历六年目录及[新版manifest](https://kokusho.nijl.ac.jp/biblio/200013982/manifest)实开JSON，首末canvas1、173；旧CODH174幅，不先验换算。新版目录100宝历二年、102–105问难编目录，图像本轮访问失败。S-656/657分册目录另存。
+
 ## S-171｜神相水鏡集，文明书局上册
 
 NLC 15jh007760，[99042](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-15jh007760-99042_神相水鏡集_第1卷.pdf)、[99043](https://upload.wikimedia.org/wikipedia/commons/a/a6/NLC416-15jh007760-99043_神相水鏡集_第2卷.pdf)，文件从卷一和卷二起，114、77 页。目录题 [1925]，上册第 15–18、25、42–43、48–49 等页见 065。
@@ -4488,6 +4490,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [扫描目录](<https://commons.wikimedia.org/wiki/File:GGZBCK424_新刊校正增釋合併麻衣先生人相編_神相水鏡集_太極數_太極數.pdf>) · [书名页](https://upload.wikimedia.org/wikipedia/commons/0/0a/GGZBCK424_新刊校正增釋合併麻衣先生人相編_神相水鏡集_太極數_太極數.pdf#page=1)。光绪壬午年重镌，海南出版社 2000 年影印本。物 1、2、8、9 的题名、图与行款，37–40 达磨相诀，见 355–358；物 2 流年图取点用 1920 × 2770 渲染件。与 S-092 第三方目录分列。S-080＝088 所评介的 S-087 注 24 明指本册。不据年、题或版式合并 S-082＝135 与 S-163。未上传合印本。
 
+2026-12-31 续核374：Commons目录477页、196.39MB，424另收清聚盛堂四卷水镜。CiNii S-658核现代丛书424–425著录；S-659重刊术藏另有同题影印入口。整PDF及物40缩图本轮失败，不计新图。
+
 ## S-651｜《人相水鏡集全編》CNTS第二册（原页线索）
 
 [CNTS-00082399636_2 物110](<https://upload.wikimedia.org/wikipedia/commons/4/4b/CNTS-00082399636_2_人相水鏡集全編.pdf#page=110>)，检索缓存提供逐栏提取，右起第7栏近多者为主。物110–111截图失败，题名据文件名，刊年及实物身份待查；不作为已亲见原页或独立古本。见362。
@@ -4507,6 +4511,22 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-655｜周学海《形色外診簡摩》卷上引用《神相全编》数字见证
 
 [中医笈成](https://jicheng.tw/tcm/book/形色外診簡摩/index.html)序末甲午仲冬，平台列1894、庚戌春福慧双脩馆底本；190–201行附相家五形五色五声、出神相全编，15配色词与S-150同。 [SSID-12151392卷上](https://commons.wikimedia.org/wiki/File:SSID-12151392_形色外診簡摩_卷上.pdf)119页，PDF直链失败，目标页及刊记未核。不把序年当底本刊年或医相同效证据。见372。
+
+## S-656｜国文研机构知识库宝历约篇、问难篇目录
+
+[T3404.pdf第13页](https://kokubunken.repo.nii.ac.jp/record/1038/files/T3404.pdf#page=13)搜索缓存：0388约篇三册宝历六年，0389问难篇二册宝历二年；PDF直接打开及截图失败，非刊记实见，物件关系待核。见373。
+
+## S-657｜江川家文书约篇三卷目录
+
+[国文研江川家文书检索页33](https://archives.nijl.ac.jp/G000000225435/kind?l1=%E6%B1%9F%E5%B7%9D%E5%AE%B6%E6%96%87%E6%9B%B8%EF%BC%881%EF%BC%89%2F%EF%BC%88%E4%BA%8C%EF%BC%89%E5%85%B8%E7%B1%8D%2F2.%E5%9B%BD%E6%9B%B8%E3%81%AE%E9%83%A8&page=33)，1640、egawa/01997典籍，宝历二年五月刊，注明馆内不能阅览。仅官方目录层，未核书影。见373。
+
+## S-658｜CiNii故宫珍本丛刊424–425书目
+
+[BA60379072](https://ci.nii.ac.jp/ncid/BA60379072)，故宫博物院编，海南出版社2000.10。现代丛书合并书题包含麻衣人相编、水镜、太极数、精考演禽，不能据该记录混同424、425或原刻版次。见374。
+
+## S-659｜《重刊术藏》二手目录及卷内定位
+
+[白云深处人家目录](https://homeinmists.ilotus.org/docs/TaoitArtCanon.htm)，同站[目录页面](https://homeinmists.ilotus.org/網站公告/道家資訊/道學圖書出版信息/《重刊術藏》/)检视452–475行，74文兴堂起001/文成堂135，75公笃民国排印起001，77锦文堂衡真001，79聚盛堂水镜177；广告著录九州出版社、2019.05，未核版权页。与S-092/093目录可能同源；未取得所收原页，非新古本见证。见374。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
