@@ -44,6 +44,10 @@
 | 33 | 罗汉骨／寿星骨 | 耳栏之后，圆形居多，椭圆形较少 | 待对照 |
 | 34 | 伏吟反吟骨 | 年寿之间，直露分节或左右曲折的骨势 | 待对照 |
 
+## 用同一骨名查不同文献
+
+[金城骨五种说法](RESEARCH-NOTE-321-JINCHENG-AND-JIANGJUN-NAMES-IN-TWO-SECTIONS.md)须按篇目取用。上表 11 只摘要陈氏横向形态，另有[印骨堂原字及将军骨别称](RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md)。同册 8 的“双龙将军骨”与这一简称不能径合。
+
 ## 使用说明
 
 1. “位置／形态”是作者描述的现代化摘要，不是现代解剖定位结论。
@@ -54,8 +58,8 @@
 6. 不将作者为各骨形赋予的贵贱、寿夭、性格、忠奸、婚姻等解释作为事实。
 
 
-## 九、1925年NLC本卷三第63页直接骨名见证
+## 对读材料｜1925 年文明书局《神相铁关刀》卷三
 
-PDF第63页（书内印刷第3页）已直接出现玉环骨、圆光骨、日月角骨、慕道／墓道骨、神佑骨、玉枕骨、文曲骨、品字骨、金骨、天柱骨、玉梁骨、驿马外驰骨、富贵骨等骨名。该页与《公笃相法》卷五骨相术语可进行直接对校；但不可将这些静态骨形描述与“辅角插天骨”路径混为一谈。详见research/RESEARCH-NOTE-026-1925-NLC-VOLUME-III-BONE-CHAPTER-PAGE63-TRANSCRIPTION-ANCHOR.md。
+[物 62–63 的 28 条称名](RESEARCH-NOTE-322-TIEGUANDAO-NAMING-CLAUSES-AND-COLUMN-BREAKS.md)及[逐栏表](TIEGUANDAO-42701-BONE-NAMING-R1.csv)与陈氏 34 式分开计。日月角为父母骨，耳后称寿星骨。山林冢墓丰满称慕道骨，山林骨起又称隐逸骨。原先以为物 63 写日月角骨的记录已经撤回。晚富骨末一字的形体参照见[323](RESEARCH-NOTE-323-TIEGUANDAO-LATE-FORTUNE-CHIN-READING.md)。
 
 > 续210（2026-12-29）：S-001-view178 103–114本轮全12幅核34式起止页，图版未见；6式驴/骢（繁驄）、16式簪/垒候选待高清，早期摘要保留沿革，不作定字。劝学网第一式附图可见但出处未明。详[210](RESEARCH-NOTE-210-THIRTY-FOUR-BONE-FORMS-TEXT-PAGE-AND-MISSING-PLATE-AUDIT.md)及新页次CSV。

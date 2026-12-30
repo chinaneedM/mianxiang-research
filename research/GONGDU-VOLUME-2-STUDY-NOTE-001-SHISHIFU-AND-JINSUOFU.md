@@ -95,6 +95,8 @@
 
 本卷出现伏犀骨、百会骨、山林骨、金城骨、耳后高骨、颧骨、骨耸、骨轻、筋骨等大量术语。
 
+2026-12-30　[“金城骨分”的七件见证](RESEARCH-NOTE-319-JINCHENG-SPLIT-FINGERS-IN-SEVEN-PRINT-WITNESSES.md)与[公笃印堂横骨](RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md)分读。黑字的方、浅色批的横、明刊小注的五指不可拼成同一项。
+
 作者有时会把传统骨名与可见的突出、隆起、形状或部位联系起来；也会把这些结构与贵贱、寿夭、劳逸、事业联系起来。
 
 现代研究应分三步：

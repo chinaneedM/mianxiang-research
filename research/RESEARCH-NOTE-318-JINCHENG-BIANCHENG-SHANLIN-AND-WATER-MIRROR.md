@@ -30,3 +30,5 @@ S-026 秦慎安校勘，1925 年文明书局本。[物 62](https://upload.wikime
 S-194 [165](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=165>)的原句从边城骨说上插山林、下接福堂。[175](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=175>)一段同时列金城骨横长和边城骨上插入山林。**同段已经把二者分开。** 若把两个名称全局替换，就把同段不同的观察条件合并了。[第 105 页第七式](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=105>)还另见由眉尾、经福堂和边城、上山林的说法。所经部位可以相似，名物和所取形状仍要另校。
 
 本札记只确定各句的主语、条件和所向，不能用一条骨势去认定“取边城之上”是哪一部俗本。北碚馆恒及堂本仍止于 S-056 目录。S-072 已查到正式数字资源入口，平台浏览遇证书错误，未能检索该本。此缺口不影响上列民国原页实读。
+
+> 2026-12-30 续核　公笃本[金城与边城同段对照](RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md)及[同名不同义](RESEARCH-NOTE-321-JINCHENG-AND-JIANGJUN-NAMES-IN-TWO-SECTIONS.md)。

@@ -178,3 +178,6 @@ jobs:
 
       - name: Check five age charts and reproduce the label comparison
         run: python -B research/verify_shanlin_age_layout.py
+
+      - name: Recount the naming clauses and joins in the two Tieguandao pages
+        run: python -B research/verify_tieguandao_bone_clauses.py

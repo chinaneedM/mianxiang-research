@@ -48,6 +48,8 @@ PDF第89页开始卷四。上述表格是物理页索引，不代表每个短篇
 
 ## 三、第63页《相骨秘诀》跨转录异文表
 
+> 2026-12-30　下表存旧读。秦本原页实读輔骨、天上頂際、慕道、木節、連入耳、遇仙及旋生。见[322 起止栏](RESEARCH-NOTE-322-TIEGUANDAO-NAMING-CLAUSES-AND-COLUMN-BREAKS.md)与[323 颐颏](RESEARCH-NOTE-323-TIEGUANDAO-LATE-FORTUNE-CHIN-READING.md)。不据此更动其他来源的数字录字。
+
 ### 3.1 主要异文
 
 | 文本位置 | 1925年NLC原页第一读 | Dclef／Wikisource等数字转录 | VR-D现代整理本 | 当前处理 |

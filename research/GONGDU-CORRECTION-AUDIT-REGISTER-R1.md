@@ -3,7 +3,7 @@
 日期：2026-12-27
 2026-12-28 状态　GCA-001 所批两说未定。GCA-002 见第五节，「重」有直接旧注，陈氏「陷」列为拟改。GCA-003 至 005 见第六至八节。第九、十节分记拟改与无说明的异文。第十一至十四节续校卷二 37–38。
 
-2026-12-30 续录　GCA-040 至 045 见末六节。以下新增条目采用 S-194 公开排印的物理页。详证、页图入口及反例均在所链札记。与 S-001 的文件身份分开。
+2026-12-30 续录　GCA-040 至 046 见第四十四至五十节。以下新增条目采用 S-194 公开排印的物理页。详证、页图入口及反例均在所链札记。与 S-001 的文件身份分开。
 
 [研读导引 248–314](GONGDU-READING-GUIDE-248-314-R1.md)  ·  [山林五图同题比较](RESEARCH-NOTE-316-SHANLIN-AGE-CHART-LABEL-COMPARISON.md)
 
@@ -143,7 +143,7 @@
 
 卷三正文方面：
 - PDF第61页（书内印刷页1）篇题可辨作《相颧秘诀》；第6页原目录亦读顴；
-- PDF第63页（书内印刷页3）直接出现玉环骨、圆光骨、日月角骨等骨名与形态描述，构成《相骨秘诀》的正文锚点；
+- PDF第63页（书内印刷页3）直接出现玉环骨、圆光骨、寿星骨、慕道骨等骨名与形态描述，构成《相骨秘诀》的正文锚点；
 - PDF第63页右11转《相身秘诀》，续第64页；
 - PDF第89页开始卷四，卷三物理页范围为第61—88页。
 
@@ -771,3 +771,13 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 四十九、案例 GCA-045｜河目海口、铁面剑眉释义及四人
 
 [河目](RESEARCH-NOTE-305-SIMAYI-SEEING-EARS-WOLF-TURN-AND-HEMU.md)、[海口](RESEARCH-NOTE-306-GUO-ZIYI-MOUTH-NARRATIVE-TITLE-AND-BIOGRAPHY.md)、[铁面](RESEARCH-NOTE-307-TIE-MIAN-QI-MIAN-BAO-ZHENG-AND-THE-CENSOR.md)、[剑眉](RESEARCH-NOTE-308-SWORD-BROW-BONE-HAIR-POSE-AND-YUE-FEI.md)。T 26 释长、阔、坚、长而上竖。H 旧注另重光而不露、方正、黑似铁色、骨如剑脊。四人事迹与相应形貌未获成套史证。L 眉形、骨棱与表情分记。C 61 所录漆面与其下铁面仍有层差。E 事后举名人不构成验证。
+
+## 五十、案例 GCA-046｜金城骨分、印堂骨方及所指骨势
+
+**同段有异文，同名也有异义。** [七件大字及夹注](RESEARCH-NOTE-319-JINCHENG-SPLIT-FINGERS-IN-SEVEN-PRINT-WITNESSES.md) · [卷二、五、七、九](RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md) · [同册两处](RESEARCH-NOTE-321-JINCHENG-AND-JIANGJUN-NAMES-IN-TWO-SECTIONS.md) · [铁关刀逐条](RESEARCH-NOTE-322-TIEGUANDAO-NAMING-CLAUSES-AND-COLUMN-BREAKS.md)。
+
+- T　S-194 物 32 黑字印堂骨方、必登将相，与旧赋金城骨分、即或限登有别。批语另用金城骨。原字分有经引及夹注说明，不能由方字覆盖。
+- H　此句未见陈氏自述逐字改动。旧注亲缘、所引经名和陈氏参考本均待核。
+- L　五指贯发、日月角外直起、边城处起骨、入山林、印堂横骨分别记录。缺图或缺端点者不补线。
+- C　卷五第十一式和卷七可互校横向关系。卷七物 175 同段另有边城骨上插。不能跨篇传递别名。卷五物 107 印骨堂待另一印本。
+- E　“登将相”是原书用语。无独立样本、明确结果期限或效验数据。不据此评人。

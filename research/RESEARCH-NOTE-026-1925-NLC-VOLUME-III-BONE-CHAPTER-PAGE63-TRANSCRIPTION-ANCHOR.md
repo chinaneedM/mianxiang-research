@@ -25,7 +25,9 @@ https://upload.wikimedia.org/wikipedia/commons/0/04/NLC416-13jh001256-42701_%E7%
 
 以上是基于扫描页面内容和PDF第6页目录顺序建立的初步映射；除PDF第61页篇题外，其余篇名仍需逐页核验，不把目录顺序直接等同于正文标题。
 
-## 二、PDF第63页可辨骨名
+## 二、PDF第63页可辨骨名（初摘沿革）
+
+> 2026-12-30　下列初摘不作现行引文。[322](RESEARCH-NOTE-322-TIEGUANDAO-NAMING-CLAUSES-AND-COLUMN-BREAKS.md)更正耳后、慕道、枕后横骨、若弯上、一团圆起、遇仙等，并给出完整表。[323](RESEARCH-NOTE-323-TIEGUANDAO-LATE-FORTUNE-CHIN-READING.md)核颐颏。第七节引用的逢人耳不作秦校印字，原页为連入耳。
 
 PDF第63页当前可辨识的骨名包括：
 - 玉环骨：小骨挺起；

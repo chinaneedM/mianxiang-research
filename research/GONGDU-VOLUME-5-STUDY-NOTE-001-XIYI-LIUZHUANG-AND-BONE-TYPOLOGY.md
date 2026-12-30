@@ -190,3 +190,7 @@ PDF第105页第七式原文可辨为：“按第七图式。名为辅角插天�
 2026-12-29 续校　[引荐者、袁氏父子问答及实际行程](RESEARCH-NOTE-161-YUAN-GONG-RECOMMENDERS-ITINERARY-AND-FATHER-SON-DIALOGUES.md)。墓志原图 795–797 与配页录文差两幅，《献征录》后接酒肆故事另考。
 
 > 续210（2026-12-29）：本轮实际见受限视图103–114整章文字与115卷六接缝，未见对应骨相图版。34是式次，不是已取得图数；网页附图出处未证。详[210](RESEARCH-NOTE-210-THIRTY-FOUR-BONE-FORMS-TEXT-PAGE-AND-MISSING-PLATE-AUDIT.md)。
+
+## 十、卷五第十一式金城骨
+
+[横向与上插](RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md)核明物 107 及卷二、七、九。第七式经边城，第十一式说印堂。卷七物 175 同段列出两种形态。[五种说法](RESEARCH-NOTE-321-JINCHENG-AND-JIANGJUN-NAMES-IN-TWO-SECTIONS.md)按书、篇、正文或夹注分别引用。原字“印骨堂”待异本。未将文字转写成面部测量线。

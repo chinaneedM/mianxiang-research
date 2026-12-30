@@ -36,11 +36,11 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[315 两图中间项](../research/RESEARCH-NOTE-315-SHANLIN-TWO-MING-CHARTS-AND-THE-MIDDLE-ROW.md) · [316 五图对照](../research/RESEARCH-NOTE-316-SHANLIN-AGE-CHART-LABEL-COMPARISON.md) · [317 山林髮际](../research/RESEARCH-NOTE-317-HENGZHEN-SHANLIN-HAIRLINE-PALACE-AND-CROSSING-BONE.md) · [318 边城有骨起](../research/RESEARCH-NOTE-318-JINCHENG-BIANCHENG-SHANLIN-AND-WATER-MIRROR.md)。
+[319 金城骨分](../research/RESEARCH-NOTE-319-JINCHENG-SPLIT-FINGERS-IN-SEVEN-PRINT-WITNESSES.md) · [320 金城与边城](../research/RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md) · [321 同册两义](../research/RESEARCH-NOTE-321-JINCHENG-AND-JIANGJUN-NAMES-IN-TWO-SECTIONS.md) · [322 二十八条称名](../research/RESEARCH-NOTE-322-TIEGUANDAO-NAMING-CLAUSES-AND-COLUMN-BREAKS.md) · [323 颐颏](../research/RESEARCH-NOTE-323-TIEGUANDAO-LATE-FORTUNE-CHIN-READING.md)。
 
-315–318 及 248–314 问题导读。两明本十三部位图见战堂居间，前四种流年图山林签较边城偏外，公笃图在上。衡真迁移宫句、铁关刀边城起骨与水镜入山林三层分立。接 #517 成功。
+319–323，GCA-046。七件金城骨分见即登与限登，五指与印堂横骨异。陈氏 175 同段金城、边城分立。秦校铁关刀 62–63 依称名词分 28 条，修正耳后寿星等旧摘，晚富拟颐颏。接 #518 成功。
 
-WP-002P 继续。卷二 32 的印堂骨方与明刊金城骨分对读，核第十一式、卷七与断贵捷法。分清印堂横骨、分指入发与边城起骨，补同名异义及原字。
+WP-002P 继续。优先查卷五第十一式“印骨堂”其他排印及旧赋五指原注，比较天柱、玉柱、伏犀在同一原页的起止。查明同名异位能否由省字、篇目或版本说明，按文字证据分层。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

@@ -37,3 +37,5 @@
 S-517 网页第一式后附的 [11-1](https://www.quanxue.cn/qt_mingxiang/gongduxf/11-1.jpg) 本次亦可见侧向头像与额顶线条；第三式旁的另一链接未能取图。该网页有插图，不足以证明公开 PDF 原先也有对应图页。网页标题与正文起句异号，提示我们，若未来只找到一幅标“十八”的散图，须同时核名称、前后次序、形态词与版本，先不归给任一条。此处不据文字自行补绘古图。
 
 > 2026-12-30 续核　第十三式与卷一魏延故事都有上大下小之意，但骨数和仰覆不同，见[312](RESEARCH-NOTE-312-NINE-REBELLION-BONE-WOLF-TURN-AND-BACK-OF-HEAD.md)。
+
+> 2026-12-30 续核　[卷五第十一式](RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md)“平横印骨堂”原字另记，第七、十一式分别读。
