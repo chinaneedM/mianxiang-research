@@ -154,3 +154,9 @@ jobs:
 
       - name: Check age passages and paired examples in volumes seven and thirteen
         run: python -B research/verify_gongdu_v7_v13_numbers.py
+
+      - name: Cross-check names and movement in the sixth supplement
+        run: python -B research/verify_gongdu_supplement_six_operations.py
+
+      - name: Compare the two trigram diagrams and test candidate readings
+        run: python -B research/verify_gongdu_trigram_overlay.py

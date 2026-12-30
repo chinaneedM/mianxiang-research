@@ -28,3 +28,5 @@
 七女六“转六数他”，十三男三、八岁后两处成字及男三五受、女六顶加、女九傍厄后卜字分别待校。表内取可见数词，不以算式改正文。十三女一所谈先后天与 295 末以坤释二年各有对象，尚不能互改。转录另见 S-522 [卷七中](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf15.html>)男格起段、S-559 [卷十三上](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf27.html>)检视 5、7–47。它们不足以确定何者代表作者最后修订。
 
 单形及傍厄见 [274](RESEARCH-NOTE-274-GONGDU-SINGLE-FORM-AND-SECONDARY-ENDPOINTS.md)，兼形见 [275](RESEARCH-NOTE-275-GONGDU-TWO-FIVE-CYCLES.md)。[程序](verify_gongdu_v7_v13_numbers.py)分别读取两卷数字，再查差值、空项、同值异位。不提供个人推算。
+
+> 2026-12-30 续核　补遗与旁证见[276](RESEARCH-NOTE-276-GONGDU-SUPPLEMENT-SIX-MOVEMENT-AND-NAMES.md)、[277](RESEARCH-NOTE-277-GONGDU-CROSS-REFERENCES-AND-SHIFT-SCOPE.md)。先后天卦位与九七八六的两种语境见[278](RESEARCH-NOTE-278-GONGDU-TRIGRAM-DIRECTIONS-AND-NUMBER-SENSES.md)、[279](RESEARCH-NOTE-279-GONGDU-MOVING-LINES-ALTERNATIVE-TESTS.md)。

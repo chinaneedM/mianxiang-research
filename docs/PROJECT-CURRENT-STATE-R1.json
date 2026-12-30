@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "273–275 卷七和卷十三 23 基数全同。两端可对读的各七条中男移二与三有别，女同二。卷七单形 70 处加数合，男六重木，47 处后续数另列。兼体 38 处搁开士金仍齐十对，生克两组各自反求都得水一火二金三木四土五。接 #507 成功。",
-    "next_work_package": "WP-002P 续查《补遗第六》与正文的用名、移数和回指。\n1. 将 125 条序记录同公开排本 312、314–318 页另行比对，分辨第四条疑文、第十条两次第三及正受所指。以数字位置检验同值能否定名。\n2. 查其余篇章的限定例、量寿所引先后天数与前代文句，不以补遗倒改各卷。限历史文献考据。"
+    "summary": "276–279 补遗第六 36 处释句内 13 处移幅，均男三女二，正受所指须分篇。卷七震临艮等四对同方，宫数 8、2、9、3 与化数逐项有别。卷十三多处先后天配数可据图核，单纯转向、固定同位爻均不足解释化数。接 #508 成功。",
+    "next_work_package": "WP-002P 接查 48、154 的三九四九、六七七七与达摩麻衣归属。\n1. 分开赋文和陈注。对查秦校麻衣、柳庄、神相全编及图书集成中近句，记录乘数、单位、上下文、注释及有无并举。\n2. 三九若论荣达、数字若以日计，均不得移作厄年原句。另找更早书影或连续引文，不据失检判无。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "273–275 卷七和卷十三 23 基数全同。两端可对读的各七条中男移二与三有别，女同二。卷七单形 70 处加数合，男六重木，47 处后续数另列。兼体 38 处搁开士金仍齐十对，生克两组各自反求都得水一火二金三木四土五。接 #507 成功。",
+  "last_completed_work_unit": "276–279 补遗第六 36 处释句内 13 处移幅，均男三女二，正受所指须分篇。卷七震临艮等四对同方，宫数 8、2、9、3 与化数逐项有别。卷十三多处先后天配数可据图核，单纯转向、固定同位爻均不足解释化数。接 #508 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -391,7 +391,8 @@
     "263–266：S-099、171 山根均未清晰分出外阳，S-558 歌与图文均有。18 组非原字直见，寿上次序需原版。论文 128 口径未定。",
     "267–270：秦校本已见学堂在前，HY1392 原图仍缺。耳段近签的 3 与 10、火星天中先后、颂堂或颂阁、七十与七十一待独立早本。",
     "271–272：陈氏所据旧诀及署达摩依据未定。木火和水火有异，金三为条件反算，未见独立早刊校定金二。",
-    "273–275：卷七男六木一、男一士金待早刊。卷七男移二与卷十三男移三并存。反加及重厄的范围未明，兼形算数不能替代辨形和效验。"
+    "273–275：卷七男六木一、男一士金待早刊。卷七男移二与卷十三男移三并存。反加及重厄的范围未明，兼形算数不能替代辨形和效验。",
+    "276–279：男二与三未有明示修订次序。卷七155所写动爻化数未获独立同法。若见未列的四组临位及化数，须保留两套事后模型皆错的可能。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -708,7 +709,11 @@
     "research/RESEARCH-NOTE-272-GONGDU-MIXED-FORM-INVERSE-TEST-WITHOUT-SINGLE-VALUES.md",
     "research/RESEARCH-NOTE-273-GONGDU-AGE-BASES-AND-ENDPOINTS.md",
     "research/RESEARCH-NOTE-274-GONGDU-SINGLE-FORM-AND-SECONDARY-ENDPOINTS.md",
-    "research/RESEARCH-NOTE-275-GONGDU-TWO-FIVE-CYCLES.md"
+    "research/RESEARCH-NOTE-275-GONGDU-TWO-FIVE-CYCLES.md",
+    "research/RESEARCH-NOTE-276-GONGDU-SUPPLEMENT-SIX-MOVEMENT-AND-NAMES.md",
+    "research/RESEARCH-NOTE-277-GONGDU-CROSS-REFERENCES-AND-SHIFT-SCOPE.md",
+    "research/RESEARCH-NOTE-278-GONGDU-TRIGRAM-DIRECTIONS-AND-NUMBER-SENSES.md",
+    "research/RESEARCH-NOTE-279-GONGDU-MOVING-LINES-ALTERNATIVE-TESTS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -736,7 +741,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "卷一至十三首过后续核数量用例和前代依据。卷七加数及两卷岁次复算完成，版本及术语未冻结，未作个人应用。",
+    "WP-002P": "卷一至十三首过后续核修订与前代引语。补遗用数及两图对照已存。九七八六的生成待同题材料，不继续任意配式。未作真人推断或正式图版。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

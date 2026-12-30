@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[273 两卷岁次](../research/RESEARCH-NOTE-273-GONGDU-AGE-BASES-AND-ENDPOINTS.md) · [274 单形与后续移数](../research/RESEARCH-NOTE-274-GONGDU-SINGLE-FORM-AND-SECONDARY-ENDPOINTS.md) · [275 兼形十对两次反求](../research/RESEARCH-NOTE-275-GONGDU-TWO-FIVE-CYCLES.md)。
+[276 补遗三十六处](../research/RESEARCH-NOTE-276-GONGDU-SUPPLEMENT-SIX-MOVEMENT-AND-NAMES.md) · [277 前后移的对象](../research/RESEARCH-NOTE-277-GONGDU-CROSS-REFERENCES-AND-SHIFT-SCOPE.md) · [278 两图同方](../research/RESEARCH-NOTE-278-GONGDU-TRIGRAM-DIRECTIONS-AND-NUMBER-SENSES.md) · [279 动爻试释的反例](../research/RESEARCH-NOTE-279-GONGDU-MOVING-LINES-ALTERNATIVE-TESTS.md)。
 
-273–275 卷七和卷十三 23 基数全同。两端可对读的各七条中男移二与三有别，女同二。卷七单形 70 处加数合，男六重木，47 处后续数另列。兼体 38 处搁开士金仍齐十对，生克两组各自反求都得水一火二金三木四土五。接 #507 成功。
+276–279 补遗第六 36 处释句内 13 处移幅，均男三女二，正受所指须分篇。卷七震临艮等四对同方，宫数 8、2、9、3 与化数逐项有别。卷十三多处先后天配数可据图核，单纯转向、固定同位爻均不足解释化数。接 #508 成功。
 
-WP-002P 续查《补遗第六》与正文的用名、移数和回指。
-1. 将 125 条序记录同公开排本 312、314–318 页另行比对，分辨第四条疑文、第十条两次第三及正受所指。以数字位置检验同值能否定名。
-2. 查其余篇章的限定例、量寿所引先后天数与前代文句，不以补遗倒改各卷。限历史文献考据。
+WP-002P 接查 48、154 的三九四九、六七七七与达摩麻衣归属。
+1. 分开赋文和陈注。对查秦校麻衣、柳庄、神相全编及图书集成中近句，记录乘数、单位、上下文、注释及有无并举。
+2. 三九若论荣达、数字若以日计，均不得移作厄年原句。另找更早书影或连续引文，不据失检判无。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
