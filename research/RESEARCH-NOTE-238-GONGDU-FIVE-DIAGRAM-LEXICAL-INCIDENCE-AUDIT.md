@@ -25,3 +25,5 @@
 ## 三、交付与约束
 
 新增[字串出现矩阵](GONGDU-FIVE-CHART-NAME-INCIDENCE-R1.csv)86行及[成对交集](GONGDU-FIVE-CHART-PAIRWISE-LITERAL-R1.csv)10行，按各图读点计数而非以名称为唯一部位ID。矩阵可复查同字重复、疑读状态、图间术语差异，不在任何图中增加、删除或改写旧签，不由矩阵推算45部，也不比较不同页面的绝对坐标。下一札记只依据本书明确的释名、改名和范围限定建立局部名称链接；不以字面相异证明真实空间相异。
+
+> 2026-12-30 续核　[262](RESEARCH-NOTE-262-GONGDU-WEB-CHARTS-FLAGGED-LABELS-AND-CONTRASTS.md) 新核网页图的辨识程度另存，未改原 184 键和原统计。

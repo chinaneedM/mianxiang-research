@@ -1916,6 +1916,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 2026-12-30 续核　258–259。以公开排印物理 10、31、33、115–117、177、220–221、223、225–226、232、237、239、241、245、248、250–251、253、255 等页复核眼角、口角与五图。238 承 251。图签复算沿用 S-001 既有索引，不合并两文件身份。
 
+2026-12-30 续核　260–262。实核 219–220 与 223–226 引文和自订图边界，234、242 配属与用字。另核 2、131–132、177、191–195、198、205–211 共 17 页公开排印图，193 末未接卷八第七章，198 右兰台与 207 右廷尉并存。205–210 计 11 段图说，未见配图。
+
 ## S-195｜陈钊《相理衡真》识典数字正文
 
 [雨中鸡与肉背尸行问答](https://www.shidianguji.com/zh/mid-page/7722240558072905755)，[丰背鹅行与内背尸行](https://www.shidianguji.com/zh/mid-page/7722240558073135131)，[形态变化问答](https://www.shidianguji.com/mid-page/7722240558072725531)。三段同书数字见证，书页、刊年及具体底版待核，未确认与 S-196 同版。
@@ -2024,6 +2026,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 2026-12-30 续核　258。卷十中 L7、11、37、53 对读大眼角之锐眦、小眼角之外眦、大眼角之内眦及大眼角之外眦而外。四处不能合成一条正字规则。
 
+2026-12-30 续核　262。实见卷十中三图 [20-1](https://www.quanxue.cn/qt_mingxiang/gongduxf/20-1.jpg)、[20-2](https://www.quanxue.cn/qt_mingxiang/gongduxf/20-2.jpg)、[20-3](https://www.quanxue.cn/qt_mingxiang/gongduxf/20-3.jpg) 和卷十一上[23-1](https://www.quanxue.cn/qt_mingxiang/gongduxf/23-1.jpg)，改记为网页图已取得。五图表另含 S-524。不能据此认定独立版本。
+
 ## S-203｜老资料网《公篤相法》卷十一
 
 [卷十一](https://www.laoziliao.net/doc/1633857079358164)，第1至12条文字可读，屏藩为两颧；嵌图直链读取失败。数字文本，未见底本刊记；与S-202、S-194不作独立原版计数。详092。
@@ -2044,6 +2048,8 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 
 - 2026-12-29 · S-206 续核（129）。原文件 NLC511-034031612010066-54218，实见[题名页](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=1>)「上海秦伯未氏重校」「大達圖書供應社刊行」，[序页3](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=3>)、[4](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=4>)、[5](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=5>)有民国二十二、二十三年题署。下卷[物理115](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=115>)至[120](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=120>)连续六页书影已核，印三四至三九，[117《面部圖》](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=117>)、[120《面圖》](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=120>)图签详129。只订正本件提取误读，未核S-206b同页，序年不代刊年。
 
+2026-12-30 续核　260。NLC511 本 116–120 实核，对照 221 下卷印 45–51。206b 对应图尚未取得。
+
 ## S-207｜唐氏早印本和CADAL检索路径
 
 [CiNii BB17093255](https://ci.nii.ac.jp/ncid/BB17093255)，京都大学农学部图书室藏千頃堂書局光绪34年（1908）示谕，唐宗海著、鄧其章参校，石印两册，13行36字；上下馆藏号200029459509、200029459518。正式书目，未读书影。第三方线索[重庆1892](https://www.guoxuedashi.com/shumu/gj-1241203gh.html)、[湖北1908影印](https://www.guoxuedashi.com/shumu/6777v.html)（续修四库全书982册）均待原馆藏记录。 [CADAL分类页](<https://commons.wikimedia.org/wiki/Category:%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9>)、[Ctext馆藏](https://ctext.org/library.pl?if=gb&res=2778)著录北大上册02092743、下册02092744，下册入口失败，版年与目标页未证。见094。
@@ -2053,6 +2059,8 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 [NLC416-01jh006295-78935 第73页](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=73>)，网页提取见阙上、阙中、下极三项；首页提取说明商务印书馆印明赵府居敬堂本。截图失败，未直接校字，不作明刻原图见证。见093。
 
 - 2026-12-29 · S-208 续核（129）。[物理2](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=2>)《四部叢刊初編子部》、[3](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=3>)「上海商務印書館縮印明趙府居敬堂本」。订正093旧提取位置，[物理73](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=73>)为卷六印七〇《逆順肥瘦》第三十八篇等，目标在卷八[88](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=88>)印八五《五色第四十九》及[89](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=89>)印八六上栏末三行，[90](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=90>)印八七另见《論勇》。实见商务缩印本书影，未见明刻原件。
+
+2026-12-30 续核　260。下极、肝左与挟大肠跨栏处再核物理 89，唐注与经句区分。
 
 ## S-209｜《公笃相法》卷十及《神相全编》卷十五色平行数字正文
 
@@ -2119,6 +2127,8 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 - 2026-12-29 本轮实见[NLC416-18jh000777-104656物理1](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=1>)、[3](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=3>)、[4](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=4>)及[185](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=185>)的题名、发行者、五种总目和书局标识。文件服务报185页；第3页上海中国文学书局印行直接可见，1925仍是目录信息；未取得版权页或督脉原图。详100。
 
 - 2026-12-29 · S-221 续核（129）。[物理144](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=144>)印三八、[162](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=162>)印五六书影可见，中间[153](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9.pdf#page=153>)印四七《面部圖》为提取层线索，续见印五〇图像描述。对应两图仍未见像素，不能据此校签或移用S-206图。
+
+2026-12-30 续核　260。[151](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_中西匯通醫經精義.pdf#page=151>)至[157](<https://upload.wikimedia.org/wikipedia/commons/6/6f/NLC416-18jh000777-104656_中西匯通醫經精義.pdf#page=157>)逐页图核。153 印 47《面部圖》、156 印 50《面圖》，面王释义 155–156 跨页，三焦补释在 157。
 
 ## S-222｜现代鼻腔解剖文献（仅用于结构校验）
 
@@ -2394,6 +2404,8 @@ NLC416-09jh000641-29518，[封面](<https://upload.wikimedia.org/wikipedia/commo
 ## S-282｜唐宗海《中西匯通醫經精義》卷上下，SSID-13376407 早本候选
 
 [文件说明](<https://commons.wikimedia.org/wiki/File:SSID-13376407_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9_%E5%8D%B7%E4%B8%8A%E4%B8%8B.pdf>)著录千顷堂书局1892年，95页，19.52 MB。[同项目备份表](<https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/SSID/1800-1899>)检索13376407同载，不算两种见证。[PDF提取入口](<https://upload.wikimedia.org/wikipedia/commons/4/4e/SSID-13376407_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9_%E5%8D%B7%E4%B8%8A%E4%B8%8B.pdf#page=82>)序末检出光绪十八年，望形察色段提取行5841–5879有两幅图像描述。尚未取得本件原页图像，不能据提取页锚确定两张图的物理页、图签、发行者或实刊年。见129。
+
+2026-12-30 续核　260。已见[物理 1 书签](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/SSID-13376407_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9_%E5%8D%B7%E4%B8%8A%E4%B8%8B.pdf/page1-500px-SSID-13376407_%E4%B8%AD%E8%A5%BF%E5%8C%AF%E9%80%9A%E9%86%AB%E7%B6%93%E7%B2%BE%E7%BE%A9_%E5%8D%B7%E4%B8%8A%E4%B8%8B.pdf.jpg>)作中西匯通醫經精義。旧提取题名不采。未核刊记、内页图。
 
 ## S-283｜《繪圖校正相理衡真》第三版扫描著录与识典书号
 
@@ -3532,6 +3544,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 续235：本轮复核卷八数字段365按周天数之义、十三部位总图、删改45；未列具体历法参数或配度/配日逐项规则，参S-550–552单位史证据。
 
 续238：本轮[劝学网卷八上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf17.html)及[卷八下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf18.html)复核365/45、气色与运限异名、部位应验条次，沿用083、085；未取得后卷原页。
+
+2026-12-30 续核　262。实见卷八上第 6 行[17-1](https://www.quanxue.cn/qt_mingxiang/gongduxf/17-1.jpg)。卷八下第 36、49 行罗侯、悬璧与图签、S-194 分录。
 
 ## S-525｜《太清神鉴》守山阁丛书卷二数字分条旁证
 

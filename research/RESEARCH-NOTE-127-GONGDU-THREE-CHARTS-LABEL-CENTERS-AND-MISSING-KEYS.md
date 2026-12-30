@@ -31,3 +31,5 @@
 - 原有 [177、241 两图脚本](verify_gongdu_charts.py)仍独立工作。运行 `python research/verify_gongdu_region_crosswalk.py` 检查三张新表、[正文对读表](GONGDU-24-12-REGION-CROSSWALK-R1.csv)、页码及 SVG 一致性。只有校字、定位经复核后才用 `python research/verify_gongdu_figure_labels.py --write` 重画三个索引。程序检验记录间关系，无法替代人工识字或测定实际人体位置。
 
 > 续238–239：本札三图与177、241的跨图字串矩阵和局部名称链接已分别入表；见[238](RESEARCH-NOTE-238-GONGDU-FIVE-DIAGRAM-LEXICAL-INCIDENCE-AUDIT.md)、[239](RESEARCH-NOTE-239-GONGDU-RENAMING-CLAIM-AND-LOCAL-TEXT-LINKS.md)。保留原签、局部条号与缺签，不以其他图补点。
+
+> 2026-12-30 续核　[262](RESEARCH-NOTE-262-GONGDU-WEB-CHARTS-FLAGGED-LABELS-AND-CONTRASTS.md) 网页 20-1 左肺管右肝管、左膜右腸。20-2 樞、機可辨，不添 C12。

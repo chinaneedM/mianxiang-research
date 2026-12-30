@@ -53,3 +53,5 @@
 S-194公开PDF服务报338页，目录第2页有第七章；193末承浆接194卷九父母捷法的文字提取顺序与本记相合。193、194截图失败，未取文件指纹，不充连续原页或独立版本见证。详[091](RESEARCH-NOTE-091-HAN-CROSS-VOLUME-TERM-AND-CHAPTER-GAP.md)。
 
 2026-12-29 续校 [123](RESEARCH-NOTE-123-GONGDU-CHAPTER-GAP-CHENGJIANG-AND-RIJIAO.md)。S-001 第 193 页以廿五承浆收，194 入卷九。S-187 的第七章另列廿四承浆，篇末又见评论。194 两处口角与 209 日角纹、月角纹对读，保留口字并提出疑日。
+
+> 2026-12-30 续核　[261](RESEARCH-NOTE-261-GONGDU-PAGES-193-194-AND-SECTION-BOUNDARY.md) 目录列卷八第七章，公开本 193 末至 194 仍未接该章。

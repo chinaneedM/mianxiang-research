@@ -133,3 +133,12 @@ jobs:
 
       - name: Verify bone heading numbers and Wuxing Dayi comparison scopes
         run: python research/verify_gongdu_bone_ordinals_and_wuxing.py
+
+      - name: Verify eye and mouth label order and sensitivity
+        run: python research/verify_gongdu_eye_and_mouth_orders.py
+
+      - name: Verify Tang and Gongdu page alignment across the two prints
+        run: python research/verify_tang_gongdu_page_alignment.py
+
+      - name: Verify web chart transcriptions against five separate PDF indexes
+        run: python research/verify_gongdu_web_chart_readings.py
