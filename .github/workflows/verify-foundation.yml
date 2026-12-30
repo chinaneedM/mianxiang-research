@@ -184,3 +184,6 @@ jobs:
 
       - name: Verify references within passages and rebuild the pillar comparison
         run: python -B research/verify_pillar_passages.py
+
+      - name: Verify the ordering and caption boundaries of the pillow diagrams
+        run: python -B research/verify_pillow_form_order.py

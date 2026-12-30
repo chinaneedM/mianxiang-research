@@ -46,6 +46,8 @@
 
 ## 图、式与位置
 
+[枕骨图式两种排列](PILLOW-FORMS-ORDER-R1.svg) · [35 条的配对方法](RESEARCH-NOTE-336-PILLOW-FORMS-THIRTY-FIVE-PAIRS-AND-TWO-MINIMAL-REORDERS.md) · [三寸与五花](RESEARCH-NOTE-340-HENGZHEN-THREE-WITNESSES-SANCUN-WUHUA-AND-THE-THIRTY-THREE.md)　旧图名用作外部对读，未补入陈氏原书。
+
 [天柱与玉柱的十五处对照](PILLAR-PASSAGES-R1.svg) · [图说与同页接句检验](RESEARCH-NOTE-335-PILLAR-PASSAGE-COMPARISON-AND-SPLICING-TEST.md) · [数据](PILLAR-PASSAGES-R1.csv)　甲表 A5 直接支持三处并见，A1 与 A3 同在 175 页但分段。图按句取点，不作面部几何。
 
 | 初摘式次 | 修订使用方法 |

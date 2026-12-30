@@ -36,11 +36,11 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[333 张子美相之](../research/RESEARCH-NOTE-333-FAN-FU-AS-THE-OBJECT-OF-ZHANG-ZIMEIS-OBSERVATION.md) · [334 集说卷七书影](../research/RESEARCH-NOTE-334-HUIGU-JISHUO-VOLUME-SEVEN-PRINT-VERSUS-TRANSCRIPTION.md) · [335 十五条原句图](../research/RESEARCH-NOTE-335-PILLAR-PASSAGE-COMPARISON-AND-SPLICING-TEST.md)。
+[336 三十五项对照图](../research/RESEARCH-NOTE-336-PILLOW-FORMS-THIRTY-FIVE-PAIRS-AND-TWO-MINIMAL-REORDERS.md) · [337 太清十八条](../research/RESEARCH-NOTE-337-TAIQING-EIGHTEEN-FORMS-AND-THE-FIRST-THIRTEEN-LAST-FIVE.md) · [338 衡真前十七后十六](../research/RESEARCH-NOTE-338-HENGZHEN-THIRTY-THREE-FORMS-BEFORE-AND-AFTER-YUEBO.md) · [339 月波十八般](../research/RESEARCH-NOTE-339-YUEBO-EIGHTEEN-AND-HENGZHEN-THIRTY-THREE-QUOTATION-BOUNDARY.md) · [340 三寸与五花](../research/RESEARCH-NOTE-340-HENGZHEN-THREE-WITNESSES-SANCUN-WUHUA-AND-THE-THIRTY-THREE.md)。
 
-333–335。樊赋优先读作受事，所叙人物身份未定。吴缉校刻本天柱、玉经骨或长已核。十五条原句图排除四个跨段拼接，其中一组同页。接 #521 成功。
+336–340。《神相全编》《集成》两份 35 项图说，最少移 4 项。四库《太清》十八条与《月波》两本十八般内容有别。三本《衡真》有三寸骨、五花枕、三十三般。接 #522 成功。
 
-WP-002P 继续。优先把《神相全编》卷三耳上玉楼、太阳穴扶桑与卷十玉枕图、相骨节对读。用《集成》实图逐项比较图形与次序，区分图签、正文和缺图。
+WP-002P 继续。以陈氏卷五枕骨语句逐项比较旧图，核实寿骨、玉楼、扶桑所指和图说缺口。区分同名、同图与同一描述。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
