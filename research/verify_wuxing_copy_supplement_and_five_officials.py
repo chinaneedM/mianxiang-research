@@ -9,7 +9,9 @@ def read(p):
 def verify():
     a=read("WUXING-DAYI-COPY-LOCATOR-SUPPLEMENT-R1.csv")
     assert [r["编号"] for r in a]==["J01","J02","J03","J04"]
-    assert all(r["证据层"]=="书目元数据非刊记复验" for r in a)
+    assert all(r["证据层"]=="书目元数据非刊记复验" for r in a[:3])
+    assert a[3]["证据层"]=="卷五及刊记原图"
+    assert a[3]["来源"]=="S-535" and "121刊记" in a[3]["定位"]
     assert "特2-1452" in a[0]["馆藏标识"]
     assert "6402838152" in a[1]["馆藏标识"] and "6402838160" in a[1]["馆藏标识"]
     assert "120页" in a[2]["定位"] and "122页" in a[3]["定位"]

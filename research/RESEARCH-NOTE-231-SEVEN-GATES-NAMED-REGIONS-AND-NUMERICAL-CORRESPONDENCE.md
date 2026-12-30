@@ -27,3 +27,5 @@ S-492佐藤实2022论文印555解释七门时提出是否对应眼、耳、鼻�
 交付 [HISTORICAL-SEVEN-GATES-WITNESSES-R1.csv](HISTORICAL-SEVEN-GATES-WITNESSES-R1.csv) 及两表复算。记录实际来源层、具名/不具名、累计结构和未决字串。只核文本结构，不据传统断语计算个人预测。当前书影仅复见S-459第21幅；S-459第22幅、S-339物理37、S-150幅139及S-468印689目标图均失败。后续优先取得这些缺图及早印本，核门名、两行上、頰頥等关键字。
 
 > 续232：相秘决十一组数目对应及《灵枢·九针论》七—星—七窍、八—风—股肱八节的古医籍平行线索见[232](RESEARCH-NOTE-232-XIANGMIJUE-NUMERICAL-CORRESPONDENCES-AND-MEDICAL-PARALLELS.md)。它增强比较假设的历史背景，但不证明七门等于七窍，不改变本札具名七门证据层。
+
+> 2026-12-30 续核　原图已见。[252](RESEARCH-NOTE-252-ZHAODAN-BAOSHOU-AND-SEVEN-GATES-PAGE-COLLATION.md) 订正秦校及《集成》两处人中、两颧上及年脊，原摘中一作眉、颐、寿仅供追查提取误差。眉头门名仍存疑。

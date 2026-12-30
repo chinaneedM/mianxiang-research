@@ -19,3 +19,5 @@ S-544维基同一全文的《相面秘诀》列耳、日、口、鼻、眉，原
 ## 三、交付与取证优先顺序
 
 新表 [HISTORICAL-BAOSHOU-AND-FIVE-OFFICIAL-VARIANTS-R1.csv](HISTORICAL-BAOSHOU-AND-FIVE-OFFICIAL-VARIANTS-R1.csv) 逐见证登记名称、原字、异文标记及证据层。229的五组25项名单保留不变，不以此表重新计算所有名单的交集。优先核秦校照胆物理37印35及集成139幅高清、秦校铁关刀卷四对应页。明确同书并存、异文标记、传本文字与现代解释后再研究各官名产生的历史语义。
+
+> 2026-12-30 续核　原图已见。[252](RESEARCH-NOTE-252-ZHAODAN-BAOSHOU-AND-SEVEN-GATES-PAGE-COLLATION.md) 订正秦校及《集成》两处人中、两颧上及年脊，原摘中一作眉、颐、寿仅供追查提取误差。眉头门名仍存疑。

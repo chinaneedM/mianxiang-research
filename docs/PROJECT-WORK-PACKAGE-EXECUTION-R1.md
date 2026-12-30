@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[248 国印与气色](../research/RESEARCH-NOTE-248-GUOYIN-TWO-LIUZHUANG-PRINTS-AND-DEYIGE-PAGE.md) · [249 明珠耳诗眉批](../research/RESEARCH-NOTE-249-MINGZHU-CHAOHAI-EAR-GLOSS-AND-LIUZHUANG-PARALLEL.md) · [250 精舍光殿与勾陈](../research/RESEARCH-NOTE-250-ZHONGGOUCHEN-EYE-SOCKET-AND-COMPLEXION-CONTEXTS.md) · [251 食禄仓微凸及命符](../research/RESEARCH-NOTE-251-MINGFU-MOUTH-CORNER-AND-SHILUCANG-READINGS.md)。
+[252 保寿官、六府与七门](../research/RESEARCH-NOTE-252-ZHAODAN-BAOSHOU-AND-SEVEN-GATES-PAGE-COLLATION.md) · [253 卷五两引及佐藤改字](../research/RESEARCH-NOTE-253-WUXING-DAYI-THREE-PRINT-WITNESSES-AND-SATO-NOTES.md)。
 
-248–251 实核柳庄秦本 149 印一三一、大达 73 印六一皆为双颧，得意歌 80 幅另按赤黄分名。麻衣耳诗眉批有明珠朝海，足纹另见食祿萬鍾。铁关刀印二精舍光殿共释眼眶，印五人沖、微凸修正 023。公开排印本 237–238 跨页见命符声明。新增四案页表，不改 247 历史覆盖口径。前一轮 Actions #499 成功。
+252–253 实核秦校照胆经 37、集成 139，两页均有「人中一作眉」、兩顴上、年脊，眉头门名留疑。五行大义三件排印本卷五两引分别作頂後、頭；佐藤印 564 注 9 明说将頭校为頤。商务两件同版系。248–251 Actions #500 成功。
 
-WP-002P 继续分案核原页。
-1. 校照胆经物理 37 与集成 139 的人中、六府、七门，五行大义卷五刊本与现代校记对读。
-2. 追燕山初集和卷五骨相图版。C17 早本、C19 连续引文、C12/C22 旧名只在有新证时重开，勿重复请求私有原件或以同源索引增量。
+WP-002P 继续按书页核证。
+1. 对卷五骨相 34 式复核题序与自称、图版、疑字；回查五行大义卷三鼻人中及五候诸说。
+2. 继续追明刻耳诗及光绪柳庄国印。燕山初集限官方详目和书影。陈氏实际用本、早期刊抄本和名物未决，不重复同源检索。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

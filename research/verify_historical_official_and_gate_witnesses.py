@@ -8,9 +8,11 @@ def read(name):
 def verify():
     b=read("HISTORICAL-BAOSHOU-AND-FIVE-OFFICIAL-VARIANTS-R1.csv")
     assert [r["编号"] for r in b]==[f"B{i:02d}" for i in range(1,7)]
-    assert b[1]["异文标记或状态"]=="中一作眉"
-    assert b[2]["异文标记或状态"]=="人中一作眉"
-    assert b[1]["证据层"]=="扫描检索文字层" and "未校配页" in b[2]["证据层"]
+    for witness in b[1:3]:
+        assert witness["异文标记或状态"] == "人中一作眉"
+        assert witness["关键名物"] == "人中保壽官"
+        assert witness["原录名单或候选"] == "目口鼻耳人中"
+        assert "原图" in witness["证据层"] and "252" in witness["限制"]
     assert b[3]["原录名单或候选"]=="耳日口鼻眉" and b[4]["原录名单或候选"]=="口鼻耳目人中"
     assert b[3]["来源"]==b[4]["来源"]=="S-544"
     q=read("HISTORICAL-SEVEN-GATES-WITNESSES-R1.csv")
@@ -21,8 +23,11 @@ def verify():
     for r in q[1:]:
         assert all(r[k]!="未列" for k in slots)
         assert sum(map(int,r["计数候选"].split("+")))==7
-    assert q[2]["关阙门原录"]=="眉頭兩關門" and q[3]["关阙门原录"]=="眉頭兩鬥門"
-    assert q[2]["庭原录"]=="年壽一庭中" and q[3]["庭原录"]=="年脊一庭中"
+    for item, official in zip(q[2:4], b[1:3]):
+        assert item["来源"] == official["来源"]
+        assert item["庭原录"] == "年脊一庭中" and "原图" in item["证据层"]
+    assert q[2]["关阙门原录"] == "眉頭兩關門" and "初读" in q[2]["证据层"]
+    assert q[3]["关阙门原录"] == "眉頭兩□門" and "鬥为未校配页" in q[3]["证据层"]
     assert q[4]["庭原录"]=="一庭" and "分词候选" in q[4]["证据层"]
     ledger=(BASE.parent/"sources"/"SOURCE-REGISTER.md").read_text(encoding="utf-8")
     assert all(f'## {r["来源"]}｜' in ledger for r in b+q)

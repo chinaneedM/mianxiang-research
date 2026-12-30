@@ -48,3 +48,7 @@ S-459《长短经》七门和S-543《照胆经》七门具体命名见231，仍�
 ## 三、工作交付与限制
 
 新表 GONGDU-XIANGMIJUE-NUMERICAL-CORRESPONDENCES-R1.csv 保留十一组原词及各组证据性质；另表 HISTORICAL-BODY-CALENDAR-COUNTS-R1.csv 见233。只核文献对应、计数对象和禁止自动补入的边界。暂未取得相秘决所在古本卷五原图，也未证具体引书间的转录方向或实际身体等价。
+
+> 2026-12-30 续核　原图已见。[252](RESEARCH-NOTE-252-ZHAODAN-BAOSHOU-AND-SEVEN-GATES-PAGE-COLLATION.md) 订正秦校及《集成》两处人中、两颧上及年脊，原摘中一作眉、颐、寿仅供追查提取误差。眉头门名仍存疑。
+
+> 2026-12-30 续核　[253](RESEARCH-NOTE-253-WUXING-DAYI-THREE-PRINT-WITNESSES-AND-SATO-NOTES.md) 已核三件卷五目标页及论文印 564 注 8、9。前引頂後、后引頭、现代改頤分列。商务两件同属一版系。
