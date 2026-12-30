@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[254 三十四式重号](../research/RESEARCH-NOTE-254-BONE-HEADINGS-ORDINALS-AND-PLATE-CHECK.md) · [255 鼻人中及五候](../research/RESEARCH-NOTE-255-WUXING-DAYI-NOSE-RENZHONG-AND-THREE-ATTRIBUTIONS.md) · [256 明刻耳诗眉批](../research/RESEARCH-NOTE-256-WANLI-RENXIANGBIAN-MINGZHU-MARGINAL-GLOSS.md) · [257 光绪柳庄卷末](../research/RESEARCH-NOTE-257-GUOYIN-LATE-QING-LIUZHUANG-LEAF-AND-COLUMN-CHECK.md)。
+[258 大小眼角与外眦异读](../research/RESEARCH-NOTE-258-EYE-CORNER-TERMS-AND-ZHONGGOUCHEN-CONFLICT.md) · [259 五图字心与口角左右](../research/RESEARCH-NOTE-259-GONGDU-FIVE-CHARTS-LABEL-ORDER-AND-MOUTH-SIDES.md)。
 
-254–257 核 S-194 物理 103–114 全页，34 红题、起句重复十八，保留 28 一阳骨。五行大义商务印五五至五七实见，三家分述分列。北京明刻 12808 第一册 10 眉批此為明珠朝海之謂也；台北 06591 对格位。光绪款柳庄二册 49 对 97–98 支持国印释双颧。252–253 Actions #501 成功。燕山初集本轮无新增可核图。
+258–259 以卷六、十内证和两种旧书方位语例复核 C12、C13、C22。第 225 页以内眦及中勾陈并提，232 首句作外眦而外。图签偏近山根，保留字面冲突。223 口角与 239 辅弼各见文左对画右。五表 184 签取 44 对，五档复算。接 #502 成功。
 
-WP-002P 原页校读与图文对照。
-1. 重点核 C12 的大眼角、外眦而外、内眦及三勾陈与 239、241 图签的参照关系。C22 两口角须与卷一及疾厄图分读。禁止直接划统一边界。
-2. 骨相第 28 重号及 7 组词形须早本、图版；C19 八字整引、NA09051 所据叶、中勾陈和命符完整旧称只在可得新证时重开。燕山初集 305-0297 仍缺确切书影。
+WP-002P 继续图说来源审计。
+1. 优先核 S-221《医经精义》望形察色两图、图说及 S-194 第 219–220 页直接引文止界。依 M01–M11 分清经文、注文、图签与陈氏转述。S-282 题签、刊记分开。
+2. 再核 223 鼻旁及 225–226 膜、肠字与 193–194 页接缝。C12 早本、C19 八字整引、骨相对应图与 305-0297 新证才重开。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "254–257 核 S-194 物理 103–114 全页，34 红题、起句重复十八，保留 28 一阳骨。五行大义商务印五五至五七实见，三家分述分列。北京明刻 12808 第一册 10 眉批此為明珠朝海之謂也；台北 06591 对格位。光绪款柳庄二册 49 对 97–98 支持国印释双颧。252–253 Actions #501 成功。燕山初集本轮无新增可核图。",
-    "next_work_package": "WP-002P 原页校读与图文对照。\n1. 重点核 C12 的大眼角、外眦而外、内眦及三勾陈与 239、241 图签的参照关系。C22 两口角须与卷一及疾厄图分读。禁止直接划统一边界。\n2. 骨相第 28 重号及 7 组词形须早本、图版；C19 八字整引、NA09051 所据叶、中勾陈和命符完整旧称只在可得新证时重开。燕山初集 305-0297 仍缺确切书影。"
+    "summary": "258–259 以卷六、十内证和两种旧书方位语例复核 C12、C13、C22。第 225 页以内眦及中勾陈并提，232 首句作外眦而外。图签偏近山根，保留字面冲突。223 口角与 239 辅弼各见文左对画右。五表 184 签取 44 对，五档复算。接 #502 成功。",
+    "next_work_package": "WP-002P 继续图说来源审计。\n1. 优先核 S-221《医经精义》望形察色两图、图说及 S-194 第 219–220 页直接引文止界。依 M01–M11 分清经文、注文、图签与陈氏转述。S-282 题签、刊记分开。\n2. 再核 223 鼻旁及 225–226 膜、肠字与 193–194 页接缝。C12 早本、C19 八字整引、骨相对应图与 305-0297 新证才重开。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "254–257 核 S-194 物理 103–114 全页，34 红题、起句重复十八，保留 28 一阳骨。五行大义商务印五五至五七实见，三家分述分列。北京明刻 12808 第一册 10 眉批此為明珠朝海之謂也；台北 06591 对格位。光绪款柳庄二册 49 对 97–98 支持国印释双颧。252–253 Actions #501 成功。燕山初集本轮无新增可核图。",
+  "last_completed_work_unit": "258–259 以卷六、十内证和两种旧书方位语例复核 C12、C13、C22。第 225 页以内眦及中勾陈并提，232 首句作外眦而外。图签偏近山根，保留字面冲突。223 口角与 239 辅弼各见文左对画右。五表 184 签取 44 对，五档复算。接 #502 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -387,7 +387,8 @@
     "丹经十二楼喉义与陈氏额部层楼区分，实际所据丹经版本未定；中勾陈、命符完整前代部位名仍未取得独立见证。柳庄1925年原图证食禄二仓，不能直接定其为陈氏用本。",
     "秦本与大达本双颧已核，NA09051 双观待图。明珠八字连续出处、中勾陈及命符的前代完整部位名、陈氏实际用本未证。",
     "商务版系及文明秦校的卷五读法已核。旧本《相秘》题字、頭或頤及秦校、集成眉头门名仍须各本复校。",
-    "骨相一阳骨第廿八题正文起句十八，早期刊本及独立图版待核。C19 明刻只证眉批前四字，C17 光绪款只证该系统释名。"
+    "骨相一阳骨第廿八题正文起句十八，早期刊本及独立图版待核。C19 明刻只证眉批前四字，C17 光绪款只证该系统释名。",
+    "C12 第 221 页锐眦越及 232 外眦而外同大眼角相连，待独立早本。177 疑泪堂与 241 斜签沿旧录，未把图签差值当人体距离。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -686,7 +687,9 @@
     "research/RESEARCH-NOTE-254-BONE-HEADINGS-ORDINALS-AND-PLATE-CHECK.md",
     "research/RESEARCH-NOTE-255-WUXING-DAYI-NOSE-RENZHONG-AND-THREE-ATTRIBUTIONS.md",
     "research/RESEARCH-NOTE-256-WANLI-RENXIANGBIAN-MINGZHU-MARGINAL-GLOSS.md",
-    "research/RESEARCH-NOTE-257-GUOYIN-LATE-QING-LIUZHUANG-LEAF-AND-COLUMN-CHECK.md"
+    "research/RESEARCH-NOTE-257-GUOYIN-LATE-QING-LIUZHUANG-LEAF-AND-COLUMN-CHECK.md",
+    "research/RESEARCH-NOTE-258-EYE-CORNER-TERMS-AND-ZHONGGOUCHEN-CONFLICT.md",
+    "research/RESEARCH-NOTE-259-GONGDU-FIVE-CHARTS-LABEL-ORDER-AND-MOUTH-SIDES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -714,7 +717,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。254–257 回图核骨相、五候、明刻眉批、光绪柳庄，未锁定陈氏用本。",
+    "WP-002P": "卷一至十三首轮已过，修订来源未冻结。258–259 复核眼角歧文与五图方向、取点敏感性。古籍方向语例不等同陈氏所据或真人边界。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
