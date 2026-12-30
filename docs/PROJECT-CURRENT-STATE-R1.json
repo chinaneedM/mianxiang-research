@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "361–362。S-194物53–56、66–72、317–320实见相关页图；三疑身/神猜校、六役专/事同书异文及27+3条计字表；318五形主客与《水镜集》数字先例、说卦帝出乎震分层。接#527成功。",
-    "next_work_package": "WP-002P继续。以S-170/S-171/S-651/S-210回核卷二多者为主/王及五形旧文；文兴堂物39下–40上、S-001原件及秦校疑字仍待重取。复查卷十一同句与319–326五形兼体，分尊贵名权、三形均匀条件及节令方位五音顺位。",
+    "summary": "363–364。S-171卷二物49、55–59原页，印52择多为主，纠S-174王；顺逆合与五音分层。S-194卷十一及补遗七35条复算5+20+10，三形12例非完整30类。接#528成功。",
+    "next_work_package": "WP-002P继续。以35条页锚逐项对读卷十一同名兼形的生克制化与语义差异；追索木、水第一生数的不同语境。S-170/S-211早本目标叶、S-397/S-651、文兴堂物39下–40上、S-001原件仍待恢复；三形均匀三步顺位待前代原页。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "361–362。S-194物53–56、66–72、317–320实见相关页图；三疑身/神猜校、六役专/事同书异文及27+3条计字表；318五形主客与《水镜集》数字先例、说卦帝出乎震分层。接#527成功。",
+  "last_completed_work_unit": "363–364。S-171卷二物49、55–59原页，印52择多为主，纠S-174王；顺逆合与五音分层。S-194卷十一及补遗七35条复算5+20+10，三形12例非完整30类。接#528成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -412,7 +412,8 @@
     "347–354：古人皆以所指范围、先后天归类依何标准切换、用尤多是常法加权还是取用频次，未见明释。",
     "355–359：两条 1882 馆藏记录与文兴堂版印关系待图。超迁短句、右肩高与下脱还缺旧刊同位证据。",
     "360：S-001 本轮仅取得178页视图，原始字节未能物化；文兴堂物39下至40上本轮无法重取，三疑、六役疑字及第318页另核。",
-    "361–362：S-194公开排本已核67、68、69、70、318–320，非S-001原始字节。S-650/S-146本轮书影仍失败；S-651物110、S-210物25仅缓存提取，主/王及源流待原页。三形相匀三步顺位的前代同段先例未获。"
+    "361–362：S-194公开排本已核67、68、69、70、318–320，非S-001原始字节。S-650/S-146本轮书影仍失败；S-651物110、S-210物25仅缓存提取，主/王及源流待原页。三形相匀三步顺位的前代同段先例未获。",
+    "363–364：S-171物56原印主已核；原书目录题1925，不能据此直接证明1922前该段已刊。S-170、S-211早本目标叶与S-397/S-651待图。卷十三35条计数已核；生克制化和两种第一生数语境待细审，个人形质比例无可复核计量定义。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -816,7 +817,9 @@
     "research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md",
     "research/RESEARCH-NOTE-360-DAMO-FIVE-COUNTS-THREE-TUO-THREE-YI-SIX-YI.md",
     "research/RESEARCH-NOTE-361-SHEN-AND-SHI-IN-THE-RED-HEADINGS-AND-BLACK-COMMENTARY.md",
-    "research/RESEARCH-NOTE-362-FIVE-FORM-PRECEDENTS-AND-DI-CHU-HU-ZHEN.md"
+    "research/RESEARCH-NOTE-362-FIVE-FORM-PRECEDENTS-AND-DI-CHU-HU-ZHEN.md",
+    "research/RESEARCH-NOTE-363-SHUIJING-MANY-AS-HOST-AND-DIRECTIONAL-COMBINATIONS.md",
+    "research/RESEARCH-NOTE-364-GONGDU-THIRTY-FIVE-FORM-CASES-AND-THREE-FORM-SCOPE.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -844,7 +847,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "361–362续审达摩诀文及五形主客；S-194原页面可复核，旧本回核仍待。未冻结。",
+    "WP-002P": "363–364水镜主字取得原页，五形35条编号、组合及三形覆盖复核；前代目标叶和理论效验未决，未冻结。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

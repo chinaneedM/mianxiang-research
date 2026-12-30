@@ -825,3 +825,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 [359](RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。T 陈 102 先说下视，再疑下脱。H 两光绪刊作眼垂下视，秦校、大达作眼睡下视。L 122 有反下，257 神脱举上视与下视。C 差别在眼字后，尚未找到下脱同位字证。已订正 159 漏垂和栏次。E 无。
 
 2026-12-30 五形古义续审见[362](RESEARCH-NOTE-362-FIVE-FORM-PRECEDENTS-AND-DI-CHU-HU-ZHEN.md)。318–320公开排本实见；水镜兼形择多为主/王数字先例待原图，《说卦》天帝万物语境与作者名权分级分开。未立新效验结论。
+
+2026-12-30 五形主客续审 [363](RESEARCH-NOTE-363-SHUIJING-MANY-AS-HOST-AND-DIRECTIONAL-COMBINATIONS.md)、[364](RESEARCH-NOTE-364-GONGDU-THIRTY-FIVE-FORM-CASES-AND-THREE-FORM-SCOPE.md)。S-171卷二物56印52原印主，S-174数录王。目录题1925非1922以前直接叶证，早本目标段待。S-194补遗七35条分5纯、20有序、10无序；卷十一12个三形举例不等完整30种。H与E开放。

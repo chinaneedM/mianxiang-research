@@ -36,15 +36,17 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
+[363 水镜主字原页](../research/RESEARCH-NOTE-363-SHUIJING-MANY-AS-HOST-AND-DIRECTIONAL-COMBINATIONS.md) · [364 五形35条及三形覆盖](../research/RESEARCH-NOTE-364-GONGDU-THIRTY-FIVE-FORM-CASES-AND-THREE-FORM-SCOPE.md)。
+
 [361 同书身神专事](../research/RESEARCH-NOTE-361-SHEN-AND-SHI-IN-THE-RED-HEADINGS-AND-BLACK-COMMENTARY.md) · [362 五形主客及帝出乎震](../research/RESEARCH-NOTE-362-FIVE-FORM-PRECEDENTS-AND-DI-CHU-HU-ZHEN.md)。
 
 [360 达摩五组计字与三脱三疑六役](../research/RESEARCH-NOTE-360-DAMO-FIVE-COUNTS-THREE-TUO-THREE-YI-SIX-YI.md)。
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-361–362。S-194物53–56、66–72、317–320实见相关页图；三疑身/神猜校、六役专/事同书异文及27+3条计字表；318五形主客与《水镜集》数字先例、说卦帝出乎震分层。接#527成功。
+363–364。S-171卷二物49、55–59原页，印52择多为主，纠S-174王；顺逆合与五音分层。S-194卷十一及补遗七35条复算5+20+10，三形12例非完整30类。接#528成功。
 
-WP-002P继续。以S-170/S-171/S-651/S-210回核卷二多者为主/王及五形旧文；文兴堂物39下–40上、S-001原件及秦校疑字仍待重取。复查卷十一同句与319–326五形兼体，分尊贵名权、三形均匀条件及节令方位五音顺位。
+WP-002P继续。以35条页锚逐项对读卷十一同名兼形的生克制化与语义差异；追索木、水第一生数的不同语境。S-170/S-211早本目标叶、S-397/S-651、文兴堂物39下–40上、S-001原件仍待恢复；三形均匀三步顺位待前代原页。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

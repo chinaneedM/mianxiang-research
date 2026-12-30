@@ -45,3 +45,5 @@ S-566 [《周易正义》说卦卷九之五](https://zh.wikisource.org/zh-hant/�
 - 现实效验：经文、注疏及相书之间即使有结构对应，也不构成独立统计证据。
 
 下一轮回核卷十一“五形纯一取法”的同句及补遗七后续诸兼形，确认陈氏同书如何改变尊、贵、名、权四词的对象；分别追索方位、声音、节令的旧文来源。未启动个人分类、标准脸、效验或产品算法。
+
+> 2026-12-30 续证 [363](RESEARCH-NOTE-363-SHUIJING-MANY-AS-HOST-AND-DIRECTIONAL-COMBINATIONS.md)：S-171卷二物56印52原页实见主，识典作王；1925目录本晚于1922自序，须再核早本该段。[364](RESEARCH-NOTE-364-GONGDU-THIRTY-FIVE-FORM-CASES-AND-THREE-FORM-SCOPE.md)完成卷十一与补遗七35条覆盖比较。
