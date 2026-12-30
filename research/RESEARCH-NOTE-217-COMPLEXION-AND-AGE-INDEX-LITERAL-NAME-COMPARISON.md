@@ -31,3 +31,5 @@
 本轮重新检索到同名项目PDF元数据，再请求176仍返回内部错误。原始338页字节及后卷原页未恢复；卷八原图177、178及191–193采用既有083、207原图记录，不称本轮新见。S-194公开PDF本轮可检索卷八文字，网页输出行数发生变化，不能把当前提取行号当固定物理页标识。保留原有证据等级。
 
 > 续219：已有原页记录中的12项名称关系已独立建表，区分局部释名、兼摄、组与子名、候选异文及语境异说；不修改本札严格字面交集或083图签。见[219](RESEARCH-NOTE-219-COMPLEXION-NAME-RELATION-EVIDENCE-GRAPH.md)。
+
+> 2026-12-30 续核　补[268](RESEARCH-NOTE-268-SHENXIANG-AGE-CHART-PAIRS-AND-MARGINAL-GLOSS.md)、[269](RESEARCH-NOTE-269-GONGDU-AGE-EAR-FOREHEAD-CHIN-CHART-VERSUS-THREE-LISTS.md)。日月角、边城、年寿按图种保存。六种九签的字面交集口径未变。

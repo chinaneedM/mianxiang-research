@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[263 水镜十三行](../research/RESEARCH-NOTE-263-SHUIJING-THIRTEEN-ROWS-SEGMENTATION-AND-SONG.md) · [264 双字组边界](../research/RESEARCH-NOTE-264-SHENXIANG-HY1392-COUNTING-UNIT-AND-CENTRE-BOUNDARIES.md) · [265 1925 图歌跨页](../research/RESEARCH-NOTE-265-SHENXIANG-59167-DIAGRAM-AND-SONG-PAGE-JOINS.md) · [266 十三歌逐字复算](../research/RESEARCH-NOTE-266-SHENXIANG-THIRTEEN-SONGS-LITERAL-ANCHORS-AND-ORDER-TEST.md)。
+[267 水镜后接词](../research/RESEARCH-NOTE-267-SHUIJING-ASSOCIATED-TERMS-AND-LOWER-ROW-COUNTEREXAMPLE.md) · [268 流年图歌](../research/RESEARCH-NOTE-268-SHENXIANG-AGE-CHART-PAIRS-AND-MARGINAL-GLOSS.md) · [269 陈氏三处分歧](../research/RESEARCH-NOTE-269-GONGDU-AGE-EAR-FOREHEAD-CHIN-CHART-VERSUS-THREE-LISTS.md) · [270 秦校麻衣异序](../research/RESEARCH-NOTE-270-MAYI-44091-SONG-VARIANTS-AND-INDEPENDENT-ORDER-CHECK.md)。
 
-263–266 实核水镜 99042 图与歌、1925 神相 59167 卷一 58–63、识典 HY1392 图签文字和十三歌。两图本次框外各 126，另框一，均为分簇候选。数字窗口另得 128 组，不含中轴，110 组歌中直见。接 #504 成功。
+267–270 将水镜十四个后接词与同本歌分行核对。末组不能从头逐配。神相及秦校麻衣歌与陈氏图文核 29 项，发现火星天中先后异、颂堂或颂阁和地阁年位异。秦校麻衣实见先学堂后命门及兰台廷尉眉批。接 #505 成功。
 
-WP-002P 继续十三部位的照应关系与流年异说。
-1. 只用 S-171 的 17–19 先查照应名与歌的组内次序，重点检验厨竈、井竈及末三词。再以其他书独立复核。
-2. 复看 S-099 物理 63 及其后流年歌，与陈氏 177 图和流年表分层比对。同名不等于同位。仅在新证据出现时重开其他疑字和章节。
+WP-002P 继续查陈氏部位与历代流年图的分歧来源。
+1. 回到卷一 7 页的达摩与公笃起运诀，核 S-146、099 的歌、眉批、正文分层，查同书金形二与金三、耳位变换及起点，不把图载岁次当实龄。
+2. 查另版图文的七十、七十一与两耳、额部局部异读。能确认观察方向及语境才作对读。尚无独立早印则转入已有未结主线，不以数字件代原刊。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

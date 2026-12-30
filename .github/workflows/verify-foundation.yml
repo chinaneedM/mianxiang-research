@@ -145,3 +145,6 @@ jobs:
 
       - name: Check diagram counts and song alignment constraints
         run: python research/verify_shuijing_rows_and_shenxiang_segments.py
+
+      - name: Verify associated names, order sensitivity and chart age readings
+        run: python -B research/verify_shuijing_associations_and_age_layers.py
