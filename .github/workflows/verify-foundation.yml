@@ -193,3 +193,6 @@ jobs:
 
       - name: Verify four components and five period priorities against both tables
         run: python -B research/verify_tiandao_priorities.py
+
+      - name: Verify Damo historical count and editorial layers
+        run: python -B research/verify_gongdu_damo_count_layers.py

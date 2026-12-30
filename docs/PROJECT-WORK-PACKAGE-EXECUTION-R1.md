@@ -36,13 +36,15 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
+[361 同书身神专事](../research/RESEARCH-NOTE-361-SHEN-AND-SHI-IN-THE-RED-HEADINGS-AND-BLACK-COMMENTARY.md) · [362 五形主客及帝出乎震](../research/RESEARCH-NOTE-362-FIVE-FORM-PRECEDENTS-AND-DI-CHU-HU-ZHEN.md)。
+
 [360 达摩五组计字与三脱三疑六役](../research/RESEARCH-NOTE-360-DAMO-FIVE-COUNTS-THREE-TUO-THREE-YI-SIX-YI.md)。
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-360。第69页达摩五组计字复算138，三疑拟句15另记；秦校138原页三脱阴阳/左右、三疑次序及六役奸/死分录。水镜卷三仅定向检索。接 #526 成功。
+361–362。S-194物53–56、66–72、317–320实见相关页图；三疑身/神猜校、六役专/事同书异文及27+3条计字表；318五形主客与《水镜集》数字先例、说卦帝出乎震分层。接#527成功。
 
-WP-002P 继续。重取文兴堂物39下–40上，核三脱、三疑、六役同位异文；恢复S-001原件338页，复查67、69疑字及318批评古人原文之义；水镜散引分卷回原页。
+WP-002P继续。以S-170/S-171/S-651/S-210回核卷二多者为主/王及五形旧文；文兴堂物39下–40上、S-001原件及秦校疑字仍待重取。复查卷十一同句与319–326五形兼体，分尊贵名权、三形均匀条件及节令方位五音顺位。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
