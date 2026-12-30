@@ -202,3 +202,6 @@ jobs:
 
       - name: Verify directed five-form textual crosswalk
         run: python -B research/verify_gongdu_ordered_form_relation_crosswalk.py
+
+      - name: Verify volume four historical form-color and local relation layers
+        run: python -B research/verify_gongdu_volume4_relation_layers.py

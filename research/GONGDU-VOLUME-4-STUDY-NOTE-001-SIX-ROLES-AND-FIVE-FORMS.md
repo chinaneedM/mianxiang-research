@@ -280,3 +280,5 @@
 - 对卷四“孔子三层识人法”与现代行为观察方法建立对照；
 - 对作者关于西方骨相学、鬼谷子及中西知识传播的说法开展独立历史考据；
 - 将五形和五形变通整理为可复算的形式规则，保留其历史属性和待验证状态。
+
+> 2026-12-31 续核：[367](RESEARCH-NOTE-367-VOLUME-FOUR-FORM-COLOR-TWENTY-FIVE-RELATIONS-AND-WATER-WOOD.md)分开25形色项与卷十三形令色；[368](RESEARCH-NOTE-368-FIVE-LOCAL-CONTROLS-AND-UNRESOLVED-COMPONENT-MEASURES.md)核五个局部相克、耳目配属和半/四分、微量口径。原始计量方法仍缺，不由首轮现代形式化构想代替原文定义。
