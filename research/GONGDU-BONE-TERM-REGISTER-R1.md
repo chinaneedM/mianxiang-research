@@ -7,6 +7,8 @@
 
 > 2026-12-30　下表保留初摘。使用前先对 [254](RESEARCH-NOTE-254-BONE-HEADINGS-ORDINALS-AND-PLATE-CHECK.md) 及[新旧名称表](GONGDU-BONE-HEADING-AND-CLAUSE-R1.csv)，特别注意 4、5、6、16、21、23、27 及 28 重号。初摘不是逐字影录。
 
+> [347 五花、双龙、两弦与相背](RESEARCH-NOTE-347-FIVE-FLOWERS-TWO-DRAGONS-AND-TWO-MOONS-FEATURE-COMPARISONS.md) · [348 悬针、垂针与一阳](RESEARCH-NOTE-348-NEEDLE-HORIZONTAL-AND-CHARACTER-FORMS-THREE-KINDS-OF-CHANGE.md) · [349 人物与骨名](RESEARCH-NOTE-349-SHUIJING-FOUR-NAMED-SUBJECTS-AND-THE-BONE-CLAUSES.md)。第 13 式初摘的“相连”尚待证，先按相背理解，接触与否未知。
+
 | 式次 | 传统名称 | 作者描述的主要位置／形态 | 现代解剖候选 |
 |---:|---|---|---|
 | 1 | 朝天伏犀骨 | 额部中央，自百会方向至中正，两侧延至边城，形成方形轮廓 | 待对照 |

@@ -799,3 +799,11 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 - L　作者用了长度，也用了根数，不能互换。文艺本物 449 三才枕与 455 方三寸同册并存。
 - C　连璧专指横生有邻句支持，题下兼列直横，仍可能统称。未获题图或陈氏明引本。暂不据才改寸，也不倒推旧说都量长。
 - E　“多数应证”无分母、对照或可核记录，未检验。
+
+## 五十三、案例 GCA-049｜内相、隐处与“从古而更正”
+
+- T　[物 80–81、305](RESEARCH-NOTE-352-NEIXIANG-WAIXIANG-THREE-LEVELS-OF-READING-AND-SEVEN-PASSAGES.md)先驳隐处奇特的骨痕，继以有名无质的精神、声音释内相。借称、反驳与重新下定义分读。
+- H　[两印《衡真》](RESEARCH-NOTE-350-NEIXIANG-DEBATES-HIDDEN-SITES-MORAL-CONDUCT-AND-OBSERVER.md)有揣骨之问，答者不许另诀。《太乙》谈隐痣未称内相。《医暇卮言》明指品德、行事，足见旧说另有用法。
+- L　[《大学》《孟子》《日知录》](RESEARCH-NOTE-351-CHENG-YU-ZHONG-YOU-ZHU-NEI-AND-WHO-SPOKE.md)有三种近句。“有诸内必形诸外”是淳于髡设问中的理由。引语不足以给四项分组提供原典。
+- C　陈氏自定分法多见，但“古人皆以”未定范围。[合称与分说](RESEARCH-NOTE-353-QI-SE-SHENG-YIN-WHOLE-AND-PART-BEFORE-AND-AFTER.md)、“盛世偏重”与[五条用神](RESEARCH-NOTE-354-TIANDAO-FIVE-PERIODS-AND-TWO-WEIGHT-SCHEMES.md)各有条件，禁作全书单值替换。
+- E　可见表现、能否可靠识别、识别后能否推知其他事情分开。未检验后两项。

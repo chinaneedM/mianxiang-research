@@ -190,3 +190,6 @@ jobs:
 
       - name: Verify and redraw the four readings of three positions
         run: python -B research/verify_pillow_three_positions.py
+
+      - name: Verify four components and five period priorities against both tables
+        run: python -B research/verify_tiandao_priorities.py

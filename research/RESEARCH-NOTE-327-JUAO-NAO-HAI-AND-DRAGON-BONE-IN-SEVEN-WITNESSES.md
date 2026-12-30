@@ -30,3 +30,5 @@
 这四处是同一排印件的复现，不能当作四个不同版本。S-592 [三清录文](https://sanqing.com.tw/en/公篤篇二/)检视 610、828、1290、2576 同见人腦，S-488 [卷二原文与白话](https://libokang.com/zh-hans/classics/mianxiang/gongdu-s-methods-of-physiognomy/)536 原文人脑、537 释文入脑。数字读本的改读不能推回原刻。
 
 **校读建议**　引文保留人，释读优先入。旧赋有入脑，陈批有“入百会”，同句又同“龙骨插天”并排。入、插都是动作，语法与形势相合。入海留为另一条有旧本实证的异文。现有材料没有说明人字最早在哪一版出现，也不能据此断定陈氏亲手改过此字。
+
+> 2026-12-30 续核　“巨鳌入脑”另有系给王十朋的一例，见[349](RESEARCH-NOTE-349-SHUIJING-FOUR-NAMED-SUBJECTS-AND-THE-BONE-CLAUSES.md)。
