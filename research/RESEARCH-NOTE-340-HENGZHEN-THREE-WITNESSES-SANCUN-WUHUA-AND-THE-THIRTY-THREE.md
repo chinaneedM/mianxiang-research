@@ -21,3 +21,5 @@
 ## 整图与小图不能互相填空
 
 天津与第三版大图都画出上弧、中间两横形、下方三圆与二圆、末端直框。1925 年本居中有菱形，下见几枚方框，带小字。前两图不能按第三图的位置直接贴签。三本小图在相同句子中的名称可以相近，大图却可能用另一套图形。若作教学图，须先把后脑全图、逐条小图及陈氏无对应图可核的文字三项分开。
+
+> 2026-12-30 续核　另见韩国歌辞文学馆手写件“三寸枕”，可与三寸骨、三才枕比读。见[345](RESEARCH-NOTE-345-SANCUN-THREE-ROUNDS-AND-THREE-INCHES-IN-THE-QIUTAN-MANUSCRIPT.md)及[346](RESEARCH-NOTE-346-LIANBI-SANCUN-FANG-SANCUN-AND-NINETEEN-AT-THE-COLUMN-BREAK.md)。

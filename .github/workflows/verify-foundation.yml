@@ -187,3 +187,6 @@ jobs:
 
       - name: Verify the ordering and caption boundaries of the pillow diagrams
         run: python -B research/verify_pillow_form_order.py
+
+      - name: Verify and redraw the four readings of three positions
+        run: python -B research/verify_pillow_three_positions.py

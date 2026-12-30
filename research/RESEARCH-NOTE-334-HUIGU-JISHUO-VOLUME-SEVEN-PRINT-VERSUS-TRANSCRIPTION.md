@@ -19,3 +19,5 @@ S-643 [第二册 DjVu](<https://upload.wikimedia.org/wikipedia/commons/f/fc/回�
 ## 复检
 
 本次核的是第二册共 80 幅的文件，1,635,144 字节。原文件 SHA-256 为 `108d417ab21effa68c7934ae2cbda4fad462ae8807cb6e6a7d87049d883171f7`。按第 40 幅卷题及 41、44、46 的题序复位。未按同名、相同数字转写或同一馆藏计划把 S-636 两个入口认作这一个文件。图像只供复核，不转载。
+
+> 2026-12-30 续核　玉楼“横贯两耳”与五件耳上条详[342](RESEARCH-NOTE-342-EAR-TRIPLET-YULOU-FUSANG-SHOUTANG-AND-CHANGED-LOCATORS.md)。

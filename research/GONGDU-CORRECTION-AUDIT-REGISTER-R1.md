@@ -791,3 +791,11 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 - L　[卷五第五式](RESEARCH-NOTE-328-LONGGU-RIYUEJIAO-AND-FUXI-IN-THREE-CONTEXTS.md)明言天庭左右、两根玉柱、亦为日月角骨。中峰另有完整称名，不把两式混用。[双柱诗](RESEARCH-NOTE-332-LONGJIAO-SHUANGZHU-AND-YULOU-THREE-VERSE-PAIRS.md)正文用如，眉批有日角与左字。
 - C　两侧的解释能保留旧注，暂不足以判陈氏把龙骨移至中央。巨鳌的用法也有泛指、专指之别。未证所据具体版。
 - E　官职等语属原文命题。书例不是前瞻记录，未验。
+
+## 五十二、案例 GCA-048｜三寸骨为何加连璧二字
+
+- T　[陈氏物 104 第四式](RESEARCH-NOTE-346-LIANBI-SANCUN-FANG-SANCUN-AND-NINETEEN-AT-THE-COLUMN-BREAK.md)。先列两寸余或三寸长，再说三根直上、横生，自释加连璧以别直横。属于自述命名区分，未署被驳书。
+- H　两件明刊《相面部骨法》方三寸，另有十九般。与[三本《衡真》的三寸骨](RESEARCH-NOTE-340-HENGZHEN-THREE-WITNESSES-SANCUN-WUHUA-AND-THE-THIRTY-THREE.md)和[手写《秋潭》的三寸枕](RESEARCH-NOTE-345-SANCUN-THREE-ROUNDS-AND-THREE-INCHES-IN-THE-QIUTAN-MANUSCRIPT.md)分开，后两者紧接三骨皆圆。秦校两书分别保留三才与三寸。
+- L　作者用了长度，也用了根数，不能互换。文艺本物 449 三才枕与 455 方三寸同册并存。
+- C　连璧专指横生有邻句支持，题下兼列直横，仍可能统称。未获题图或陈氏明引本。暂不据才改寸，也不倒推旧说都量长。
+- E　“多数应证”无分母、对照或可核记录，未检验。

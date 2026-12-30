@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="1336" viewBox="0 0 1050 1336" role="img" aria-labelledby="h d">
+<title id="h">只看上一下二，分不出三星、承露和顺品</title>
+<desc id="d">按第21式与第30式的文字重画位置。三星上圆大下圆小，承露上方下圆，顺品只数一上二下，反品为二上一下。十字符号只标位置。</desc>
+<rect width="1050" height="1336" fill="#FCFBF6"/>
+<g font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<text x="55" y="55" font-size="20" fill="#006F68" font-weight="700">公笃相法    /    卷五骨相图说</text>
+<text x="830" y="55" font-size="18" fill="#425D6C" font-weight="400">WP-002P  ·  344</text>
+<text x="52" y="127" font-size="47" fill="#182F41" font-weight="700">只见「上一下二」，能定名吗？</text>
+<text x="55" y="181" font-size="24" fill="#425D6C" font-weight="400">第 21 式按形状细分。第 30 式只写上下数目，两种说法可以同时符合。</text>
+<path d="M55 214h940" stroke="#182F41" stroke-width="1.4"/>
+<g id="case-A" data-page="110">
+<text x="55" y="262" font-size="28" fill="#006F68" font-weight="700">A   三星福寿骨</text>
+<text x="326" y="261" font-size="18" fill="#425D6C" font-weight="400">21 式  /  物 110</text>
+<circle cx="262" cy="341" r="33" stroke="#006F68" fill="none" stroke-width="5"/>
+<circle cx="202" cy="426" r="22" stroke="#006F68" fill="none" stroke-width="5"/>
+<circle cx="322" cy="426" r="22" stroke="#006F68" fill="none" stroke-width="5"/>
+<text x="55" y="497" font-size="22" fill="#182F41" font-weight="400">上圆而大，高过耳廓。</text>
+<text x="55" y="532" font-size="22" fill="#182F41" font-weight="400">下二圆而小，平过耳轮。</text>
+</g>
+<path d="M55 560h441" stroke="#B8C8CB" stroke-width="1.4"/>
+<g id="case-B" data-page="110">
+<text x="552" y="262" font-size="28" fill="#006F68" font-weight="700">B   承露秉玉骨</text>
+<text x="823" y="261" font-size="18" fill="#425D6C" font-weight="400">21 式  /  物 110</text>
+<rect x="737" y="319" width="44" height="44" stroke="#006F68" fill="none" stroke-width="5"/>
+<circle cx="699" cy="426" r="22" stroke="#006F68" fill="none" stroke-width="5"/>
+<circle cx="819" cy="426" r="22" stroke="#006F68" fill="none" stroke-width="5"/>
+<text x="552" y="497" font-size="22" fill="#182F41" font-weight="400">上方，下二圆。</text>
+<text x="552" y="532" font-size="22" fill="#182F41" font-weight="400">本句未重述大小、耳位。</text>
+</g>
+<path d="M552 560h441" stroke="#B8C8CB" stroke-width="1.4"/>
+<g id="case-C" data-page="113">
+<text x="55" y="616" font-size="28" fill="#974814" font-weight="700">C   顺品字骨</text>
+<text x="326" y="615" font-size="18" fill="#425D6C" font-weight="400">30 式  /  物 113</text>
+<path d="M250 695h24M262 683v24" stroke="#974814" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M190 780h24M202 768v24" stroke="#974814" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M310 780h24M322 768v24" stroke="#974814" stroke-width="4.5" stroke-linecap="round"/>
+<text x="55" y="851" font-size="22" fill="#182F41" font-weight="400">上一，下二。</text>
+<text x="55" y="886" font-size="22" fill="#182F41" font-weight="400">本句未指定方圆和大小。</text>
+</g>
+<path d="M55 914h441" stroke="#B8C8CB" stroke-width="1.4"/>
+<g id="case-D" data-page="113">
+<text x="552" y="616" font-size="28" fill="#974814" font-weight="700">D   反品字骨</text>
+<text x="823" y="615" font-size="18" fill="#425D6C" font-weight="400">30 式  /  物 113</text>
+<path d="M687 695h24M699 683v24" stroke="#974814" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M807 695h24M819 683v24" stroke="#974814" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M747 780h24M759 768v24" stroke="#974814" stroke-width="4.5" stroke-linecap="round"/>
+<text x="552" y="851" font-size="22" fill="#182F41" font-weight="400">上二，下一。</text>
+<text x="552" y="886" font-size="22" fill="#182F41" font-weight="400">与左边相比，上下数目相反。</text>
+</g>
+<path d="M552 914h441" stroke="#B8C8CB" stroke-width="1.4"/>
+<text x="55" y="976" font-size="23" fill="#425D6C" font-weight="700">怎样读图</text>
+<text x="202" y="976" font-size="22" fill="#425D6C" font-weight="400">圆和方按字面画。十字只标位置，不表示骨的形状。</text>
+<text x="202" y="1013" font-size="21" fill="#425D6C" font-weight="400">离得多远、占多大均未定。只有 A 的上下相对大小有明文。</text>
+<path d="M55 1054h940" stroke="#182F41" stroke-width="1.4"/>
+<text x="55" y="1106" font-size="28" fill="#182F41" font-weight="700">如果只记录了三处的上下分布</text>
+<text x="55" y="1160" font-size="24" fill="#006F68" font-weight="700">上一下二</text>
+<text x="244" y="1160" font-size="23" fill="#182F41" font-weight="400">A、B、C 都须保留。确认上方下圆后，剩 B 和 C。</text>
+<text x="55" y="1204" font-size="24" fill="#974814" font-weight="700">上二下一</text>
+<text x="244" y="1204" font-size="23" fill="#182F41" font-weight="400">在这四条中只合 D。不能据此排除书中其他描述。</text>
+<path d="M55 1244h940" stroke="#B8C8CB" stroke-width="1.4"/>
+<text x="55" y="1292" font-size="20" fill="#425D6C" font-weight="400">据 S-194 物理页 110、113 整理。图为文字关系示意，未复原原图，不标人体坐标。</text>
+</g>
+</svg>

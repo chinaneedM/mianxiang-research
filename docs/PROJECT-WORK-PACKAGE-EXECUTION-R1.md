@@ -36,11 +36,11 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[336 三十五项对照图](../research/RESEARCH-NOTE-336-PILLOW-FORMS-THIRTY-FIVE-PAIRS-AND-TWO-MINIMAL-REORDERS.md) · [337 太清十八条](../research/RESEARCH-NOTE-337-TAIQING-EIGHTEEN-FORMS-AND-THE-FIRST-THIRTEEN-LAST-FIVE.md) · [338 衡真前十七后十六](../research/RESEARCH-NOTE-338-HENGZHEN-THIRTY-THREE-FORMS-BEFORE-AND-AFTER-YUEBO.md) · [339 月波十八般](../research/RESEARCH-NOTE-339-YUEBO-EIGHTEEN-AND-HENGZHEN-THIRTY-THREE-QUOTATION-BOUNDARY.md) · [340 三寸与五花](../research/RESEARCH-NOTE-340-HENGZHEN-THREE-WITNESSES-SANCUN-WUHUA-AND-THE-THIRTY-THREE.md)。
+[341 寿骨两处](../research/RESEARCH-NOTE-341-SHOUGU-SHOUSHING-AND-SHOUTANG-TWO-SITES-IN-TAIYI-AND-GONGDU.md) · [342 耳上三名](../research/RESEARCH-NOTE-342-EAR-TRIPLET-YULOU-FUSANG-SHOUTANG-AND-CHANGED-LOCATORS.md) · [343 五幅后脑图](../research/RESEARCH-NOTE-343-FIVE-PILLOW-PLATES-LABELLED-BLANK-AND-UNCERTAIN.md) · [344 上一下二对照图](../research/RESEARCH-NOTE-344-THREE-POSITIONS-AT-THE-BACK-OF-THE-HEAD-NOT-A-UNIQUE-NAME.md) · [345 三才与三寸](../research/RESEARCH-NOTE-345-SANCUN-THREE-ROUNDS-AND-THREE-INCHES-IN-THE-QIUTAN-MANUSCRIPT.md) · [346 连璧及十九般](../research/RESEARCH-NOTE-346-LIANBI-SANCUN-FANG-SANCUN-AND-NINETEEN-AT-THE-COLUMN-BREAK.md)。
 
-336–340。《神相全编》《集成》两份 35 项图说，最少移 4 项。四库《太清》十八条与《月波》两本十八般内容有别。三本《衡真》有三寸骨、五花枕、三十三般。接 #522 成功。
+341–346。耳后、后脑寿骨分别登记。四条文字图验证上一下二不唯一。韩国藏手写件见三寸枕。GCA-048 陈氏自释连璧，三根、长度与直横分开。接 #523 成功。
 
-WP-002P 继续。以陈氏卷五枕骨语句逐项比较旧图，核实寿骨、玉楼、扶桑所指和图说缺口。区分同名、同图与同一描述。
+WP-002P 继续。查五花、双龙、连环背、两弦、针形及一阳等长短图说间的联系，核对何处是陈氏明说改名、何处只可比较。转回陈氏明驳语句逐条查缺。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
