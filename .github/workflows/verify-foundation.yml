@@ -142,3 +142,6 @@ jobs:
 
       - name: Verify web chart transcriptions against five separate PDF indexes
         run: python research/verify_gongdu_web_chart_readings.py
+
+      - name: Check diagram counts and song alignment constraints
+        run: python research/verify_shuijing_rows_and_shenxiang_segments.py

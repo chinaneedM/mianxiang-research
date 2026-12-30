@@ -1048,6 +1048,8 @@
 
 - 2026-12-29 [第468页](<https://upload.wikimedia.org/wikipedia/commons/2/22/NLC416-13jh001662-59167_%E7%A5%9E%E7%9B%B8%E5%85%A8%E7%B7%A8.pdf#page=468>)搜索文字层见又论四时气色及五色发于五脏，466、468截图失败；非新原页。详096。
 
+2026-12-30 续核　59167 物理 58–63 对卷一印二〇至二五，59 十三部位图、60–62 总歌、63 流年图。实读 500 × 821 预览，两处圈题与歌词跨页。见 265–266。
+
 ## S-100｜1602年《新刊京本风鉴相法人相编》卷一图版页
 
 - 底本：哈佛燕京图书馆藏T1745 0903，明万历三十年（1602）刘氏明德堂刊本。
@@ -1595,6 +1597,8 @@
 
 2026-12-30 续核　252。473 册 139 幅中栏原图已核，人中一作眉、兩顴上、年脊，眉头门名内笔犹疑。
 
+2026-12-30 续核　第 473 册 11 幅上栏承浆、地阁两行实见，末句名目与水镜对读。见 263。
+
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
 - [影印件](https://upload.wikimedia.org/wikipedia/commons/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf#page=20)，Tianyige-330000-1705-0001055，49 页。著录清陆心源编、光绪刻本。PDF 5 右题金张行简撰、元薛延年注。
@@ -1750,6 +1754,8 @@ NLC 15jh007760，[99042](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC
 
 2026-12-30 续核　250、251。99042 原页 105 印八九分列食禄二仓、口角，109 印九三六气图鼻勾陈黄色复验。
 
+2026-12-30 续核　99042 物理 16–19 复核。右密排本次框外 126，鼻翼内另框。天庭旧九簇、本次十簇分列。17 总论自报一百二十，18–19 歌分十三行。详 263。
+
 ## S-172｜神相水鏡集，文明书局下册
 
 NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_神相水鏡集_第1卷.pdf)、[43060](https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_神相水鏡集_第2卷.pdf#page=61)，93、62 页。文件题第1、2卷，实际下册卷三、四起。第二件 61 页刊记 1925 年 12 月，未与上册作同一馆藏号处理。
@@ -1771,6 +1777,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 - 2026-12-29 · S-174 续核（170）。识典 [NA09068 卷二](<https://www.shidianguji.com/book/NA09068/chapter/1m69uyiox5m2x>)提取行 202、204、206–209 供核段落。「官人」「木為上財」分别与 S-171、297 对读，未判定录文底本。
 
 续236–237：[卷一数字文](https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uydj8233i)L38–50总论主名及照應/弔動，末组四主名接五名，L54–83总歌。第2图链接本轮点击失败；旧065图像记录不降级。不据数字文补成已见高清图。
+
+2026-12-30 续核　卷一检视行 81–87 承浆后已见地库、大海、舟车，下一图实见五岳四渎。未见单列地阁歌，网页分段不代原叶。见 263。
 
 ## S-175｜神相全編正義，国文研
 
@@ -2291,6 +2299,8 @@ NLC511-027032013020557-10338 [第 68–69 页](https://upload.wikimedia.org/wiki
 [Commons 转 BnF 影像](<https://commons.wikimedia.org/wiki/File:Pelliot_chinois_3390_-_btv1b10097303b_(02_of_11).jpg>)，btv1b10097303b，替代件 R 34534。本轮看第01–07幅，标题与图有跨幅重叠。与 S-005 [郑、王《概述》印54页](<https://www.zinbun.kyoto-u.ac.jp/~takata/ILCDS/tongxun1.pdf#page=56>)及[王晶波《敦煌相书残卷P.3390号研究》](<https://pdf.fengshui86.com/pdf31/G313321.pdf#page=14>)检索层对读。另核 S-150 [473册107幅](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/107>)及[108幅](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/108>)与[《定九州气色吉凶》](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90ycqstts6>)数字文本。影像与目录不重复计为写卷，疑字、原色和区域边界待核。详118。
 
 续216：王晶波2004《敦煌相书残卷P.3390号研究》[印10（PDF物理15）](<https://pdf.fengshui86.com/pdf31/G313321.pdf#page=15>)文字层比较七十余、121、128，并说明P.3390实际见三十余名称，120为结构估计；本轮目标截图失败，不能当成写卷或论文原页复证。
+
+2026-12-30 续核　复见王晶波论文文件第 15 页印 10 文字层，所述太清 121 注明含中轴，神相 128 本段缺明示口径。与数字录文互为问题线索，非同版实数，详 264。
 
 ## S-257｜梁伟贤全文、佐藤实篇目比较与人相编复核
 
@@ -3696,6 +3706,10 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-557｜工布查布《佛說造像量度經解》眼角方位语例
 
 [中央大学所载 T21n1419 电子排印 19](<https://web.ss.ncu.edu.tw/~calin/scripture/t21/T21n1419.pdf#page=19>)题名、署衔，[21](<https://web.ss.ncu.edu.tw/~calin/scripture/t21/T21n1419.pdf#page=21>)眼与耳段。双目之间向两旁，先大眼角后小眼角。实核电子排印，非清刻影像。仅作清代汉文方位词旁证。见 258。
+
+## S-558｜识典 HY1392《神相全编》十三部位图签与总歌
+
+[玄解末](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mi8iycb84gen>)检视 103–400，107–332 为本轮分词窗口。自[天中](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90vxgnhipy>)连续翻阅十三段至[地阁](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90vxgnm32e>)，章节定位见[索引表](../research/SHENXIANG-HY1392-SONG-TO-DIAGRAM-INDEX-R1.csv)。同书各章节不是独立版本。图签系数字录文，未见本图底页。128 双字组中有 110 处可在歌内逐字检得，未作正式图上定点。详 264、266。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

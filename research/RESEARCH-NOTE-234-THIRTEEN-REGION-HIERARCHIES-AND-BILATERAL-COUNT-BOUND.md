@@ -19,3 +19,5 @@ S-513同一《集成》艺术典631数字录文L594–675（具体L604、622）�
 120是水镜作者所称总数，121是太清题头算术，128是S-256王晶波2004论文报告，并非三个已逐签核定的同类实数。365是陈氏177页所述古法。此次未找到可逐项复数的早期365气色部位清单，不能以简单镜像扩展来证明陈氏记载，也不能仅以这项条件性检验否证所有其他历史计数方式。下一步先核实际图签、别名、多层重复与左右计数规则，避免为了目标365倒推增项。
 
 > 续236–237：水镜图的四行初步人工分簇、重复题签线索和总论的13主名/14后接名组级关系分别见[236](RESEARCH-NOTE-236-SHUIJING-DIAGRAM-ROW-CLUSTERS-AND-DUPLICATE-LABELS.md)、[237](RESEARCH-NOTE-237-THIRTEEN-CENTRES-AND-ASSOCIATED-NAME-GROUPS.md)。本札总数及条件性镜像试算不变，不将新候选当全图实数。
+
+> 2026-12-30 续核　已补水镜物理 18–19 及 1925 年《神相全编》卷一图歌，见[263](RESEARCH-NOTE-263-SHUIJING-THIRTEEN-ROWS-SEGMENTATION-AND-SONG.md)、[265](RESEARCH-NOTE-265-SHENXIANG-59167-DIAGRAM-AND-SONG-PAGE-JOINS.md)、[266](RESEARCH-NOTE-266-SHENXIANG-THIRTEEN-SONGS-LITERAL-ANCHORS-AND-ORDER-TEST.md)。数字本拆出的 128 项不具备本札镜像式的含轴前提。

@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[260 唐氏两种印本](../research/RESEARCH-NOTE-260-TANG-WANGXING-CHASE-TWO-PRINTS-AND-QUOTATION-LIMITS.md) · [261 卷八接缝与卷九纹相](../research/RESEARCH-NOTE-261-GONGDU-PAGES-193-194-AND-SECTION-BOUNDARY.md) · [262 五幅嵌图核字](../research/RESEARCH-NOTE-262-GONGDU-WEB-CHARTS-FLAGGED-LABELS-AND-CONTRASTS.md)。
+[263 水镜十三行](../research/RESEARCH-NOTE-263-SHUIJING-THIRTEEN-ROWS-SEGMENTATION-AND-SONG.md) · [264 双字组边界](../research/RESEARCH-NOTE-264-SHENXIANG-HY1392-COUNTING-UNIT-AND-CENTRE-BOUNDARIES.md) · [265 1925 图歌跨页](../research/RESEARCH-NOTE-265-SHENXIANG-59167-DIAGRAM-AND-SONG-PAGE-JOINS.md) · [266 十三歌逐字复算](../research/RESEARCH-NOTE-266-SHENXIANG-THIRTEEN-SONGS-LITERAL-ANCHORS-AND-ORDER-TEST.md)。
 
-260–262 核 S-221 印 45–51 与 S-206 印 35–39，补十一项页位及引文止界。公开本 193 直转 194 卷九，十一段纹相图说无配图。网页五图另核旧标疑异 41 处加对照 11 处，223 对应图左膜右腸、239 对应图樞機可辨。接 #503 成功。
+263–266 实核水镜 99042 图与歌、1925 神相 59167 卷一 58–63、识典 HY1392 图签文字和十三歌。两图本次框外各 126，另框一，均为分簇候选。数字窗口另得 128 组，不含中轴，110 组歌中直见。接 #504 成功。
 
-WP-002P 继续历史图文的异说与计数审计。
-1. 复核 S-171 水镜卷一物理 16–17，比较十三行图签分组和主名、后接名单。先查同字重出、分栏与条名，读不清的字不凑数。
-2. 仅在新见早印、异图或实质异文时重开卷八第七章、C12 外眦、C19 八字引文、骨相重号和燕山初集。保留网页图和原件视图的证据差别。
+WP-002P 继续十三部位的照应关系与流年异说。
+1. 只用 S-171 的 17–19 先查照应名与歌的组内次序，重点检验厨竈、井竈及末三词。再以其他书独立复核。
+2. 复看 S-099 物理 63 及其后流年歌，与陈氏 177 图和流年表分层比对。同名不等于同位。仅在新证据出现时重开其他疑字和章节。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

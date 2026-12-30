@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "260–262 核 S-221 印 45–51 与 S-206 印 35–39，补十一项页位及引文止界。公开本 193 直转 194 卷九，十一段纹相图说无配图。网页五图另核旧标疑异 41 处加对照 11 处，223 对应图左膜右腸、239 对应图樞機可辨。接 #503 成功。",
-    "next_work_package": "WP-002P 继续历史图文的异说与计数审计。\n1. 复核 S-171 水镜卷一物理 16–17，比较十三行图签分组和主名、后接名单。先查同字重出、分栏与条名，读不清的字不凑数。\n2. 仅在新见早印、异图或实质异文时重开卷八第七章、C12 外眦、C19 八字引文、骨相重号和燕山初集。保留网页图和原件视图的证据差别。"
+    "summary": "263–266 实核水镜 99042 图与歌、1925 神相 59167 卷一 58–63、识典 HY1392 图签文字和十三歌。两图本次框外各 126，另框一，均为分簇候选。数字窗口另得 128 组，不含中轴，110 组歌中直见。接 #504 成功。",
+    "next_work_package": "WP-002P 继续十三部位的照应关系与流年异说。\n1. 只用 S-171 的 17–19 先查照应名与歌的组内次序，重点检验厨竈、井竈及末三词。再以其他书独立复核。\n2. 复看 S-099 物理 63 及其后流年歌，与陈氏 177 图和流年表分层比对。同名不等于同位。仅在新证据出现时重开其他疑字和章节。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "260–262 核 S-221 印 45–51 与 S-206 印 35–39，补十一项页位及引文止界。公开本 193 直转 194 卷九，十一段纹相图说无配图。网页五图另核旧标疑异 41 处加对照 11 处，223 对应图左膜右腸、239 对应图樞機可辨。接 #503 成功。",
+  "last_completed_work_unit": "263–266 实核水镜 99042 图与歌、1925 神相 59167 卷一 58–63、识典 HY1392 图签文字和十三歌。两图本次框外各 126，另框一，均为分簇候选。数字窗口另得 128 组，不含中轴，110 组歌中直见。接 #504 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -375,9 +375,8 @@
     "相秘决只称七门配七星；两件照胆见年脊，眉头门名仍疑。各书与七窍对应未证。",
     "相秘决十一组对应已见三件排印本，七门、八节、十二德及二十八节逐项名物未证。",
     "淮南子360/366相关平行文、春秋繁露节360与小节366、灵枢365日与360/365节数字异读、相书365/366均需区分对象；不得据数字一致证明直接传承。",
-    "水镜物理16–17已复见；完整图签及计数口径未核，天中/中正总歌分词仅数字候选，不从120/121/128推365。",
+    "水镜 99042 物理 16–19 均见。十三行人工分簇四案 125、126、126、127，天庭、小框与眼弧待清图。不能从 120、121、128 推 365。",
     "周天365.25古度与360度、岁实分层已有数字文献；陈氏365古法仍无逐项名单、所用历法参数或配位规则直接依据。",
-    "水镜99042物理16本轮四行显示图分簇37仅人工候选，不能作全图计数；余9行及重复题签需高清。",
     "水镜总论三组主名/后接名5/5、4/4、4/5；只证组级关系，尚无明确逐项配对或坐标。",
     "五图184处86种为既有索引原录，过滤疑读/异字后的65种非定本；仅名称交集不表示空间关系。239作者十之七为自述，缺其逐项比较全集及标准。",
     "S-194 177、193–194、239、241 等已核图。受限视图旧时 176 未返，S-194 未得整件字节，不能假设与 S-001 文件同一。",
@@ -389,7 +388,8 @@
     "商务版系及文明秦校的卷五读法已核。旧本《相秘》题字、頭或頤及秦校、集成眉头门名仍须各本复校。",
     "骨相一阳骨第廿八题正文起句十八，早期刊本及独立图版待核。C19 明刻只证眉批前四字，C17 光绪款只证该系统释名。",
     "C12 第 221 页锐眦越及 232 外眦而外同大眼角相连，待独立早本。177 疑泪堂与 241 斜签沿旧录，未把图签差值当人体距离。",
-    "260–262：S-221、206 两套排印实见，S-206b 与 282 图版及陈氏实际用本待核。卷九 198 右兰台、207 右廷尉并存。五幅网页图是否与原件共源待证。"
+    "260–262：S-221、206 两套排印实见，S-206b 与 282 图版及陈氏实际用本待核。卷九 198 右兰台、207 右廷尉并存。五幅网页图是否与原件共源待证。",
+    "263–266：S-099、171 山根均未清晰分出外阳，S-558 歌与图文均有。18 组非原字直见，寿上次序需原版。论文 128 口径未定。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -693,7 +693,11 @@
     "research/RESEARCH-NOTE-259-GONGDU-FIVE-CHARTS-LABEL-ORDER-AND-MOUTH-SIDES.md",
     "research/RESEARCH-NOTE-260-TANG-WANGXING-CHASE-TWO-PRINTS-AND-QUOTATION-LIMITS.md",
     "research/RESEARCH-NOTE-261-GONGDU-PAGES-193-194-AND-SECTION-BOUNDARY.md",
-    "research/RESEARCH-NOTE-262-GONGDU-WEB-CHARTS-FLAGGED-LABELS-AND-CONTRASTS.md"
+    "research/RESEARCH-NOTE-262-GONGDU-WEB-CHARTS-FLAGGED-LABELS-AND-CONTRASTS.md",
+    "research/RESEARCH-NOTE-263-SHUIJING-THIRTEEN-ROWS-SEGMENTATION-AND-SONG.md",
+    "research/RESEARCH-NOTE-264-SHENXIANG-HY1392-COUNTING-UNIT-AND-CENTRE-BOUNDARIES.md",
+    "research/RESEARCH-NOTE-265-SHENXIANG-59167-DIAGRAM-AND-SONG-PAGE-JOINS.md",
+    "research/RESEARCH-NOTE-266-SHENXIANG-THIRTEEN-SONGS-LITERAL-ANCHORS-AND-ORDER-TEST.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -721,7 +725,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "卷一至十三已首过，WP-002P 续查历史图说与异文。已核唐氏中国文学书局本两图、卷八目录接缝、五张网页图。旧标记未回写，未冻结，未开始正式教学图。",
+    "WP-002P": "卷一至十三已首过。WP-002P 续查古法部位图、歌及陈氏用语。图像簇、字组、书中自报和学者计数分别保存。未冻结，未开始正式教学图。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
