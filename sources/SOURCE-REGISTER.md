@@ -89,6 +89,8 @@
 
 2026-12-30 续核　星易武陵 873 介绍所录曾序 282–285 与另一篇吉珊序 287–292 分开。见 289。
 
+2026-12-30 续核　集文、武陵商品页的书影另建 S-586–587。卷一目录的身痣条不能依据商品录入文字替代书影。
+
 ## S-004｜复旦大学文史研究院：段志强《看脸时代》
 
 - 发布：2022-05-10；原刊《读书》2022年第5期。
@@ -1869,6 +1871,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 
 2026-12-30 续核　[卷二上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf04.html)528，[韩站](https://nangwol.com/post/2883)584、[三清](https://sanqing.com.tw/en/公篤篇二/)649。后两段含标点 308 字符一致，见 289。
 
+2026-12-30 续核　卷六下检视 150–166 耳相条愣、六部序号，见 294。
+
 ## S-186｜《公笃相法》卷八转录
 
 [法海经藏](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/12/)，第一章两处不敬尽。另核[第六章](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/17/)接[第十章](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/18/)，与 S-190、191 比较见 085。仅校读，未证独立底本。
@@ -1878,6 +1882,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 [Scribd 935621865](https://www.scribd.com/document/935621865/公笃相法)，部位轻重法要诀两耳、两眉、两目、人中、承浆、归来段。天城三四，颂阁七十二又重奴仆，见 072 补记。只查可见文本，原书及识别错误未分。
 
 2026-12-30 续核　检视 3954–3967 识别层交天、交叉等，未据改图名，见 285。
+
+2026-12-30 续核　约 5977 行文字层 433–438、686–690、887–890、2757–2759、4313–4316 分见右评。位置和前后句见 295。
 
 ## S-188｜两名观察者的分类一致性
 
@@ -1990,6 +1996,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 2026-12-30 续核　59、117、208、276、306、307 交爻检出六页。另比 207 及 305。16、17、18、101 同字头对照，16–17 两痣题对校 S-576、577。见 285–288。
 
 2026-12-30 续核　4、9、39、46、82–83、163、174–175、213、300、306 叙事、书题和年代分层。见 289–292 时序表。
+
+2026-12-30 续核　163 第三集对 S-587 目录 4–5，另核 134–135 耳六则、190、193–194、200、265、318 等各评语接缝。见 293–295。
 
 ## S-195｜陈钊《相理衡真》识典数字正文
 
@@ -3628,9 +3636,13 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [武陵出版社书号A543](https://woolin.com.tw/?action=productDetails&id=167)本轮见出版年1987、536页；[星侨书店](https://www.ncc.com.tw/books/goods.php?id=2102)同书号ISBN9789573512455、2024-12-01、538页；[三民作者检索](https://www.sanmin.com.tw/search?au=%E9%99%B3%E5%85%AC%E7%AF%A4)另有2008-02-01记录。与S-003、009的1997、2014及533页著录分存；未见版权页，不认定同一印次或原图版。见213。
 
+2026-12-30 续核　武陵展示图与商品录文分开，见 S-586、293。
+
 ## S-520｜集文《公篤相法》1982／2012再版及网页全集目录
 
 [1982精装书目](https://www.chinyuan.com.tw/all_book/more?id=1698)、[2012平装ISBN](https://www.chinyuan.com.tw/all_book/more?id=4956)、[三民2012再版1128页](https://www.sanmin.com.tw/product/index/003491149)、[信发堂书目与全集目录](https://hsing-fa-tang.com.tw/book_detail.php?id=13311113212)行55–313（1982.03初版、2012.10再版一刷、ISBN9789570325775），骨相图说行178、卷首主题行63–127。2012具体日期零售入口有差异。目录线性网页与S-001卷次不必同排，未取实物图像，不重复计书系。见213。
+
+2026-12-30 续核　集文展示照片见 S-587。本次实核目录 1–8 与初集卷一第 1 页、二集 424–425。目录页位补入跨本表。
 
 ## S-521｜2014年国图第三季度送存清单ISBN9789570325775
 
@@ -3929,6 +3941,26 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-585｜人物肖像类读物的体例比较
 
 [国图 35510 冰鑒集目录](https://commons.wikimedia.org/wiki/File:NLC416-11jh010327-35510_冰鑒集.pdf)、[心一堂现代人相百面观复刻说明](https://publish.sunyata.hk/archives/510)。用于辨别照片与手绘等不同媒介。未据此认定陈氏用本。见 292。
+
+## S-586｜星易武陵《公篤相法》展示目录与序末
+
+[书目](https://www.xinyi.hk/goods.php?id=873)网页录入与图片分核。[吉珊序 6](https://www.xinyi.hk/images/202212/goods_img/873_P_1669877283036.jpg)、[目录 7](https://www.xinyi.hk/images/202212/goods_img/873_P_1669877283269.jpg)、[8](https://www.xinyi.hk/images/202212/goods_img/873_P_1669877283383.jpg)、[12](https://www.xinyi.hk/images/202212/goods_img/873_P_1669877284556.jpg)。见 289、293。图像路径中的年数不用作书的出版年。
+
+## S-587｜星易集文《公篤相法》精装展示的书页
+
+[精装书目](https://www.xinyi.hk/goods-1134.html)检视 192–206。实读图中[读法 8 及目录 1](https://www.xinyi.hk/images/200902/1234574739065184334.jpg)、[2–3](https://www.xinyi.hk/images/200902/1234574740169028729.jpg)、[4–5](https://www.xinyi.hk/images/200902/1234574740331142978.jpg)、[6–7](https://www.xinyi.hk/images/200902/1234574740022116789.jpg)、[8 及初集正文 1](https://www.xinyi.hk/images/200902/1234574741622367428.jpg)、[二集 424–425](https://www.xinyi.hk/images/200902/1234574741395717058.jpg)。另比[平装](https://www.xinyi.hk/goods-5903.html)目录 2 和 6，链接见 296。书目所说 1982 年未从实物版权页核得。与 S-520 不增计刊本。
+
+## S-588｜成都同名印刷者 1935 年馆藏著录
+
+[东海大学图书馆馆刊第 21 期](<https://dcollection.lib.thu.edu.tw/wp-content/uploads/2024/11/第21期館刊.pdf#page=115>)，物理 115，印 112，检视 3677–3694。《尚书古注便读》版权转录。见 296。
+
+## S-589｜成都同名印刷者的期刊实例
+
+[《惊蛰》一卷二期](<https://upload.wikimedia.org/wikipedia/commons/2/2a/NLC404-01J000778-13662_驚蟄_1937年1卷2期.pdf#page=34>)，国图 13662，物理 34 印刷者栏。见 296。不能移用至相书。
+
+## S-590｜二集第一卷的旧书商日期
+
+[寒彦斋条目](https://book.kongfz.com/307233/6822816412/)检视 126–149，二集第一卷，1935-11。刊记和版权页图未获。仅书目线索，见 296。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

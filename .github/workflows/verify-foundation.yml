@@ -166,3 +166,6 @@ jobs:
 
       - name: Check dated passages, cyclical year candidates and calendar windows
         run: python -B research/verify_gongdu_chronology.py
+
+      - name: Verify series crosswalk, commentary boundaries and term locators
+        run: python -B research/verify_gongdu_edition_crosswalk.py

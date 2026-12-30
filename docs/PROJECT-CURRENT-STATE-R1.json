@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "289–292 壬戌初版指向简明相法，壬申为复研。《曾序》另提两题先后付印。39 记 1923，175 含 1928 改省线索。丙子优先查 1936，仍无会面日。相法大观候选未同题。接 #511 成功。",
-    "next_work_package": "WP-002P 继续按不同印本逐段对校。\n1. 集文、武陵的目录实页与 S-194 卷次对照，查第三集内指、印刷者、耳图、旁批及标点说明。\n2. 按第 46 页自述，分查卷二大字已改、另增、疑字未改和批义不动字。特别核 39 所增的四句与旧赋。"
+    "summary": "293–296 核集文目录八页、武陵目录及 30 处页码。第三集指气色有书影。耳图六号与部位对应。右评一处见集文图、五处见另一数字本。日新印社旁证不定相书刊年。接 #512 成功。",
+    "next_work_package": "WP-002P 转入卷二增删改逐句核对。\n1. 依据 46 篇末声明，分核 26 两项、29 更正、37 直接改字、39 四句新增及只在批中提疑的条目。\n2. 跨明本、秦校本、集成和当代单题录文复查 39 三阳、三阴与相邻句，检查木水异读及现代重录的证据方向。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "289–292 壬戌初版指向简明相法，壬申为复研。《曾序》另提两题先后付印。39 记 1923，175 含 1928 改省线索。丙子优先查 1936，仍无会面日。相法大观候选未同题。接 #511 成功。",
+  "last_completed_work_unit": "293–296 核集文目录八页、武陵目录及 30 处页码。第三集指气色有书影。耳图六号与部位对应。右评一处见集文图、五处见另一数字本。日新印社旁证不定相书刊年。接 #512 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -395,7 +395,8 @@
     "276–279：男二与三未有明示修订次序。卷七155所写动爻化数未获独立同法。若见未列的四组临位及化数，须保留两套事后模型皆错的可能。",
     "280–284：48 由疑曲、多男与多学待早期异本。不忠待刊本。达摩麻衣四数合说与六七厄年未确证。79 管辂卒三十六有史源冲突，尚无误接环节见证。",
     "285–288：S-194 16、101 读夭。S-001 旧录待实物再比。306 交爻确切形状、与 307 旧称的关系及两幅痣图书影的刊年、传承未定。",
-    "289–292：简明相法初刊、壬申复研所据版本、丙子会面及相法大观完整题名待证。卷七 175 的 1928 参照限该句。"
+    "289–292：简明相法初刊、壬申复研所据版本、丙子会面及相法大观完整题名待证。卷七 175 的 1928 参照限该句。",
+    "293–296：卷六耳图廓号、部位符号的作用域与六处评语归属待核。集文五行气化与武陵生化暂存异题。成都同名印社不能确定相书刊年。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -729,7 +730,11 @@
     "research/RESEARCH-NOTE-289-SHISHIFU-REVISION-TWO-TITLES-AND-DATED-PREFACE.md",
     "research/RESEARCH-NOTE-290-JIADING-PROVINCES-AND-DATES-OF-SPECIFIC-PASSAGES.md",
     "research/RESEARCH-NOTE-291-BINGZI-SPRING-ALTERNATIVE-CYCLES-AND-EXPERIENCE.md",
-    "research/RESEARCH-NOTE-292-XIANGFA-DAGUAN-TITLE-AND-PORTRAIT-BOOK-CANDIDATES.md"
+    "research/RESEARCH-NOTE-292-XIANGFA-DAGUAN-TITLE-AND-PORTRAIT-BOOK-CANDIDATES.md",
+    "research/RESEARCH-NOTE-293-JIWEN-FOUR-SERIES-VERSUS-THIRTEEN-VOLUMES.md",
+    "research/RESEARCH-NOTE-294-EAR-PLATE-SIX-LABELS-AND-MARGINAL-MARKS.md",
+    "research/RESEARCH-NOTE-295-RIGHT-COMMENTARY-SPEAKERS-AND-SIX-TEXTUAL-JOINS.md",
+    "research/RESEARCH-NOTE-296-RIXIN-PRINTER-IMPRINTS-AND-THE-LIMITS-OF-DATING.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -757,7 +762,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "卷一至十三首过后继续考证。书目与成文时段分开。未找到壬戌初版原件，未冻结，尚未进入教学图或效验阶段。",
+    "WP-002P": "分集书影与正文互校进行中。四集结构已见，评者、刊年、插图传承仍待核。未冻结、未作教学定图。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
