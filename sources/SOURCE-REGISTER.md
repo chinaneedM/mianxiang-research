@@ -2176,6 +2176,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 2026-12-30 续核364：公开排本物265–271、318–326截图实见，35条页锚及三形12例，非S-001同件证明。
 
+2026-12-31 续核365–366：S-194公开排本截图物268–271、320–326实见；20有序兼形关系与末段形令色对象分查，不等S-001原件。
+
 ## S-195｜陈钊《相理衡真》识典数字正文
 
 [雨中鸡与肉背尸行问答](https://www.shidianguji.com/zh/mid-page/7722240558072905755)，[丰背鹅行与内背尸行](https://www.shidianguji.com/zh/mid-page/7722240558073135131)，[形态变化问答](https://www.shidianguji.com/mid-page/7722240558072725531)。三段同书数字见证，书页、刊年及具体底版待核，未确认与 S-196 同版。
@@ -3720,6 +3722,8 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 
 [京都大学人文科学研究所域名全文](<https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_02_g.html>) 第15–17行第三论四时休王、另第十论相克；[维基卷二](https://zh.wikisource.org/zh-hant/五行大義/2) 行152及[识典卷二](https://www.shidianguji.com/zh/book/7471275350006169615/chapter/1l02f6sbjol60)。与S-446、469对照；京都及维基解释有刻字。数字文本不作新的原刻见证。
 
+2026-12-31 续核366：京都卷二检视7–8相生、59–60扶抑、63–66相剋，数字文与旧S-469休王原页不可互替。
+
 ## S-490｜《淮南子》地形训五组壮生老囚死数字文本
 
 [识典《淮南子注》卷四](https://www.shidianguji.com/zh/book/NGJ892411999013735109432/chapter/1llro9geg1d0j)、[HY1403卷四](https://www.shidianguji.com/zh/book/HY1403/chapter/1klrgn1dmnk84)，木壮水老起至水壮一组；[古今图书集成乾象典19卷转引](https://zh.wikisource.org/wiki/欽定古今圖書集成/曆象彙編/乾象典/第019卷) 同段。未取底本图像，引用链不重复计原本。见194。
@@ -4471,6 +4475,10 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-651｜《人相水鏡集全編》CNTS第二册（原页线索）
 
 [CNTS-00082399636_2 物110](<https://upload.wikimedia.org/wikipedia/commons/4/4b/CNTS-00082399636_2_人相水鏡集全編.pdf#page=110>)，检索缓存提供逐栏提取，右起第7栏近多者为主。物110–111截图失败，题名据文件名，刊年及实物身份待查；不作为已亲见原页或独立古本。见362。
+
+## S-652｜《素问》六微旨大论制生化及后世注释数字文
+
+[Ctext第4段](https://ctext.org/text.pl?if=gb&node=82670&remap=gb&show=parallel)、[素问经注节解外篇卷五](https://ctext.org/wiki.pl?chapter=309209&if=en&remap=gb)检视15–17，制生则化及注者改读；[素问直解](https://www.donglishuzhai.net/chapter/5243.html)、[医宗金鉴卷四](https://zh.wikisource.org/zh-hant/醫宗金鑒/卷%E5%9B%9B)数字对读。四库卷十九搜索未中，未见目标原图。只为历史语义线索，非公笃直接来源证明。见366。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

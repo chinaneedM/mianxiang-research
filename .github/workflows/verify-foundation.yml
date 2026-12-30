@@ -199,3 +199,6 @@ jobs:
 
       - name: Verify five-form historical heading coverage
         run: python -B research/verify_gongdu_form_combination_structure.py
+
+      - name: Verify directed five-form textual crosswalk
+        run: python -B research/verify_gongdu_ordered_form_relation_crosswalk.py
