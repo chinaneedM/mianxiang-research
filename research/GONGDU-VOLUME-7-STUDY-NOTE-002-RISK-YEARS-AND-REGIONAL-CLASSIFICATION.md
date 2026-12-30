@@ -157,3 +157,5 @@
 卷八涉及疾病、寿夭和灾祸等传统判断，只做文本史和规则结构研究，不用于个人医学或寿命判断。
 
 > 续214–215（2026-12-29）：154末量寿起、155男格、158女格、161西人、169中国各地；本轮可见至175，176未返回，177另起卷八。旧初札的完整卷次定位与本轮取证范围分开。170颏地阁北岳与137口北岳、171三组六府仅作为历史名物语境，详[215](RESEARCH-NOTE-215-GONGDU-INTERNAL-NORTHERN-PEAK-AND-SIX-FU-NAMING-CONTEXTS.md)。
+
+> 2026-12-30 续核　首节范围按[篇界记录](GONGDU-VOLUME-7-SECTION-SPANS-R1.csv)自量寿 154 起，女格至 161 上。S-194 另核[两卷基数与端点](RESEARCH-NOTE-273-GONGDU-AGE-BASES-AND-ENDPOINTS.md)、[单形及明列的后续数](RESEARCH-NOTE-274-GONGDU-SINGLE-FORM-AND-SECONDARY-ENDPOINTS.md)、[兼体十对](RESEARCH-NOTE-275-GONGDU-TWO-FIVE-CYCLES.md)。上文约两年只限卷七概述。男格第六重木，女五只言薄厚，卷十三男移三年，不能合并为通则。

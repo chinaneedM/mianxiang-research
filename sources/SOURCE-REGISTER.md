@@ -1944,6 +1944,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 2026-12-30 续核　实查公开本 7–8 旧诀、新诀与自注，289 定根、292 傍厄分层，见 271、272。未以试算改排字。
 
+2026-12-30 续核　卷七 154–161、卷十三 292–295，基数相合、男格端点异。兼形 38 处另算。士金与首木照存。见 273–275。
+
 ## S-195｜陈钊《相理衡真》识典数字正文
 
 [雨中鸡与肉背尸行问答](https://www.shidianguji.com/zh/mid-page/7722240558072905755)，[丰背鹅行与内背尸行](https://www.shidianguji.com/zh/mid-page/7722240558073135131)，[形态变化问答](https://www.shidianguji.com/mid-page/7722240558072725531)。三段同书数字见证，书页、刊年及具体底版待核，未确认与 S-196 同版。
@@ -3395,6 +3397,8 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 
 [原文和现代白话并列页面](https://libokang.com/zh-hans/classics/mianxiang/gongdu-s-methods-of-physiognomy/) 男格厄年法前2217行、变通秘法2893行。陈氏自述数学、医学、丹经与运算原则分别收录；现代译词与原文分层。与既有数字来源可能同底本，不计独立版本；S-001原页未回查。见193。
 
+2026-12-30 续核　检视 2251 原文、2252 白话及校释。男六木一拟水见白话。未见所据早刊。见 274。
+
 ## S-489｜京都大学《五行大义》卷二及平行数字见证
 
 [京都大学人文科学研究所域名全文](<https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_02_g.html>) 第15–17行第三论四时休王、另第十论相克；[维基卷二](https://zh.wikisource.org/zh-hant/五行大義/2) 行152及[识典卷二](https://www.shidianguji.com/zh/book/7471275350006169615/chapter/1l02f6sbjol60)。与S-446、469对照；京都及维基解释有刻字。数字文本不作新的原刻见证。
@@ -3566,6 +3570,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-522｜《公笃相法》卷七公开分篇数字旁证
 
 [劝学网卷七上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf14.html)行3起口相、5口北岳、14沟洫，及额颧等篇；[卷七中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf15.html)网页髭相题作条愣，与当前145页红题候选条解分存；[卷七下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf16.html)行114中国各地重要取法、120颏地阁北岳、130三者名六府、153末第二十四条。数字文仅作篇章和名物定位，来源链未证，不以末段补作物理176原图，不记录群体相貌评价。见214–215。
+
+2026-12-30 续核　卷七中检视 185–205 与 S-561 窄段逐字比，士金、重木与数词后成等均同。见 274–275。
 
 ## S-523｜《论衡·自纪》人面色部七十有余及语境
 
@@ -3745,9 +3751,15 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 2026-12-30 续核　卷一 20–28 两诀与自注并读，旧诀木火，陈诀金二而注金三。见 271、272。
 
+2026-12-30 续核　卷十三上检视 5、7–47，正受、应受及男女端点与本章小结，见 273。
+
 ## S-560｜《神相全编》运气口诀及类书同句线索
 
 识典 [SDZJ0174](<https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktffhjrcpx>)检视 8，水火反求与 HY1392 相合。另本[新鋟万軸樓選删補天下捷用諸書博覽卷十八（一）](<https://www.shidianguji.com/zh/book/NA09731/chapter/1mh91zjbz1rf3>)检视 4074–4082 近题行，字有讹缺，仅作搜寻线索。后者未计入八行表。见 271。
+
+## S-561｜《公笃相法》卷七男格厄年数字转录对校
+
+[法海经藏上篇卷七续](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/10/>)检视 53–73，男一至七。与 S-522 卷七中 185–205 次序和疑字高度相同。网页另列以便查异，不计独立纸本。见 274。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

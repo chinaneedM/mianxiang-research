@@ -151,3 +151,6 @@ jobs:
 
       - name: Verify historical start-number examples and alternative assumptions
         run: python -B research/verify_gongdu_mixed_form_readings.py
+
+      - name: Check age passages and paired examples in volumes seven and thirteen
+        run: python -B research/verify_gongdu_v7_v13_numbers.py
