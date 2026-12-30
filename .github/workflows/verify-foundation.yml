@@ -208,3 +208,6 @@ jobs:
 
       - name: Verify historical numeric scopes and fifteen quality orders
         run: python -B research/verify_gongdu_numeric_scope_and_quality_order.py
+
+      - name: Verify historical form-color triple crosswalk
+        run: python -B research/verify_historical_form_color_triples.py

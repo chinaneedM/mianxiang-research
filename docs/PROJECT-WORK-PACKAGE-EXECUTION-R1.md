@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[371 柳庄木少水少](../research/RESEARCH-NOTE-371-LIUZHUANG-FIVE-ELEMENT-VERSE-WOOD-AND-WATER-VARIANTS.md) · [372 旧五形配色与医籍引文](../research/RESEARCH-NOTE-372-FORM-COLOR-TRIPLES-AND-ZHOU-XUEHAI-QUOTATION.md)。
+
 [369 测量分母与十五品两序](../research/RESEARCH-NOTE-369-MEASUREMENT-DENOMINATORS-AND-FIFTEEN-QUALITY-ORDERS.md) · [370 水青与形令色分层](../research/RESEARCH-NOTE-370-WATER-GREEN-COLOR-AND-OBSERVATION-TIME-CROSSWITNESSES.md)。
 
 [367 卷四形色25项](../research/RESEARCH-NOTE-367-VOLUME-FOUR-FORM-COLOR-TWENTY-FIVE-RELATIONS-AND-WATER-WOOD.md) · [368 局部五克及多寡计量](../research/RESEARCH-NOTE-368-FIVE-LOCAL-CONTROLS-AND-UNRESOLVED-COMPONENT-MEASURES.md)。
@@ -50,9 +52,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-369–370。S-194卷十二及相关跨卷页图复核，12类计量口径、15品两序7处位置变化；水青克字与333–334青腻形令色、衡真数字混色语境分存。接#531成功。
+371–372。1925文明书局两件柳庄物69印53实见木少金多，对NA09051水少；新增天一阁道光本目录。S-150第473册5幅原图及周学海数字引文15色词对照，S-001返回178页视图86与S-194克字一致。接#532成功。
 
-WP-002P继续：核S-001及早印水青同位字、S-443卷十26–28目标叶与S-150对应图；回查326后形令色两步关系及前代《五形赋》，明确同段证据与参照对象；五形计量分母未获，遇无新证据先封存此子议题，恢复早期水镜和文兴堂校勘。
+WP-002P继续：回归早期水镜S-170/S-211与文兴堂S-650原叶，三脱三疑六役及五形主客同段校勘；天一阁道光柳庄S-654目标叶、NA09051底版、周学海S-655及S-443目标图待有新入口后核。五形成分分母和水青异文暂开放封存，不重复同源转载。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
