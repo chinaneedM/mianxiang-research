@@ -87,6 +87,8 @@
 
 **版本结论：** 公开书目记录显示存在不同出版社、版式和页数的版本。S-001 实测 338 页，旧 178 页返回值所对应的文件待核。当前文件前四页为目录与自序内容，未见可核验的题名页、版权页或影印底本信息。暂不能与上述任何一种版本确定对应，禁止仅凭页数推定版本。
 
+2026-12-30 续核　星易武陵 873 介绍所录曾序 282–285 与另一篇吉珊序 287–292 分开。见 289。
+
 ## S-004｜复旦大学文史研究院：段志强《看脸时代》
 
 - 发布：2022-05-10；原刊《读书》2022年第5期。
@@ -153,6 +155,7 @@
 - 研究文件：`research/GONGDU-EDITION-IDENTIFICATION-AND-CHRONOLOGY-NOTE-R1.md`
 - 使用边界：自序署款不等于全书所有内容的完成时间；补遗年代未核实前，不推断作者晚年增补或后人篡改。
 
+2026-12-30 续核　第 46 页明见壬戌初版、壬申复研。39 嘉定，175 改省与 306 丙子分层。见 289–292。1922 与 1932 均未取得对应印本牌记。
 
 ## S-011｜FaceBase 3D Facial Norms 技术说明
 
@@ -1864,6 +1867,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 
 2026-12-30 续核　卷十三中 24–26、35 交爻，卷一 4–16、26 痣图、天夭，卷五 237–239 红黑两段同位文字。见 285、287–288。
 
+2026-12-30 续核　[卷二上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf04.html)528，[韩站](https://nangwol.com/post/2883)584、[三清](https://sanqing.com.tw/en/公篤篇二/)649。后两段含标点 308 字符一致，见 289。
+
 ## S-186｜《公笃相法》卷八转录
 
 [法海经藏](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/12/)，第一章两处不敬尽。另核[第六章](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/17/)接[第十章](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/18/)，与 S-190、191 比较见 085。仅校读，未证独立底本。
@@ -1983,6 +1988,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 2026-12-30 续核　公开排本 42–43 少肥、47–48 歌句与批语、59 鼻、79 颜渊与管辂、154 旧说。另对[法海卷二续](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/3/>)检视 281。见 280–284。
 
 2026-12-30 续核　59、117、208、276、306、307 交爻检出六页。另比 207 及 305。16、17、18、101 同字头对照，16–17 两痣题对校 S-576、577。见 285–288。
+
+2026-12-30 续核　4、9、39、46、82–83、163、174–175、213、300、306 叙事、书题和年代分层。见 289–292 时序表。
 
 ## S-195｜陈钊《相理衡真》识典数字正文
 
@@ -3890,6 +3897,38 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-577｜《公篤相法》竖排印件男女面痣及身痣展开照
 
 [2019 转文](https://read01.com/kzLL204.html)检视 22–30 及[图 14](https://i2.read01.com/nBHR_d89QbWoHIuDi_CpUZs/0.jpg)实读。照片的竖排版式与文中自述的横排翻印须分开，见 288。未见年款。本次响应 JPEG 640 × 480，54616 字节，SHA-256 `ca591b18400986376f65bdef67b5034816c529b85a8f1de0a572fc3470cdccb6`。仅记录网页预览指纹。
+
+## S-578｜武陵书目页面的曾序录文
+
+[星易](https://www.xinyi.hk/goods.php?id=873)检视 282–292，[三民](https://www.sanmin.com.tw/product/index/000429835)检视 148 及邻文。两书“先后付印”同文，未核曾序纸页和署期。同一题名不同转录不作独立纪年。见 289。
+
+## S-579｜孟冬和上澣的释读依据
+
+教育部《重编国语辞典修订本》[孟冬](https://dict.revised.moe.edu.tw/dictView.jsp?ID=30628&la=0&powerMode=0)、[上浣](https://dict.revised.moe.edu.tw/dictView.jsp?ID=132033)及上澣异写。见 289。
+
+## S-580｜香港天文台公农历年表
+
+[1922](https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1922.pdf)表头和十一月行，[1932](https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1932.pdf)表头，[1936](https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1936.pdf)正月、三月、闰三月、四月首日及立春、立夏。见 289、291。用作历法参照，不能作叙事的第二见证。
+
+## S-581｜特别区改省的提议和会议报道
+
+[国史馆民国十七年七月六日](https://www.drnh.gov.tw/var/file/3/1003/attach/1/pta_716_1719869_07404.pdf#page=68)检视 1828–1836，[申报九月六日](https://zh.wikisource.org/wiki/申報/1928/09/06)未校文字 348 第六案，[政治月刊一卷一期](<https://upload.wikimedia.org/wikipedia/commons/4/4b/NLC404-01J001565-23869_政治月刊_1928年1卷1期.pdf#page=12>)文字层 311、314。前者为汇编，后两处为同时期记录的数字文字层。见 290。
+
+## S-582｜改省进度的现代研究
+
+[兰州大学所载《南京国民政府初期十年边疆民族事务管理机制与政策》](https://rcenw.lzu.edu.cn/c/202008/896.html)63–64，八月底、九月五日及五地进度。见 290。
+
+## S-583｜直隶、奉天两处改名的参照
+
+[清华大学出版社图书前言](https://www.tup.tsinghua.edu.cn/booksCenter/bookpreface?id=07771501)74、75 对六月、七月分述，[新华社辽宁省档案馆报道](https://www.chinanews.com/cul/2014/08-14/6492355.shtml)令日与实行日分列。用于检验沿用旧地名的可能，见 290。
+
+## S-584｜戚饭牛《中国相术大观》拍目
+
+[海王村 2026 秋拍 1329](https://www.epailive.com/goods/25999045?buriedPoint=fl_01)搜索所示目录正文。相术研究会 1923 年 1 月初版、十三家相法等均据此，未读原书。题名与陈氏用语不同。见 292。
+
+## S-585｜人物肖像类读物的体例比较
+
+[国图 35510 冰鑒集目录](https://commons.wikimedia.org/wiki/File:NLC416-11jh010327-35510_冰鑒集.pdf)、[心一堂现代人相百面观复刻说明](https://publish.sunyata.hk/archives/510)。用于辨别照片与手绘等不同媒介。未据此认定陈氏用本。见 292。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

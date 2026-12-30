@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[285 交爻六页](../research/RESEARCH-NOTE-285-GONGDU-JIAOYAO-LOCATIONS-AND-THE-MISSING-PATTERN.md) · [286 鱼尾旧说](../research/RESEARCH-NOTE-286-FISHTAIL-RULES-IN-LIUZHUANG-SHUIJING-AND-HENGZHEN.md) · [287 天夭字头](../research/RESEARCH-NOTE-287-TIAN-YAO-READINGS-WITH-INTERNAL-TYPE-CONTROLS.md) · [288 两幅痣图书影](../research/RESEARCH-NOTE-288-GONGDU-MOLE-DIAGRAMS-IN-MANUSCRIPT-AND-VERTICAL-PRINT.md)。
+[289 简明与全集](../research/RESEARCH-NOTE-289-SHISHIFU-REVISION-TWO-TITLES-AND-DATED-PREFACE.md) · [290 三省改建](../research/RESEARCH-NOTE-290-JIADING-PROVINCES-AND-DATES-OF-SPECIFIC-PASSAGES.md) · [291 丙子之春](../research/RESEARCH-NOTE-291-BINGZI-SPRING-ALTERNATIVE-CYCLES-AND-EXPERIENCE.md) · [292 相法大观](../research/RESEARCH-NOTE-292-XIANGFA-DAGUAN-TITLE-AND-PORTRAIT-BOOK-CANDIDATES.md)。
 
-285–288 鱼尾分项见旧说，题名、图形及婚配数分开。公开排本 16、101 读夭，18 两天留天。另见抄件身痣图和竖排印件面痣、身痣图，未见两件年款。接 #510 成功。
+289–292 壬戌初版指向简明相法，壬申为复研。《曾序》另提两题先后付印。39 记 1923，175 含 1928 改省线索。丙子优先查 1936，仍无会面日。相法大观候选未同题。接 #511 成功。
 
-WP-002P 续核自序与正文的成文时段。
-1. 从自序、嘉定水厄、三地改省、丙子之春、第三集内指及相法大观，分开叙事年、事件年、可判断的文字下限和印本年。
-2. 对读当时记录、历表与可查同名书目。不得以一处年代推出全书或该图印行年。
+WP-002P 继续按不同印本逐段对校。
+1. 集文、武陵的目录实页与 S-194 卷次对照，查第三集内指、印刷者、耳图、旁批及标点说明。
+2. 按第 46 页自述，分查卷二大字已改、另增、疑字未改和批义不动字。特别核 39 所增的四句与旧赋。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

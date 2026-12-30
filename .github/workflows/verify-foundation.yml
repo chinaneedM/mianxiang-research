@@ -163,3 +163,6 @@ jobs:
 
       - name: Check verse readings, units and biographical age references
         run: python -B research/verify_gongdu_numbered_phrases.py
+
+      - name: Check dated passages, cyclical year candidates and calendar windows
+        run: python -B research/verify_gongdu_chronology.py

@@ -71,6 +71,12 @@
 
 必须以不同版本的补遗是否存在、页序、字形和前后文进行校勘。
 
+### 3.3 2026-12-30 逐句断代复核
+
+S-194 [卷二第 46 页与《曾序》](RESEARCH-NOTE-289-SHISHIFU-REVISION-TWO-TITLES-AND-DATED-PREFACE.md)分出壬戌简明相法初版、壬申复研及两题先后付印。以民国时期为限，前两者分别落在 1922、1932。1922 自序不能充当全集版权页。[嘉定、水厄和改省](RESEARCH-NOTE-290-JIADING-PROVINCES-AND-DATES-OF-SPECIFIC-PASSAGES.md)把 39 的个人叙事与 175 的制度变化分开。后者按已然语气读，更合 1928 年 9 月改省议决之后。第 174 页仍用直隶，不能用相邻每个旧称机械截断成文年代。
+
+[补遗第三](RESEARCH-NOTE-291-BINGZI-SPRING-ALTERNATIVE-CYCLES-AND-EXPERIENCE.md)优先追 1936 春，历表含闰三月。无独立会面记录。文中初版、复研、叙事的时间次序不等于现存书的三次印行。[相法大观](RESEARCH-NOTE-292-XIANGFA-DAGUAN-TITLE-AND-PORTRAIT-BOOK-CANDIDATES.md)的候选书名未同。四集与十三卷仍须对图版、页序和卷题逐一核对。
+
 ## 四、当前 PDF 版本识别结论
 
 实测 338 页的 S-001不能仅凭页数直接认定为1982年集文1128页影印本、1997／2014武陵533页重排本、2003武陵新版或2004中州古籍版。

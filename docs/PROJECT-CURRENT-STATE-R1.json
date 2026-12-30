@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "285–288 鱼尾分项见旧说，题名、图形及婚配数分开。公开排本 16、101 读夭，18 两天留天。另见抄件身痣图和竖排印件面痣、身痣图，未见两件年款。接 #510 成功。",
-    "next_work_package": "WP-002P 续核自序与正文的成文时段。\n1. 从自序、嘉定水厄、三地改省、丙子之春、第三集内指及相法大观，分开叙事年、事件年、可判断的文字下限和印本年。\n2. 对读当时记录、历表与可查同名书目。不得以一处年代推出全书或该图印行年。"
+    "summary": "289–292 壬戌初版指向简明相法，壬申为复研。《曾序》另提两题先后付印。39 记 1923，175 含 1928 改省线索。丙子优先查 1936，仍无会面日。相法大观候选未同题。接 #511 成功。",
+    "next_work_package": "WP-002P 继续按不同印本逐段对校。\n1. 集文、武陵的目录实页与 S-194 卷次对照，查第三集内指、印刷者、耳图、旁批及标点说明。\n2. 按第 46 页自述，分查卷二大字已改、另增、疑字未改和批义不动字。特别核 39 所增的四句与旧赋。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "285–288 鱼尾分项见旧说，题名、图形及婚配数分开。公开排本 16、101 读夭，18 两天留天。另见抄件身痣图和竖排印件面痣、身痣图，未见两件年款。接 #510 成功。",
+  "last_completed_work_unit": "289–292 壬戌初版指向简明相法，壬申为复研。《曾序》另提两题先后付印。39 记 1923，175 含 1928 改省线索。丙子优先查 1936，仍无会面日。相法大观候选未同题。接 #511 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -93,7 +93,7 @@
     "本件黯与暗、惨与枯、晦与滞及尘垢色见 075。惨定与枯定并举、次则与第一、不敬尽两处待早本。",
     "卷八 177 图五十签已索引，四十五部位计法、日角重题、俞门与命门、井灶和边界待证。",
     "S-001 338 页实测指纹见来源台账。旧 178 页返回值没有对应文件指纹，不能推断存在另一版本。",
-    "自序署民国十一年与补遗“丙子之春”可能存在年代差异，需核查后期增补或版本拼合",
+    "署序后文字另见 39、46、175。各篇写成与收入时序待纸本，见 289–292",
     "卷八 177、卷十 223、239、241、卷十一 253 已做题签坐标。图中疑字与地域边界另核。",
     "不同卷测量权重并非单一公式，需按用途和版本分别复核",
     "卷八十四色已据本件核名；部分传统骨名、纹名及图内小字仍待清本。",
@@ -394,7 +394,8 @@
     "273–275：卷七男六木一、男一士金待早刊。卷七男移二与卷十三男移三并存。反加及重厄的范围未明，兼形算数不能替代辨形和效验。",
     "276–279：男二与三未有明示修订次序。卷七155所写动爻化数未获独立同法。若见未列的四组临位及化数，须保留两套事后模型皆错的可能。",
     "280–284：48 由疑曲、多男与多学待早期异本。不忠待刊本。达摩麻衣四数合说与六七厄年未确证。79 管辂卒三十六有史源冲突，尚无误接环节见证。",
-    "285–288：S-194 16、101 读夭。S-001 旧录待实物再比。306 交爻确切形状、与 307 旧称的关系及两幅痣图书影的刊年、传承未定。"
+    "285–288：S-194 16、101 读夭。S-001 旧录待实物再比。306 交爻确切形状、与 307 旧称的关系及两幅痣图书影的刊年、传承未定。",
+    "289–292：简明相法初刊、壬申复研所据版本、丙子会面及相法大观完整题名待证。卷七 175 的 1928 参照限该句。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -724,7 +725,11 @@
     "research/RESEARCH-NOTE-285-GONGDU-JIAOYAO-LOCATIONS-AND-THE-MISSING-PATTERN.md",
     "research/RESEARCH-NOTE-286-FISHTAIL-RULES-IN-LIUZHUANG-SHUIJING-AND-HENGZHEN.md",
     "research/RESEARCH-NOTE-287-TIAN-YAO-READINGS-WITH-INTERNAL-TYPE-CONTROLS.md",
-    "research/RESEARCH-NOTE-288-GONGDU-MOLE-DIAGRAMS-IN-MANUSCRIPT-AND-VERTICAL-PRINT.md"
+    "research/RESEARCH-NOTE-288-GONGDU-MOLE-DIAGRAMS-IN-MANUSCRIPT-AND-VERTICAL-PRINT.md",
+    "research/RESEARCH-NOTE-289-SHISHIFU-REVISION-TWO-TITLES-AND-DATED-PREFACE.md",
+    "research/RESEARCH-NOTE-290-JIADING-PROVINCES-AND-DATES-OF-SPECIFIC-PASSAGES.md",
+    "research/RESEARCH-NOTE-291-BINGZI-SPRING-ALTERNATIVE-CYCLES-AND-EXPERIENCE.md",
+    "research/RESEARCH-NOTE-292-XIANGFA-DAGUAN-TITLE-AND-PORTRAIT-BOOK-CANDIDATES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -752,7 +757,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "卷一至十三首过后继续史源审计。痣图取得别本照片，仍缺补遗交爻等的版本见证。观察记录、图版考订及古法效验分开，尚未冻结。",
+    "WP-002P": "卷一至十三首过后继续考证。书目与成文时段分开。未找到壬戌初版原件，未冻结，尚未进入教学图或效验阶段。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
