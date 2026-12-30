@@ -33,3 +33,5 @@
 - [劝学卷二上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf04.html)528 同见壬戌及壬申。[繁体一](https://nangwol.com/post/2883)584 与[繁体二](https://sanqing.com.tw/en/公篤篇二/)649 取同一段，去行号与两端空白，保留标点，均 308 字符，逐字相同。二者「末盡」同简体录文「末尽」。S-194 排面第五行上横长、下横短，亦读末。可疑为未，不代改。干支读法不受此字影响。
 
 下一件高价值见证为《简明相法》题名页连同本赋结尾。若其中已经有壬申复研文字，应重查该本实际印次。若首版有当时注语，才可直接比新增、删去和移位各占哪些句。
+
+> 2026-12-30 续核　跋中所说的增删改，已有[不同类型的对应例](RESEARCH-NOTE-298-SHISHIFU-ADDITIONS-EMENDATIONS-AND-RETAINED-DOUBTS.md)。三阳四句的[明本句架](RESEARCH-NOTE-299-THREE-YANG-FOUR-CLAUSES-IN-MING-AND-GONGDU.md)早于陈氏。

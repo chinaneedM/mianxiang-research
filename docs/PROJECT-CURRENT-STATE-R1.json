@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "293–296 核集文目录八页、武陵目录及 30 处页码。第三集指气色有书影。耳图六号与部位对应。右评一处见集文图、五处见另一数字本。日新印社旁证不定相书刊年。接 #512 成功。",
-    "next_work_package": "WP-002P 转入卷二增删改逐句核对。\n1. 依据 46 篇末声明，分核 26 两项、29 更正、37 直接改字、39 四句新增及只在批中提疑的条目。\n2. 跨明本、秦校本、集成和当代单题录文复查 39 三阳、三阴与相邻句，检查木水异读及现代重录的证据方向。"
+    "summary": "297–300 已做两站五份录文复算。两站单题 162 段均能无改字回到公笃批本。26 所增八字分两处。39 的四句在 1587、1602 本有同位句架，三阴木、水分读。眼下左右、眼上左右与气色上下分查。接 #513 成功。",
+    "next_work_package": "WP-002P 接续卷二 16–17、102、104–106 段。\n1. 检查南力与北力、河日与河目是否可校，区分图像所见与拟校，用同书页、平行句和独立旧本对读。\n2. 连核天门、奸门，流魄、游魂与黑气、暗粉，查旧注有无口眶指称。再查道路、宫室与额角、法令，及耳根、承浆后联。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "293–296 核集文目录八页、武陵目录及 30 处页码。第三集指气色有书影。耳图六号与部位对应。右评一处见集文图、五处见另一数字本。日新印社旁证不定相书刊年。接 #512 成功。",
+  "last_completed_work_unit": "297–300 已做两站五份录文复算。两站单题 162 段均能无改字回到公笃批本。26 所增八字分两处。39 的四句在 1587、1602 本有同位句架，三阴木、水分读。眼下左右、眼上左右与气色上下分查。接 #513 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -396,7 +396,8 @@
     "280–284：48 由疑曲、多男与多学待早期异本。不忠待刊本。达摩麻衣四数合说与六七厄年未确证。79 管辂卒三十六有史源冲突，尚无误接环节见证。",
     "285–288：S-194 16、101 读夭。S-001 旧录待实物再比。306 交爻确切形状、与 307 旧称的关系及两幅痣图书影的刊年、传承未定。",
     "289–292：简明相法初刊、壬申复研所据版本、丙子会面及相法大观完整题名待证。卷七 175 的 1928 参照限该句。",
-    "293–296：卷六耳图廓号、部位符号的作用域与六处评语归属待核。集文五行气化与武陵生化暂存异题。成都同名印社不能确定相书刊年。"
+    "293–296：卷六耳图廓号、部位符号的作用域与六处评语归属待核。集文五行气化与武陵生化暂存异题。成都同名印社不能确定相书刊年。",
+    "297–300：缺陈氏所据麻衣底本，不能由今本异文倒推亲删或亲改处数。第 39 页四句的先出同文、专图与部位指向仍待核。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -734,7 +735,11 @@
     "research/RESEARCH-NOTE-293-JIWEN-FOUR-SERIES-VERSUS-THIRTEEN-VOLUMES.md",
     "research/RESEARCH-NOTE-294-EAR-PLATE-SIX-LABELS-AND-MARGINAL-MARKS.md",
     "research/RESEARCH-NOTE-295-RIGHT-COMMENTARY-SPEAKERS-AND-SIX-TEXTUAL-JOINS.md",
-    "research/RESEARCH-NOTE-296-RIXIN-PRINTER-IMPRINTS-AND-THE-LIMITS-OF-DATING.md"
+    "research/RESEARCH-NOTE-296-RIXIN-PRINTER-IMPRINTS-AND-THE-LIMITS-OF-DATING.md",
+    "research/RESEARCH-NOTE-297-SHISHIFU-WEB-TITLES-AND-ORDERED-REPLAY.md",
+    "research/RESEARCH-NOTE-298-SHISHIFU-ADDITIONS-EMENDATIONS-AND-RETAINED-DOUBTS.md",
+    "research/RESEARCH-NOTE-299-THREE-YANG-FOUR-CLAUSES-IN-MING-AND-GONGDU.md",
+    "research/RESEARCH-NOTE-300-THREE-YANG-THREE-YIN-LOCATION-AND-COLOUR-SCOPE.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -762,7 +767,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "分集书影与正文互校进行中。四集结构已见，评者、刊年、插图传承仍待核。未冻结、未作教学定图。",
+    "WP-002P": "公笃修订旧赋及眼周部位语境继续核证。已识别两站共享的数字正文层。未冻结，不作预测、诊断或真人定图。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

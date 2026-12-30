@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[293 四集与十三卷](../research/RESEARCH-NOTE-293-JIWEN-FOUR-SERIES-VERSUS-THIRTEEN-VOLUMES.md) · [294 耳图及符号](../research/RESEARCH-NOTE-294-EAR-PLATE-SIX-LABELS-AND-MARGINAL-MARKS.md) · [295 六处右评](../research/RESEARCH-NOTE-295-RIGHT-COMMENTARY-SPEAKERS-AND-SIX-TEXTUAL-JOINS.md) · [296 印刷者](../research/RESEARCH-NOTE-296-RIXIN-PRINTER-IMPRINTS-AND-THE-LIMITS-OF-DATING.md)。
+[297 数字本同文](../research/RESEARCH-NOTE-297-SHISHIFU-WEB-TITLES-AND-ORDERED-REPLAY.md) · [298 增改边界](../research/RESEARCH-NOTE-298-SHISHIFU-ADDITIONS-EMENDATIONS-AND-RETAINED-DOUBTS.md) · [299 明本四句](../research/RESEARCH-NOTE-299-THREE-YANG-FOUR-CLAUSES-IN-MING-AND-GONGDU.md) · [300 三套参照](../research/RESEARCH-NOTE-300-THREE-YANG-THREE-YIN-LOCATION-AND-COLOUR-SCOPE.md)。
 
-293–296 核集文目录八页、武陵目录及 30 处页码。第三集指气色有书影。耳图六号与部位对应。右评一处见集文图、五处见另一数字本。日新印社旁证不定相书刊年。接 #512 成功。
+297–300 已做两站五份录文复算。两站单题 162 段均能无改字回到公笃批本。26 所增八字分两处。39 的四句在 1587、1602 本有同位句架，三阴木、水分读。眼下左右、眼上左右与气色上下分查。接 #513 成功。
 
-WP-002P 转入卷二增删改逐句核对。
-1. 依据 46 篇末声明，分核 26 两项、29 更正、37 直接改字、39 四句新增及只在批中提疑的条目。
-2. 跨明本、秦校本、集成和当代单题录文复查 39 三阳、三阴与相邻句，检查木水异读及现代重录的证据方向。
+WP-002P 接续卷二 16–17、102、104–106 段。
+1. 检查南力与北力、河日与河目是否可校，区分图像所见与拟校，用同书页、平行句和独立旧本对读。
+2. 连核天门、奸门，流魄、游魂与黑气、暗粉，查旧注有无口眶指称。再查道路、宫室与额角、法令，及耳根、承浆后联。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

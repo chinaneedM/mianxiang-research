@@ -51,3 +51,5 @@ S-001 第 36 页大字明写「辅插长骨」，批语中可见「又辅角长�
 下一步宜查比现行排本更早的陈氏印本，尤其卷二大字、批字、分段及是否同缺两组。一旦原页显示不同次序或小注，就要重判「公笃改写」「底本原异」「后来整理移改」三种解释。上述对读只能辨篇章、异文与观察对象，不能验证古书的个人判断。
 
 > 2026-12-30 续核　现排本第 46 页有明确自述增删赋文。对应《石室赋》篇末，未覆盖紧接的金锁赋。见[289](RESEARCH-NOTE-289-SHISHIFU-REVISION-TWO-TITLES-AND-DATED-PREFACE.md)。
+
+> 2026-12-30 续核　[297](RESEARCH-NOTE-297-SHISHIFU-WEB-TITLES-AND-ORDERED-REPLAY.md)核出现代单题页与陈氏正文关系。[299](RESEARCH-NOTE-299-THREE-YANG-FOUR-CLAUSES-IN-MING-AND-GONGDU.md)续校牛马至水厄两联之间的四句。

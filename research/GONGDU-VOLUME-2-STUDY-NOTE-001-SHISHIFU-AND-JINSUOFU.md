@@ -60,6 +60,10 @@
 
 这类批语必须与《麻衣石室赋》原文分层保存。当前 PDF 的排版／扫描结构有时把原文与批语紧密排在一起，后续校勘需要逐页标注作者批语边界，避免把陈公笃的意见误当成麻衣原文。
 
+### 分清旧文、陈氏定本与后出录文
+
+[两站单题页](RESEARCH-NOTE-297-SHISHIFU-WEB-TITLES-AND-ORDERED-REPLAY.md)逐段复现陈氏篇二正文，不能单独代表麻衣旧文。[26–39 页增改核对](RESEARCH-NOTE-298-SHISHIFU-ADDITIONS-EMENDATIONS-AND-RETAINED-DOUBTS.md)可区分新增、正文已改、批语拟改、批而仍存。第 39 页的四句要再分[明本原有句架](RESEARCH-NOTE-299-THREE-YANG-FOUR-CLAUSES-IN-MING-AND-GONGDU.md)和[陈氏颜色与部位用法](RESEARCH-NOTE-300-THREE-YANG-THREE-YIN-LOCATION-AND-COLOUR-SCOPE.md)。第 46 页作者自述不直接代替逐字校勘。
+
 ### 第 37 页「山林重」一例的审计结论
 
 [067 GCA-002](../research/RESEARCH-NOTE-067-GCA-002-SHANLIN-ZHONG-OR-XIAN.md)。大字「山林陷」已经改过。陈批自报所见为重，明本原注解释为髭多，另有鬚多。「若更有滞气」保留了附加条件。按陈氏修订本研究可记陷，校复旧文保留重，不能把两条合并成一项观察变量。

@@ -169,3 +169,6 @@ jobs:
 
       - name: Verify series crosswalk, commentary boundaries and term locators
         run: python -B research/verify_gongdu_edition_crosswalk.py
+
+      - name: Check recorded Shishi web alignment intervals offline
+        run: python -B research/verify_shishifu_web_alignment.py
