@@ -23,10 +23,10 @@ def verify():
     sources = (ROOT.parent / "sources/SOURCE-REGISTER.md").read_text(encoding="utf-8")
     claims = {r["条号"]: int(r["物理页锚"]) for r in read("NAMING-ACTIONS")}
     rows = read("PAGE-COLLATIONS")
-    notes = {"248": "C17", "249": "C19", "250": "C12", "251": "C22"}
+    notes = {"248": "C17", "249": "C19", "250": "C12", "251": "C22", "256": "C19", "257": "C17"}
     texts = {n: next(ROOT.glob(f"RESEARCH-NOTE-{n}-*.md")).read_text(encoding="utf-8")
              for n in notes}
-    assert Counter(r["条号"] for r in rows) == {"C12": 7, "C17": 5, "C19": 7, "C22": 5}
+    assert Counter(r["条号"] for r in rows) == {"C12": 7, "C17": 7, "C19": 8, "C22": 5}
     spans = {}
     for row in rows:
         n, code, src = row["札记"], row["条号"], row["来源"]
@@ -38,17 +38,23 @@ def verify():
         if kind == "数字文":
             assert (src, first, last, row["判断"]) == ("S-295", "", "", "双观")
             continue
-        assert kind in {"刊本图", "影印图", "公开排印图", "提取文"}
+        assert kind in {"刊本图", "影印图", "公开排印图"}
         assert 1 <= int(first) <= int(last) and row["印码或图次"]
-        assert (kind == "提取文") == (src == "S-153")
         assert (kind == "公开排印图") == (src == "S-194")
         for p in range(int(first), int(last)+1):
             locator = f"/{p}>" if kind == "影印图" else f"#page={p}>"
-            assert locator in texts[n], (n, locator)
+            if n in {"256", "257"}:
+                assert f"/page{p}-" in texts[n], (n, p)
+            else:
+                assert locator in texts[n], (n, locator)
         key = (code, row["文件或卷册"], int(first))
         assert key not in spans, key
         spans[key] = (int(last), row["判断"])
-    for code in notes.values():
+    assert spans["C19", "139383", 10] == (10, "此為明珠朝海之謂也")
+    assert spans["C19", "06591", 68][0] == 69
+    assert spans["C17", "CNTS-00047977977二册", 97] == (98, "國印乃雙顴也")
+    assert spans["C17", "272079", 49][0] == 49
+    for code in set(notes.values()):
         p = claims[code]
         assert spans[code, "卷十", p][0] == p + (code == "C22")
     assert spans["C17", "42702", 149] == (149, "國印乃雙顴也")

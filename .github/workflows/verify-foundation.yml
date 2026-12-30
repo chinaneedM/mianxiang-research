@@ -130,3 +130,6 @@ jobs:
 
       - name: Check page references for the four naming cases
         run: python research/verify_gongdu_c24_page_collations.py
+
+      - name: Verify bone heading numbers and Wuxing Dayi comparison scopes
+        run: python research/verify_gongdu_bone_ordinals_and_wuxing.py

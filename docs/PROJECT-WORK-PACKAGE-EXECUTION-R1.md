@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[252 保寿官、六府与七门](../research/RESEARCH-NOTE-252-ZHAODAN-BAOSHOU-AND-SEVEN-GATES-PAGE-COLLATION.md) · [253 卷五两引及佐藤改字](../research/RESEARCH-NOTE-253-WUXING-DAYI-THREE-PRINT-WITNESSES-AND-SATO-NOTES.md)。
+[254 三十四式重号](../research/RESEARCH-NOTE-254-BONE-HEADINGS-ORDINALS-AND-PLATE-CHECK.md) · [255 鼻人中及五候](../research/RESEARCH-NOTE-255-WUXING-DAYI-NOSE-RENZHONG-AND-THREE-ATTRIBUTIONS.md) · [256 明刻耳诗眉批](../research/RESEARCH-NOTE-256-WANLI-RENXIANGBIAN-MINGZHU-MARGINAL-GLOSS.md) · [257 光绪柳庄卷末](../research/RESEARCH-NOTE-257-GUOYIN-LATE-QING-LIUZHUANG-LEAF-AND-COLUMN-CHECK.md)。
 
-252–253 实核秦校照胆经 37、集成 139，两页均有「人中一作眉」、兩顴上、年脊，眉头门名留疑。五行大义三件排印本卷五两引分别作頂後、頭；佐藤印 564 注 9 明说将頭校为頤。商务两件同版系。248–251 Actions #500 成功。
+254–257 核 S-194 物理 103–114 全页，34 红题、起句重复十八，保留 28 一阳骨。五行大义商务印五五至五七实见，三家分述分列。北京明刻 12808 第一册 10 眉批此為明珠朝海之謂也；台北 06591 对格位。光绪款柳庄二册 49 对 97–98 支持国印释双颧。252–253 Actions #501 成功。燕山初集本轮无新增可核图。
 
-WP-002P 继续按书页核证。
-1. 对卷五骨相 34 式复核题序与自称、图版、疑字；回查五行大义卷三鼻人中及五候诸说。
-2. 继续追明刻耳诗及光绪柳庄国印。燕山初集限官方详目和书影。陈氏实际用本、早期刊抄本和名物未决，不重复同源检索。
+WP-002P 原页校读与图文对照。
+1. 重点核 C12 的大眼角、外眦而外、内眦及三勾陈与 239、241 图签的参照关系。C22 两口角须与卷一及疾厄图分读。禁止直接划统一边界。
+2. 骨相第 28 重号及 7 组词形须早本、图版；C19 八字整引、NA09051 所据叶、中勾陈和命符完整旧称只在可得新证时重开。燕山初集 305-0297 仍缺确切书影。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

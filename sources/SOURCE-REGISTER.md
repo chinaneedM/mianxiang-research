@@ -699,6 +699,8 @@
 
 2026-12-30 续核　248、250、251。物理 22 印二精舍光殿与藏眼之眶，24 印四人沖、凹凸，25 印五颧与两岳、仙輔在人沖旁、食祿倉在口角上際微凸處。已订 023 原摘。
 
+2026-12-30 续核　另由文件页取卷一 [25 印五](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NLC416-13jh001256-42701_神相鐵關刀.pdf/page25-500px-NLC416-13jh001256-42701_神相鐵關刀.pdf.jpg>) 复见人沖与微凸，见 023、251。
+
 ## S-069｜《公笃相法》卷一、卷五GCA-001相关原页
 
 - 来源：用户上传《公笃相法》PDF，个人Library文件《公笃相法》.pdf。
@@ -802,6 +804,8 @@
 - 用途：核验早期十三部位图中山林、辅角、边地的相对位置。
 - 证据等级：V1原书直接扫描见证。
 - 已回读争议字和双侧图签，检视框见[札记048](../research/RESEARCH-NOTE-048-1587-CHARTS-AGE-AND-PALACES.md)。其余密字及跨本版刻关系待核。
+
+2026-12-30 续核　256。06591 物理 61、68、69 原图，卷端、耳诗格位、四耳图可复查，不凭小图独断眉批首字。
 
 ## S-080｜《麻衣相法》版本与传播（2021年学术研究）
 
@@ -1101,6 +1105,8 @@
 - 2026-12-29 · 156、158 对读　[45](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=45>)、[46](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=46>)、[47](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=47>)、[48](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf#page=48>)。光绪十五年校经山房旭记款第二册。按卷下题和句首复核次序，45 左末「俱」接 46 右首。46 跨版心女老不落发句，47 四肢条，48 老少多睡至鱼尾。缩图不据以独定漫漶字。
 
 - 2026-12-29 · S-103 续核（159）。NLC892-GBZX0301014460-272078、272079《袁柳莊先生神相全編》第一册 [2](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf/page2-500px-NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf.jpg>)、[3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf/page3-500px-NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf.jpg>)、[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf/page4-500px-NLC892-GBZX0301014460-272078_袁柳莊先生神相全編_二卷_第1冊.pdf.jpg>) 光绪十五年、校经山房旭记藏板、序题与总目。第二册 [46](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf/page46-500px-NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf.jpg>)、[47](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf/page47-500px-NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf.jpg>)、[48](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf/page48-500px-NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf.jpg>) 合摄，对 S-385 第二册 91–96。实见三处换栏、换叶位置。
+
+2026-12-30 续核　257。二册[49](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf/page49-500px-NLC892-GBZX0301014460-272079_袁柳莊先生神相全編_二卷_第2冊.pdf.jpg>) 右面与 385 二册 97 同处换栏，50 封皮。限版面及字形旁证。
 
 ## S-104｜复旦大学文史研究院段志强《看脸时代》
 
@@ -1609,6 +1615,8 @@
 
 2026-12-30 续核　249。139383 第一册 10 的明珠朝海小字限提取，首字及栏次待核。
 
+2026-12-30 续核　256。第一册 2、9、[10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/NLC892-411999021882-139383_新刻校正增釋合併麻衣先生人相編_第1冊.pdf/page10-960px-NLC892-411999021882-139383_新刻校正增釋合併麻衣先生人相編_第1冊.pdf.jpg>) 实见。耳诗右八上栏首字此，原提取比撤回。两种宽度为同页。
+
 ## S-154｜《中国古籍善本书目》子部 3
 
 - [SSID-13990657 PDF 41–42](https://upload.wikimedia.org/wikipedia/commons/d/db/SSID-13990657_中國古籍善本書目_子部_3.pdf#page=41)，第 4061、4079 条。用于核题名和所存卷次，机构和年代另据各件。
@@ -1903,6 +1911,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 续238–239：本轮同一公开PDF报338页、8047提取行；零起176、238、240截图均失败。[物理239（P238）](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=239)L5662–5673考正24条后自述名称异古十之七、合古十之三，未附逐项统计；[物理241–242](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=241)L5708–5724三类11+12+4。文字层与前次原件索引分开，非原图。
 
 2026-12-30 续核　248–251。公开排印页图实见 10、32、232、235–239、241。236 的锺另对 S-202 钟；237–238 跨页才见从旧名命符。239、241 只对具体题签，未据页数判同 S-001。各页链接在相应札记。
+
+2026-12-30 续核　254。公开 PDF 物理 103–114 十二幅实见，34 红题，112 第廿八式正文起句作十八。用各页图核名和题序，未见对应线描，未取私有件。
 
 ## S-195｜陈钊《相理衡真》识典数字正文
 
@@ -2881,6 +2891,8 @@ CNTS-00047977977 [第一册](<https://commons.wikimedia.org/wiki/File:CNTS-00047
 
 - 2026-12-29 · S-385 续核（164）。扫叶山房《柳莊相法》CNTS-00047977977 第二册 [95](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page95-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>)，眼下视和气色好两圈之间「忽然聲躁主重疾乾韻主死」。
 
+2026-12-30 续核　257。二册[97](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf/page97-500px-CNTS-00047977977_2_柳莊相法._1-2-_柳主猿(明)_著.pdf.jpg>) 眉／上换栏、国印乃双颧，98 三山与三台对字。与 S-103 行款相合，两种款暂归一组。
+
 ## S-386｜《集成·神相全编十三》一行七色句、上下篇界
 
 S-150 第 473 册幅 [113](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/113>)实见卷六百四十三目录与正文题。幅 [117](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/117>)及[直图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/page117-1920px-Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu.jpg>)，上栏自黑气歌末，经《气色论》《断四季论》至下题。对[卷六百四十三录文](<https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第643卷>)，配页与合卷均把引号断在「圓如」后。实见原图下一行首字「珠」。见 160。
@@ -3255,6 +3267,8 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 
 2026-12-30 续核　253。1892 物理 2–4 商务版系排印说明、116 印一〇三卷五实见。前引頂後、后引頭。与 S-494 对读。
 
+2026-12-30 续核　255。商务卷三物理 64–66 印五五至五七，本次均见图。又一／說云跨页，65 右四至十另有分述，未定鼻人中断法。
+
 ## S-470｜孙殿起《贩书偶记》所录石楷《燕山集》
 
 [卷十至十二文件](<https://commons.wikimedia.org/wiki/File:SSID-13358347_販書偶記_卷10-12.pdf>) 著录借闲居、1936 年。[第 10 幅原图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/SSID-13358347_販書偶記_卷10-12.pdf/page10-500px-SSID-13358347_販書偶記_卷10-12.pdf.jpg>)，《乾元秘旨》下、《子平真诠》上。可核书名、五卷、暨阳石楷和康熙辛丑刊。见 187。
@@ -3476,6 +3490,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 [劝学网卷五下](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf11.html)本轮实读文字及两个嵌图入口，行9第一式附图[11-1.jpg](https://www.quanxue.cn/qt_mingxiang/gongduxf/11-1.jpg)成功打开，侧向人物线描与额顶线条，无可定版本的刊记；行17第三式附图[11-2.jpg](https://www.quanxue.cn/qt_mingxiang/gongduxf/11-2.jpg)访问失败。另[Ctext卷五续](https://ctext.org/wiki.pl?chapter=529829&if=gb)及[2014繁体录文](https://www.nangwol.com/post/2886)，第6驄、第16云垒等数字读法候选。未证图版来源、底本或指纹，不计独立古本。见210。
 
 续213：本轮再次访问11-2图像链接失败，11-1沿用210既有见证；未取得其他图版或刊记。
+
+2026-12-30 续核　254。卷五下 L21、28、60、67、77、84、100、102–104 等与公开排印对照，廿八／十八差异再见。11-1 复见，11-2 未取。
 
 ## S-518｜《公笃相法》目形图说数字旁证
 

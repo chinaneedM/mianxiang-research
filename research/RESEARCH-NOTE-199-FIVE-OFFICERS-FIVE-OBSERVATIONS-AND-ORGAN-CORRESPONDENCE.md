@@ -44,3 +44,5 @@ S-500京都大学卷三第31行，接本段以后列另一说：目肝、耳肾�
 > 续227：《长短经》察相数字录文明列五官口鼻耳目人中，与医籍、陈氏名单对照见[227](RESEARCH-NOTE-227-CHANGDUANJING-FIVE-OFFICERS-AND-EARLY-NUMBERED-REGION-LISTS.md)。不据此裁定萧吉鼻人中断句或古今空间等价。
 
 > 续229：荀子天官职能、长短经明列五官和同篇另五项配属、医籍与陈氏名单分层；人中与水沟仅词义位置证据，不据这些材料裁定鼻人中断句。见[229](RESEARCH-NOTE-229-FIVE-OFFICERS-FUNCTIONS-AND-RENZHONG-LEXICAL-SCOPE.md)。
+
+> 2026-12-30 续核　[255](RESEARCH-NOTE-255-WUXING-DAYI-NOSE-RENZHONG-AND-THREE-ATTRIBUTIONS.md) 实见商务印五五至五七，补足“又一／說云”接缝、三家分述及口舌同处。原数字记录分层保留。
