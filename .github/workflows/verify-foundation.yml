@@ -148,3 +148,6 @@ jobs:
 
       - name: Verify associated names, order sensitivity and chart age readings
         run: python -B research/verify_shuijing_associations_and_age_layers.py
+
+      - name: Verify historical start-number examples and alternative assumptions
+        run: python -B research/verify_gongdu_mixed_form_readings.py

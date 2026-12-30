@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[267 水镜后接词](../research/RESEARCH-NOTE-267-SHUIJING-ASSOCIATED-TERMS-AND-LOWER-ROW-COUNTEREXAMPLE.md) · [268 流年图歌](../research/RESEARCH-NOTE-268-SHENXIANG-AGE-CHART-PAIRS-AND-MARGINAL-GLOSS.md) · [269 陈氏三处分歧](../research/RESEARCH-NOTE-269-GONGDU-AGE-EAR-FOREHEAD-CHIN-CHART-VERSUS-THREE-LISTS.md) · [270 秦校麻衣异序](../research/RESEARCH-NOTE-270-MAYI-44091-SONG-VARIANTS-AND-INDEPENDENT-ORDER-CHECK.md)。
+[271 旧诀木火与水火](../research/RESEARCH-NOTE-271-GONGDU-OLD-VERSE-WOOD-FIRE-OR-WATER-FIRE.md) · [272 兼形八例反算](../research/RESEARCH-NOTE-272-GONGDU-MIXED-FORM-INVERSE-TEST-WITHOUT-SINGLE-VALUES.md)。
 
-267–270 将水镜十四个后接词与同本歌分行核对。末组不能从头逐配。神相及秦校麻衣歌与陈氏图文核 29 项，发现火星天中先后异、颂堂或颂阁和地阁年位异。秦校麻衣实见先学堂后命门及兰台廷尉眉批。接 #505 成功。
+271–272 核旧诀八个入口。秦校麻衣反求处同陈氏引文作木火，神相、集成另作水火。兼形八例在不预填五数、不用余数句的条件下，按相加与和半可反推金三，排印仍照存金二。接 #506 成功。
 
-WP-002P 继续查陈氏部位与历代流年图的分歧来源。
-1. 回到卷一 7 页的达摩与公笃起运诀，核 S-146、099 的歌、眉批、正文分层，查同书金形二与金三、耳位变换及起点，不把图载岁次当实龄。
-2. 查另版图文的七十、七十一与两耳、额部局部异读。能确认观察方向及语境才作对读。尚无独立早印则转入已有未结主线，不以数字件代原刊。
+WP-002P 转卷七与卷十三厄年条文校算。
+1. 分别核物理 155–161 与 292–295，先保留原序、基数、端点、术语和例外，再作跨篇比对。补遗另分层，数字录文不覆盖排本。
+2. 检验成段步长及切换处，记录文字与算术不合，查五形加推是否有定义充分的算例。只作历史文本复核，不据人像推定风险。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

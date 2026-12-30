@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "267–270 将水镜十四个后接词与同本歌分行核对。末组不能从头逐配。神相及秦校麻衣歌与陈氏图文核 29 项，发现火星天中先后异、颂堂或颂阁和地阁年位异。秦校麻衣实见先学堂后命门及兰台廷尉眉批。接 #505 成功。",
-    "next_work_package": "WP-002P 继续查陈氏部位与历代流年图的分歧来源。\n1. 回到卷一 7 页的达摩与公笃起运诀，核 S-146、099 的歌、眉批、正文分层，查同书金形二与金三、耳位变换及起点，不把图载岁次当实龄。\n2. 查另版图文的七十、七十一与两耳、额部局部异读。能确认观察方向及语境才作对读。尚无独立早印则转入已有未结主线，不以数字件代原刊。"
+    "summary": "271–272 核旧诀八个入口。秦校麻衣反求处同陈氏引文作木火，神相、集成另作水火。兼形八例在不预填五数、不用余数句的条件下，按相加与和半可反推金三，排印仍照存金二。接 #506 成功。",
+    "next_work_package": "WP-002P 转卷七与卷十三厄年条文校算。\n1. 分别核物理 155–161 与 292–295，先保留原序、基数、端点、术语和例外，再作跨篇比对。补遗另分层，数字录文不覆盖排本。\n2. 检验成段步长及切换处，记录文字与算术不合，查五形加推是否有定义充分的算例。只作历史文本复核，不据人像推定风险。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "267–270 将水镜十四个后接词与同本歌分行核对。末组不能从头逐配。神相及秦校麻衣歌与陈氏图文核 29 项，发现火星天中先后异、颂堂或颂阁和地阁年位异。秦校麻衣实见先学堂后命门及兰台廷尉眉批。接 #505 成功。",
+  "last_completed_work_unit": "271–272 核旧诀八个入口。秦校麻衣反求处同陈氏引文作木火，神相、集成另作水火。兼形八例在不预填五数、不用余数句的条件下，按相加与和半可反推金三，排印仍照存金二。接 #506 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -283,7 +283,7 @@
     "GCA-002 所据旧本未明。早期陷本、髭与鬚的各书分名、土少木多末字、18793 重后若或者仍需复核。",
     "第36页「辅插长骨」与「骨插边庭」邻句同序，但改写者与删节层次未定。",
     "GCA-003 厄、危的底本关系及辛苦入正文时间未定。004 独起参照、孤刑释义和福堂量法未定。005 恐无儿与主劳碌的传变未定。",
-    "金形二岁疑三，天城二疑三，地阁七十与七十一、颂阁及图上七十末字待早印本。兼形试算不代替定根加推实人例证。",
+    "天城二疑三，地阁七十与七十一、颂阁及图上七十末字待早印本。尚缺能定起点是否计入的同例前后岁次。",
     "306 交爻图未见，307 古法与前页自命是否同形未定。江案步态叙事未得事前原件。16、101 天与夭、48 不忠和三九四九待早本。",
     "柳庄卷上实见血白如粉，少汗与少年异文、口诀所据本及贵贱反转层次未定。见 077、078、080。",
     "正面注三读所从、陈本命门本篇的篇及无砖的砖、244 交关与 125 太阳用名、枯骨和湿灰的取比范围待核。",
@@ -390,7 +390,8 @@
     "C12 第 221 页锐眦越及 232 外眦而外同大眼角相连，待独立早本。177 疑泪堂与 241 斜签沿旧录，未把图签差值当人体距离。",
     "260–262：S-221、206 两套排印实见，S-206b 与 282 图版及陈氏实际用本待核。卷九 198 右兰台、207 右廷尉并存。五幅网页图是否与原件共源待证。",
     "263–266：S-099、171 山根均未清晰分出外阳，S-558 歌与图文均有。18 组非原字直见，寿上次序需原版。论文 128 口径未定。",
-    "267–270：秦校本已见学堂在前，HY1392 原图仍缺。耳段近签的 3 与 10、火星天中先后、颂堂或颂阁、七十与七十一待独立早本。"
+    "267–270：秦校本已见学堂在前，HY1392 原图仍缺。耳段近签的 3 与 10、火星天中先后、颂堂或颂阁、七十与七十一待独立早本。",
+    "271–272：陈氏所据旧诀及署达摩依据未定。木火和水火有异，金三为条件反算，未见独立早刊校定金二。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -702,7 +703,9 @@
     "research/RESEARCH-NOTE-267-SHUIJING-ASSOCIATED-TERMS-AND-LOWER-ROW-COUNTEREXAMPLE.md",
     "research/RESEARCH-NOTE-268-SHENXIANG-AGE-CHART-PAIRS-AND-MARGINAL-GLOSS.md",
     "research/RESEARCH-NOTE-269-GONGDU-AGE-EAR-FOREHEAD-CHIN-CHART-VERSUS-THREE-LISTS.md",
-    "research/RESEARCH-NOTE-270-MAYI-44091-SONG-VARIANTS-AND-INDEPENDENT-ORDER-CHECK.md"
+    "research/RESEARCH-NOTE-270-MAYI-44091-SONG-VARIANTS-AND-INDEPENDENT-ORDER-CHECK.md",
+    "research/RESEARCH-NOTE-271-GONGDU-OLD-VERSE-WOOD-FIRE-OR-WATER-FIRE.md",
+    "research/RESEARCH-NOTE-272-GONGDU-MIXED-FORM-INVERSE-TEST-WITHOUT-SINGLE-VALUES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -730,7 +733,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "卷一至十三已首过。WP-002P 续核部位命名、流年图与起点异文。图示岁次、原文分组、术语和观察时间分开。未冻结，未启动正式教学图。",
+    "WP-002P": "卷一至十三已首过。WP-002P 续查陈氏自订数与旧诀关系，转入卷七既列未决条目。未冻结，未开始正式教学图。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
