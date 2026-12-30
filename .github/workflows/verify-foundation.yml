@@ -127,3 +127,6 @@ jobs:
 
       - name: Verify historical C24 witness coverage and source limits
         run: python research/verify_gongdu_c24_witness_coverage.py
+
+      - name: Check page references for the four naming cases
+        run: python research/verify_gongdu_c24_page_collations.py

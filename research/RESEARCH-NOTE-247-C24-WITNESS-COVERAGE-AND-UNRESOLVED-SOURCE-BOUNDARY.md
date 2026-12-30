@@ -24,3 +24,5 @@
 ## 三、停止重复访问
 
 本轮S-189 PDF截图/缩图、S-103第二册PDF、S-147原PDF未能取得目标图；未再次请求权限阻塞的S-001私有后卷。新研究内容为具体数字证据和覆盖审计，不是原件恢复。下一步应优先取得明确用本、具体异文和版本原图，而非增加同源转录或重复计数；对C12、C19、C22保留缺口，转入能够独立取证的原典分案。
+
+> 2026-12-30 续核　[248](RESEARCH-NOTE-248-GUOYIN-TWO-LIUZHUANG-PRINTS-AND-DEYIGE-PAGE.md) · [249](RESEARCH-NOTE-249-MINGZHU-CHAOHAI-EAR-GLOSS-AND-LIUZHUANG-PARALLEL.md) · [250](RESEARCH-NOTE-250-ZHONGGOUCHEN-EYE-SOCKET-AND-COMPLEXION-CONTEXTS.md) · [251](RESEARCH-NOTE-251-MINGFU-MOUTH-CORNER-AND-SHILUCANG-READINGS.md) 对四案补[页级校勘表](GONGDU-C24-PAGE-COLLATIONS-R1.csv)。回查记录列指向三表中相关问题，索引号不保证同一书或同一段。页码均从 1 起，NA09051 仅录网页行号。页表保留复核和反例，不累加到 48 条，不按行数推定版本或独立来源数量。

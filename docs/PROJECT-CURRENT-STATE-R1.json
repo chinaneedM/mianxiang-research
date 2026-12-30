@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "246–247 核秦校柳庄42702第149页入口提取双颧、识典NA09051双观及集成639得意歌国印气色语境；C17屏藩与部位、气色名分层。补印堂紫气、山根玉衡/月孛、监察官、准头/土星、承浆近口及百会/瞳子医籍旁证15条（8个C编号），此前缺专项记录的6条已补。三表48条覆盖24编号，仅检索索引覆盖，未锁定实际用本；C12/C19/C22等保留未证。目标原图未取，未重试私有后卷。244–245 CI #498成功。",
-    "next_work_package": "WP-002P：从覆盖索引转入实际用本、原页和引文的优先核查。\n1. 247的24编号仅表示已有专项记录，停止将扩展同名检索当成来源验证。优先核C17柳庄双颧/双观及得意歌原图、C19明珠完整引句、C12中勾陈、C22命符；若无独立材料，保留缺口，不重复同源索引。\n2. 继续原典分案，优先照胆经37/集成139、五行大义卷五、燕山初集及骨相图版可取得的真实原图；陈氏原件338页权限未解除不反复请求。整理证据等级和未决清单，WP-002P不冻结。"
+    "summary": "248–251 实核柳庄秦本 149 印一三一、大达 73 印六一皆为双颧，得意歌 80 幅另按赤黄分名。麻衣耳诗眉批有明珠朝海，足纹另见食祿萬鍾。铁关刀印二精舍光殿共释眼眶，印五人沖、微凸修正 023。公开排印本 237–238 跨页见命符声明。新增四案页表，不改 247 历史覆盖口径。前一轮 Actions #499 成功。",
+    "next_work_package": "WP-002P 继续分案核原页。\n1. 校照胆经物理 37 与集成 139 的人中、六府、七门，五行大义卷五刊本与现代校记对读。\n2. 追燕山初集和卷五骨相图版。C17 早本、C19 连续引文、C12/C22 旧名只在有新证时重开，勿重复请求私有原件或以同源索引增量。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "246–247 核秦校柳庄42702第149页入口提取双颧、识典NA09051双观及集成639得意歌国印气色语境；C17屏藩与部位、气色名分层。补印堂紫气、山根玉衡/月孛、监察官、准头/土星、承浆近口及百会/瞳子医籍旁证15条（8个C编号），此前缺专项记录的6条已补。三表48条覆盖24编号，仅检索索引覆盖，未锁定实际用本；C12/C19/C22等保留未证。目标原图未取，未重试私有后卷。244–245 CI #498成功。",
+  "last_completed_work_unit": "248–251 实核柳庄秦本 149 印一三一、大达 73 印六一皆为双颧，得意歌 80 幅另按赤黄分名。麻衣耳诗眉批有明珠朝海，足纹另见食祿萬鍾。铁关刀印二精舍光殿共释眼眶，印五人沖、微凸修正 023。公开排印本 237–238 跨页见命符声明。新增四案页表，不改 247 历史覆盖口径。前一轮 Actions #499 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -385,7 +385,7 @@
     "命宫的全局别名合并反例及天门分段/总称已入表；实际范围、同名异义及旧书所据本未定，后卷原件读取本轮失败。",
     "有限名单中无命中不等于古书无名；C19明珠旧注具耳珠及气色竞争释义，陈氏完整引句所据版本、C02及命符等出处仍待；旧扫描未重新取得。",
     "丹经十二楼喉义与陈氏额部层楼区分，实际所据丹经版本未定；中勾陈、命符完整前代部位名仍未取得独立见证。柳庄1925年原图证食禄二仓，不能直接定其为陈氏用本。",
-    "秦校柳庄42702第149页入口提取国印双颧与NA09051双观数字异读待图；得意歌另见气色名。247三表覆盖24条为检索记录覆盖，不等于24项旧书来源锁定。"
+    "秦本与大达本双颧已核，NA09051 双观待图。明珠八字连续出处、中勾陈及命符的前代完整部位名、陈氏实际用本未证。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -674,7 +674,11 @@
     "research/RESEARCH-NOTE-244-DANJING-TWELVE-STOREYS-AND-ASTRONOMICAL-NAME-CONTEXTS.md",
     "research/RESEARCH-NOTE-245-JINGSHE-GUANGDIAN-AND-SHILU-TWO-STOREHOUSES.md",
     "research/RESEARCH-NOTE-246-GUOYIN-TANGFU-REGION-AND-COMPLEXION-WITNESSES.md",
-    "research/RESEARCH-NOTE-247-C24-WITNESS-COVERAGE-AND-UNRESOLVED-SOURCE-BOUNDARY.md"
+    "research/RESEARCH-NOTE-247-C24-WITNESS-COVERAGE-AND-UNRESOLVED-SOURCE-BOUNDARY.md",
+    "research/RESEARCH-NOTE-248-GUOYIN-TWO-LIUZHUANG-PRINTS-AND-DEYIGE-PAGE.md",
+    "research/RESEARCH-NOTE-249-MINGZHU-CHAOHAI-EAR-GLOSS-AND-LIUZHUANG-PARALLEL.md",
+    "research/RESEARCH-NOTE-250-ZHONGGOUCHEN-EYE-SOCKET-AND-COMPLEXION-CONTEXTS.md",
+    "research/RESEARCH-NOTE-251-MINGFU-MOUTH-CORNER-AND-SHILUCANG-READINGS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -702,7 +706,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "进行中。246–247补专项名物证据与24编号覆盖索引；覆盖不等于来源复原，原图与实际用本仍未证。",
+    "WP-002P": "进行中。248–251 四案见页级表，保留前代命名和陈氏用本的界线。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
