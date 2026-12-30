@@ -56,8 +56,9 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "309–314 卷一四故事合查。阖闾与姬光同人，唐举与吴市吏不合。长沙反骨在演义跨回，夺柩需分奏表。补 1854 察盗原页，集文郤雍、武陵邵雍异。接 #516 成功。",
-    "next_work_package": "WP-002P 继续。先整合 248–314 分散证据，核对卷册研读入口及未决事项，避免从头重读。随后回到 GCA-001 山林，优先复核明本、卷首图与眉批实际字形，区分用辅角或边城定点、只是相邻与骨势路线三种情形。"
+    "summary": "315–318 及 248–314 问题导读。两明本十三部位图见战堂居间，前四种流年图山林签较边城偏外，公笃图在上。衡真迁移宫句、铁关刀边城起骨与水镜入山林三层分立。接 #517 成功。",
+    "next_work_package": "WP-002P 继续。卷二 32 的印堂骨方与明刊金城骨分对读，核第十一式、卷七与断贵捷法。分清印堂横骨、分指入发与边城起骨，补同名异义及原字。",
+    "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "309–314 卷一四故事合查。阖闾与姬光同人，唐举与吴市吏不合。长沙反骨在演义跨回，夺柩需分奏表。补 1854 察盗原页，集文郤雍、武陵邵雍异。接 #516 成功。",
+  "last_completed_work_unit": "315–318 及 248–314 问题导读。两明本十三部位图见战堂居间，前四种流年图山林签较边城偏外，公笃图在上。衡真迁移宫句、铁关刀边城起骨与水镜入山林三层分立。接 #517 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -173,7 +174,7 @@
     "秦本卷二的十四个目录主题已逐幅核 35–60。网本相項下的须文与日月角至地库分属秦本卷二和卷一。底版及次序变动环节未定。见 184。",
     "W 耳上高二寸许，M 處約耳上高二寸許，H 量词遮。数字本从字底本与縐、約演变未定。",
     "湖南省古籍智慧化服务平台已确认具备全省古籍书目检索和馆藏地查询能力，但尚未完成《神相鐵關刀》站内检索；1884年湖南图书馆本仍只有第三方目录线索。",
-    "北碚图书馆2026年古籍全文检索平台公告只说明首批9种、406卷、43,972叶；1894年恒及堂《神相鐵關刀》是否属于上线资源尚未确认。",
+    "北碚图书馆2026年古籍全文检索平台公告只说明首批9部、406册、43,972筒子叶；1894年恒及堂《神相鐵關刀》是否属于上线资源尚未确认。",
     "古典文库所称“殆知阁本”尚未落实到具体馆藏、刻年和原书影像；Ctext将底本标为Unknown，二者均不能直接作为独立清代版本。",
     "《神相全编》“边地山林皆欲丰广”及“额两边辅角骨起”提供邻近区域组合线索，但尚无原页证据证明其就是公笃所批评的某一种俗本。",
     "1587年图歌分组与流年图分别核见048，余下密字和不同图种的边界未定。",
@@ -400,7 +401,8 @@
     "297–300：缺陈氏所据麻衣底本，不能由今本异文倒推亲删或亲改处数。第 39 页四句的先出同文、专图与部位指向仍待核。",
     "301–304：南力、北力、河日和天门的初出版本未定。暗粉并无可用色值。道路与通衢委巷不能据注并作同一位置。",
     "305–308：缺司马见耳、郭子仪容拳所据早本。包拯之坚与铁色不合并。剑眉的毛向、眉势与骨棱分开。",
-    "309–314：吴世系与相者姓名错位已见于武陵。缺所据早刊，不能认定错讹起点。魏延“狼项豺声、上大下小”的明确来源未定。郤雍与絺疵保留跨版人名字形。"
+    "309–314：吴世系与相者姓名错位已见于武陵。缺所据早刊，不能认定错讹起点。魏延“狼项豺声、上大下小”的明确来源未定。郤雍与絺疵保留跨版人名字形。",
+    "315–318：图签次序不证明取位步骤。北碚馆入口已核，平台证书错误，未见恒及堂原页。水镜金城骨所从何处仍待同书明文。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -756,7 +758,11 @@
     "research/RESEARCH-NOTE-311-WEI-YAN-CHANGSHA-CHAPTER-JOIN-AND-POSTHUMOUS-PLAN.md",
     "research/RESEARCH-NOTE-312-NINE-REBELLION-BONE-WOLF-TURN-AND-BACK-OF-HEAD.md",
     "research/RESEARCH-NOTE-313-XI-YONG-SHAO-YONG-AND-THE-THREE-COLOURS.md",
-    "research/RESEARCH-NOTE-314-WHAT-FOUR-STORIES-IN-THE-OPENING-CAN-ESTABLISH.md"
+    "research/RESEARCH-NOTE-314-WHAT-FOUR-STORIES-IN-THE-OPENING-CAN-ESTABLISH.md",
+    "research/RESEARCH-NOTE-315-SHANLIN-TWO-MING-CHARTS-AND-THE-MIDDLE-ROW.md",
+    "research/RESEARCH-NOTE-316-SHANLIN-AGE-CHART-LABEL-COMPARISON.md",
+    "research/RESEARCH-NOTE-317-HENGZHEN-SHANLIN-HAIRLINE-PALACE-AND-CROSSING-BONE.md",
+    "research/RESEARCH-NOTE-318-JINCHENG-BIANCHENG-SHANLIN-AND-WATER-MIRROR.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -784,7 +790,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "修订审计 GCA-040 至 045 已登记。卷一《相法有益引证》四个故事有平行材料，没有独立的事前判断记录。未冻结。",
+    "WP-002P": "GCA-001 五图已复核。文献未给出陈氏所批两说的可靠本名。卷一至十三仍为首轮，未冻结。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

@@ -175,3 +175,6 @@ jobs:
 
       - name: Join Shishi terms to the two HY1392 indexes
         run: python -B research/verify_shishifu_region_locators.py
+
+      - name: Check five age charts and reproduce the label comparison
+        run: python -B research/verify_shanlin_age_layout.py

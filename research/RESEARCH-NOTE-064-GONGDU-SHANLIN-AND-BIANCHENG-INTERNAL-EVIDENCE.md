@@ -92,3 +92,5 @@
 | 作者在不同章节使用了不同图式、层次或前后不尽一致 | 228 页、254 页对天门取段不同。迁移和全段天门各有不同下限。现件为后出排本，文字和图像的编辑来源未明 | 不能以「不同层次」一句话免除矛盾。若早期本缺图、改图或改句，应分别重判 |
 
 **审计结论。** 「书内有上下关系」已能确定。「为何反对旧说」未定。「他批评的是哪一种实物」仍未定。寻找新见证时分开登记明确释位、相对高低、同域并列、骨势经过和图上字签。只有前两项并有可靠传本关系，才可能进一步收窄所批对象。此处不涉及相法效验。
+
+> 2026-12-30 续核　已把此处图签框与四张旧流年图[并列复算](RESEARCH-NOTE-316-SHANLIN-AGE-CHART-LABEL-COMPARISON.md)，另见[迁移宫](RESEARCH-NOTE-317-HENGZHEN-SHANLIN-HAIRLINE-PALACE-AND-CROSSING-BONE.md)及[骨名与起势](RESEARCH-NOTE-318-JINCHENG-BIANCHENG-SHANLIN-AND-WATER-MIRROR.md)。

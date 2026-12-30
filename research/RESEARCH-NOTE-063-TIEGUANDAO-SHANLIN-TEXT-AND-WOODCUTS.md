@@ -57,3 +57,5 @@ M 5 的「旁」仍指驿马。M 6 的题签给不出「山林在边城上」的
 本次得到「處約」一组实际影像，未确证其为清刻。优先找能把书坊或刊年、两侧图和本篇首栏放在同一册内核对的实物。
 
 2026-12-29 续校　[卷二的十四题实页与天庭之后的断点](RESEARCH-NOTE-184-TIEGUANDAO-FOURTEEN-HEADINGS-AND-THE-BREAK-AT-TIANTING.md)。秦本相头在卷二 49–50，卷一位置说明与头部起势不同。
+
+> 2026-12-30 续核　物 62 末至 63 印三，边城、山林两处各说起骨的名目。见[318](RESEARCH-NOTE-318-JINCHENG-BIANCHENG-SHANLIN-AND-WATER-MIRROR.md)。

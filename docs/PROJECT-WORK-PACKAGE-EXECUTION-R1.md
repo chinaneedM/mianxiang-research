@@ -32,13 +32,15 @@
 
 ## 五、当前工作包序列
 
+[《公笃相法》问题导读 248–314](../research/GONGDU-READING-GUIDE-248-314-R1.md)覆盖版本、原句、图签、算例与人物例证，按问题跳读。
+
 ### 2026-12-30 恢复入口 · WP-002P
 
-[309 吴王四子](../research/RESEARCH-NOTE-309-WU-FOUR-SONS-HELU-GUANG-AND-QINGJI.md) · [310 唐举与伍员](../research/RESEARCH-NOTE-310-TANG-JU-WU-ZIXU-SUN-WU-AND-THE-VERB-SHI.md) · [311 魏延两端](../research/RESEARCH-NOTE-311-WEI-YAN-CHANGSHA-CHAPTER-JOIN-AND-POSTHUMOUS-PLAN.md) · [312 项顾与反骨](../research/RESEARCH-NOTE-312-NINE-REBELLION-BONE-WOLF-TURN-AND-BACK-OF-HEAD.md) · [313 郤雍异字](../research/RESEARCH-NOTE-313-XI-YONG-SHAO-YONG-AND-THE-THREE-COLOURS.md) · [314 四案合查](../research/RESEARCH-NOTE-314-WHAT-FOUR-STORIES-IN-THE-OPENING-CAN-ESTABLISH.md)。
+[315 两图中间项](../research/RESEARCH-NOTE-315-SHANLIN-TWO-MING-CHARTS-AND-THE-MIDDLE-ROW.md) · [316 五图对照](../research/RESEARCH-NOTE-316-SHANLIN-AGE-CHART-LABEL-COMPARISON.md) · [317 山林髮际](../research/RESEARCH-NOTE-317-HENGZHEN-SHANLIN-HAIRLINE-PALACE-AND-CROSSING-BONE.md) · [318 边城有骨起](../research/RESEARCH-NOTE-318-JINCHENG-BIANCHENG-SHANLIN-AND-WATER-MIRROR.md)。
 
-309–314 卷一四故事合查。阖闾与姬光同人，唐举与吴市吏不合。长沙反骨在演义跨回，夺柩需分奏表。补 1854 察盗原页，集文郤雍、武陵邵雍异。接 #516 成功。
+315–318 及 248–314 问题导读。两明本十三部位图见战堂居间，前四种流年图山林签较边城偏外，公笃图在上。衡真迁移宫句、铁关刀边城起骨与水镜入山林三层分立。接 #517 成功。
 
-WP-002P 继续。先整合 248–314 分散证据，核对卷册研读入口及未决事项，避免从头重读。随后回到 GCA-001 山林，优先复核明本、卷首图与眉批实际字形，区分用辅角或边城定点、只是相邻与骨势路线三种情形。
+WP-002P 继续。卷二 32 的印堂骨方与明刊金城骨分对读，核第十一式、卷七与断贵捷法。分清印堂横骨、分指入发与边城起骨，补同名异义及原字。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
