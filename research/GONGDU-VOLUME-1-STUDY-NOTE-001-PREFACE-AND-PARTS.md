@@ -145,3 +145,5 @@ PDF 第9—10页列出一系列部位定位规则，包括：
 - 对五官、四渎、十二宫与其他版本进行异文对照；
 - 继续研读卷一后续男女格局、痣相和身相部分，重点记录时代性判断；
 - 进入卷三测量分数和卷五骨相图说时，再与本卷的部位定位体系交叉核验。
+
+> 2026-12-30 续核　郭子仪的封号、李白故事和口形各见不同记录。见[306](RESEARCH-NOTE-306-GUO-ZIYI-MOUTH-NARRATIVE-TITLE-AND-BIOGRAPHY.md)，另参[073 江忠源](RESEARCH-NOTE-073-OBSERVATION-EVENT-AND-RECALL.md)。

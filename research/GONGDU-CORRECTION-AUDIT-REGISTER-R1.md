@@ -3,6 +3,8 @@
 日期：2026-12-27
 2026-12-28 状态　GCA-001 所批两说未定。GCA-002 见第五节，「重」有直接旧注，陈氏「陷」列为拟改。GCA-003 至 005 见第六至八节。第九、十节分记拟改与无说明的异文。第十一至十四节续校卷二 37–38。
 
+2026-12-30 续录　GCA-040 至 045 见末六节。以下新增条目采用 S-194 公开排印的物理页。详证、页图入口及反例均在所链札记。与 S-001 的文件身份分开。
+
 ## 一、审计总原则
 
 《公笃相法》中陈公笃对旧相书的批评、考正和自订规则均视为待审查主张。必须找到被批评文献的具体版本、原文和图版；不能仅凭作者转述、现代网络转录或后世通行说法定案。
@@ -737,3 +739,27 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 四十三、案例 GCA-039｜燕山集等五名与气化之评
 
 [四份书单与石楷木形四分](RESEARCH-NOTE-187-YANSHANJI-AND-FOUR-OTHER-TITLES-IN-GONGDU.md)。T 9 的四书不含燕山集，300 与 337 的五名两项交换，218 只见其中两名。H 燕山集有五卷旧目，石书与陈氏所见本仍须核对。L 木形之下的春夏秋冬与水形之下清浊动静并列，分类的四季不能直接改作观测的四季。C 周目明言生克、气色，可质疑从未涉及的宽解。是否兼有形令、令色两次分断，尚须正文。E 无。
+
+## 四十四、案例 GCA-040｜体厚、奇特和分置两处的八字
+
+[增改逐项](RESEARCH-NOTE-298-SHISHIFU-ADDITIONS-EMENDATIONS-AND-RETAINED-DOUBTS.md)。T 26 批说下八字，旧文和流、浊两处回指支持各四字。H 形殊与奇特差异另记，不知是否同时所改。L 肉流与内浊的观察标准未定。C 新条件恰分别排除一种似是而非的情形。E 未验。
+
+## 四十五、案例 GCA-041｜福堂疑印堂与两处更正
+
+[27–29 页对校](RESEARCH-NOTE-298-SHISHIFU-ADDITIONS-EMENDATIONS-AND-RETAINED-DOUBTS.md)。T 福堂为正文保留的疑字。29 所称两项更正，与秦校本可见的一处末二字差异应分记。H 陈氏底本未得。L 两处疑名不合并。C 评语项数不能推出改字处数。E 无独立记录。
+
+## 四十六、案例 GCA-042｜三阳三阴四句新增
+
+[明本四句](RESEARCH-NOTE-299-THREE-YANG-FOUR-CLAUSES-IN-MING-AND-GONGDU.md)、[三套参照](RESEARCH-NOTE-300-THREE-YANG-THREE-YIN-LOCATION-AND-COLOUR-SCOPE.md)、[数字重录](RESEARCH-NOTE-297-SHISHIFU-WEB-TITLES-AND-ORDERED-REPLAY.md)。T 39 自称新增。H 1587 与 1602 同位均有四句，色词与必、此有别。尚未取得陈氏之前全同的十六字。L 旧注两眼下左右与陈氏运限、气色区分。C 同书其他篇在同一部位也可见两组颜色。E 作者自述不能作为独立验证。
+
+## 四十七、案例 GCA-043｜妻妾之说以何门为定论
+
+[38–39 跨页](RESEARCH-NOTE-302-TIANMEN-JIANMEN-AND-THE-LOCATION-OF-A-COMMENT.md)。T 天门见本联与前后批，不能直接校删。H 旧赋有奸门。L 旧歌两门不同签，陈氏另分驿马中段与眼部。C 在外忧家只是试解，末句定奸门。E 未验。
+
+## 四十八、案例 GCA-044｜水厄、丧身与倒死路旁
+
+[旧注口眶](RESEARCH-NOTE-303-LIUPO-YOUHUN-GLOSS-MOUTH-EYE-AND-DARK-POWDER.md)、[道路宫室与承浆](RESEARCH-NOTE-304-ROADS-PALACE-EAR-AND-CHENGJIANG-IN-TWO-LAYERS.md)。T 39 保留丧身、倒死，批语两次否定。H 旧注有眶与瞳之别。L 委巷、通衢与道路分行，宫室在旁不等于法令。C 转称他人、另加季节、改变纹向均改变了命题。E 嘉定经历一则无分母。
+
+## 四十九、案例 GCA-045｜河目海口、铁面剑眉释义及四人
+
+[河目](RESEARCH-NOTE-305-SIMAYI-SEEING-EARS-WOLF-TURN-AND-HEMU.md)、[海口](RESEARCH-NOTE-306-GUO-ZIYI-MOUTH-NARRATIVE-TITLE-AND-BIOGRAPHY.md)、[铁面](RESEARCH-NOTE-307-TIE-MIAN-QI-MIAN-BAO-ZHENG-AND-THE-CENSOR.md)、[剑眉](RESEARCH-NOTE-308-SWORD-BROW-BONE-HAIR-POSE-AND-YUE-FEI.md)。T 26 释长、阔、坚、长而上竖。H 旧注另重光而不露、方正、黑似铁色、骨如剑脊。四人事迹与相应形貌未获成套史证。L 眉形、骨棱与表情分记。C 61 所录漆面与其下铁面仍有层差。E 事后举名人不构成验证。

@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[301 三种异字](../research/RESEARCH-NOTE-301-NANLI-BEILI-HEMU-READINGS-AND-SAME-PAGE-CONTROLS.md) · [302 两门](../research/RESEARCH-NOTE-302-TIANMEN-JIANMEN-AND-THE-LOCATION-OF-A-COMMENT.md) · [303 口与眶](../research/RESEARCH-NOTE-303-LIUPO-YOUHUN-GLOSS-MOUTH-EYE-AND-DARK-POWDER.md) · [304 道路宫室](../research/RESEARCH-NOTE-304-ROADS-PALACE-EAR-AND-CHENGJIANG-IN-TWO-LAYERS.md)。
+[305 司马见耳](../research/RESEARCH-NOTE-305-SIMAYI-SEEING-EARS-WOLF-TURN-AND-HEMU.md) · [306 郭氏容拳](../research/RESEARCH-NOTE-306-GUO-ZIYI-MOUTH-NARRATIVE-TITLE-AND-BIOGRAPHY.md) · [307 包拯铁面](../research/RESEARCH-NOTE-307-TIE-MIAN-QI-MIAN-BAO-ZHENG-AND-THE-CENSOR.md) · [308 岳飞剑眉](../research/RESEARCH-NOTE-308-SWORD-BROW-BONE-HAIR-POSE-AND-YUE-FEI.md)。
 
-301–304 南力、北力疑方，河日疑目，55 行末河次行日复见。天门与奸门分释。口、眶先见旧注，39 批语否定丧身。复核 14 个图签，委巷通衢与道路分行。接 #514 成功。
+305–308 四人举例已核传记、相书、观画与小说用语。卷一汾阳侯与传记郡王异。剑眉旧注说棱骨，26、126 强调眉势。增补审计台账 GCA-040 至 045。接 #515 成功。
 
-WP-002P 转入 26 河目、海口、铁面、剑眉四例。
-1. 合读 26、55、118 司马宣王见耳，核晋书、蜀书与相书。郭子仪口能容拳核唐传，防同族串名。
-2. 核包拯与岳飞两例的形容、品评、事迹和后世用典。只检传记原文与语境，不拿画像复原或以功业证形貌。
+WP-002P 回到卷一 5–6《相法有益引证》。
+1. 核吴王四子的世系、阖闾与公子光是否重列、庆忌与王僚亲属说法、唐举荐伍员与孙武的时代和来源。
+2. 对读魏延本传、裴注、演义长沙与五丈原两端叙事，辨脑后骨、狼项豺声。合查 306、073，归纳四故事各自能证明的范围。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

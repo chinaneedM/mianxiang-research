@@ -200,3 +200,5 @@
 2026-12-29 续校 [123](RESEARCH-NOTE-123-GONGDU-CHAPTER-GAP-CHENGJIANG-AND-RIJIAO.md)。S-001 第 193 页以廿五承浆收，194 入卷九。S-187 的第七章另列廿四承浆，篇末又见评论。194 两处口角与 209 日角纹、月角纹对读，保留口字并提出疑日。
 
 2026-12-29 续校　[四取二，31 处列项核验](RESEARCH-NOTE-141-SIX-PAIRS-IN-THREE-VOLUMES-AND-THE-MISSING-PAIR.md)。卷九第 200 页红题为《变通秘法》，第 203 页《卧相说》。第 204 页是文卧、武卧。卷十「得二」段五组，未列气色与声音。卷十二第三法第七、八条该对取合值，不能据此补卷十。
+
+> 2026-12-30 续核　207 火焰纹“有之”的指代、岳飞所配剑眉凤目与图像解释边界见[308](RESEARCH-NOTE-308-SWORD-BROW-BONE-HAIR-POSE-AND-YUE-FEI.md)。
