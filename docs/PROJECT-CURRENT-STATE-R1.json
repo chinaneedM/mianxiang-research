@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "347–354。卷五五花、双龙、连环背与针形按定位条件比较。GCA-049 内相更正查至《衡真》问答及程林钞辑。辨淳于髡设问。气色、声音不能把合称归类下推各字，时代取用不能由同一组固定分数严格表示。接 #524 成功。",
-    "next_work_package": "WP-002P 继续。查 67–68 达摩三疑字数、句序及身神，63、65–66 红紫与眉肩，102 柳庄下视下脱。逐项对旧刊，区分陈氏断言与传本实见。",
+    "summary": "355–359。核京都文兴堂光绪壬午款影印件，回溯梁文与佐藤所指。山林对照图增至六件。GCA-050–052 审红紫、眉肩、下视下脱，纠 159 漏垂和栏次。接 #525 成功。",
+    "next_work_package": "WP-002P 继续。以 69 五组字数反查 53–71 和 282，核对文兴堂与秦校的三脱、三疑、六役及《水镜集》散引。接查 318 批评古人原文之义。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "347–354。卷五五花、双龙、连环背与针形按定位条件比较。GCA-049 内相更正查至《衡真》问答及程林钞辑。辨淳于髡设问。气色、声音不能把合称归类下推各字，时代取用不能由同一组固定分数严格表示。接 #524 成功。",
+  "last_completed_work_unit": "355–359。核京都文兴堂光绪壬午款影印件，回溯梁文与佐藤所指。山林对照图增至六件。GCA-050–052 审红紫、眉肩、下视下脱，纠 159 漏垂和栏次。接 #525 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -409,7 +409,8 @@
     "333–335：张子美所相之人有名位句法支持，未核身份。吴本天柱与脑后仍待断句，玉经骨不据以改明本。",
     "336–340：《衡真》合计可得 33，所核《月波》两本均为 18。引文边界、旧图来源和同名异形仍待考。",
     "341–346：连璧是否专指横生，三寸与三才先后，露字后秉与初摘乘及第 21、30 式重合时的取舍，均缺直接分题证据。",
-    "347–354：古人皆以所指范围、先后天归类依何标准切换、用尤多是常法加权还是取用频次，未见明释。"
+    "347–354：古人皆以所指范围、先后天归类依何标准切换、用尤多是常法加权还是取用频次，未见明释。",
+    "355–359：两条 1882 馆藏记录与文兴堂版印关系待图。超迁短句、右肩高与下脱还缺旧刊同位证据。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -805,7 +806,12 @@
     "research/RESEARCH-NOTE-351-CHENG-YU-ZHONG-YOU-ZHU-NEI-AND-WHO-SPOKE.md",
     "research/RESEARCH-NOTE-352-NEIXIANG-WAIXIANG-THREE-LEVELS-OF-READING-AND-SEVEN-PASSAGES.md",
     "research/RESEARCH-NOTE-353-QI-SE-SHENG-YIN-WHOLE-AND-PART-BEFORE-AND-AFTER.md",
-    "research/RESEARCH-NOTE-354-TIANDAO-FIVE-PERIODS-AND-TWO-WEIGHT-SCHEMES.md"
+    "research/RESEARCH-NOTE-354-TIANDAO-FIVE-PERIODS-AND-TWO-WEIGHT-SCHEMES.md",
+    "research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md",
+    "research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md",
+    "research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md",
+    "research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md",
+    "research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -833,7 +839,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "骨名与内外分类审计至 GCA-049，复算《天道》分时代文字与测量表的适用限制。未冻结。",
+    "WP-002P": "文兴堂与秦校本已进入具体句读和取点比较，GCA-052。未冻结。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

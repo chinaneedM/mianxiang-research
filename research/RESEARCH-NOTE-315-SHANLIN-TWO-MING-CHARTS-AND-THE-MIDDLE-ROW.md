@@ -29,3 +29,5 @@ S-097 哈佛燕京 T1745 0903，第一册[物理 4 左](https://upload.wikimedia
 若“之侧”指本行紧邻外一格，现见十三部位图在该格给的是邊地。若只指向外的一带，流年图的山林确在辅角外，但中隔边城。后一解释允许很多不同的图都满足，不能凭它锁定被批的一版。有关“之上”另用同种流年图比对。
 
 > 2026-12-30 续核　同本[物 16 左](<https://upload.wikimedia.org/wikipedia/commons/0/0d/NCL-06591_新刊校正增釋合併麻衣先生人相編.pdf#page=16>)天庭行歌见“上墓四殺戰堂連”，可供辨“四□”。图签下字下部有点，暂不以歌改图。流年图另见[316](RESEARCH-NOTE-316-SHANLIN-AGE-CHART-LABEL-COMPARISON.md)。
+
+> 2026-12-30 续核　光绪壬午京都文兴堂本两图并列在 424 册物 2 下，卷端有歌。见[356](RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md)。

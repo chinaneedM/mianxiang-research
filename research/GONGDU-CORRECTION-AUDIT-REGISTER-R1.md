@@ -807,3 +807,15 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 - L　[《大学》《孟子》《日知录》](RESEARCH-NOTE-351-CHENG-YU-ZHONG-YOU-ZHU-NEI-AND-WHO-SPOKE.md)有三种近句。“有诸内必形诸外”是淳于髡设问中的理由。引语不足以给四项分组提供原典。
 - C　陈氏自定分法多见，但“古人皆以”未定范围。[合称与分说](RESEARCH-NOTE-353-QI-SE-SHENG-YIN-WHOLE-AND-PART-BEFORE-AND-AFTER.md)、“盛世偏重”与[五条用神](RESEARCH-NOTE-354-TIANDAO-FIVE-PERIODS-AND-TWO-WEIGHT-SCHEMES.md)各有条件，禁作全书单值替换。
 - E　可见表现、能否可靠识别、识别后能否推知其他事情分开。未检验后两项。
+
+## 五十四、案例 GCA-050｜陈氏疑紫误红与旧文超迁的条件
+
+[357](RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md)。T 陈 63 初疑、66 总结。H [文兴堂](RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md)39 下、秦校 135 同见红。L 两本都把白与不白同迁、超迁相对，陈本较短。C 改一色不能还原整条，未获所据短本。E 无。
+
+## 五十五、案例 GCA-051｜右眉高是否右肩高
+
+[358](RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md)。T 陈 65、66。H 文兴堂 40 上、秦校 137 同位有眉，后文另见肩。L 铁关刀 85 亦写左右眉，另有左奸、左眉异文。C 夫与失有直接对校，肩代眉暂只见陈说。E 无。
+
+## 五十六、案例 GCA-052｜眼忽下视与下脱
+
+[359](RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。T 陈 102 先说下视，再疑下脱。H 两光绪刊作眼垂下视，秦校、大达作眼睡下视。L 122 有反下，257 神脱举上视与下视。C 差别在眼字后，尚未找到下脱同位字证。已订正 159 漏垂和栏次。E 无。
