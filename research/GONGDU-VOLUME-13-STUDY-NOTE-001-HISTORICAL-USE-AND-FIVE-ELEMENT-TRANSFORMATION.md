@@ -232,6 +232,8 @@
 
 306 首「上列之图式」所指未在相接处找到。307 第四条又称「纹成交爻」为古法的一部分，是否相同组合仍待图证。「询之亦不谬」不含逐项回答、事件日期或复访记录，见[073 两则叙事](../research/RESEARCH-NOTE-073-OBSERVATION-EVENT-AND-RECALL.md)。
 
+2026-12-30 续核　[同书六页用词](RESEARCH-NOTE-285-GONGDU-JIAOYAO-LOCATIONS-AND-THE-MISSING-PATTERN.md)和[四种旧书对照](RESEARCH-NOTE-286-FISHTAIL-RULES-IN-LIUZHUANG-SHUIJING-AND-HENGZHEN.md)。117、207、306、307 下反所配文字及数目不一。余名之可就图式读，具体交法仍缺图。
+
 若按近现代常见纪年，丙子可能对应1936年；这晚于自序所署民国十一年（1922年）。因此需要核查本 PDF 是否包含作者后期补写、后人增补或不同年代材料拼合。不能仅凭自序日期就认定全书内容均写于1922年。
 
 ### 补遗第四：二十条相反案例

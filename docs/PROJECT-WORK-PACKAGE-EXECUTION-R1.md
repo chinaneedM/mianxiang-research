@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[280 金锁赋与陈批](../research/RESEARCH-NOTE-280-GONGDU-JINSUO-QUATRAINS-AND-SPEAKER.md) · [281 多学与多男](../research/RESEARCH-NOTE-281-GONGDU-BROW-LEARNING-AND-SONS.md) · [282 四数旧说](../research/RESEARCH-NOTE-282-GONGDU-FOUR-NUMBERS-AND-THEIR-CONTEXTS.md) · [283 管辂卒年](../research/RESEARCH-NOTE-283-GUAN-LU-AGES-AND-NARRATIVE-CONFLICT.md) · [284 颜渊异说](../research/RESEARCH-NOTE-284-YAN-HUI-AGES-IN-TEXT-AND-COMMENTARY.md)。
+[285 交爻六页](../research/RESEARCH-NOTE-285-GONGDU-JIAOYAO-LOCATIONS-AND-THE-MISSING-PATTERN.md) · [286 鱼尾旧说](../research/RESEARCH-NOTE-286-FISHTAIL-RULES-IN-LIUZHUANG-SHUIJING-AND-HENGZHEN.md) · [287 天夭字头](../research/RESEARCH-NOTE-287-TIAN-YAO-READINGS-WITH-INTERNAL-TYPE-CONTROLS.md) · [288 两幅痣图书影](../research/RESEARCH-NOTE-288-GONGDU-MOLE-DIAGRAMS-IN-MANUSCRIPT-AND-VERTICAL-PRINT.md)。
 
-280–284 两部明刻等对校金锁赋，学与男留异。四九释三十六有夹注，山根四九、法令七七相邻，六七厄年待证。79 管辂卒三十六与本传和裴注冲突，颜渊三十二有古注与异说。接 #509 成功。
+285–288 鱼尾分项见旧说，题名、图形及婚配数分开。公开排本 16、101 读夭，18 两天留天。另见抄件身痣图和竖排印件面痣、身痣图，未见两件年款。接 #510 成功。
 
-WP-002P 续查补遗交爻与图证。
-1. 另核 306–307 章界、“自命”和“古法”各指何物。核同书正文、其他数字本及前代鱼尾纹图说，区别原图未见、转录失图、仅有文字描述。
-2. 复查 16、101 天与夭及局部条目的实字依据。保留底本、题名、图像与拟校分层。
+WP-002P 续核自序与正文的成文时段。
+1. 从自序、嘉定水厄、三地改省、丙子之春、第三集内指及相法大观，分开叙事年、事件年、可判断的文字下限和印本年。
+2. 对读当时记录、历表与可查同名书目。不得以一处年代推出全书或该图印行年。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

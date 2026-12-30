@@ -28,7 +28,7 @@
 
 ## 二、江西某君鱼尾纹一例
 
-卷十三 306《补遗第三》。标题下排「上列之图式为鱼尾交爻纹。乃余名之也。」下文另有「何有交爻纹于当中」「何以再交爻」。原页上、下两交叉可辨。原台账三处「交艾」校作「交爻」。[劝学网转录](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html)亦读爻，只校字，不计独立年代。
+卷十三 306《补遗第三》。标题下排「上列之图式为鱼尾交爻纹。乃余名之也。」下文另有「何有交爻纹于当中」「何以再交爻」。原页所说上、下两交叉是「爻」字内的两组交笔，指的是字形。此处未见纹路插图。原台账三处「交艾」校作「交爻」。[劝学网转录](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html)亦读爻，只校字，不计独立年代。
 
 | 时序或字段 | 实际能读到的 | 不能补出的内容 |
 |---|---|---|
@@ -51,3 +51,5 @@
 以上仅覆盖列出的段落，不据此断言全书从无重复观察。下一步把首次可见、相对平日的变化和同次远近对照分别编码。
 
 2026-12-29 续核 [124 成绩、分母与反例](RESEARCH-NOTE-124-GONGDU-CLAIMS-OF-SUCCESS-DENOMINATORS-AND-EXCEPTIONS.md)。301 两次「十分成绩」均附条件。卷八、十三两组色名逐项合并，按原写法计 25，先归并惨与枯得 24，再试合燥与躁得 23。后两数均需说明归并条件。
+
+> 2026-12-30 续核　全书另核到眼下、三阳、眉及鱼尾，六页八处见[285](RESEARCH-NOTE-285-GONGDU-JIAOYAO-LOCATIONS-AND-THE-MISSING-PATTERN.md)，旧书逐项对照见[286](RESEARCH-NOTE-286-FISHTAIL-RULES-IN-LIUZHUANG-SHUIJING-AND-HENGZHEN.md)。
