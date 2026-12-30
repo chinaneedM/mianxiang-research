@@ -27,3 +27,5 @@ S-095、097 同页下一大句都有“限數”可对左旁。S-146 本条“�
 ## 三、回到《公笃相法》卷二
 
 [公开件第 32 页](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=32>)上句同有山林，后句换成“印堂骨方。必登将相”。上句相同使这处可以按位置对齐。这里同时换了名词、形态字和判断字，且浅色批语把金城骨说成印堂横骨。与七件的下一句比较，宜记录为整句异文。不能说陈氏只改动了一个字。也未见这条旁边有陈氏明说自己改动该句的说明。作者在[篇尾的通说](RESEARCH-NOTE-289-SHISHIFU-REVISION-TWO-TITLES-AND-DATED-PREFACE.md)不等于逐句承认。
+
+> 2026-12-30 续核　同七件另核入脑、入海，分组不完全相同。见[327](RESEARCH-NOTE-327-JUAO-NAO-HAI-AND-DRAGON-BONE-IN-SEVEN-WITNESSES.md)。

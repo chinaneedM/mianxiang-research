@@ -25,3 +25,5 @@ S-099 [物 85 印四七](https://upload.wikimedia.org/wikipedia/commons/2/22/NLC
 - S-099 [物 239 印一五](https://upload.wikimedia.org/wikipedia/commons/2/22/NLC416-13jh001662-59167_神相全編.pdf#page=239)小字实作“若負骨”，后面仍可读“自印堂聳入於腦”。有、負另校，不据常理把所印的負抹掉。
 
 因此“天柱与伏犀分段命名”和“从印堂起就可称伏犀”两种叙述在各件中均可并存。即使先把後读成從，篇间差别仍在。可能一篇细分、一篇合称，也可能使用不同说法。现存句子不足以裁定哪一种。若只画一段印堂至顶的线，明本《相骨》、赋注及陈氏第二十六式会给出不同名称，图例至少要有篇名。
+
+> 2026-12-30 续核　《集成》物 53 同有若負骨，参[327](RESEARCH-NOTE-327-JUAO-NAO-HAI-AND-DRAGON-BONE-IN-SEVEN-WITNESSES.md)。水镜的鼻乃天柱福星见[328](RESEARCH-NOTE-328-LONGGU-RIYUEJIAO-AND-FUXI-IN-THREE-CONTEXTS.md)。

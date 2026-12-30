@@ -56,6 +56,12 @@
 
 [金城骨五种说法](RESEARCH-NOTE-321-JINCHENG-AND-JIANGJUN-NAMES-IN-TWO-SECTIONS.md)须按篇目取用。上表 11 只摘要陈氏横向形态，另有[印骨堂原字及将军骨别称](RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md)。同册 8 的“双龙将军骨”与这一简称不能径合。
 
+## 容易合并过度的几个词
+
+- [巨鳌](RESEARCH-NOTE-327-JUAO-NAO-HAI-AND-DRAGON-BONE-IN-SEVEN-WITNESSES.md)在陈氏第二式特别说椭圆，但 57 与 197 要另看上下句。旧赋也有入海。
+- [龙骨与日月角](RESEARCH-NOTE-328-LONGGU-RIYUEJIAO-AND-FUXI-IN-THREE-CONTEXTS.md)另参[龙角如双柱](RESEARCH-NOTE-332-LONGJIAO-SHUANGZHU-AND-YULOU-THREE-VERSE-PAIRS.md)，前者是释名，后者是比喻。日角、月角、龙角、龙骨各自保留。
+- [印堂起的五柱骨](RESEARCH-NOTE-329-JINSHEN-JINCHENG-AND-THE-FIVE-PILLARS-OF-THE-FOREHEAD.md)先按具体段落分别索引金神与金城。史文[五柱或玉柱](RESEARCH-NOTE-330-SUI-WENDI-WUZHU-YUZHU-AND-THE-BEISHI-COLLATION.md)不能代补相书部位。脑户条的断句未定。
+
 ## 使用说明
 
 1. “位置／形态”是作者描述的现代化摘要，不是现代解剖定位结论。

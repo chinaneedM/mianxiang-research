@@ -834,6 +834,8 @@
 
 2026-12-30 续核　物 37《相骨》後天庭，238 伏犀贯顶注若有骨。见 326。
 
+2026-12-30 续核　物 39 论额五柱，94 龙角如双柱及眉批，96 金神与五柱，97 脑户。238、253 伏犀与龙骨。见 327–329、332。
+
 ## S-080｜《麻衣相法》版本与传播（2021年学术研究）
 
 - 来源：佐藤实，《『麻衣相法』について》，2021，《人間生活文化研究》31，461—470页；论文标注非同行评审。
@@ -1024,6 +1026,8 @@
 
 2026-12-30 续核　上册物 21 右下，限登与下一句限数同形。见 319。
 
+2026-12-30 续核　上 26、下 12 依 062 索引，未补新图。见 327。
+
 ## S-096｜识典古籍《新刊图相麻衣相法》数字转录
 
 - 上卷：https://www.shidianguji.com/zh/book/NGJ89241199903149974518/chapter/1mk415hvk47qr
@@ -1034,6 +1038,8 @@
 - 用途：建立逐页校勘的关键词索引，回到 NLC-CN 18793 原扫描核字。
 - 证据等级：V4数字文本见证。
 - 上下册重点句已回图，夹注有检索文本未显示的定位语。按 S-095 登记，未检出不能作全文不存在的证明。
+
+2026-12-30 续核　检视下卷行 171 巨鰲入腦，见 327。
 
 ## S-097｜哈佛燕京图书馆藏1602年刘氏明德堂刊《新刊京本风鉴相法人相编》
 
@@ -1061,6 +1067,8 @@
 2026-12-30 续核　第一册 4 左倾向〔輔〕角，图签存疑。5 右流年三签实图位置，见 315–316。
 
 2026-12-30 续核　第二册物 19 右下金城骨分、限登、分如五指。见 319。
+
+2026-12-30 续核　二册 23 右、42 左，若有骨与巨鰲入腦。见 327。
 
 ## S-098｜1602年《新刊京本风鉴相法人相编》卷一、卷二数字转录
 
@@ -1106,6 +1114,8 @@
 2026-12-30 续核　物 236 印十二金城骨分与下接五指注可读。物 84 仅检索定位，本轮未验该页图。见 319、321。
 
 2026-12-30 续核　补核第 84 页印四六左二，柱、後。85 右二末、右三首接将军骨，239 小注若負骨。见 326。
+
+2026-12-30 续核　物 252 左末至 253 右首夹注，两页间接读额骨、日月角，物 85 龙角骨。见 327–328。
 
 ## S-100｜1602年《新刊京本风鉴相法人相编》卷一图版页
 
@@ -1624,6 +1634,8 @@
 
 2026-12-30 续核　秦校一册 49 卷二印一从天庭贯顶，二册 34 右若有骨。见 326。
 
+2026-12-30 续核　一册 52 论额，二册 34、59–60。天庭、入腦与五柱分用。见 327、329。
+
 ## S-147｜《欽定古今圖書集成》第3184册，艺术典卷六百三十六
 
 - [NLC892-411999021002-92809 扫描](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC892-411999021002-92809_欽定古今圖書集成_第3184冊.pdf#page=54)共90页。第54页左「山林在郊外髮際之間」。夹注详[札记051](../research/RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)。
@@ -1688,6 +1700,8 @@
 
 2026-12-30 续核　473 册幅 15、52 中栏，两种金城骨。幅 15 另有骨齐耳为将军骨。见 319、321。
 
+2026-12-30 续核　473 幅 53 中栏与 57 下栏，负、海、额角。幅 63 下栏鼎足，103 上栏玉柱，105 下栏《相骨节》双柱等。见 327–329、332。
+
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
 - [影印件](https://upload.wikimedia.org/wikipedia/commons/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf#page=20)，Tianyige-330000-1705-0001055，49 页。著录清陆心源编、光绪刻本。PDF 5 右题金张行简撰、元薛延年注。
@@ -1709,6 +1723,8 @@
 2026-12-30 续核　249。139383 第一册 10 的明珠朝海小字限提取，首字及栏次待核。
 
 2026-12-30 续核　256。第一册 2、9、[10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/NLC892-411999021882-139383_新刻校正增釋合併麻衣先生人相編_第1冊.pdf/page10-960px-NLC892-411999021882-139383_新刻校正增釋合併麻衣先生人相編_第1冊.pdf.jpg>) 实见。耳诗右八上栏首字此，原提取比撤回。两种宽度为同页。
+
+2026-12-30 续核　一册 36 左龙角题与眉文、38 右金神题和五柱小注、39 右玉楼条，实读书影。见 329、332。
 
 ## S-154｜《中国古籍善本书目》子部 3
 
@@ -1853,6 +1869,8 @@ NLC 15jh007760，[99042](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC
 
 2026-12-30 续核　99042 印卷一九，七妻妾交纹，糸旁右文读纹。与 NA09068 有别，见 286。
 
+2026-12-30 续核　上册 99042 物 37 印二一及 48 印三二，鼻与天柱、鼻梁与伏犀。见 328。
+
 ## S-172｜神相水鏡集，文明书局下册
 
 NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_神相水鏡集_第1卷.pdf)、[43060](https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_神相水鏡集_第2卷.pdf#page=61)，93、62 页。文件题第1、2卷，实际下册卷三、四起。第二件 61 页刊记 1925 年 12 月，未与上册作同一馆藏号处理。
@@ -1912,6 +1930,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 2026-12-30 续核　第二册物 12 牛马、奸门、三阴木多，见 299。
 
 2026-12-30 续核　一册 30 到二册 2 跨册接山林及金城骨分。见 319。
+
+2026-12-30 续核　二册 6 右、21 左，若有、入腦、龍骨即日月角。见 327。
 
 ## S-179｜《清文宗显皇帝实录》卷一一六
 
@@ -2091,6 +2111,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 2026-12-30 续核　物 103–105、107、111–112、133、170、172–175、197 等，外围城、天柱用法和玉柱上下段。见 324–325。
 
+2026-12-30 续核　物 43–44、57、103、197，四见巨鳌人脑。与 105、112 所见玉柱互校，见 327–328。
+
 ## S-195｜陈钊《相理衡真》识典数字正文
 
 [雨中鸡与肉背尸行问答](https://www.shidianguji.com/zh/mid-page/7722240558072905755)，[丰背鹅行与内背尸行](https://www.shidianguji.com/zh/mid-page/7722240558073135131)，[形态变化问答](https://www.shidianguji.com/mid-page/7722240558072725531)。三段同书数字见证，书页、刊年及具体底版待核，未确认与 S-196 同版。
@@ -2154,6 +2176,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 2026-12-30 续核　[第二册物 14](<https://upload.wikimedia.org/wikipedia/commons/3/36/NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf#page=14>)版心两侧与 17、18 上栏见书影，狼顾、河目分指，见 305。
 
 2026-12-30 续核　第二册物 22 迁移宫跨列，第三册物 10–11 山林条、接赋，原图重核，见 317。
+
+2026-12-30 续核　[五册物 3](https://upload.wikimedia.org/wikipedia/commons/1/16/NLC892-GBZX0301011729-283790_相理衡真_十卷_第5冊.pdf#page=3)右上第七至十一栏，金城骨一曰五柱骨暂读，复见天柱、将军。限 500 像素。见 329。
 
 ## S-001-view178｜2026-12-29 页面服务返回件（访问标签，非独立来源编号）
 
@@ -3115,6 +3139,8 @@ S-158 秦慎安校本幅 [19](<https://upload.wikimedia.org/wikipedia/commons/6/
 
 [四库本卷六十六](<https://zh.wikisource.org/wiki/稗編_(四庫全書本)/卷066>)《诸家二十四·相》，录文 130《论形》题下「人相篇〈後同〉」，150–156《袁柳庄杂论三篇》《总论》至《五露》，166–167《气色论》一行禅师曰。对[同书全览三](<https://zh.wikisource.org/zh-hant/稗編_(四庫全書本)/全覽3>)相应 433、453–459、469–470。同系统录文不重计。另核[台北国家图书馆 08047 著录](<https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=c904ecc877ab4e409440208797626ab0fDc0MTY10.f79koxzV58MIuDE1PQ3_QSnd9vhhY1Mz2wS5d39W_OM_&page=2&sourceWhereString=&whereString=IChEYXRlX0NyZWF0ZWQgbGlrZSAnJTE1ODElJyBvciBEb2N1bWVudF9ZZWFyIGxpa2UgJyUxNTgxJScgKSA1.Vi9X_85SulJP9VT8mIOCMKyAEycvKEAsI0FaKNDIFtU_>)，万历辛巳东海茅氏文霞阁刊本一百二十卷、六十册，核年款与书号，未核该本卷六十六。见 155。
 
+2026-12-30 续核　卷六十六 176–177 与全览三 479–480“龍額上五柱入頂”题，录文来弘，见 331。
+
 ## S-383｜重庆上海书局发行《柳莊相法》卷下，1944 年
 
 [书目及原件 NLC416-15jh007317-91918](<https://commons.wikimedia.org/wiki/File:NLC416-15jh007317-91918_柳莊相法.pdf>)，著录明袁柳莊著，重慶上海書局发行，民国三十三年，113 幅。实见第 [102](<https://upload.wikimedia.org/wikipedia/commons/4/43/NLC416-15jh007317-91918_柳莊相法.pdf#page=102>)、[103](<https://upload.wikimedia.org/wikipedia/commons/4/43/NLC416-15jh007317-91918_柳莊相法.pdf#page=103>)、[104](<https://upload.wikimedia.org/wikipedia/commons/4/43/NLC416-15jh007317-91918_柳莊相法.pdf#page=104>) 幅印九一至九三及第 [107](<https://upload.wikimedia.org/wikipedia/commons/4/43/NLC416-15jh007317-91918_柳莊相法.pdf#page=107>) 幅印九六。103 有墨污，左侧「小兒眼黑十無一大」「男子頭偏十無一成」可辨，104 接「生此乃真法」。只作该段另一印本的读法，不作陈氏据本。见 157。
@@ -3593,6 +3619,8 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 
 2026-12-30 续核　[繁体原文和英译并列页](https://libokang.com/classics/mianxiang/gongdu-s-methods-of-physiognomy/)原文 1799 外圍城，1858 印骨堂。见 324。
 
+2026-12-30 续核　检视 536 人脑、537 白话入脑，见 327。
+
 ## S-489｜京都大学《五行大义》卷二及平行数字见证
 
 [京都大学人文科学研究所域名全文](<https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_02_g.html>) 第15–17行第三论四时休王、另第十论相克；[维基卷二](https://zh.wikisource.org/zh-hant/五行大義/2) 行152及[识典卷二](https://www.shidianguji.com/zh/book/7471275350006169615/chapter/1l02f6sbjol60)。与S-446、469对照；京都及维基解释有刻字。数字文本不作新的原刻见证。
@@ -3955,6 +3983,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 2026-12-30 续核　HY1392《相骨》行 8、SDZJ0174 行 7 读從或从天庭贯顶，见 326。
 
+2026-12-30 续核　[额部相](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90ycqsowsm)行 8 玉柱入頂，对《集成》473 幅 103。见 329。
+
 ## S-559｜《公笃相法》流年图与统率、轻重网页对照
 
 劝学网[卷一](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf02.html>)检视 14 所嵌[流年图 2-1](<https://www.quanxue.cn/qt_mingxiang/gongduxf/2-1.jpg>)，并见 31、33、39、41、54、56。对照[卷十二](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf26.html>)、[卷十三](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf27.html>)。聚合登记三处同站页面，图像与文字另列。黑签蓝字流年图与公开 PDF 第六页构图相合，未证出处独立。见 269。
@@ -4100,6 +4130,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-592｜两站公笃篇二带批录文
 
 [三清](<https://sanqing.com.tw/en/公篤篇二/>)128–647、[nangwol 2883](https://nangwol.com/post/2883)61–583。各 275 非空提取行。接 S-185，截到末句止，未含末跋。四次全文定位见 297。
+
+2026-12-30 续核　三清检视 610、828、1290、2576 人脑及 612 龙骨玉柱，与 S-194 平行，未计独立本。见 327。
 
 ## S-593｜同站另题《神异赋》整段匹配对照
 
@@ -4274,6 +4306,34 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-635｜扶桑骨网页摘录
 
 [骨相大全——扶桑骨](https://www.lnka.tw/amp/article/bone-physiognomy-fuso-IQBdKd.html)检视行 7，印骨堂，下用濁世。用于查传播读法，未核所据刊本。见 324。
+
+## S-636｜《回谷先生人伦广鉴集说》卷七数字文字
+
+[国图标识本](https://www.shidianguji.com/book/NGJ892411999029249160784/chapter/1lqdinahkgq4f)、[CADAL 标识本](https://www.shidianguji.com/book/CADAL02094348/chapter/1lb143tlzauix)。前者检视 20、22、53–59、74–78，后者 20、22、76。保留现代标点差别，未判独立性。见 329、332。
+
+## S-637｜《百衲本二十四史·隋书》第一册
+
+[SSID 12460170](https://upload.wikimedia.org/wikipedia/commons/e/e9/SSID-12460170_百衲本二十四史_隋書_1.pdf)物 3 影印说明与 43 右二末至三，龍顏、五柱。未定此叶配补来源。见 330。
+
+## S-638｜四库本《隋书》卷一正文与卷末考证
+
+[CADAL 06056592](<https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/CADAL06056592_隋書·卷一.djvu/page62-500px-CADAL06056592_隋書·卷一.djvu.jpg>)物 61–63、123，龍頷、玉柱与校语。另核[考证录文](https://www.shidianguji.com/zh/book/HY2504/chapter/1mbcag3a9o843)及维基文库卷一正文、考证，链接见 330–331。
+
+## S-639｜《四部备要·隋书》卷一正文与考证
+
+[书影](https://upload.wikimedia.org/wikipedia/commons/9/96/四部備要_隋書.pdf)物 14、42、70。中华书局据武英殿本校刊。与 S-638 同文校语不重复计，见 330–331。
+
+## S-640｜《北史》卷十一隋本纪
+
+[四库本卷十一物 12](<https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/CADAL06056633_北史·卷十一.djvu/page12-960px-CADAL06056633_北史·卷十一.djvu.jpg>)右五下，龍頷、五柱。另核四库录文、[二十一史卷十一](https://www.shidianguji.com/zh/book/NGJ8924119990125431003/chapter/1lq382qqlmucu)检视 26。人名来和与《隋书》卷一异。见 330–331。
+
+## S-641｜《太平御览》与《通鉴》引述杨坚形貌
+
+[御览 106](https://zh.wikisource.org/wiki/太平御覽/0106)检视 125 标引《隋书》。[通鉴胡注 172](<https://zh.wikisource.org/zh-hant/資治通鑒_(胡三省音注)/卷172>)检视 165 对正文 150。数字引文。见 330–331。
+
+## S-642｜《隋书》高祖纪、艺术传与来和表
+
+[卷一](https://zh.wikisource.org/zh-hant/隋書/卷01)检视 136、138，对[卷七十八](<https://zh.wikisource.org/zh/隋書_(維基文庫點校本)/卷78>)156–157。叙传与所收奏表分列，姓名不倒填匿名例。数字录文。见 330–331。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

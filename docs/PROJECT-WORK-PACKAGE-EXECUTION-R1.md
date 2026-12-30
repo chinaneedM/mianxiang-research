@@ -36,11 +36,11 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[324 第一、三式两图](../research/RESEARCH-NOTE-324-FUXI-TWO-ONLINE-PLATES-AND-YINGUTANG-WORD-ORDER.md) · [325 天柱与玉柱](../research/RESEARCH-NOTE-325-GONGDU-TIANZHU-YUZHU-FRONT-BACK-AND-TWO-PILLARS.md) · [326 後或從天庭](../research/RESEARCH-NOTE-326-TIANZHU-TO-FUXI-HOU-AND-CONG-IN-XIANGGU.md)。
+[327 入脑与入海](../research/RESEARCH-NOTE-327-JUAO-NAO-HAI-AND-DRAGON-BONE-IN-SEVEN-WITNESSES.md) · [328 龙骨与两根玉柱](../research/RESEARCH-NOTE-328-LONGGU-RIYUEJIAO-AND-FUXI-IN-THREE-CONTEXTS.md) · [329 金神与五柱](../research/RESEARCH-NOTE-329-JINSHEN-JINCHENG-AND-THE-FIVE-PILLARS-OF-THE-FOREHEAD.md) · [330 史文五或玉](../research/RESEARCH-NOTE-330-SUI-WENDI-WUZHU-YUZHU-AND-THE-BEISHI-COLLATION.md) · [331 谁在说话](../research/RESEARCH-NOTE-331-SUI-WENDI-WHO-SPOKE-ZHAO-ZHAO-LAI-HE-AND-LAI-HONG.md) · [332 三组诗注](../research/RESEARCH-NOTE-332-LONGJIAO-SHUANGZHU-AND-YULOU-THREE-VERSE-PAIRS.md)。
 
-324–326。网页 11-2 属第三式，另两处第一式作外围城。卷七 175 明见前后不同的柱和两段玉柱。59167 物 84 《相骨》已核天柱、後天庭，秦本作從。接 #519 成功。
+327–332，GCA-047。旧赋五脑二海，公开陈本四处人脑。明本金神与金城分篇。五柱入顶、玉柱入顶均见书影，四库《北史》却仍为五。匿名相者不强配人名。接 #520 成功。
 
-WP-002P 继续。复查旧赋巨鳌入脑、入海与陈氏人脑。对读龙骨、日月角与两根玉柱。循金神、金城、五柱和隋文帝事，分史传与相书，核称名与出处。
+WP-002P 继续。把同段的龙角、双柱、五柱、玉楼按正文、眉批、夹注拆开。先核樊赋是人名还是篇名及相之所指，查更早平行本文。以图表呈现可以并见与不应转接的部位。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

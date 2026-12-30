@@ -3,7 +3,7 @@
 日期：2026-12-27
 2026-12-28 状态　GCA-001 所批两说未定。GCA-002 见第五节，「重」有直接旧注，陈氏「陷」列为拟改。GCA-003 至 005 见第六至八节。第九、十节分记拟改与无说明的异文。第十一至十四节续校卷二 37–38。
 
-2026-12-30 续录　GCA-040 至 046 见第四十四至五十节。以下新增条目采用 S-194 公开排印的物理页。详证、页图入口及反例均在所链札记。与 S-001 的文件身份分开。
+2026-12-30 续录　GCA-040 至 047 见第四十四至五十一节。以下新增条目采用 S-194 公开排印的物理页。详证、页图入口及反例均在所链札记。与 S-001 的文件身份分开。
 
 [研读导引 248–314](GONGDU-READING-GUIDE-248-314-R1.md)  ·  [山林五图同题比较](RESEARCH-NOTE-316-SHANLIN-AGE-CHART-LABEL-COMPARISON.md)
 
@@ -781,3 +781,13 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 - L　五指贯发、日月角外直起、边城处起骨、入山林、印堂横骨分别记录。缺图或缺端点者不补线。
 - C　卷五第十一式和卷七可互校横向关系。卷七物 175 同段另有边城骨上插。不能跨篇传递别名。卷五物 107 印骨堂待另一印本。
 - E　“登将相”是原书用语。无独立样本、明确结果期限或效验数据。不据此评人。
+
+续核　[金神、金城与五柱](RESEARCH-NOTE-329-JINSHEN-JINCHENG-AND-THE-FIVE-PILLARS-OF-THE-FOREHEAD.md)，[杨坚额上异文](RESEARCH-NOTE-330-SUI-WENDI-WUZHU-YUZHU-AND-THE-BEISHI-COLLATION.md)及[匿名相者](RESEARCH-NOTE-331-SUI-WENDI-WHO-SPOKE-ZHAO-ZHAO-LAI-HE-AND-LAI-HONG.md)。同件 06591 有金神与金城之别。五指关系依相书小注，不能用史传填图。
+
+## 五十一、案例 GCA-047｜巨鳌入脑、入海和龙骨所指
+
+- T　[43–44、57、103、197](RESEARCH-NOTE-327-JUAO-NAO-HAI-AND-DRAGON-BONE-IN-SEVEN-WITNESSES.md)均见巨鳌人脑，校读拟入。必作、当作分记。批释巨鳌为伏犀入百会，龙骨为玉柱骨。
+- H　所核七件旧赋五腦、两海。夹注引经額骨与額角另分，龍骨与日月角有直接旧注。18793 伏犀注有、负一格缺图。
+- L　[卷五第五式](RESEARCH-NOTE-328-LONGGU-RIYUEJIAO-AND-FUXI-IN-THREE-CONTEXTS.md)明言天庭左右、两根玉柱、亦为日月角骨。中峰另有完整称名，不把两式混用。[双柱诗](RESEARCH-NOTE-332-LONGJIAO-SHUANGZHU-AND-YULOU-THREE-VERSE-PAIRS.md)正文用如，眉批有日角与左字。
+- C　两侧的解释能保留旧注，暂不足以判陈氏把龙骨移至中央。巨鳌的用法也有泛指、专指之别。未证所据具体版。
+- E　官职等语属原文命题。书例不是前瞻记录，未验。
