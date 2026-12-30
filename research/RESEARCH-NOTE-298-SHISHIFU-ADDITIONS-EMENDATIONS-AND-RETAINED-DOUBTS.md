@@ -32,3 +32,5 @@
 ## 三、哪些事依然不能做
 
 [46 篇末](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=46>)概括增、删、改，未逐一列出删除清单。[068](RESEARCH-NOTE-068-SHISHI-AND-SHENYI-ALIGNED-PASSAGES.md)所见「地库光润」等旧句在本段不见，可记相对省文，不能直接写成陈氏亲删。反过来，26 的厚与奇即便还在，已有两条排除条件。以首句相同判为完全继承，同样会丢掉陈氏的主要改动。
+
+> 2026-12-30 续核　第 16、17 段异字及跨行检索漏例见[301](RESEARCH-NOTE-301-NANLI-BEILI-HEMU-READINGS-AND-SAME-PAGE-CONTROLS.md)。

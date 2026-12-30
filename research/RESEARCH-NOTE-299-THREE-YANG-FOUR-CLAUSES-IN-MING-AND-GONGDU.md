@@ -32,3 +32,5 @@ S-194 [38 末](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%
 两型旧文各十六字，逐位同陈氏比，变化都在第 3、4、5、11、12 字，另十一字相同。火旺换成青黄，木多或水多换成红紫，必改此。旧注以左眼下红、右眼下青来讲男女，陈氏还要另查部位用法。只看保留字数会低估观察条件的变化。
 
 目前可排除“四句的结构直到公笃才出现”。“这套十六字是陈氏新拟”与“他所见某本恰好省去四句”都仍可查。前者若找到陈氏之前同次序、同配色、同全文的有年款见证就要改判。后者若取得他使用的版本，则查前后联是否相接、有无缺叶。两站单题的同文已由 [297](RESEARCH-NOTE-297-SHISHIFU-WEB-TITLES-AND-ORDERED-REPLAY.md) 说明，不能在这里充当早期反例。
+
+> 2026-12-30 续核　前后四联续核[天门](RESEARCH-NOTE-302-TIANMEN-JIANMEN-AND-THE-LOCATION-OF-A-COMMENT.md)、[口与眶](RESEARCH-NOTE-303-LIUPO-YOUHUN-GLOSS-MOUTH-EYE-AND-DARK-POWDER.md)、[道路宫室与耳根承浆](RESEARCH-NOTE-304-ROADS-PALACE-EAR-AND-CHENGJIANG-IN-TWO-LAYERS.md)。

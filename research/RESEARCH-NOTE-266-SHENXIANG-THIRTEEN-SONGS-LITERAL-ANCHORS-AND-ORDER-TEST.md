@@ -44,3 +44,5 @@ python3 research/verify_shuijing_rows_and_shenxiang_segments.py --excerpt /path/
 第一文件按 264 选区原行排列，可带检视行号如 L107。第二文件按顺序一行一段歌，不带题头、行号和图题。网页若改行或字形更新，先核版面和变更项，不自动改预期值。自动检查不识读图像，也不对版本年代或人体位置给出结论。
 
 > 2026-12-30 续核　秦校麻衣印二有学堂在命门之前的实读，另有重眉、比邻等。见[270](RESEARCH-NOTE-270-MAYI-44091-SONG-VARIANTS-AND-INDEPENDENT-ORDER-CHECK.md)。另书不能改同站直中项。
+
+> 2026-12-30 续核　[十四项原字定位](SHISHIFU-REGION-LOCATORS-R1.csv)已与两表联查，见[302](RESEARCH-NOTE-302-TIANMEN-JIANMEN-AND-THE-LOCATION-OF-A-COMMENT.md)及[304](RESEARCH-NOTE-304-ROADS-PALACE-EAR-AND-CHENGJIANG-IN-TWO-LAYERS.md)。

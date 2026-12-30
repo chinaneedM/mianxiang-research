@@ -28,3 +28,5 @@
 ## 三、向后续标注传递什么
 
 每条保留见证、页、赋句或批语、用途、上下参照、左右参照、色词及光泽修饰、所述事件和未决点。例如卷九 [210](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=210>)「三阴有双叉纹」只说明另有名叫六爻纹的纹类。它不能补画[鱼尾交爻](RESEARCH-NOTE-285-GONGDU-JIAOYAO-LOCATIONS-AND-THE-MISSING-PATTERN.md)，也没有给出按气色观察所需的边界。若找到陈氏给第 39 页四句专配的带左右或上下说明的图，应先更新本句，再查是否影响通例。
+
+> 2026-12-30 续核　另见[304](RESEARCH-NOTE-304-ROADS-PALACE-EAR-AND-CHENGJIANG-IN-TWO-LAYERS.md)后出解说把左右眼下换为目上，且加入男女条件，不能混为旧注。

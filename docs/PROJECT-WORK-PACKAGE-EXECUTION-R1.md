@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[297 数字本同文](../research/RESEARCH-NOTE-297-SHISHIFU-WEB-TITLES-AND-ORDERED-REPLAY.md) · [298 增改边界](../research/RESEARCH-NOTE-298-SHISHIFU-ADDITIONS-EMENDATIONS-AND-RETAINED-DOUBTS.md) · [299 明本四句](../research/RESEARCH-NOTE-299-THREE-YANG-FOUR-CLAUSES-IN-MING-AND-GONGDU.md) · [300 三套参照](../research/RESEARCH-NOTE-300-THREE-YANG-THREE-YIN-LOCATION-AND-COLOUR-SCOPE.md)。
+[301 三种异字](../research/RESEARCH-NOTE-301-NANLI-BEILI-HEMU-READINGS-AND-SAME-PAGE-CONTROLS.md) · [302 两门](../research/RESEARCH-NOTE-302-TIANMEN-JIANMEN-AND-THE-LOCATION-OF-A-COMMENT.md) · [303 口与眶](../research/RESEARCH-NOTE-303-LIUPO-YOUHUN-GLOSS-MOUTH-EYE-AND-DARK-POWDER.md) · [304 道路宫室](../research/RESEARCH-NOTE-304-ROADS-PALACE-EAR-AND-CHENGJIANG-IN-TWO-LAYERS.md)。
 
-297–300 已做两站五份录文复算。两站单题 162 段均能无改字回到公笃批本。26 所增八字分两处。39 的四句在 1587、1602 本有同位句架，三阴木、水分读。眼下左右、眼上左右与气色上下分查。接 #513 成功。
+301–304 南力、北力疑方，河日疑目，55 行末河次行日复见。天门与奸门分释。口、眶先见旧注，39 批语否定丧身。复核 14 个图签，委巷通衢与道路分行。接 #514 成功。
 
-WP-002P 接续卷二 16–17、102、104–106 段。
-1. 检查南力与北力、河日与河目是否可校，区分图像所见与拟校，用同书页、平行句和独立旧本对读。
-2. 连核天门、奸门，流魄、游魂与黑气、暗粉，查旧注有无口眶指称。再查道路、宫室与额角、法令，及耳根、承浆后联。
+WP-002P 转入 26 河目、海口、铁面、剑眉四例。
+1. 合读 26、55、118 司马宣王见耳，核晋书、蜀书与相书。郭子仪口能容拳核唐传，防同族串名。
+2. 核包拯与岳飞两例的形容、品评、事迹和后世用典。只检传记原文与语境，不拿画像复原或以功业证形貌。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

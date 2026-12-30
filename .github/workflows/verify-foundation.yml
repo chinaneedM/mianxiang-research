@@ -172,3 +172,6 @@ jobs:
 
       - name: Check recorded Shishi web alignment intervals offline
         run: python -B research/verify_shishifu_web_alignment.py
+
+      - name: Join Shishi terms to the two HY1392 indexes
+        run: python -B research/verify_shishifu_region_locators.py
