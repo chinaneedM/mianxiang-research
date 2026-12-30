@@ -34,13 +34,13 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[276 补遗三十六处](../research/RESEARCH-NOTE-276-GONGDU-SUPPLEMENT-SIX-MOVEMENT-AND-NAMES.md) · [277 前后移的对象](../research/RESEARCH-NOTE-277-GONGDU-CROSS-REFERENCES-AND-SHIFT-SCOPE.md) · [278 两图同方](../research/RESEARCH-NOTE-278-GONGDU-TRIGRAM-DIRECTIONS-AND-NUMBER-SENSES.md) · [279 动爻试释的反例](../research/RESEARCH-NOTE-279-GONGDU-MOVING-LINES-ALTERNATIVE-TESTS.md)。
+[280 金锁赋与陈批](../research/RESEARCH-NOTE-280-GONGDU-JINSUO-QUATRAINS-AND-SPEAKER.md) · [281 多学与多男](../research/RESEARCH-NOTE-281-GONGDU-BROW-LEARNING-AND-SONS.md) · [282 四数旧说](../research/RESEARCH-NOTE-282-GONGDU-FOUR-NUMBERS-AND-THEIR-CONTEXTS.md) · [283 管辂卒年](../research/RESEARCH-NOTE-283-GUAN-LU-AGES-AND-NARRATIVE-CONFLICT.md) · [284 颜渊异说](../research/RESEARCH-NOTE-284-YAN-HUI-AGES-IN-TEXT-AND-COMMENTARY.md)。
 
-276–279 补遗第六 36 处释句内 13 处移幅，均男三女二，正受所指须分篇。卷七震临艮等四对同方，宫数 8、2、9、3 与化数逐项有别。卷十三多处先后天配数可据图核，单纯转向、固定同位爻均不足解释化数。接 #508 成功。
+280–284 两部明刻等对校金锁赋，学与男留异。四九释三十六有夹注，山根四九、法令七七相邻，六七厄年待证。79 管辂卒三十六与本传和裴注冲突，颜渊三十二有古注与异说。接 #509 成功。
 
-WP-002P 接查 48、154 的三九四九、六七七七与达摩麻衣归属。
-1. 分开赋文和陈注。对查秦校麻衣、柳庄、神相全编及图书集成中近句，记录乘数、单位、上下文、注释及有无并举。
-2. 三九若论荣达、数字若以日计，均不得移作厄年原句。另找更早书影或连续引文，不据失检判无。
+WP-002P 续查补遗交爻与图证。
+1. 另核 306–307 章界、“自命”和“古法”各指何物。核同书正文、其他数字本及前代鱼尾纹图说，区别原图未见、转录失图、仅有文字描述。
+2. 复查 16、101 天与夭及局部条目的实字依据。保留底本、题名、图像与拟校分层。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "276–279 补遗第六 36 处释句内 13 处移幅，均男三女二，正受所指须分篇。卷七震临艮等四对同方，宫数 8、2、9、3 与化数逐项有别。卷十三多处先后天配数可据图核，单纯转向、固定同位爻均不足解释化数。接 #508 成功。",
-    "next_work_package": "WP-002P 接查 48、154 的三九四九、六七七七与达摩麻衣归属。\n1. 分开赋文和陈注。对查秦校麻衣、柳庄、神相全编及图书集成中近句，记录乘数、单位、上下文、注释及有无并举。\n2. 三九若论荣达、数字若以日计，均不得移作厄年原句。另找更早书影或连续引文，不据失检判无。"
+    "summary": "280–284 两部明刻等对校金锁赋，学与男留异。四九释三十六有夹注，山根四九、法令七七相邻，六七厄年待证。79 管辂卒三十六与本传和裴注冲突，颜渊三十二有古注与异说。接 #509 成功。",
+    "next_work_package": "WP-002P 续查补遗交爻与图证。\n1. 另核 306–307 章界、“自命”和“古法”各指何物。核同书正文、其他数字本及前代鱼尾纹图说，区别原图未见、转录失图、仅有文字描述。\n2. 复查 16、101 天与夭及局部条目的实字依据。保留底本、题名、图像与拟校分层。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "276–279 补遗第六 36 处释句内 13 处移幅，均男三女二，正受所指须分篇。卷七震临艮等四对同方，宫数 8、2、9、3 与化数逐项有别。卷十三多处先后天配数可据图核，单纯转向、固定同位爻均不足解释化数。接 #508 成功。",
+  "last_completed_work_unit": "280–284 两部明刻等对校金锁赋，学与男留异。四九释三十六有夹注，山根四九、法令七七相邻，六七厄年待证。79 管辂卒三十六与本传和裴注冲突，颜渊三十二有古注与异说。接 #509 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -283,7 +283,7 @@
     "第36页「辅插长骨」与「骨插边庭」邻句同序，但改写者与删节层次未定。",
     "GCA-003 厄、危的底本关系及辛苦入正文时间未定。004 独起参照、孤刑释义和福堂量法未定。005 恐无儿与主劳碌的传变未定。",
     "天城二疑三，地阁七十与七十一、颂阁及图上七十末字待早印本。尚缺能定起点是否计入的同例前后岁次。",
-    "306 交爻图未见，307 古法与前页自命是否同形未定。江案步态叙事未得事前原件。16、101 天与夭、48 不忠和三九四九待早本。",
+    "306 交爻图未见，307 古法与前页自命是否同形未定。江案步态叙事未得事前原件。16、101 天与夭待早本。",
     "柳庄卷上实见血白如粉，少汗与少年异文、口诀所据本及贵贱反转层次未定。见 077、078、080。",
     "正面注三读所从、陈本命门本篇的篇及无砖的砖、244 交关与 125 太阳用名、枯骨和湿灰的取比范围待核。",
     "085、123、261：卷八目录第七章气色断验秘诀在公开排印 193–194 亦未接，S-187 另见七、总说与右评，网络另有十。卷十另组二十四条首尾不同，待早印连续页。",
@@ -392,7 +392,8 @@
     "267–270：秦校本已见学堂在前，HY1392 原图仍缺。耳段近签的 3 与 10、火星天中先后、颂堂或颂阁、七十与七十一待独立早本。",
     "271–272：陈氏所据旧诀及署达摩依据未定。木火和水火有异，金三为条件反算，未见独立早刊校定金二。",
     "273–275：卷七男六木一、男一士金待早刊。卷七男移二与卷十三男移三并存。反加及重厄的范围未明，兼形算数不能替代辨形和效验。",
-    "276–279：男二与三未有明示修订次序。卷七155所写动爻化数未获独立同法。若见未列的四组临位及化数，须保留两套事后模型皆错的可能。"
+    "276–279：男二与三未有明示修订次序。卷七155所写动爻化数未获独立同法。若见未列的四组临位及化数，须保留两套事后模型皆错的可能。",
+    "280–284：48 由疑曲、多男与多学待早期异本。不忠待刊本。达摩麻衣四数合说与六七厄年未确证。79 管辂卒三十六有史源冲突，尚无误接环节见证。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -713,7 +714,12 @@
     "research/RESEARCH-NOTE-276-GONGDU-SUPPLEMENT-SIX-MOVEMENT-AND-NAMES.md",
     "research/RESEARCH-NOTE-277-GONGDU-CROSS-REFERENCES-AND-SHIFT-SCOPE.md",
     "research/RESEARCH-NOTE-278-GONGDU-TRIGRAM-DIRECTIONS-AND-NUMBER-SENSES.md",
-    "research/RESEARCH-NOTE-279-GONGDU-MOVING-LINES-ALTERNATIVE-TESTS.md"
+    "research/RESEARCH-NOTE-279-GONGDU-MOVING-LINES-ALTERNATIVE-TESTS.md",
+    "research/RESEARCH-NOTE-280-GONGDU-JINSUO-QUATRAINS-AND-SPEAKER.md",
+    "research/RESEARCH-NOTE-281-GONGDU-BROW-LEARNING-AND-SONS.md",
+    "research/RESEARCH-NOTE-282-GONGDU-FOUR-NUMBERS-AND-THEIR-CONTEXTS.md",
+    "research/RESEARCH-NOTE-283-GUAN-LU-AGES-AND-NARRATIVE-CONFLICT.md",
+    "research/RESEARCH-NOTE-284-YAN-HUI-AGES-IN-TEXT-AND-COMMENTARY.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -741,7 +747,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "卷一至十三首过后续核修订与前代引语。补遗用数及两图对照已存。九七八六的生成待同题材料，不继续任意配式。未作真人推断或正式图版。",
+    "WP-002P": "卷一至十三首过后持续校对赋句和陈氏批注。人物核查仅用于史源和引述准确度，不作预测证据。未冻结，未进入正式教学图。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

@@ -991,6 +991,8 @@
 - V1。上册第18–21、26、29、30页，下册第4页已回图读正文与小注，见[札记051](../research/RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)。
 - 上下册 66 幅的图题、下栏和残叶已索引，见札记 062。上下卷题与上卷尾题分记。具体刊年和编者仍待核。
 
+2026-12-30 续核　上册 15、19 见四九、七七及辅骨三九。下册 [10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/NLC892-411999031499-74519_新刊圖相麻衣相法_第2冊.pdf/page10-960px-NLC892-411999031499-74519_新刊圖相麻衣相法_第2冊.pdf.jpg>)少肥下神凝，识典 NGJ89241199903149974518 下卷 140 纳入异读。见 282。
+
 ## S-096｜识典古籍《新刊图相麻衣相法》数字转录
 
 - 上卷：https://www.shidianguji.com/zh/book/NGJ89241199903149974518/chapter/1mk415hvk47qr
@@ -1019,6 +1021,8 @@
 - 证据等级：V1原书扫描图版见证；书目元数据为V2-A；数字转录为V4。
 - 第二册第17、18、23、27、35页已定位，辅角后一个字残损。夹注和图中独立标签分层，见[札记049](../research/RESEARCH-NOTE-049-SHANLIN-1602-MARGINAL-GLOSSES-AND-1925-MAYI.md)。
 
+2026-12-30 续核　一册 [10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Harvard_drs_53261098_新刋京本風鑑相法人相編_v.1一卷.pdf/page10-960px-Harvard_drs_53261098_新刋京本風鑑相法人相編_v.1一卷.pdf.jpg>)金锁赋右下。二册 8–9、14、17、40–41 见肉色、山根法令、辅骨和少肥。明德堂同一刊本，见 281–282。
+
 ## S-098｜1602年《新刊京本风鉴相法人相编》卷一、卷二数字转录
 
 - 卷一：https://www.shidianguji.com/book/SDZJ0632/chapter/1lctta4h6v0un
@@ -1030,6 +1034,8 @@
 - 限制：数字文本不替代原书扫描；卷一图版、卷二释义须按子文本分层，不可先验视为统一术语系统。
 
 续205：卷一SDZJ0632《六府论法》明确下二府額骨至地閣，与S-097物理44右054旧原图记录相容；三才三停前段上輔、中府、下輔。此次S-097整册与缩图访问失败，不作本轮图像或独立古本。
+
+2026-12-30 续核　[卷首 60–61](<https://www.shidianguji.com/zh/book/SDZJ0632/chapter/1lctt9y29cwe8>)曲后作芍、多后拆文子。卷二 378 法令处仅一个七。原图另核，见 281–282。
 
 ## S-099｜NLC 1925年《神相全编》六册五十二卷原始扫描
 
@@ -1555,6 +1561,8 @@
 
 2026-12-30 续核　卷一 44091 实见物理 19–20 跨页，运气口诀反求句作木火，后接识限歌。未见该处署达摩。见 271。
 
+2026-12-30 续核　二册物理 19、24 分核山根法令、辅骨，74 右三至七栏金锁赋五组。见 280–282。
+
 ## S-147｜《欽定古今圖書集成》第3184册，艺术典卷六百三十六
 
 - [NLC892-411999021002-92809 扫描](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC892-411999021002-92809_欽定古今圖書集成_第3184冊.pdf#page=54)共90页。第54页左「山林在郊外髮際之間」。夹注详[札记051](../research/RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)。
@@ -1608,6 +1616,8 @@
 2026-12-30 续核　第 473 册 11 幅上栏承浆、地阁两行实见，末句名目与水镜对读。见 263。
 
 2026-12-30 续核　473 册第 11 幅下栏运气口诀，赴、水火两处参考同页字形及数字录文。小图有洇。见 271。
+
+2026-12-30 续核　艺术典卷六三六，473 册 51、57。卷六三七幅 61，卷六四四幅 125–126。四个词组同时出现仍须核单位，见 280–282。
 
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
@@ -1794,6 +1804,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 
 2026-12-30 续核　卷一检视行 81–87 承浆后已见地库、大海、舟车，下一图实见五岳四渎。未见单列地阁歌，网页分段不代原叶。见 263。
 
+2026-12-30 续核　卷三检视 162 附近达摩五来，未获四组厄年连引，见 282。
+
 ## S-175｜神相全編正義，国文研
 
 [国文研书志 200016061](https://codh.rois.ac.jp/pmjt/book/200016061/) · [IIIF](https://codh.rois.ac.jp/pmjt/book/200016061/manifest.json)。ヤ5-483-1～3，文化四年，三册 183 幅。凡例、校改、补图、书目和刊记见 [066 正义](../research/RESEARCH-NOTE-066-SEIGI-EDITORIAL-CHANGES-AND-SHANLIN.md)。
@@ -1811,6 +1823,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 ## S-178｜胡文焕校《新刻麻衣相神異賦》
 
 哈佛燕京 53261115，[书目](https://commons.wikimedia.org/wiki/File:Harvard_drs_53261115_新刻麻衣相神異賦_v.1.pdf)著录胡文焕文会堂，明万历间，未定确年。[第一册](https://upload.wikimedia.org/wikipedia/commons/3/3a/Harvard_drs_53261115_新刻麻衣相神異賦_v.1.pdf#page=17) 31 页，3、17–18、29–30。[第二册](https://upload.wikimedia.org/wikipedia/commons/e/e9/Harvard_drs_53261115_新刻麻衣相神異賦_v.2.pdf#page=9) 30 页，9–10、15。篇名、图签、山林重注、辅角发际与邻文见 [067 旧注](../research/RESEARCH-NOTE-067-GCA-002-SHANLIN-ZHONG-OR-XIAN.md) 及 [068 篇名](../research/RESEARCH-NOTE-068-SHISHI-AND-SHENYI-ALIGNED-PASSAGES.md)。只核相关册，不据两文件断全套册数。
+
+2026-12-30 续核　一册 17、22、26、29 神异赋与夹注。三册 [3](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Harvard_drs_53261115_新刻麻衣相神異賦_v.3.pdf/page3-960px-Harvard_drs_53261115_新刻麻衣相神異賦_v.3.pdf.jpg>)附金锁赋，曲者多学可辨。见 280–282。
 
 ## S-179｜《清文宗显皇帝实录》卷一一六
 
@@ -1902,6 +1916,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 2026-12-30 续核　248–251。实见 42702 物理 72 印五六、125 印一〇七、128 印一一〇、[149 印一三一](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=149>)。末项右四至五国印乃双颧也，提取窗口末尾 133 不作本句印号。
 
+2026-12-30 续核　秦校柳庄 42702 物理 27，寿夭得失，鼻无梁三九之后有别于 S-295 数字文。见 282。
+
 ## S-190｜加拿大国际风水命理研究中心《公笃相法（十七）》
 
 [卷八下](https://www.cafengshuinet.com/show_detail.php?id=2817)，第六章承浆后接第七章《气色断验秘诀》，第二组一至廿四。只核数字正文，不确定排印底本。
@@ -1915,6 +1931,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 ## S-192｜《神相全编·银匙歌》数字读法
 
 [金鎖賦附银匙歌](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90wfkz8euc)、[单篇入口](https://www.shidianguji.com/book/HY1392/chapter/1mb90wfkz8rhg)。同书入口，不作两本；亲戚檯／台、雨中鷄／鸡，图像待核。见 086。
+
+2026-12-30 续核　本次对读金锁赋五组，兼查[神主眼有七相](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90w4j332uh>)检视 7 以下达摩题署的具体范围。见 281–282。
 
 ## S-193｜《古今图书集成》艺术典卷637
 
@@ -1947,6 +1965,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 2026-12-30 续核　卷七 154–161、卷十三 292–295，基数相合、男格端点异。兼形 38 处另算。士金与首木照存。见 273–275。
 
 2026-12-30 续核　补遗第四末、第五与第六边界及 36 处释句见 276。8、162–165、287、303–305 的回指与适用范围见 277。154–155、292–295 卦位和数义分开见 278–279。
+
+2026-12-30 续核　公开排本 42–43 少肥、47–48 歌句与批语、59 鼻、79 颜渊与管辂、154 旧说。另对[法海卷二续](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/3/>)检视 281。见 280–284。
 
 ## S-195｜陈钊《相理衡真》识典数字正文
 
@@ -2034,11 +2054,15 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 [三清公篤篇二](<https://sanqing.com.tw/en/%E5%85%AC%E7%AF%A4%E7%AF%87%E4%BA%8C/>)卷二金锁、卷三银匙及卷十二寒品；[Ctext卷二续](<https://ctext.org/wiki.pl?chapter=393397&if=en&remap=gb>)第121–124条。与S-194的公开PDF 47、52、275–276页提取文字互校；多个转载入口不等于多个独立版本。S-194服务本次报338页，193–194文字接续与085一致，截图未成功，未取文件散列。详091。
 
+2026-12-30 续核　三清篇二 684 原质肥者句仍作忠，见 280。
+
 ## S-201｜《钦定古今图书集成》3185册艺术典637卷
 
 [第12页](https://upload.wikimedia.org/wikipedia/commons/8/89/NLC892-411999021002-92810_%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90_%E7%AC%AC3185%E5%86%8A.pdf#page=12)提取文字含银匙歌目标段；PDF截图失败。与S-150第62幅原图、S-193转录属同一汇编内容，不作独立传承计数。详090。
 
 - 2026-12-29 · S-201 续核（133）。[3185册物理9](<https://upload.wikimedia.org/wikipedia/commons/8/89/NLC892-411999021002-92810_%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90_%E7%AC%AC3185%E5%86%8A.pdf#page=9>)实见《麻衣金鎖賦》，版边《藝術典》第六百三十七卷相术部汇考七之七。右版末行「六害眉心親義絕」，秋月圆接左版右首还缺。只升级本页，未据此升级银匙歌第12页。
+
+2026-12-30 续核　3185 册 10 右版实见二十，关联 473 册 61 同文。见 280。
 
 ## S-202｜劝学网《公笃相法》卷十中、卷十一上
 
@@ -2507,9 +2531,13 @@ NLC403-312001075153-9073 [物理 4，版心三](<https://upload.wikimedia.org/wi
 
 2026-12-30 续核　248、249。卷下 L895–907 三表、双观与两颧分存，卷上 L713–715 甘罗太公问有疑字，均仅网页录文。
 
+2026-12-30 续核　卷上 126 三九之数，卷下 423 山根四十一、四十二，用途不同。见 282。
+
 ## S-296｜识典《人相编》卷五及《神相全编》卷六《金锁赋》平行段
 
 [NA09052卷五](<https://www.shidianguji.com/book/NA09052/chapter/1m584rpttekgr>)与[SDZJ0174卷六](<https://www.shidianguji.com/book/SDZJ0174/chapter/1kf9mkqh9cqvu>)各有六害眉心亲义绝、秋月、害子语。前者沿S-089书号，后者沿S-034书号，均为补充章节定位，不添实体版本数。另比S-192、S-201。见133。
+
+2026-12-30 续核　卷五 290 典、学与卷六曲、学等并列。只用转录，未凭此判版本关系。见 281。
 
 ## S-297｜《神相水镜集全编》卷二，SSID-13003388
 
@@ -3125,6 +3153,8 @@ S-210 北大第一册幅 [91](<https://thumb.wikimedia.org/wikipedia/commons/thu
 
 [四库本全览录文](<https://zh.wikisource.org/zh-hant/月波洞中記_(四庫全書本)/全覽>)上卷 124–136、下卷 140–168，另检「相生」「氣化」「制」「克」「尅」「剋」「四時」「四季」。相生两处在 128，尅陷、剋陷在 140、155、160。复核卷下幅 41、57–[58](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/CADAL06056489_月波洞中記·卷上~卷下.djvu/page58-500px-CADAL06056489_月波洞中記·卷上~卷下.djvu.jpg>)、63，幅 58 右起第二行「無剋陷」，末行「隨四季觀之」。录文作查找用途，网页与相应书影不重复计证。见 173。
 
+2026-12-30 续核　卷下检视 167–168 分开四九、四十六七及二十生毫。见 282。
+
 ## S-426｜光绪新会刘氏藏修书屋刻《月波洞中记》一卷
 
 [《广州大典》第九辑《藏修堂丛书》第三册，总 78 册，GZDD050978007](<https://commons.wikimedia.org/wiki/File:GZDD050978007_月波洞中記一卷.pdf>)，广东省立中山图书馆藏本影印。实核幅 1–7 印 289–295。幅 [1](<https://upload.wikimedia.org/wikipedia/commons/0/0f/GZDD050978007_月波洞中記一卷.pdf#page=1>)–2 题页、提要与序，提要题二卷，当中转述晁氏一卷。幅 [3](<https://upload.wikimedia.org/wikipedia/commons/0/0f/GZDD050978007_月波洞中記一卷.pdf#page=3>)卷端题「吳 張仲遠傳本」「宋 潘時竦述」。幅 4《灵岳》，[5](<https://upload.wikimedia.org/wikipedia/commons/0/0f/GZDD050978007_月波洞中記一卷.pdf#page=5>)《心隐》，[6](<https://upload.wikimedia.org/wikipedia/commons/0/0f/GZDD050978007_月波洞中記一卷.pdf#page=6>)《贯德》，[7](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/GZDD050978007_月波洞中記一卷.pdf/page7-960px-GZDD050978007_月波洞中記一卷.pdf.jpg>)《玉枕》、政和校记后余栏空白。所收九篇与上本同文处不作两份独立早期证据。见 173。
@@ -3303,6 +3333,8 @@ CiNii Books [横滨国立大学 BB00728035](<https://ci.nii.ac.jp/ncid/BB0072803
 
 文渊阁本[第 254 册第 521 幅](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0254冊.djvu/521>)（[图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/文淵閣四庫全書_0254冊.djvu/page521-1280px-文淵閣四庫全書_0254冊.djvu.jpg>)），书脚 254–516。上末至下首，本传双魂无宅、流魂于海之间有小字引《辂别传》。对[卷 29 录文](<https://zh.wikisource.org/wiki/三國志/卷29>) 208。核故事范围，不以传文为色表来源。见 186。
 
+2026-12-30 续核　同册[521](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0254冊.djvu/521>)至[522](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0254冊.djvu/522>)、[525](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0254冊.djvu/525>)至[526](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0254冊.djvu/526>)。举荐、兄弟对话、卒年、裴注复核分层。通行录文 213、217。见 283。
+
 ## S-467｜《隋书》经籍志《相经要录》及注中《相经》
 
 文渊阁本[第 264 册第 648 幅](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0264冊.djvu/648>)（[图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/文淵閣四庫全書_0264冊.djvu/page648-1280px-文淵閣四庫全書_0264冊.djvu.jpg>)），书脚 264–643，上半左侧，四十六卷相书后大字《相经要录》二卷，小字另列《相经》三十卷等。参[卷 34 录文](<https://zh.wikisource.org/wiki/隋書/卷34>) 2033，书名层次以图为准。见 186。
@@ -3402,6 +3434,8 @@ NLC416-06jh007392-1892 [第一册幅 55](<https://upload.wikimedia.org/wikipedia
 [原文和现代白话并列页面](https://libokang.com/zh-hans/classics/mianxiang/gongdu-s-methods-of-physiognomy/) 男格厄年法前2217行、变通秘法2893行。陈氏自述数学、医学、丹经与运算原则分别收录；现代译词与原文分层。与既有数字来源可能同底本，不计独立版本；S-001原页未回查。见193。
 
 2026-12-30 续核　检视 2251 原文、2252 白话及校释。男六木一拟水见白话。未见所据早刊。见 274。
+
+2026-12-30 续核　原文与白话检视 598–600、608–609。不忠释义、聪俊指代均须分开，见 280–281。
 
 ## S-489｜京都大学《五行大义》卷二及平行数字见证
 
@@ -3792,6 +3826,38 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-567｜老少阴阳四数与九六变化的不同命题
 
 文渊阁本[第 46 册图像 506](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0046冊.djvu/506>)印 46–501 上幅，记相传四数并追问根据。[第 48 册图像 217](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0048冊.djvu/217>)印 48–212 上幅右，变占引欧阳子。实核两图。作对照，未判定陈氏取爻方法。见 279。
+
+## S-568｜《人伦大统赋》卷下气形应日
+
+[四库本卷下录文](<https://zh.wikisource.org/zh-hant/人倫大統賦_(四庫全書本)/卷下>)检视 126、127、138。双鱼、粟米、玉印分项，不收为厄年，见 282。
+
+## S-569｜Mei Chun 论文所引《金锁赋》眉句
+
+[Targeting the Readership for a Ming Publication](<https://www11.ihp.sinica.edu.tw/storage/w2_file/2746EpRBVJN.pdf>)正文印 87 左近，检视 203–207、223，脚注 41 指所据《神相全编》卷七 135，注 2 标出所据《集成》重印本。只作引文路径，见 281。
+
+## S-570｜斈的构形及归字
+
+教育部[异体字字典 A01001-002](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=10538&la=0>)检视 25–34。用于核 S-097 一册 10 右下多字后一格的候读，见 281。
+
+## S-571｜《山堂肆考》卷一百五十三管辂条
+
+[文渊阁 977 册幅 143](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0977冊.djvu/143>)，印 977–138 上幅不见嫁娶条，转录 111–116。后出类书，见 283。
+
+## S-572｜《史记》卷六十七颜回正文及《索隐》
+
+[文渊阁 244 册幅 383](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0244冊.djvu/383>)，印 244–378，上幅跨右左版面。正文、夹注、注中引书分别记录，见 284。
+
+## S-573｜《孔子家语》卷九颜回年龄
+
+[文渊阁 695 册幅 90](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0695冊.djvu/90>)，印 695–85 下幅右版。三十一跨行。另对[四部丛刊本转录](<https://zh.wikisource.org/zh-hant/孔子家語_(四部叢刊本)/卷第九>)122–124，见 284。
+
+## S-574｜《论语注疏》雍也、公冶长、颜渊三处
+
+文渊阁 195 册[583](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0195冊.djvu/583>)上幅经与疏、[577](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0195冊.djvu/577>)孔文子条、[641](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0195冊.djvu/641>)颜渊问仁条。四勿语序与好学语境分别核，见 284。
+
+## S-575｜颜回卒年四十一的推算与反例
+
+[史记疑问卷下](<https://zh.wikisource.org/wiki/史記疑問_(四庫全書本)/卷下>)检视 164–172 及[公羊传注疏卷二十八](<https://zh.wikisource.org/zh-hant/春秋公羊傳註疏_(底本不詳)/卷28>)检视 257。后者所据底本未明。仅取数字录文作论证对照，见 284。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

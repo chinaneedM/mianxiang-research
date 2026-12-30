@@ -160,3 +160,6 @@ jobs:
 
       - name: Compare the two trigram diagrams and test candidate readings
         run: python -B research/verify_gongdu_trigram_overlay.py
+
+      - name: Check verse readings, units and biographical age references
+        run: python -B research/verify_gongdu_numbered_phrases.py
