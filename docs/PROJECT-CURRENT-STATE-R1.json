@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "305–308 四人举例已核传记、相书、观画与小说用语。卷一汾阳侯与传记郡王异。剑眉旧注说棱骨，26、126 强调眉势。增补审计台账 GCA-040 至 045。接 #515 成功。",
-    "next_work_package": "WP-002P 回到卷一 5–6《相法有益引证》。\n1. 核吴王四子的世系、阖闾与公子光是否重列、庆忌与王僚亲属说法、唐举荐伍员与孙武的时代和来源。\n2. 对读魏延本传、裴注、演义长沙与五丈原两端叙事，辨脑后骨、狼项豺声。合查 306、073，归纳四故事各自能证明的范围。"
+    "summary": "309–314 卷一四故事合查。阖闾与姬光同人，唐举与吴市吏不合。长沙反骨在演义跨回，夺柩需分奏表。补 1854 察盗原页，集文郤雍、武陵邵雍异。接 #516 成功。",
+    "next_work_package": "WP-002P 继续。先整合 248–314 分散证据，核对卷册研读入口及未决事项，避免从头重读。随后回到 GCA-001 山林，优先复核明本、卷首图与眉批实际字形，区分用辅角或边城定点、只是相邻与骨势路线三种情形。"
   },
   "p0": [
     "识别用户上传《公笃相法》PDF的出版版次、底本、版权页、扉页、图版来源和年代",
@@ -81,7 +81,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "305–308 四人举例已核传记、相书、观画与小说用语。卷一汾阳侯与传记郡王异。剑眉旧注说棱骨，26、126 强调眉势。增补审计台账 GCA-040 至 045。接 #515 成功。",
+  "last_completed_work_unit": "309–314 卷一四故事合查。阖闾与姬光同人，唐举与吴市吏不合。长沙反骨在演义跨回，夺柩需分奏表。补 1854 察盗原页，集文郤雍、武陵邵雍异。接 #516 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -399,7 +399,8 @@
     "293–296：卷六耳图廓号、部位符号的作用域与六处评语归属待核。集文五行气化与武陵生化暂存异题。成都同名印社不能确定相书刊年。",
     "297–300：缺陈氏所据麻衣底本，不能由今本异文倒推亲删或亲改处数。第 39 页四句的先出同文、专图与部位指向仍待核。",
     "301–304：南力、北力、河日和天门的初出版本未定。暗粉并无可用色值。道路与通衢委巷不能据注并作同一位置。",
-    "305–308：缺司马见耳、郭子仪容拳所据早本。包拯之坚与铁色不合并。剑眉的毛向、眉势与骨棱分开。"
+    "305–308：缺司马见耳、郭子仪容拳所据早本。包拯之坚与铁色不合并。剑眉的毛向、眉势与骨棱分开。",
+    "309–314：吴世系与相者姓名错位已见于武陵。缺所据早刊，不能认定错讹起点。魏延“狼项豺声、上大下小”的明确来源未定。郤雍与絺疵保留跨版人名字形。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -749,7 +750,13 @@
     "research/RESEARCH-NOTE-305-SIMAYI-SEEING-EARS-WOLF-TURN-AND-HEMU.md",
     "research/RESEARCH-NOTE-306-GUO-ZIYI-MOUTH-NARRATIVE-TITLE-AND-BIOGRAPHY.md",
     "research/RESEARCH-NOTE-307-TIE-MIAN-QI-MIAN-BAO-ZHENG-AND-THE-CENSOR.md",
-    "research/RESEARCH-NOTE-308-SWORD-BROW-BONE-HAIR-POSE-AND-YUE-FEI.md"
+    "research/RESEARCH-NOTE-308-SWORD-BROW-BONE-HAIR-POSE-AND-YUE-FEI.md",
+    "research/RESEARCH-NOTE-309-WU-FOUR-SONS-HELU-GUANG-AND-QINGJI.md",
+    "research/RESEARCH-NOTE-310-TANG-JU-WU-ZIXU-SUN-WU-AND-THE-VERB-SHI.md",
+    "research/RESEARCH-NOTE-311-WEI-YAN-CHANGSHA-CHAPTER-JOIN-AND-POSTHUMOUS-PLAN.md",
+    "research/RESEARCH-NOTE-312-NINE-REBELLION-BONE-WOLF-TURN-AND-BACK-OF-HEAD.md",
+    "research/RESEARCH-NOTE-313-XI-YONG-SHAO-YONG-AND-THE-THREE-COLOURS.md",
+    "research/RESEARCH-NOTE-314-WHAT-FOUR-STORIES-IN-THE-OPENING-CAN-ESTABLISH.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -777,7 +784,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "前代规则审计至 GCA-045。四人用典未转成真实人物形貌。接续核卷一故事与前代史传。未冻结、未作真人分析或应验统计。",
+    "WP-002P": "修订审计 GCA-040 至 045 已登记。卷一《相法有益引证》四个故事有平行材料，没有独立的事前判断记录。未冻结。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

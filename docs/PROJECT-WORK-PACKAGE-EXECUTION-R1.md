@@ -34,13 +34,11 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[305 司马见耳](../research/RESEARCH-NOTE-305-SIMAYI-SEEING-EARS-WOLF-TURN-AND-HEMU.md) · [306 郭氏容拳](../research/RESEARCH-NOTE-306-GUO-ZIYI-MOUTH-NARRATIVE-TITLE-AND-BIOGRAPHY.md) · [307 包拯铁面](../research/RESEARCH-NOTE-307-TIE-MIAN-QI-MIAN-BAO-ZHENG-AND-THE-CENSOR.md) · [308 岳飞剑眉](../research/RESEARCH-NOTE-308-SWORD-BROW-BONE-HAIR-POSE-AND-YUE-FEI.md)。
+[309 吴王四子](../research/RESEARCH-NOTE-309-WU-FOUR-SONS-HELU-GUANG-AND-QINGJI.md) · [310 唐举与伍员](../research/RESEARCH-NOTE-310-TANG-JU-WU-ZIXU-SUN-WU-AND-THE-VERB-SHI.md) · [311 魏延两端](../research/RESEARCH-NOTE-311-WEI-YAN-CHANGSHA-CHAPTER-JOIN-AND-POSTHUMOUS-PLAN.md) · [312 项顾与反骨](../research/RESEARCH-NOTE-312-NINE-REBELLION-BONE-WOLF-TURN-AND-BACK-OF-HEAD.md) · [313 郤雍异字](../research/RESEARCH-NOTE-313-XI-YONG-SHAO-YONG-AND-THE-THREE-COLOURS.md) · [314 四案合查](../research/RESEARCH-NOTE-314-WHAT-FOUR-STORIES-IN-THE-OPENING-CAN-ESTABLISH.md)。
 
-305–308 四人举例已核传记、相书、观画与小说用语。卷一汾阳侯与传记郡王异。剑眉旧注说棱骨，26、126 强调眉势。增补审计台账 GCA-040 至 045。接 #515 成功。
+309–314 卷一四故事合查。阖闾与姬光同人，唐举与吴市吏不合。长沙反骨在演义跨回，夺柩需分奏表。补 1854 察盗原页，集文郤雍、武陵邵雍异。接 #516 成功。
 
-WP-002P 回到卷一 5–6《相法有益引证》。
-1. 核吴王四子的世系、阖闾与公子光是否重列、庆忌与王僚亲属说法、唐举荐伍员与孙武的时代和来源。
-2. 对读魏延本传、裴注、演义长沙与五丈原两端叙事，辨脑后骨、狼项豺声。合查 306、073，归纳四故事各自能证明的范围。
+WP-002P 继续。先整合 248–314 分散证据，核对卷册研读入口及未决事项，避免从头重读。随后回到 GCA-001 山林，优先复核明本、卷首图与眉批实际字形，区分用辅角或边城定点、只是相邻与骨势路线三种情形。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

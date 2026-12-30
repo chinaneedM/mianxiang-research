@@ -43,6 +43,10 @@
 
 尤其“风后创相法”“达摩复入中国并传五来相法”等传承叙述，暂登记为作者主张，不能直接写入已证实的术数史。
 
+### 2026-12-30 四例对读
+
+[四例证据表](RESEARCH-NOTE-314-WHAT-FOUR-STORIES-IN-THE-OPENING-CAN-ESTABLISH.md)合查[吴国世系](RESEARCH-NOTE-309-WU-FOUR-SONS-HELU-GUANG-AND-QINGJI.md)、[荐与师](RESEARCH-NOTE-310-TANG-JU-WU-ZIXU-SUN-WU-AND-THE-VERB-SHI.md)、[长沙魏延](RESEARCH-NOTE-311-WEI-YAN-CHANGSHA-CHAPTER-JOIN-AND-POSTHUMOUS-PLAN.md)与[反骨异名](RESEARCH-NOTE-312-NINE-REBELLION-BONE-WOLF-TURN-AND-BACK-OF-HEAD.md)，另汇郭子仪和江忠源两案。卷首点名的三人见[郤雍、邵雍异文](RESEARCH-NOTE-313-XI-YONG-SHAO-YONG-AND-THE-THREE-COLOURS.md)。原文与可核史事须分栏使用。
+
 ## 三、流年运限与起运口诀（PDF 第7—8页）
 
 作者先列出旧法按耳、额、目、鼻、中部及四围地支分配年限的说法，随后指出自己观察到的运限变化未必按固定十年段推进，可能出现数年提前或延后，并认为需要结合形体肥瘦、清瘦或浊厚等情况调整。
