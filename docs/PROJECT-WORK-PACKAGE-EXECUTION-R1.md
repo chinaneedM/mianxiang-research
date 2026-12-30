@@ -36,11 +36,11 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[319 金城骨分](../research/RESEARCH-NOTE-319-JINCHENG-SPLIT-FINGERS-IN-SEVEN-PRINT-WITNESSES.md) · [320 金城与边城](../research/RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md) · [321 同册两义](../research/RESEARCH-NOTE-321-JINCHENG-AND-JIANGJUN-NAMES-IN-TWO-SECTIONS.md) · [322 二十八条称名](../research/RESEARCH-NOTE-322-TIEGUANDAO-NAMING-CLAUSES-AND-COLUMN-BREAKS.md) · [323 颐颏](../research/RESEARCH-NOTE-323-TIEGUANDAO-LATE-FORTUNE-CHIN-READING.md)。
+[324 第一、三式两图](../research/RESEARCH-NOTE-324-FUXI-TWO-ONLINE-PLATES-AND-YINGUTANG-WORD-ORDER.md) · [325 天柱与玉柱](../research/RESEARCH-NOTE-325-GONGDU-TIANZHU-YUZHU-FRONT-BACK-AND-TWO-PILLARS.md) · [326 後或從天庭](../research/RESEARCH-NOTE-326-TIANZHU-TO-FUXI-HOU-AND-CONG-IN-XIANGGU.md)。
 
-319–323，GCA-046。七件金城骨分见即登与限登，五指与印堂横骨异。陈氏 175 同段金城、边城分立。秦校铁关刀 62–63 依称名词分 28 条，修正耳后寿星等旧摘，晚富拟颐颏。接 #518 成功。
+324–326。网页 11-2 属第三式，另两处第一式作外围城。卷七 175 明见前后不同的柱和两段玉柱。59167 物 84 《相骨》已核天柱、後天庭，秦本作從。接 #519 成功。
 
-WP-002P 继续。优先查卷五第十一式“印骨堂”其他排印及旧赋五指原注，比较天柱、玉柱、伏犀在同一原页的起止。查明同名异位能否由省字、篇目或版本说明，按文字证据分层。
+WP-002P 继续。复查旧赋巨鳌入脑、入海与陈氏人脑。对读龙骨、日月角与两根玉柱。循金神、金城、五柱和隋文帝事，分史传与相书，核称名与出处。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

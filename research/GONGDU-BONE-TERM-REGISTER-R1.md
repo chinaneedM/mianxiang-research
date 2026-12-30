@@ -44,6 +44,14 @@
 | 33 | 罗汉骨／寿星骨 | 耳栏之后，圆形居多，椭圆形较少 | 待对照 |
 | 34 | 伏吟反吟骨 | 年寿之间，直露分节或左右曲折的骨势 | 待对照 |
 
+## 图、式与位置
+
+| 初摘式次 | 修订使用方法 |
+|---|---|
+| 1、2、3 | [网页两图](RESEARCH-NOTE-324-FUXI-TWO-ONLINE-PLATES-AND-YINGUTANG-WORD-ORDER.md)依次附第一、三式。第二式未见相配入口。第一式公开件两侧“外围城”，网页一作“周边城”。不可据图默改。 |
+| 5、26 | [前额玉柱](RESEARCH-NOTE-325-GONGDU-TIANZHU-YUZHU-FRONT-BACK-AND-TWO-PILLARS.md)第五式写明两根、日月角骨。第二十六式写中峰，根数未明。卷七物 175 的两段玉柱上下所指还有区别。 |
+| 23、26 | 第二十三式后脑的天柱受“如”限定。第二十六式“又名”才是直接别名。[《相骨》天柱](RESEARCH-NOTE-326-TIANZHU-TO-FUXI-HOU-AND-CONG-IN-XIANGGU.md)说至天庭，同件赋注又可从印堂说伏犀。 |
+
 ## 用同一骨名查不同文献
 
 [金城骨五种说法](RESEARCH-NOTE-321-JINCHENG-AND-JIANGJUN-NAMES-IN-TWO-SECTIONS.md)须按篇目取用。上表 11 只摘要陈氏横向形态，另有[印骨堂原字及将军骨别称](RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md)。同册 8 的“双龙将军骨”与这一简称不能径合。

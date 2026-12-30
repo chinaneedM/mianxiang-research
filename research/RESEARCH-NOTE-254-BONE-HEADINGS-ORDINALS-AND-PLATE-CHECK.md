@@ -39,3 +39,5 @@ S-517 网页第一式后附的 [11-1](https://www.quanxue.cn/qt_mingxiang/gongdu
 > 2026-12-30 续核　第十三式与卷一魏延故事都有上大下小之意，但骨数和仰覆不同，见[312](RESEARCH-NOTE-312-NINE-REBELLION-BONE-WOLF-TURN-AND-BACK-OF-HEAD.md)。
 
 > 2026-12-30 续核　[卷五第十一式](RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md)“平横印骨堂”原字另记，第七、十一式分别读。
+
+> 2026-12-30 续核　网页第二个目标文件也已取得。两图分别附第一、三式，尺寸、指纹及位置见[324](RESEARCH-NOTE-324-FUXI-TWO-ONLINE-PLATES-AND-YINGUTANG-WORD-ORDER.md)，原刊尚无证。

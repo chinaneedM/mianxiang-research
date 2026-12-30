@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "319–323，GCA-046。七件金城骨分见即登与限登，五指与印堂横骨异。陈氏 175 同段金城、边城分立。秦校铁关刀 62–63 依称名词分 28 条，修正耳后寿星等旧摘，晚富拟颐颏。接 #518 成功。",
-    "next_work_package": "WP-002P 继续。优先查卷五第十一式“印骨堂”其他排印及旧赋五指原注，比较天柱、玉柱、伏犀在同一原页的起止。查明同名异位能否由省字、篇目或版本说明，按文字证据分层。",
+    "summary": "324–326。网页 11-2 属第三式，另两处第一式作外围城。卷七 175 明见前后不同的柱和两段玉柱。59167 物 84 《相骨》已核天柱、後天庭，秦本作從。接 #519 成功。",
+    "next_work_package": "WP-002P 继续。复查旧赋巨鳌入脑、入海与陈氏人脑。对读龙骨、日月角与两根玉柱。循金神、金城、五柱和隋文帝事，分史传与相书，核称名与出处。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "319–323，GCA-046。七件金城骨分见即登与限登，五指与印堂横骨异。陈氏 175 同段金城、边城分立。秦校铁关刀 62–63 依称名词分 28 条，修正耳后寿星等旧摘，晚富拟颐颏。接 #518 成功。",
+  "last_completed_work_unit": "324–326。网页 11-2 属第三式，另两处第一式作外围城。卷七 175 明见前后不同的柱和两段玉柱。59167 物 84 《相骨》已核天柱、後天庭，秦本作從。接 #519 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -403,7 +403,8 @@
     "305–308：缺司马见耳、郭子仪容拳所据早本。包拯之坚与铁色不合并。剑眉的毛向、眉势与骨棱分开。",
     "309–314：吴世系与相者姓名错位已见于武陵。缺所据早刊，不能认定错讹起点。魏延“狼项豺声、上大下小”的明确来源未定。郤雍与絺疵保留跨版人名字形。",
     "315–318：图签次序不证明取位步骤。北碚馆入口已核，平台证书错误，未见恒及堂原页。水镜金城骨所从何处仍待同书明文。",
-    "319–323：七件的即限与如分分如成组，未识别具体祖本。卷五 107 印骨堂缺异本。秦校金〔闕〕玉山骨按一称名计，分词与颐颏仍待异本。"
+    "319–323：七件的即限与如分分如成组，未识别具体祖本。卷五 107 印骨堂缺异本。秦校金〔闕〕玉山骨按一称名计，分词与颐颏仍待异本。",
+    "324–326：第一式外围城与周边城未决。网上两图未确版本。玉柱根数只在第五式明言，後或從的差别不能说明跨篇伏犀全部异义。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -768,7 +769,10 @@
     "research/RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md",
     "research/RESEARCH-NOTE-321-JINCHENG-AND-JIANGJUN-NAMES-IN-TWO-SECTIONS.md",
     "research/RESEARCH-NOTE-322-TIEGUANDAO-NAMING-CLAUSES-AND-COLUMN-BREAKS.md",
-    "research/RESEARCH-NOTE-323-TIEGUANDAO-LATE-FORTUNE-CHIN-READING.md"
+    "research/RESEARCH-NOTE-323-TIEGUANDAO-LATE-FORTUNE-CHIN-READING.md",
+    "research/RESEARCH-NOTE-324-FUXI-TWO-ONLINE-PLATES-AND-YINGUTANG-WORD-ORDER.md",
+    "research/RESEARCH-NOTE-325-GONGDU-TIANZHU-YUZHU-FRONT-BACK-AND-TWO-PILLARS.md",
+    "research/RESEARCH-NOTE-326-TIANZHU-TO-FUXI-HOU-AND-CONG-IN-XIANGGU.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -796,7 +800,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "GCA-046 已登记。骨名、图签及称名条件分别留存，别名只在原段内使用。未冻结。",
+    "WP-002P": "网页两图位置已核，原刊图版未明。天柱、玉柱、伏犀依篇分开，未定解剖，不冻结。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
