@@ -46,6 +46,8 @@
 
 ## 图、式与位置
 
+[天柱与玉柱的十五处对照](PILLAR-PASSAGES-R1.svg) · [图说与同页接句检验](RESEARCH-NOTE-335-PILLAR-PASSAGE-COMPARISON-AND-SPLICING-TEST.md) · [数据](PILLAR-PASSAGES-R1.csv)　甲表 A5 直接支持三处并见，A1 与 A3 同在 175 页但分段。图按句取点，不作面部几何。
+
 | 初摘式次 | 修订使用方法 |
 |---|---|
 | 1、2、3 | [网页两图](RESEARCH-NOTE-324-FUXI-TWO-ONLINE-PLATES-AND-YINGUTANG-WORD-ORDER.md)依次附第一、三式。第二式未见相配入口。第一式公开件两侧“外围城”，网页一作“周边城”。不可据图默改。 |

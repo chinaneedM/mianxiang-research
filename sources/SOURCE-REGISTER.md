@@ -836,6 +836,8 @@
 
 2026-12-30 续核　物 39 论额五柱，94 龙角如双柱及眉批，96 金神与五柱，97 脑户。238、253 伏犀与龙骨。见 327–329、332。
 
+2026-12-30 续核　物 487 右版倒二至末栏，樊賦張子美，陞朝在同栏末。与 94 双柱诗异序，见 333。
+
 ## S-080｜《麻衣相法》版本与传播（2021年学术研究）
 
 - 来源：佐藤实，《『麻衣相法』について》，2021，《人間生活文化研究》31，461—470页；论文标注非同行评审。
@@ -1725,6 +1727,8 @@
 2026-12-30 续核　256。第一册 2、9、[10](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/NLC892-411999021882-139383_新刻校正增釋合併麻衣先生人相編_第1冊.pdf/page10-960px-NLC892-411999021882-139383_新刻校正增釋合併麻衣先生人相編_第1冊.pdf.jpg>) 实见。耳诗右八上栏首字此，原提取比撤回。两种宽度为同页。
 
 2026-12-30 续核　一册 36 左龙角题与眉文、38 右金神题和五柱小注、39 右玉楼条，实读书影。见 329、332。
+
+2026-12-30 续核　续核第三册 11 右实印“張子美”“陞朝”，纠张子春、醜朝两处提取字。与第一册 36、38、39 参读。见 333–334。
 
 ## S-154｜《中国古籍善本书目》子部 3
 
@@ -2925,11 +2929,15 @@ S-304 所用同一文件 NLC511-027032013020028-15178。核[分册说明](<https
 
 - 2026-12-29 · S-336 续核（161）。国图 76032《古今識鑒》第四册卷八 [3](<https://upload.wikimedia.org/wikipedia/commons/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf#page=3>) 右版庭玉、左版忠彻，[4](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf/page4-960px-NLC892-411999022468-76032_古今識鑒_第4冊.pdf.jpg>) 左版方国珍、方明敏等，[6](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf/page6-960px-NLC892-411999022468-76032_古今識鑒_第4冊.pdf.jpg>) 左版茹氏与姚氏相接处及[同幅大图](<https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NLC892-411999022468-76032_古今識鑒_第4冊.pdf/page6-1920px-NLC892-411999022468-76032_古今識鑒_第4冊.pdf.jpg>)。「忠徹應召」「仰山」「爾代父來」「忠徹答曰」及「咲而不答」均据书影。
 
+2026-12-30 续核　[第一册 21](https://upload.wikimedia.org/wikipedia/commons/e/e4/NLC892-411999022468-75976_古今識鑒_第1冊.pdf#page=21)卷二左版右七至八，卢植与周燮之间，樊賦、張子美、陞／朝。见 333。
+
 ## S-337｜《古今识鉴》卷八、九及《善本书室藏书志》异本
 
 识典 [CADAL02055513 卷八](<https://www.shidianguji.com/zh/book/CADAL02055513/chapter/1l86u7l2g5r1y>) 9–31、42，[7531707725915357224 卷九](<https://www.shidianguji.com/zh/book/7531707725915357224/chapter/1l83nxt79qqzm>) 7–10。书号不同，分别比对，不拼成同一册。[《善本书室藏书志》卷十七](<https://www.shidianguji.com/book/CADAL02091370/chapter/1lhh1gnj8bqqi>) 230–233 录八卷本，提及天一阁本四卷有赋、所见八卷无赋。均为数字录文。见 144。
 
 - 2026-12-29 · S-337 续核（161）。[识典《古今识鉴》卷八](<https://www.shidianguji.com/zh/book/CADAL02055513/chapter/1l86u7l2g5r1y>)本次网页行 15–17、31–33。方明敏、茹氏、姚广孝。第 33 行「娷廣孝」的姓氏以 S-336 第 6 幅另核。
+
+2026-12-30 续核　[卷二](https://www.shidianguji.com/zh/book/CADAL02055513/chapter/1l86u7cz16yaz)检视 48、80–84，东汉、卢植、樊賦与周燮。顿号不作明本句读。见 333。
 
 ## S-338｜《人象赋》的两组署名
 
@@ -3114,6 +3122,8 @@ S-158 [秦校本幅 19](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC
 续203：[SDZJ0532六府论法](https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kjni31vgy33o)数字录文下二府肩骨至地阁，另有顧、摩離、天蒼等提取疑字，不据改原刻。已登记书新增篇定位，不另计版本。
 
 2026-12-30 续核　[卷二《相骨》](https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kg32y0bqkidl)检视 55，从天庭贯顶，另见直赴、尨骨、將電。数字文字保留，见 326。
+
+2026-12-30 续核　[卷十一](https://www.shidianguji.com/zh/book/SDZJ0532/chapter/1kg32y59dwawi)检视 220 及[分篇](https://www.shidianguji.com/book/SDZJ0532/chapter/1kg32y59dwnjm)218、223，樊赋条止乎后嵌图不代读，参相邻相之句，见 333。
 
 ## S-377｜《人相全编》卷首与崇祯甲申梓行款的数字记录
 
@@ -4311,6 +4321,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [国图标识本](https://www.shidianguji.com/book/NGJ892411999029249160784/chapter/1lqdinahkgq4f)、[CADAL 标识本](https://www.shidianguji.com/book/CADAL02094348/chapter/1lb143tlzauix)。前者检视 20、22、53–59、74–78，后者 20、22、76。保留现代标点差别，未判独立性。见 329、332。
 
+2026-12-30 续核　另得 S-643 第二册图，鸡卵覆盆可辨。尚未证明两个数字入口各用哪一张原叶。见 333–334。
+
 ## S-637｜《百衲本二十四史·隋书》第一册
 
 [SSID 12460170](https://upload.wikimedia.org/wikipedia/commons/e/e9/SSID-12460170_百衲本二十四史_隋書_1.pdf)物 3 影印说明与 43 右二末至三，龍顏、五柱。未定此叶配补来源。见 330。
@@ -4334,6 +4346,10 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-642｜《隋书》高祖纪、艺术传与来和表
 
 [卷一](https://zh.wikisource.org/zh-hant/隋書/卷01)检视 136、138，对[卷七十八](<https://zh.wikisource.org/zh/隋書_(維基文庫點校本)/卷78>)156–157。叙传与所收奏表分列，姓名不倒填匿名例。数字录文。见 330–331。
+
+## S-643｜《回谷先生人伦广鉴集说》第二册原页
+
+[Commons 文件](<https://commons.wikimedia.org/wiki/File:回谷先生人倫廣鑑集說%28二%29.djvu>)，[80 幅书影](<https://upload.wikimedia.org/wikipedia/commons/f/fc/回谷先生人倫廣鑑集說%28二%29.djvu>)。物 40 卷七骨节门，吴缉校刻。物 41 双柱下樊賦，44 金神与金城异，46 天柱、玉经、玉楼。版本纪年未定，签名与指纹见 334。原页与 S-636 数字文字分列。见 333–335。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

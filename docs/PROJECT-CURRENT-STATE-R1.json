@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "327–332，GCA-047。旧赋五脑二海，公开陈本四处人脑。明本金神与金城分篇。五柱入顶、玉柱入顶均见书影，四库《北史》却仍为五。匿名相者不强配人名。接 #520 成功。",
-    "next_work_package": "WP-002P 继续。把同段的龙角、双柱、五柱、玉楼按正文、眉批、夹注拆开。先核樊赋是人名还是篇名及相之所指，查更早平行本文。以图表呈现可以并见与不应转接的部位。",
+    "summary": "333–335。樊赋优先读作受事，所叙人物身份未定。吴缉校刻本天柱、玉经骨或长已核。十五条原句图排除四个跨段拼接，其中一组同页。接 #521 成功。",
+    "next_work_package": "WP-002P 继续。优先把《神相全编》卷三耳上玉楼、太阳穴扶桑与卷十玉枕图、相骨节对读。用《集成》实图逐项比较图形与次序，区分图签、正文和缺图。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "327–332，GCA-047。旧赋五脑二海，公开陈本四处人脑。明本金神与金城分篇。五柱入顶、玉柱入顶均见书影，四库《北史》却仍为五。匿名相者不强配人名。接 #520 成功。",
+  "last_completed_work_unit": "333–335。樊赋优先读作受事，所叙人物身份未定。吴缉校刻本天柱、玉经骨或长已核。十五条原句图排除四个跨段拼接，其中一组同页。接 #521 成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -405,7 +405,8 @@
     "315–318：图签次序不证明取位步骤。北碚馆入口已核，平台证书错误，未见恒及堂原页。水镜金城骨所从何处仍待同书明文。",
     "319–323：七件的即限与如分分如成组，未识别具体祖本。卷五 107 印骨堂缺异本。秦校金〔闕〕玉山骨按一称名计，分词与颐颏仍待异本。",
     "324–326：第一式外围城与周边城未决。网上两图未确版本。玉柱根数只在第五式明言，後或從的差别不能说明跨篇伏犀全部异义。",
-    "327–332：旧赋入海与入脑，不以陈本定旧字。四库本《北史》只能复现改颔，改玉所据待查。脑户后缺称与张子美相之的主宾待核。"
+    "327–332：旧赋入海与入脑，不以陈本定旧字。四库本《北史》只能复现改颔，改玉所据待查。脑户后缺称与张子美相之的主宾待核。",
+    "333–335：张子美所相之人有名位句法支持，未核身份。吴本天柱与脑后仍待断句，玉经骨不据以改明本。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -779,7 +780,10 @@
     "research/RESEARCH-NOTE-329-JINSHEN-JINCHENG-AND-THE-FIVE-PILLARS-OF-THE-FOREHEAD.md",
     "research/RESEARCH-NOTE-330-SUI-WENDI-WUZHU-YUZHU-AND-THE-BEISHI-COLLATION.md",
     "research/RESEARCH-NOTE-331-SUI-WENDI-WHO-SPOKE-ZHAO-ZHAO-LAI-HE-AND-LAI-HONG.md",
-    "research/RESEARCH-NOTE-332-LONGJIAO-SHUANGZHU-AND-YULOU-THREE-VERSE-PAIRS.md"
+    "research/RESEARCH-NOTE-332-LONGJIAO-SHUANGZHU-AND-YULOU-THREE-VERSE-PAIRS.md",
+    "research/RESEARCH-NOTE-333-FAN-FU-AS-THE-OBJECT-OF-ZHANG-ZIMEIS-OBSERVATION.md",
+    "research/RESEARCH-NOTE-334-HUIGU-JISHUO-VOLUME-SEVEN-PRINT-VERSUS-TRANSCRIPTION.md",
+    "research/RESEARCH-NOTE-335-PILLAR-PASSAGE-COMPARISON-AND-SPLICING-TEST.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -807,7 +811,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "GCA-047 已登记，追溯五柱与玉柱两读至史传和校语，陈氏龙骨释读仍留两案。未冻结。",
+    "WP-002P": "骨相词义已推进至双柱诗与玉楼条，按页分清四组拼接。对照图只作文本定位，不作正式教图，未冻结。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

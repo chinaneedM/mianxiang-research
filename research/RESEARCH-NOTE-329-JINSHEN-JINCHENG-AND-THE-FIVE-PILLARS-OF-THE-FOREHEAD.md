@@ -25,3 +25,5 @@
 S-079 [物 97 右](https://upload.wikimedia.org/wikipedia/commons/0/0d/NCL-06591_新刊校正增釋合併麻衣先生人相編.pdf#page=97)紧邻“玉樓如伏臂”，次栏见“靈骨經曰五柱骨腦戶有骨”。后文以圆如鸡卵、覆盆等写形，又见横贯两耳、玉楼骨。S-636 卷七检视 74–78 在同题和牛角条之间却作“名曰天柱骨。脑后有骨”。仅凭可疑的断句不能把脑户收为额上五柱骨的终点。所引靈骨經与上一页的靈秘經也须分开查。
 
 > 2026-12-30 续核　史传另有[五、玉两读](RESEARCH-NOTE-330-SUI-WENDI-WUZHU-YUZHU-AND-THE-BEISHI-COLLATION.md)及[人名问题](RESEARCH-NOTE-331-SUI-WENDI-WHO-SPOKE-ZHAO-ZHAO-LAI-HE-AND-LAI-HONG.md)。物 97 脑户与唐本物 39 的细读见[332](RESEARCH-NOTE-332-LONGJIAO-SHUANGZHU-AND-YULOU-THREE-VERSE-PAIRS.md)。
+
+> 2026-12-30 续核　吴缉校刻本物 44 题金神而注金城、物 46 天柱已实见原页，见[334](RESEARCH-NOTE-334-HUIGU-JISHUO-VOLUME-SEVEN-PRINT-VERSUS-TRANSCRIPTION.md)。

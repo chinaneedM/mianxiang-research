@@ -181,3 +181,6 @@ jobs:
 
       - name: Recount the naming clauses and joins in the two Tieguandao pages
         run: python -B research/verify_tieguandao_bone_clauses.py
+
+      - name: Verify references within passages and rebuild the pillar comparison
+        run: python -B research/verify_pillar_passages.py

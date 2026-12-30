@@ -36,11 +36,11 @@
 
 ### 2026-12-30 恢复入口 · WP-002P
 
-[327 入脑与入海](../research/RESEARCH-NOTE-327-JUAO-NAO-HAI-AND-DRAGON-BONE-IN-SEVEN-WITNESSES.md) · [328 龙骨与两根玉柱](../research/RESEARCH-NOTE-328-LONGGU-RIYUEJIAO-AND-FUXI-IN-THREE-CONTEXTS.md) · [329 金神与五柱](../research/RESEARCH-NOTE-329-JINSHEN-JINCHENG-AND-THE-FIVE-PILLARS-OF-THE-FOREHEAD.md) · [330 史文五或玉](../research/RESEARCH-NOTE-330-SUI-WENDI-WUZHU-YUZHU-AND-THE-BEISHI-COLLATION.md) · [331 谁在说话](../research/RESEARCH-NOTE-331-SUI-WENDI-WHO-SPOKE-ZHAO-ZHAO-LAI-HE-AND-LAI-HONG.md) · [332 三组诗注](../research/RESEARCH-NOTE-332-LONGJIAO-SHUANGZHU-AND-YULOU-THREE-VERSE-PAIRS.md)。
+[333 张子美相之](../research/RESEARCH-NOTE-333-FAN-FU-AS-THE-OBJECT-OF-ZHANG-ZIMEIS-OBSERVATION.md) · [334 集说卷七书影](../research/RESEARCH-NOTE-334-HUIGU-JISHUO-VOLUME-SEVEN-PRINT-VERSUS-TRANSCRIPTION.md) · [335 十五条原句图](../research/RESEARCH-NOTE-335-PILLAR-PASSAGE-COMPARISON-AND-SPLICING-TEST.md)。
 
-327–332，GCA-047。旧赋五脑二海，公开陈本四处人脑。明本金神与金城分篇。五柱入顶、玉柱入顶均见书影，四库《北史》却仍为五。匿名相者不强配人名。接 #520 成功。
+333–335。樊赋优先读作受事，所叙人物身份未定。吴缉校刻本天柱、玉经骨或长已核。十五条原句图排除四个跨段拼接，其中一组同页。接 #521 成功。
 
-WP-002P 继续。把同段的龙角、双柱、五柱、玉楼按正文、眉批、夹注拆开。先核樊赋是人名还是篇名及相之所指，查更早平行本文。以图表呈现可以并见与不应转接的部位。
+WP-002P 继续。优先把《神相全编》卷三耳上玉楼、太阳穴扶桑与卷十玉枕图、相骨节对读。用《集成》实图逐项比较图形与次序，区分图签、正文和缺图。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

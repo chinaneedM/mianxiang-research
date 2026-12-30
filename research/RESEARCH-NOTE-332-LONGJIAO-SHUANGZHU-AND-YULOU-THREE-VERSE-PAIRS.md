@@ -27,3 +27,5 @@
 - 双柱。可记比喻和左侧眉批，右侧留待旁文。陈氏第五式的左右两根另出一图例。
 - 五柱。只在金神条登记印堂、分如五指、发际。不得用史传“入顶”替换发际。
 - 玉楼。可先记录横贯两耳和三台骨别名。其前的脑户圆骨暂分行，称名留空。排版时不要把“五柱骨”当作额前和脑后的连通线。
+
+> 2026-12-30 续核　三件人物条相较，樊赋优先读受事，见[333](RESEARCH-NOTE-333-FAN-FU-AS-THE-OBJECT-OF-ZHANG-ZIMEIS-OBSERVATION.md)。吴缉校刻本[物 41、44、46](RESEARCH-NOTE-334-HUIGU-JISHUO-VOLUME-SEVEN-PRINT-VERSUS-TRANSCRIPTION.md)已取原页，鸡卵覆盆、玉经骨或长等可读。保留明本本字。
