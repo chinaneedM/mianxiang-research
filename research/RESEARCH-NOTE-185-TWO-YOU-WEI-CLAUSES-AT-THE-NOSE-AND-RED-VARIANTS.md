@@ -35,3 +35,5 @@
 这次补足的是所批旧书**也并称两名**的证据。1925 年秦本与陈氏所用的早本之间尚须核版，不把后印本直接定作陈氏的阅读底本。丹经题名与别种说法仍查[丹经并读](RESEARCH-NOTE-098-GCA-015-NOSE-ELEMENTS-DAOIST-TEXTS-AND-COUNTEREXAMPLES.md)，四窍说的论证边界仍查[唐氏书及现代核对](RESEARCH-NOTE-099-NOSE-FOUR-APERTURES-TANG-DUMAI-AND-ANATOMY-BOUNDARY.md)。
 
 2026-12-29 续校　[锦章卷目、秦本災字和今译补读](RESEARCH-NOTE-188-TIEGUANDAO-CONTENTS-AND-TWO-READINGS-OF-RED.md)。两种装册各有记录。秦本「赤主火災之患」已据放大页核全，今译补「鼻红」另记。
+
+> 2026-12-31 续核[399](RESEARCH-NOTE-399-GCA-076-077-QINGGUANG-JIJI-AND-NASAL-RED.md)：卷二36与S-150幅53旧注酒后赤另存，179红类赤色明列附条件；不以旧书赤字自动套陈氏专章。GCA-077非重复GCA-013/015。

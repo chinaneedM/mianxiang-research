@@ -47,3 +47,5 @@
 2026-12-29 续校　[逐形核对五十条结语](RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md)。形克音一列在前五类为得、后五类为减，原段次也能复现方向。未见由程度词换算分数的定值。
 
 > 2026-12-31 续核[395](RESEARCH-NOTE-395-GCA-069-070-WAIST-BACK-WEIGHTS-AND-CLEAR-SPIRIT.md)：与35最轻点文字层比较，F4B身体18项复算为8×1+8×2+2×3=30，腰臀、背脊各2，不是数值最低。4/100与4/30仅为表内分母说明，未修改原表。
+
+> 2026-12-31 续核[400](RESEARCH-NOTE-400-GCA-078-079-SMALL-FORM-VOICE-RATIO-AND-LIMB-SCOPE.md)：S-194物36直接图见声音两倍于形质；283已有F1/F2权重比1、0.5，未证36所比观察程度与固定权重同一量纲，不改分表。
