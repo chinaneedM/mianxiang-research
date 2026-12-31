@@ -1658,6 +1658,8 @@
 
 ## S-146｜中国国家图书馆《麻衣相法》秦慎安校勘本
 
+2026-12-31 续核443–444：[第一册馆藏著录](https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf)153物理页、秦慎安校、文明书局、1925；PDF直链、Original file及126/127缩图失败，112/115前证保留。
+
 2026-12-31 续核441–442：[物75](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=75)、[77](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=77)零起74/76截图成功，75左栏薄纱、颧前、左颧骨出；77另题相形气色赋。76截图及替代960px缩图失败，馆藏著录115页、1925、秦慎安校、文明书局。
 
 2026-12-31 续核439–440：[二册物75](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=75)、[77](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=77)零起74/76实际图，76截图失败。75右首“至顴邊”，订正437–438摘要误归秦校额边；眼帶花、眼下凹時组、下頭尖及反伏吟同位；77尾另题。
@@ -1743,6 +1745,8 @@
 - 学术论文转印。图注标明 1585、清江书堂、内阁文库 305 函 290 号。仅使用可见的眉相一开，不作全书检查。与六卷本对照见札记 053。
 
 ## S-150｜《钦定古今图书集成》中华书局影印第 473 册
+
+2026-12-31 续核443–444：[幅24](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/24)169–171未校配页及图像30实见，幅31[达摩相眼](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/31)177–179未校录文完整七则；31图像37及960px入口失败。
 
 2026-12-31 续核441–442：[幅61](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/61)、[幅62](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/62)图像25/24取得实际书影；未校配页121/112行与HY1392数字文对照，豹齿细字不据缩图强定；62接张行简人伦大统赋上。
 
@@ -2280,6 +2284,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 ## S-194｜《公笃相法》卷二、三数字见证组
 
+2026-12-31 续核443–444：[物53–57](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=53)零起52–56截图成功，54增14自述、56计24与第三四法、57总诀第一两行各24及第二章题；S-001本轮未取。
+
 2026-12-31 续核441–442：[物50/53](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=50)、[275/276](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=275)零起49/52/274/275实际图；51/52截图失败，1053–1122文字层计数84句588字位，53另题达摩。275薄纱染皂与尘点，276四方浮白；50四力保留不改。S-001未核。
 
 2026-12-31 续核439–440：[物50/53/133](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=50)零起49/52/132实际图，51/52截图失败，1077–1125文字层；50下至颧、眼代花、四力、下剧及局部省文，133两/三曲异组；53另题达摩。另一面相手相分类PDF入口失败，未核S-001。
@@ -2780,9 +2786,13 @@ S-095[明本小序](<https://www.shidianguji.com/zh/book/NGJ89241199903149974518
 
 ## S-248｜五法与总诀的整篇和片段
 
+2026-12-31 续核443–444：[NA09052卷四](https://www.shidianguji.com/zh/book/NA09052/chapter/1m584rnfjlfd5)16–92行数字正文；https://www.btko.net/Show-661 与 https://www.nangwol.com/post/2874 搜索片段见毛、面7身3，前者第四法眼5额3余2。直接打开失败，未定底本及独立性，仅现代转录线索。
+
 S-089／145 [卷四](https://www.shidianguji.com/zh/book/NA09052/chapter/1m584rnfjlfd5)行 6–94、188、228、344–346，数字文本。S-087 [梁伟贤表一及比较](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_034_004_01_05.pdf#page=19)印 149、153、155，S-088 [佐藤实](https://journal.otsuma.ac.jp/documents/journal/2021no31/2021_461.pdf#page=7)印 467、469 注 4。《神相全编》参照用 1986 大孚排印本，不能直接代替明刻。[HY1392 目录](https://www.shidianguji.com/book/HY1392/chapter/1l7scsrnudag7)及[SDZJ0174 目录](https://www.shidianguji.com/book/SDZJ0174/chapter/1k2ktfcez3jfq)，与 S-159、160 尚未取得的目标书影分开。详 115。
 
 ## S-249｜眊与耗
+
+2026-12-31 续核443–444：[HY1392](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90w4j332uh)、[SDZJ0174](https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfl1gni89)及[集成31](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/31)录文见眊，陈本56实图耗。韩国国家图书馆藏[CNTS-00047693270神相全编正义](https://commons.wikimedia.org/wiki/File:CNTS-00047693270_神相全編正義._上,_中,_下-_陳圖南_秘傳.pdf)著录日本木板本、三卷三册、347页、刊年未定；物133搜索片段仅定位，PDF及缩图失败。
 
 S-146 [秦校 127](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=127)至 129 书影，[HY1392](https://www.shidianguji.com/book/HY1392/chapter/1mb90w4j332uh)、[SDZJ0174](https://www.shidianguji.com/book/SDZJ0174/chapter/1k2ktfl1gni89)同题转录。[异体字字典 B02852](https://dict.variants.moe.edu.tw/dictView.jsp?ID=64563)及[孟子离娄上 15](https://ctext.org/mengzi/li-lou-i/zhs)释字对照，非相书源流证据。详 115。
 
