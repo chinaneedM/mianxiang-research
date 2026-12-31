@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "411–412。新增GCA-097至100，S-194物18/19/40/43/118/133/200及S-150幅55实际图；119仅文字层，41截图失败，秦校二册物49仅检索摘文。寿堂/寿根/寿骨、骨格神清与肉流、四白与四露、三凹/三曲、三尖六削及四方五端/四正五端分别存。接#557成功。",
-    "next_work_package": "WP-002P继续：40–41腿长脚瘦/腿长颈瘦、峨肩或峨眉/鹅眉、剑鼻蜂睛、旧赋省文与陈本男女分论篇章边界，先与既有GCA/札记去重。GCA-097–100早刻、堂/根、肉地/肉流、凶愚/凶亡及编号组的范围未决；41未见图时限文字层，不重复失败入口，不改统一定位图或个人评分。",
+    "summary": "413–414。新增GCA-101至104，S-194物40实际图与物41文字层、S-150幅55实际图及56未校配页；脚/颈、峨肩/鹅眉、剑鼻蜂睛释形、旧赋正文移入批语及孩童段省文/男女篇界分存。S-001资料库命中元数据但页图读取失败，原件未核。接#558成功。",
+    "next_work_package": "WP-002P继续：以物40末联及41–42为锚，先与既有GCA/札记去重，再核头大额大/颧大额雄、声粗/声浊，继山根不属夫星、泪堂不冲/部位停匀；视原图可取程度推进。GCA-101–104旧刻、原刊、幅56原图、改字及省文责任未决；41仍仅文字层时不作原图核验，不重复失败入口，不改统一定位图或个人评分。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "411–412。新增GCA-097至100，S-194物18/19/40/43/118/133/200及S-150幅55实际图；119仅文字层，41截图失败，秦校二册物49仅检索摘文。寿堂/寿根/寿骨、骨格神清与肉流、四白与四露、三凹/三曲、三尖六削及四方五端/四正五端分别存。接#557成功。",
+  "last_completed_work_unit": "413–414。新增GCA-101至104，S-194物40实际图与物41文字层、S-150幅55实际图及56未校配页；脚/颈、峨肩/鹅眉、剑鼻蜂睛释形、旧赋正文移入批语及孩童段省文/男女篇界分存。S-001资料库命中元数据但页图读取失败，原件未核。接#558成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -441,7 +441,8 @@
     "405–406：S-194物37/38本轮截图成功；S-150幅54未校配页146–155、192–196，S-095 440–455、483–489及HY1392 268–274、292–294数字层。幅54书影、18793第55/56图及S-079/146/147/178 PDF入口失败。胸背范围和虛名/虚而不同，鬓毛兼懒惰正文与旧注分层，神光鬼色旧颜色释与陈批神态/晦滞有别；手筋危/劳/厄仍GCA-003。S-001未恢复，GCA-086–088开放。",
     "407–408：S-146二册物43–45印42–44、S-194物38/39、S-150幅55实际图；幅54未校配页、263–264文字层；秦校物46/47及陈物263/264截图失败，S-079 PDF失败。醉愁旧注引经、迍/忧及龙骧/端庄、华盖福堂之傍/间、流魄游魂替换的实际底本及改写人未定；S-001未恢复，GCA-089–092开放。",
     "409–410：S-194物39/40/207、S-150幅55实际图（旧配页未校）；137/143仅文字层，截图失败。S-095第63/64图、S-146及S-097 PDF入口失败。304已有基础对照，承浆深/陷、横下反与各篇部位释名需分层；S-150保寿、S-095神眉、HY1392神者为不同证据层，未定早刻及改字者。S-001未恢复。",
-    "411–412：S-194物18/19/40/43/118/133/200及S-150幅55实际图，119文字层2746–2763，41图失败；S-146整PDF打开失败，49仅搜索索引摘文。旧堂/陈根、旧肉地浊浮/陈肉流浊厚、40凶愚与批不主愚、旧四方/陈四正、五岳/五官及六削计数范围保留。S-001未恢复，GCA-097–100开放。"
+    "411–412：S-194物18/19/40/43/118/133/200及S-150幅55实际图，119文字层2746–2763，41图失败；S-146整PDF打开失败，49仅搜索索引摘文。旧堂/陈根、旧肉地浊浮/陈肉流浊厚、40凶愚与批不主愚、旧四方/陈四正、五岳/五官及六削计数范围保留。S-001未恢复，GCA-097–100开放。",
+    "413–414：S-194物40实际图，41仅PDF文字层；S-150幅55实际图、56图失败仅未校配页；HY1392、SDZJ0174数字文为旁证。S-001资料库元数据命中但页图读取失败。脚/颈、峨肩/鹅眉、剑鼻蜂睛旧注原字、局部省文与男女分论边界、原刊及改写责任未定；GCA-101–104开放。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -895,7 +896,9 @@
     "research/RESEARCH-NOTE-409-GCA-093-094-ROADS-PALACE-AND-CHENGJIANG-SCOPES.md",
     "research/RESEARCH-NOTE-410-GCA-095-096-YANTANG-RENZHONG-GUIYA-AND-SHENMEI.md",
     "research/RESEARCH-NOTE-411-GCA-097-098-SHOUTANG-SHOUGEN-AND-FORM-QUALITY.md",
-    "research/RESEARCH-NOTE-412-GCA-099-100-FOUR-WHITES-THREE-CONCAVITIES-AND-NUMBERED-GROUPS.md"
+    "research/RESEARCH-NOTE-412-GCA-099-100-FOUR-WHITES-THREE-CONCAVITIES-AND-NUMBERED-GROUPS.md",
+    "research/RESEARCH-NOTE-413-GCA-101-102-LEG-FOOT-NECK-AND-SHOULDER-BROW.md",
+    "research/RESEARCH-NOTE-414-GCA-103-104-NOSE-EYE-GLOSSES-AND-SECTION-BOUNDARIES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -923,7 +926,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "411–412新增GCA-097至100，耳根寿堂/寿根、骨格肉质、四白三凹和数目组的对象分层；既有341/342、056/059不重复立案。旧刻及具体边界未定，未冻结。",
+    "WP-002P": "413–414新增GCA-101至104，脚/颈与肩/眉形态对象、剑鼻蜂睛释形、旧赋省文及正文/批语和男女篇章边界分层；358 GCA-051不重复立案。原刊旧刻、56图与S-001原页未核，未冻结。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

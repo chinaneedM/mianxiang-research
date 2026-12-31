@@ -2,6 +2,8 @@
 
 ## S-001｜《公笃相法》用户上传 PDF
 
+2026-12-31 续核413–414：资料库题名及102386595字节元数据命中；40–41页图文读取请求失败。元数据并非原件指纹或内容证据，未核原页，不公开资料库标识。
+
 - 来源类型：用户提供的对话附件
 - 文件名：`《公笃相法》.pdf`
 - 当前用途：首要核心底本，供目录核对、原文校勘、图示审查和理论拆分
@@ -1710,6 +1712,8 @@
 
 ## S-150｜《钦定古今图书集成》中华书局影印第 473 册
 
+2026-12-31 续核413–414：[幅55](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/55)165–198未校配页及本轮整幅图实际取得；[幅56](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/56)105–146配页文字，图像点击失败。对读脚瘦、峨肩、剑鼻蜂睛注、孩童及男女段次序。
+
 - [Commons 影印件](https://commons.wikimedia.org/wiki/File:Gujin_Tushu_Jicheng,_Volume_473_%281700-1725%29.djvu)，DjVu 139 幅。原页边有「中華書局影印」，文件名的年代不用于断本件刊年。
 - S-123 数字入口所据页另核。卷 631–633 见第 10–13、22、25–26、29 幅，卷 636、637 见第 51、52、54、56、62、[63](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_%281700-1725%29.djvu/63) 幅。札记 055、056 附各图入口。与 S-147 分开定位，同一部汇编不作多次独立传承。
 
@@ -2213,6 +2217,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 [数字正文](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdkybyfdhl)，同歌亲戚擡、雨中鷄。汇编与前书传承待证，不作独立效验样本。
 
 ## S-194｜《公笃相法》卷二、三数字见证组
+
+2026-12-31 续核413–414：公开338页物40零起39实际截图，物41沿既有失败记录仅文字层863–885；脚/颈、鹅眉、剑鼻蜂睛注及男女腰肩移接可核，41不冒称见图。
 
 [法海经藏卷三](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/4/)、[加拿大风水中心卷三](https://www.cafengshuinet.com/m/show_detail.php?id=2804)、[卷二](https://www.cafengshuinet.com/m/show_detail.php?id=2803)、[VR-D 数字排印 PDF](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=38)。卷三同亲情相不出、雨中推；卷二第38现代排印页面与数字文字对读。可能与已有 S-185/186 等转载来源重合，不增计独立版本；不替 S-001 用户扫描。见 086、087。
 
