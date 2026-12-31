@@ -1658,6 +1658,8 @@
 
 ## S-146｜中国国家图书馆《麻衣相法》秦慎安校勘本
 
+2026-12-31 续核431–432：[二册物13–16](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=13)、[19–20](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=19)、[73–74](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=73)零起12–15/18–19/72–73实际截图成功；17/18失败。卷四印十二至十五、十八十九、卷五印十六十七。物15筋骨、16红黄/砑光、19/20局部形名与语境、73金锁赋题与首组及五星六曜。后出校勘见证不代表陈氏实际据本。
+
 2026-12-31 续核429–430：[二册物1–3](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=1)零起0/1/2实际图，物4零起3失败。1封面、2卷四印一及石室神异赋合题、3印二骨格气色体用及無易字形候选，集成卷636数字作無異，分别保留。秦校版本身份沿既有登记。
 
 2026-12-31 续核427–428：二册[物66–69](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=66)及[物71–73](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=71)零起65–68/70–72截图成功，物70零起69失败；印九至十二、十四至十六，68动物段与僧道范围注，69局部旧联，71限运根基，72–73赋尾及金锁赋题。
@@ -2251,6 +2253,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 [数字正文](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdkybyfdhl)，同歌亲戚擡、雨中鷄。汇编与前书传承待证，不作独立效验样本。
 
 ## S-194｜《公笃相法》卷二、三数字见证组
+
+2026-12-31 续核431–432：[物28](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=28)、[29](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=29)、[46](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=46)、[47](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=47)零起27/28/45/46实际图；30零起29截图失败、611–633文字层。橘皮桃花、星辰部位、红黄脂膏、金锁赋首组与局部省文。原刊、初版、S-001未核。
 
 2026-12-31 续核429–430：[物25–27](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=25)零起24/25/26实际图；30/35/45截图失败，41本轮未请求。开篇题名与骨格持久/气色主暂、26作者自增、27无定法原图复核；不声称全文覆盖或取得S-001。
 
