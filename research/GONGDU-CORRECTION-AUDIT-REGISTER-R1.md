@@ -1271,3 +1271,23 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 [442](RESEARCH-NOTE-442-GCA-154-155-YINCHIGE-WENXING-AND-VERSE-BOUNDARY-AUDIT.md)。T 陈本50/53、秦校77、集成62实际图；陈本51/52及HY1392文字层；逐句实数84句588字位与152句1064字位（含2□），40段对齐索引。H 原刊、早刻、缺图与删改责任未定。L 篇界、分段、字位与缺字层分存。C 数字层计数不等于全篇原图校定、效验或具体删改责任。E 无。
 
 > GCA-149 续证：S-194物276原图“四方浮白”，与物50“四力浮白”保留为不同印面，详[439](RESEARCH-NOTE-439-GCA-148-149-YINCHIGE-BROW-DIRECTION-AND-EYE-TERMS.md)续校。
+
+## 一百六十、案例 GCA-156｜达摩第二章辅角天庭、边驿的文注条件
+
+[445](RESEARCH-NOTE-445-GCA-156-157-DAMO-SECOND-CHAPTER-FUJIAO-BIANYI-AND-TEXTUAL-DIRECTIONS.md)。T 秦校131及陈本57/58实际图，NA09052数字。H 原刊、早刻、实际底本待证。L 骨名/位置、形质气色、17–24年龄标签与端点差分开。C 不重复327/328/387，不造统一坐标或年龄预测。E 无。
+
+## 一百六十一、案例 GCA-157｜达摩第二章眉角/眉尾、竪/坚及两向纹
+
+[445](RESEARCH-NOTE-445-GCA-156-157-DAMO-SECOND-CHAPTER-FUJIAO-BIANYI-AND-TEXTUAL-DIRECTIONS.md)。T 秦校131、陈本58图及NA09052数字。H 改字责任、眉角范围与早刻未定。L 方向、正文/注、时代风俗疑问分存。C 不以纹线推断真实亲缘、人格或其他个人结果。E 无。
+
+## 一百六十二、案例 GCA-158｜达摩第二章30/46基准与经验提前量
+
+[446](RESEARCH-NOTE-446-GCA-158-160-DAMO-SECOND-CHAPTER-AGE-BASES-OMISSIONS-AND-CONTEXT.md)。T 秦校131、陈本58/61图、59文字层；实际复算30−11/8/5与46−17/14/8，47仅条件试算。H 年龄口径、功名定义、样本与原刊未定。L 原诀、批语例举、篇末回述、纯算术分开。C 不重复071/121，不生成个体年龄修正模型。E 无。
+
+## 一百六十三、案例 GCA-159｜达摩第二章耳当/正堂及晚运联局部不见
+
+[446](RESEARCH-NOTE-446-GCA-158-160-DAMO-SECOND-CHAPTER-AGE-BASES-OMISSIONS-AND-CONTEXT.md)。T 秦校131与陈本60图、59文字层，NA09052数字。H 正堂/耳当、局部省文及59印面待证。L 正文、短注、邻句与篇界分存。C 不重复五露024，不以局部不见证明全书删除。E 无。
+
+## 一百六十四、案例 GCA-160｜达摩第二章清浊四项及地形语境
+
+[446](RESEARCH-NOTE-446-GCA-158-160-DAMO-SECOND-CHAPTER-AGE-BASES-OMISSIONS-AND-CONTEXT.md)。T 秦校132、陈本60/61实图与NA09052数字。H 早刻、地形含义、扩注责任待证。L 清浊、真伪、内外、地形、反正及篇末时代自述分开。C 不将古书地域评价转化为个人或地域群体属性判断。E 无。

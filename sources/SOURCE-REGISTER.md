@@ -1658,6 +1658,8 @@
 
 ## S-146｜中国国家图书馆《麻衣相法》秦慎安校勘本
 
+2026-12-31 续核445–446：第一册无片段PDF直链及129/130的960px缩图失败；经检索[物131入口](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=131)打开PDF成功，零起129/130/131截图实际取得物130–132（卷三印三〇至三二），131题总诀第二、132题总诀第三。馆藏153页、秦慎安校、文明书局1925。前后版本责任不由秦校晚印决定。
+
 2026-12-31 续核443–444：[第一册馆藏著录](https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf)153物理页、秦慎安校、文明书局、1925；PDF直链、Original file及126/127缩图失败，112/115前证保留。
 
 2026-12-31 续核441–442：[物75](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=75)、[77](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=77)零起74/76截图成功，75左栏薄纱、颧前、左颧骨出；77另题相形气色赋。76截图及替代960px缩图失败，馆藏著录115页、1925、秦慎安校、文明书局。
@@ -2284,6 +2286,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 ## S-194｜《公笃相法》卷二、三数字见证组
 
+2026-12-31 续核445–446：[物57/58](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=57)、[60/61](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=60)零起56/57/59/60实际图；59零起58初次及另页片段入口截图失败，仅1277–1301文字层。辅角天庭、边驿、眉纹方向、30与46提前量、正堂孩运及清浊地形、第二章末及第三章题。S-001未核。
+
 2026-12-31 续核443–444：[物53–57](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=53)零起52–56截图成功，54增14自述、56计24与第三四法、57总诀第一两行各24及第二章题；S-001本轮未取。
 
 2026-12-31 续核441–442：[物50/53](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=50)、[275/276](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=275)零起49/52/274/275实际图；51/52截图失败，1053–1122文字层计数84句588字位，53另题达摩。275薄纱染皂与尘点，276四方浮白；50四力保留不改。S-001未核。
@@ -2785,6 +2789,8 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 S-095[明本小序](<https://www.shidianguji.com/zh/book/NGJ89241199903149974518/chapter/1mk415hvk47qr>)数字太宗；[集成艺术典636卷](<https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第636卷>)神异赋序太祖；[宋史卷457陈摶传](<https://www.shidianguji.com/zh/book/LS0020/chapter/LS0020_1910>)、[长编卷25](<https://skqs.dazhishi.com/show_axyqxjwmdq.html>)数字文本记太宗时期984赐号。原刻未核，不以赐号吻合证明其他授业故事。详114。
 
 ## S-248｜五法与总诀的整篇和片段
+
+2026-12-31 续核445–446：[NA09052卷四](https://www.shidianguji.com/zh/book/NA09052/chapter/1m584rnfjlfd5)87–94行重新定位总诀第二至第三，与秦校131–132图对读，数字文异写不覆盖印面。
 
 2026-12-31 续核443–444：[NA09052卷四](https://www.shidianguji.com/zh/book/NA09052/chapter/1m584rnfjlfd5)16–92行数字正文；https://www.btko.net/Show-661 与 https://www.nangwol.com/post/2874 搜索片段见毛、面7身3，前者第四法眼5额3余2。直接打开失败，未定底本及独立性，仅现代转录线索。
 

@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[445 辅角边驿与方向词](../research/RESEARCH-NOTE-445-GCA-156-157-DAMO-SECOND-CHAPTER-FUJIAO-BIANYI-AND-TEXTUAL-DIRECTIONS.md) · [446 年龄基准、局部省文及清浊语境](../research/RESEARCH-NOTE-446-GCA-158-160-DAMO-SECOND-CHAPTER-AGE-BASES-OMISSIONS-AND-CONTEXT.md)。
+
 [443 两组七则及增字声明](../research/RESEARCH-NOTE-443-DAMO-SEVEN-CLAUSES-ADDITION-CLAIM-AND-SCATTERED-WITNESSES.md) · [444 字数、分母及篇界](../research/RESEARCH-NOTE-444-DAMO-TWENTY-FOUR-CHARACTER-COLLISIONS-AND-PARTITION-BOUNDARIES.md)。
 
 [441 薄纱、额颧及发际](../research/RESEARCH-NOTE-441-GCA-152-153-YINCHIGE-COMPLEXION-ANALOGY-AND-LOCATION-CONFLICTS.md) · [442 文星豹齿及银匙歌篇末计数](../research/RESEARCH-NOTE-442-GCA-154-155-YINCHIGE-WENXING-AND-VERSE-BOUNDARY-AUDIT.md)。
@@ -132,9 +134,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-443–444。GCA-020续证，不新增编号；S-194物53–57实图、S-150幅24实图及31未校录文、NA09052/HY1392/SDZJ0174数字，秦校126/127与集成31图失败。相神21/增14、目形24仅计数；57五神五眼各24合48，分母与第五法边界复核。16项文本层索引；现代混合读法检索片段及日本木板本目录候选不升级。接#573成功。
+445–446。新增GCA-156至160；陈本57/58/60/61实图、59两入口截图失败；秦校经物131检索入口恢复PDF，130–132实图，129/130缩图失败；NA09052卷四87–94数字。辅角天庭与边驿、眉角/尾及竪/坚方向、30与46年龄举例及47条件试算、耳当/正堂与晚运局部省文候选、清浊地形四项；不重复既有权重、五露案。接#574成功。
 
-WP-002P继续：转达摩第二章物57–61，以秦校第一册129以后、NA09052卷四87–92行为锚，先去重327/328、130/133、卷三首读年龄/地域/五露旧案，再核辅角天庭、边驿、印堂等篇序及作者时代限定、年龄文字。GCA-020原刊、七首字本、秦校126/127、集成31、韩国藏日本木板本目标图、传本责任开放；新入口才回核。保留石室/金锁/银匙固定索引，不重复旧案、不改权重表或个人评分。
+WP-002P继续：达摩第三章61–66，秦校132–134及NA09052卷四94以后，先与303/304、357/358/359、卷三首读及漆面/铁面、天仓、印堂、年寿、驿马、清薄等旧案去重；优先正文/陈批回指的漆面/铁面、升迁/超陞及青黑/青紫等候选，再核局部省文和原文/夹注重组。GCA-156–160陈本59原页、原刊早刻、年龄口径及改释责任未决；旧篇缺图、固定索引保留，新可靠入口再补，不循环失败入口、不改权重表或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
