@@ -25,3 +25,5 @@
 “印骨堂”可试作“印堂”衍骨，或“印堂骨”倒置。前一句的“在印堂之部”、卷二“印堂横骨”及卷七“印堂骨”都能解释到意思，不能决定原版究竟少了哪字或错排哪字。待另一版同一式原页。第七与第十一式暂均按有文字、缺可对应的原图处理。
 
 > 2026-12-30 续核　三处数字读本同印骨堂。[324](RESEARCH-NOTE-324-FUXI-TWO-ONLINE-PLATES-AND-YINGUTANG-WORD-ORDER.md)不以同文代替异本。[325](RESEARCH-NOTE-325-GONGDU-TIANZHU-YUZHU-FRONT-BACK-AND-TWO-PILLARS.md)另辨同页两处玉柱的起止。
+
+> 2026-12-31 续核[403](RESEARCH-NOTE-403-GCA-082-083-HEIZI-TANG-ANECDOTES-AND-FUJIAO-BONE.md)：卷二36辅插长骨及旧赋54配页骨插边庭另存；105、175图本轮复核。仍分路径、终点和方向，不据36将旧注范围与第七式全然等同。
