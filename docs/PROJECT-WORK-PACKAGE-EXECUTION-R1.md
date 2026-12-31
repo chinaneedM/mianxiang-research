@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[405 胸背、鬓毛与手筋续核](../research/RESEARCH-NOTE-405-GCA-086-087-CHEST-BACK-AND-HAIR-COMMENTARY-LAYERS.md) · [406 神光与鬼色释义](../research/RESEARCH-NOTE-406-GCA-088-SHENGUANG-GUISE-AND-OBSERVATION-SCOPE.md)。
+
 [403 黑子、唐代用典与辅插长骨](../research/RESEARCH-NOTE-403-GCA-082-083-HEIZI-TANG-ANECDOTES-AND-FUJIAO-BONE.md) · [404 丹田出声与脑后横生](../research/RESEARCH-NOTE-404-GCA-084-085-DANTIAN-VOICE-AND-POSTERIOR-BONE-NAMES.md)。
 
 [401 斑点毫毛年龄与部位](../research/RESEARCH-NOTE-401-GCA-080-SPOTS-HAIR-AGE-AND-REGION-CONDITIONS.md) · [402 耳白故事、官职及盛衰语境](../research/RESEARCH-NOTE-402-GCA-081-EAR-WHITENESS-OUYANG-XIU-AND-HISTORICAL-CONTEXT.md)。
@@ -92,9 +94,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-403–404。新增GCA-082至085，S-194物16/17/36/37/105/175实际截图；幅54、3184物63及陈120仅文字层，截图失败。黑子/痣及倍数、李光粥/光弼与安禄山故事史源、辅插长骨、丹田出声及玉枕范围分查；S-687–692字书史料及庄子数字文。接#553成功。
+405–406。新增GCA-086至088胸背观察范围、鬓毛文注变化与神光鬼色释义，GCA-003手筋续证不另编号。S-194物37/38直接截图，S-150幅54及S-095/HY1392仅数字层，目标旧图和相关PDF打开失败。068两组相对省文复核，不定删者；接#554成功。
 
-WP-002P继续：37土星薄山林陷/重及鬓乱手筋先核GCA-002、298既有范围，补未覆盖胸堂/背脊和手筋旧注条件；继查37–38其他可直接核对纠正条，避免重复。GCA-082–085早刻、李光弼足痣引文、幅54原图、希夷论/广鉴和亶中原刊仍待；此前未决照存，不改统一定位图或建个人评分。
+WP-002P继续：核38不醉似醉/满面悲容、血不华色/行不动身及旧注引文，先与GCA-006、010、011、042、302等既有条去重；继审38–39未覆盖同位句。GCA-086–088早刻、前后/胸脊范围、文注重组和神光鬼色释义未决，GCA-003保持原号；不重复失败入口、不改权重或制个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
