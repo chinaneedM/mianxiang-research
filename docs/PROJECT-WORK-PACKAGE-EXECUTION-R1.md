@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[433 山根释词及眉交](../research/RESEARCH-NOTE-433-GCA-137-138-ROOT-SEMANTICS-AND-BROW-COMMENTARY.md) · [434 久看与上亭分母](../research/RESEARCH-NOTE-434-GCA-139-140-OBSERVATION-DURATION-AND-UPPER-REGION-WEIGHT.md)。
+
 [431 早页橘皮桃花、红黄脂膏](../research/RESEARCH-NOTE-431-GCA-133-134-EARLY-PAGE-ANALOGIES-AND-RED-YELLOW-VARIANTS.md) · [432 时代范围及金锁赋开篇](../research/RESEARCH-NOTE-432-GCA-135-136-ERA-SCOPE-AND-JINSUOFU-OPENING.md)。
 
 [429 石室赋阶段索引](../research/RESEARCH-NOTE-429-SHISHIFU-STAGE-COVERAGE-AND-CASE-REFERENCE-AUDIT.md) · [430 开篇体用及时间尺度](../research/RESEARCH-NOTE-430-SHISHIFU-OPENING-TIME-SCALE-AND-EARLY-WITNESSES.md)。
@@ -120,9 +122,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-431–432。新增GCA-133至136；S-194物28/29/46/47图、30仅文字层；S-146物13–16/19–20/73–74实际图，17/18失败；S-150卷636数字文。橘皮桃花、星辰部位、红黄脂膏及30盛衰限定补核，385粗其筋骨秦校直接图回填。金锁赋已入首组，核开篇及五星六曜局部省文；429固定快照不改。接#567成功。
+433–434。新增GCA-137至140；S-194物46–48/277–278/286–287实图、49失败，S-146物73/74实图，S-150幅61实图及未校配页，S-178三册著录可得但PDF及Original file失败。山根释词、眉交重排、乍逢满面/满座及47上亭45与气色45/35/20、形质10/100与10/70分母区分。未改权重表；接#568成功。
 
-WP-002P继续：金锁赋首组陈本46–49与秦校73–74、集成61等旧本，先查052/074/130/133/280/281及既有数值表，再审山根断、眉交、乍逢等同位组与正文/批语差异、局部省文及次序；不重复GCA-022/025/040等旧案。石室赋25/27细目、30/35/41/45图、初版原刊及旧本关系保持开放；有新入口再补，不循环失败，不改统一定位图或个人评分。
+WP-002P继续：以金锁赋物48–49与秦校74、集成61及可得明刻为锚，检查280/281五组表及130/074后补未登记的上下停、色须等解释差异，优先篇末题界；物49失败限文字层，有新入口再升级。GCA-137–140早刻、面/座、47的45分口径及改写责任待证，S-178三册PDF失败。石室赋原刊初版、缺图及429固定快照保持开放，不重复旧案、不改权重表或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
