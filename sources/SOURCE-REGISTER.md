@@ -5008,6 +5008,14 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [Science Museum Group](<https://collection.sciencemuseumgroup.org.uk/objects/co134363/phrenological-head-of-francis-gall>)、[Stanley Finger 2023 Cambridge章节](<https://www.cambridge.org/core/books/abs/mark-twain-dr-oliver-wendell-holmes-and-the-head-readers/birth-of-a-controversial-doctrine/9F1E112884EC640C0D92C4836687C579>)、[NPS历史说明](https://www.nps.gov/articles/000/phrenology-in-victorian-america.htm)。Gall于18世纪末发展理论、1805与Spurzheim开展欧洲传播的背景；现代研究说明颅相学的伪科学性质。这些不是陈氏据本，不证明中国至欧洲或欧洲经日本至中国的具体链条。见462。
 
+## S-703｜长谷川泰1876《骨相学》译介目录与英国原版线索
+
+[CiNii BN09801795](https://ci.nii.ac.jp/ncid/BN09801795)检索著录文部省、长谷川泰译、1876、百科全书，直接打开失败；[日本齿科大学医的博物馆](https://www.ngt.ndu.ac.jp/museum/gallery/galleryitem20.html)实际正文18–19行说明Chambers Information for the People 第四版（1857）及小林虎三郎校阅。原页未核，不能定最早译介或1919据本。见462续证。
+
+## S-704｜1903年中国接受史二手线索
+
+[方潇论文转文](https://www.aisixiang.com/data/162808.html)正文95行援引观云（蒋智由）1903《新民丛报》评论。原刊、篇名期号、完整语境待核；仅接受史线索，不作颅相学或犯罪预测效验。见462续证。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
