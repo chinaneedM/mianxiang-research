@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[459 发式、制度及木形比类](../research/RESEARCH-NOTE-459-GCA-178-HAIR-POLICY-AND-PLANT-ANALOGY.md) · [460 相由心变及人生阶段改释](../research/RESEARCH-NOTE-460-GCA-179-180-HEART-CHANGE-AND-LIFE-STAGE-REINTERPRETATION.md)。
+
 [457 论语知人及伦理语境](../research/RESEARCH-NOTE-457-GCA-175-176-ZASHUO-ANALECTS-OBSERVATION-AND-ETHICAL-CONTEXT.md) · [458 孟子、经典组合及戏妆例证](../research/RESEARCH-NOTE-458-GCA-177-ZASHUO-MENCIUS-EYES-AND-CROSS-CLASSIC-EXPLANATION.md)。
 
 [455 第五章名物、骨肉异文](../research/RESEARCH-NOTE-455-GCA-171-172-DAMO-FIFTH-CHAPTER-REGION-AND-BONE-FLESH-VARIANTS.md) · [456 相行相坐与杂说篇界](../research/RESEARCH-NOTE-456-GCA-173-174-DAMO-MOVEMENT-SITTING-AND-ZASHUO-BOUNDARY.md)。
@@ -146,9 +148,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-457–458。新增GCA-175至177；S-194物76/77实图，75/78截图失败仅文字层，替代75入口失败。论语为政古注/朱子语类与陈氏视观察三层转译、述而坦荡/戚戚及中人扩释、孟子眸子/胖子疑字与听言、下章恭俭反问；大学、素问引文及戏妆例证分层，351/153旧案互引。新增经典数字源S-694–697。接#580成功。
+459–460。新增GCA-178至180；陈本79/80实图、78截图失败仅1751–1767文字层；清初政令/1912申报与医家易学发余比类数字源S-698–700。发式制度与五形宜忌分层；辨正第一形质心志行为际遇与定数论证区分，153/283/284旧案不重立；80孔子五阶段18/27/36/45/约50与原义对照及差值12/13/14/15/约20，新增固定5项索引。接#581成功。
 
-WP-002P继续：杂说第四及辨正第一（78–80），以78文字层与79/80实际原页为锚，核发式、政治风俗、木形比类、相由心变及祸福无门引文；先去重GCA-031/049、153/351、283/284、374及卷四初札，区分修养、形态变化、命运观与人物史证。GCA-175–177原刊、75/78原图及经典直接据本待证；可靠新入口才补，不循环失败路径，不改权重表或个人评分。
+WP-002P继续：辨正第三、第四（80–82），先复核GCA-049及350/351、158/401、369/434等；核内相外相、有名有质/无质、单独附属品和测量三分语境，眉鼻耳毫及柳庄衡真引文。82辨正第五中西骨相学源流另作文献考据。GCA-178–180原刊、78原图、直接据本及历史经验资料开放；可靠新入口才补，不重复旧案、不改权重表或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

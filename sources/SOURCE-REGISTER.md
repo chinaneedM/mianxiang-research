@@ -2298,6 +2298,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 ## S-194｜《公笃相法》卷二、三数字见证组
 
+2026-12-31 续核459–460：[物79](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=79)、[物80](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=80)零起78/79实际图，78零起77截图失败、1751–1767文字层；杂说第四、辨正第一二及80第三起界。80五阶段数18/27/36/45/五十左右；S-001未核。
+
 2026-12-31 续核457–458：[物76/77](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=76)零起75/76实际图；75/78零起74/77截图失败，1686–1757文字层；另一分类路径加75锚点打开失败。杂说一至三，76貌与心/形与事不一致的文字，77孟子引文胖子疑字、注眸子；78戏妆及发式仅提取层。S-001未核。
 
 2026-12-31 续核455–456：[物72–74](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=72)零起71–73及[物76](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=76)零起75实际图；75零起74截图失败、1667–1692文字层。第五章、相骨先额、相肉不浮不枯、相坐要强健及杂说衔接。S-001未核。
@@ -4962,6 +4964,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 ## S-694｜《论语·为政》视观察的注疏、集注与朱子语类
 
+2026-12-31 续核460：[集注卷一](<https://zh.wikisource.org/zh-hans/四書章句集註_(維基文庫點校本)/論語集注卷一>)169行、[注疏为政](<https://www.shidianguji.com/book/NA00011/chapter/1mgp8w6sko18f>)及[朱子语类志学章](<https://ctext.org/text.pl?if=gb&node=589042&remap=gb>)数字文；孔子进德、为学次序与陈本80职业/时代改释分存，非年龄人口常模。
+
 [阮元校刻本卷二](<https://zh.wikisource.org/wiki/論語注疏_(阮元校刻本)/卷二>)、[朱熹集注为政](<https://ctext.org/si-shu-zhang-ju-ji-zhu/wei-zheng-di-er/zh>)、[朱子语类同章](<https://ctext.org/text.pl?if=gb&node=589132&remap=gb>)。所为、经从、动机、习熟安处等不同阐释，数字文已核；无新古刻原页，不定陈氏直接据本。见457。
 
 ## S-695｜《论语》述而、学而、公冶长的相关语境
@@ -4975,6 +4979,18 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-697｜《素问·灵兰秘典论》君主之官
 
 [中国哲学书电子化计划数字文](https://ctext.org/wiki.pl?chapter=318321&if=gb&remap=gb)第1–13行，十二官语境与陈本77引语比较；仅历史文本来源，非现代医学证据。见458。
+
+## S-698｜《清世祖章皇帝实录》薙发政令的历史语境
+
+[卷五](<https://zh.wikisource.org/wiki/大清世祖章皇帝實錄/卷005>)顺治元年五月招抚及薙发，[卷十七](<https://zh.wikisource.org/wiki/大清世祖章皇帝實錄/卷017>)顺治二年六月丙辰条数字137行。仅数字录文，未核目标古刻；政令范围不能等于个体实际遵从。见459。
+
+## S-699｜1912年《申报》剪辫与法定资格
+
+[1月3日](<https://zh.wikisource.org/wiki/申報/1912/01/03>)479–483行军人剪辫报道；[10月31日](<https://zh.wikisource.org/wiki/申報/1912/10/31>)234行所载10月30日命令，剪发政务与选举法资格区分。数字报刊录文，未获原报图，不外推为所有地区执行情形。见459。
+
+## S-700｜发为血余的医籍词语与木、发比拟
+
+[小儿卫生总微论方卷二](https://ctext.org/wiki.pl?chapter=232639&if=en)7行、[本草求真上编卷五](https://ctext.org/wiki.pl?chapter=431693&if=en)173行、[周易义海撮要卷九](https://ctext.org/wiki.pl?chapter=823797&if=gb)29–30行数字文。仅词语平行及不同取象，不定陈氏直接据本，不当现代医学或相术效验。见459。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
