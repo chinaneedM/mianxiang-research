@@ -45,3 +45,5 @@
 2026-12-29 续校　[远近所看对象及两个「有色」之间的八字](RESEARCH-NOTE-182-THE-OBJECT-OF-DISTANT-VIEWING-AND-EIGHT-CHARS-IN-TIEGUANDAO.md)。秦本说气，陈氏第三章问此色，两种观察不合并。
 
 2026-12-29 续校　[秦本相鼻与陈氏三处解释](RESEARCH-NOTE-185-TWO-YOU-WEI-CLAUSES-AT-THE-NOSE-AND-RED-VARIANTS.md)。前札所待陈本 216 原页已见。131 红燥与 234 枯燥、红赤躁绛分记。
+
+2026-12-31 续核 [392](RESEARCH-NOTE-392-ZIXIA-CLOUD-SIMILES-AND-COLOR-OBSERVATION-LAYERS.md)：S-194公开排本物179紫色列红类、181紫沉例词及32/274/283紫霞页图已见。云霞比喻不新增色名，不决定浮沉定；物277/283综合分配不等单色固定分数。物284紫霰仅提取待原图，原件身份未恢复。

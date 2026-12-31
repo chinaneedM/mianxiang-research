@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[392 紫霞云霞与气色观察层](../research/RESEARCH-NOTE-392-ZIXIA-CLOUD-SIMILES-AND-COLOR-OBSERVATION-LAYERS.md)。
+
 [391 䤹鎪镂锈与比喻取义](../research/RESEARCH-NOTE-391-GCA-066-SOU-LOU-XIU-IRON-AND-COLOR-SIMILES.md)。
 
 [390 天柱颈项与医家大椎](../research/RESEARCH-NOTE-390-GCA-065-TIANZHU-DAZHUI-NECK-REGION-AND-ACUPOINTS.md)。
@@ -74,9 +76,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-391。新增GCA-066，S-150幅52、S-194物32实际书影；旧录䤹/鎪、陈本镂及锈铁释义、祥云红黄/紫霞分层。S-672–675字书与工艺参照，䤹=鎪异体有据，鎪亦有侵蚀义；旧注金旁未识字、早刻同位仍待。接#543成功。
+392。S-194物32–33、178–181、274、277、283九页截图实见，紫霞比喻、红类紫色、紫沉、明润与综合气色权重分层；物284紫霰仅提取待图。续GCA-066及十四色台账，不重复新增案例。接#544成功。
 
-WP-002P继续：核S-194物274/283紫霞原页及同书气色、光泽、浮沉的明确解释，比较32祥云用语；若无直接新增证据则转下一有书影的纠正条。GCA-066旧罕字、金工注文及陈氏早刊仍待，不擅定具体工艺或造现代测量阈值。此前疑点照存，不绘统一部位图。
+WP-002P继续：GCA-066的云霞语义子专题暂封存，旧罕字及金工注待新原叶；转回卷二其他尚未充分审计的批注，优先同位旧图及作者明确改释，已有紫霞、十四色、五形及部位未决分别保留。停止重复失败入口，不绘统一定位图或评分器。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
