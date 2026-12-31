@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[390 天柱颈项与医家大椎](../research/RESEARCH-NOTE-390-GCA-065-TIANZHU-DAZHUI-NECK-REGION-AND-ACUPOINTS.md)。
+
 [388 法令入口与邓通周亚夫](../research/RESEARCH-NOTE-388-GCA-063-FALING-ENTRY-DENG-TONG-AND-ZHOU-YAFU.md) · [389 螣蛇与梁武帝用典](../research/RESEARCH-NOTE-389-GCA-064-TENGSHE-LIANG-WUDI-AND-HISTORICAL-ALLUSIONS.md)。
 
 [386 悬壁悬璧与奴仆宫](../research/RESEARCH-NOTE-386-GCA-061-XUANBI-WALL-JADE-AND-SERVANT-PALACE.md) · [387 边地辅骨的年龄改释](../research/RESEARCH-NOTE-387-GCA-062-BIANDI-FUJIAO-AGE-CLAUSES-AND-CHART-LAYERS.md)。
@@ -70,9 +72,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-388–389。S-150幅52原图与S-194物10、32截图实见，新增GCA-063邓通法令/周亚夫典故、064螣蛇梁武死因叙事及陈批；正史数字文核相者姓名、章帝/景帝和口纹证据边界，班超邻联接S-121/122既有研究。接#541成功。
+390。新增GCA-065天柱倾欹与医家大椎；S-150幅52、S-194物32/38/74/112直接页图，两次明确释名及回指。S-541甲乙经卷三六/七/八分列天柱、大椎、大杼，S-230/671现代位置作对照；前后天柱骨接325/326旧研究。接#542成功。
 
-WP-002P继续：优先核卷二物32天柱倾欹与医家大椎称名、旧赋注及陈氏同书用法；GCA-063/064早刻与叙事传承未证，人物用典暂限现有对读，不重复扩展。此前三山三台、五形、早期版本与部位疑点保持未决，不启动统一定位图。
+WP-002P继续：核卷二32相邻貌如某铁的原刻字形、旧注工艺术语与陈氏锈铁释义；优先有直接书影的纠正条。GCA-065医籍名物错配已有文字证据，早期陈印本及实际所引医书未得；此前各疑点照存，不扩展针灸应用，不绘统一定位图。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

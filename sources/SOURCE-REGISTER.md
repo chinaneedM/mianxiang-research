@@ -1675,6 +1675,8 @@
 
 2026-12-31 续核380–381：二册物55–57/印54–56截图54–56实见，三山高闊下注额与两颧；物57面见两凹下注天地相朝泰华并拱，眉批中间凹面、天庭地阁相拱等字可辨，末字及层年代待核。左部卷四终，非集成同版式。
 
+2026-12-31 续核390：二册物28搜索提取见天柱者颈项、倾倒欹歪而莫起；整PDF及960缩图访问失败，未取新图。
+
 ## S-147｜《欽定古今圖書集成》第3184册，艺术典卷六百三十六
 
 - [NLC892-411999021002-92809 扫描](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC892-411999021002-92809_欽定古今圖書集成_第3184冊.pdf#page=54)共90页。第54页左「山林在郊外髮際之間」。夹注详[札记051](../research/RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)。
@@ -1760,6 +1762,8 @@
 2026-12-31 续核386–387：[473册幅51](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/51)点击1920宽图成功，中栏悬壁与奴婢宫，下栏边地四起、辅骨隆高及同位注文可辨。幅50图像仍不可取。未取得S-178物29、S-146二册物24新图。
 
 2026-12-31 续核388–389：[幅52](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/52)本轮点击1920宽书影成功，上栏119–128同位法令入口、邓通许负/章帝、螣蛇梁武及班超注文；配页未校，图证与史传录文分开。
+
+2026-12-31 续核390：幅52本轮点击书影成功，中栏153–155未校配页相应图见天柱释颈项及倾欹莫起，后接貌如某铁。非独立早刻。
 
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
@@ -2242,6 +2246,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 2026-12-31 续核388–389：公开338页件物10、32零起9、31截图实见，法令长纹、入口别称、陈批口反及待后人证实。未恢复S-001原始字节。
 
+2026-12-31 续核390：S-194公开338页物32/38/74/112实际截图31/37/73/111，天柱大椎释名两见、回指及中峰天柱骨另语境；物150截图失败，项相缩项头连大椎仅提取。未恢复S-001原件。
+
 ## S-195｜陈钊《相理衡真》识典数字正文
 
 [雨中鸡与肉背尸行问答](https://www.shidianguji.com/zh/mid-page/7722240558072905755)，[丰背鹅行与内背尸行](https://www.shidianguji.com/zh/mid-page/7722240558073135131)，[形态变化问答](https://www.shidianguji.com/mid-page/7722240558072725531)。三段同书数字见证，书页、刊年及具体底版待核，未确认与 S-196 同版。
@@ -2521,6 +2527,8 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 ## S-230｜WHO经穴位置标准（用于术语位置核对）
 
 [WHO Standard Acupuncture Point Locations in the Western Pacific Region，印页106](<https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf#page=115>)2008版、2009更新重印，BL13上背部第三胸椎水平；PDF第114零基截图请求失败，文字层可读。仅用于标准位置名义核对，非针刺指导、传统疗效或生理机制证明。
+
+2026-12-31 续核390：[WHO印104](https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf?isAllowed=y&sequence=1#page=113)搜索提取BL10天柱在第二颈椎棘突上缘水平、斜方肌外侧凹陷，整PDF打开失败，无新截图。只作名物参照。
 
 ## S-231｜古医籍六病证的文字对照
 
@@ -3846,6 +3854,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [普通维基卷上](https://zh.wikisource.org/wiki/月波洞中記/卷上)、[Ctext卷上](https://ctext.org/wiki.pl?chapter=300687&if=en)河岳均作順為恆嶽；S-425[四库全览](https://zh.wikisource.org/zh-hant/月波洞中記_(四庫全書本)/全覽)作頥，余五岳及四渎对应同。本轮S-425幅17、18图像请求失败，页次为候选。数字异文不当独立原刻；见198。
 
+2026-12-31 续核390：[月波洞中记卷上九天玄微数字文](https://zh.wikisource.org/wiki/月波洞中記/卷上)项后起骨如鸡子名天柱骨。未复取S-425目标原叶；不与前额天柱骨或医家穴名混用。
+
 ## S-498｜《神相全编》与《太清神鉴》分篇数字旁证
 
 [识典SDZJ0174四渎](https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfinb0bae)目河口淮；[HY1392六府论法](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90w1l6jyn8)下二府肩骨至地阁；[SDZJ0174十观](https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1k2ktfcez9icm)三停原词及上停长少年忙、下停长老吉祥；[CSSG068卷一网页](https://www.shidianguji.com/zh/book/CSSG068/chapter/1kxrl92qnfghe)载五岳、四渎、六府等，对应S-319四库卷二128–134行。网页篇次与卷端分存，不能按同题认原图。见198。
@@ -4065,6 +4075,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 [维基甲乙经卷三](https://zh.wikisource.org/zh-hant/鍼灸甲乙經/卷三)、[识典SK1420面凡二十九穴第十](https://www.shidianguji.com/zh/book/SK1420/chapter/1m1jdilmnylgb)、[HY1625](https://www.shidianguji.com/zh/book/HY1625/chapter/1lmi9hou7rkn3)均见水沟在鼻柱下人中，另[识典素问卷三十一](https://www.shidianguji.com/zh/book/LSDZ0998/chapter/1mavl5w8eooi7)注层面中三与相应名称。只摘词义位置，不记录针刺、灸法或临床断语。未核原书图，点名、所在区域及相书五官名物分层。见229。
 
 2026-12-30 续247：[甲乙经卷三](https://zh.wikisource.org/zh-hant/鍼灸甲乙經/卷三)头部第二篇百会、三阳五会、顶中央旋毛中；只摘历史位置名物，不记操作或现代临床结论。
+
+2026-12-31 续核390：[四库本甲乙经卷03数字正文](https://zh.wikisource.org/zh-hans/鍼灸甲乙經_(四庫全書本)/卷03)132–140行目录及第六第七第八段，[识典SK1420](https://www.shidianguji.com/book/SK1420/chapter/1m1jdilmnxw63)正文。第六天柱、第七大椎、第八大杼分列，传统位置词分别存，未核古刻图、非医疗操作指引。
 
 ## S-542｜人中名义的后出汇编与格物讨论
 
@@ -4623,6 +4635,10 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-670｜《南史》卷7梁武帝本纪数字正文
 
 [卷07](https://zh.wikisource.org/wiki/南史/卷07)528行，病不能进膳、口苦索蜜及荷荷。所核段未载螣蛇纹；与相书注文的关系待传承证据。见389。
+
+## S-671｜广州市卫生健康委员会转载广东2023年秋冬季中医药治未病指引（定位参照）
+
+[网页](https://wjw.gz.gov.cn/zzyyzq/cjwt/content/post_9340325.html)大椎定位字段为第7颈椎棘突下凹陷。仅用于现代名称位置参照，不采录治疗操作及疗效。见390。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

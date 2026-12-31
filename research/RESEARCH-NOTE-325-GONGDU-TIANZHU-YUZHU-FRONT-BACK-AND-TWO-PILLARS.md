@@ -33,3 +33,5 @@
 > 2026-12-30 续核　用第五式与第二十六式两种解释回读卷二龙骨，见[328](RESEARCH-NOTE-328-LONGGU-RIYUEJIAO-AND-FUXI-IN-THREE-CONTEXTS.md)。
 
 > 2026-12-30 续核　见[十五条原句示意](RESEARCH-NOTE-335-PILLAR-PASSAGE-COMPARISON-AND-SPLICING-TEST.md)甲组，另有乙组“双柱”“五柱”的不同语法。
+
+> 2026-12-31 续核[390](RESEARCH-NOTE-390-GCA-065-TIANZHU-DAZHUI-NECK-REGION-AND-ACUPOINTS.md)：32/38/74/112公开排本页图实见，新增74明确重述医家大椎；旧赋释颈项、《针灸甲乙经》两穴分列。医籍名物与前额、后脑的骨名分别保留，不把重复释名当独立效验。
