@@ -1658,6 +1658,8 @@
 
 ## S-146｜中国国家图书馆《麻衣相法》秦慎安校勘本
 
+2026-12-31 续核435–436：[二册物73–75](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=73)零起72/73/74实际截图；卷五印十六至十八。73/74合16四句组，银匙歌另题在74；75已续银匙。73山根联本轮优先读必，433保留原读并续证。
+
 2026-12-31 续核433–434：[二册物73–74](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=73)零起72/73实际截图成功，卷五印十六/十七。山根断兮、眉交面黑、乍逢满面、上下停及五组邻文。后出见证不等于实际据本。
 
 2026-12-31 续核431–432：[二册物13–16](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=13)、[19–20](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=19)、[73–74](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=73)零起12–15/18–19/72–73实际截图成功；17/18失败。卷四印十二至十五、十八十九、卷五印十六十七。物15筋骨、16红黄/砑光、19/20局部形名与语境、73金锁赋题与首组及五星六曜。后出校勘见证不代表陈氏实际据本。
@@ -1735,6 +1737,8 @@
 - 学术论文转印。图注标明 1585、清江书堂、内阁文库 305 函 290 号。仅使用可见的眉相一开，不作全书检查。与六卷本对照见札记 053。
 
 ## S-150｜《钦定古今图书集成》中华书局影印第 473 册
+
+2026-12-31 续核435–436：[幅61](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/61)117–121未校配页及图像链接25取得实际整图，金锁赋尾与银匙歌分题，细字不据缩图定稿。
 
 2026-12-31 续核433–434：[幅61](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/61)未校配页117行及图像链接25实际取得1920书影；满座为配页录文，细字不据缩图定稿。
 
@@ -2106,6 +2110,8 @@ NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC
 
 ## S-178｜胡文焕校《新刻麻衣相神異賦》
 
+2026-12-31 续核435–436：三册幅3旧缩略图入口本轮打开失败；281既有原图证据保留，本轮不作新证。
+
 2026-12-31 续核433–434：[三册著录](https://commons.wikimedia.org/wiki/File:Harvard_drs_53261115_新刻麻衣相神異賦_v.3.pdf)实查21页、明万历间、胡文焕文会堂及附金锁赋一卷、十行二十字；直链PDF及Original file链接41失败，本轮未见目标原页。
 
 哈佛燕京 53261115，[书目](https://commons.wikimedia.org/wiki/File:Harvard_drs_53261115_新刻麻衣相神異賦_v.1.pdf)著录胡文焕文会堂，明万历间，未定确年。[第一册](https://upload.wikimedia.org/wikipedia/commons/3/3a/Harvard_drs_53261115_新刻麻衣相神異賦_v.1.pdf#page=17) 31 页，3、17–18、29–30。[第二册](https://upload.wikimedia.org/wikipedia/commons/e/e9/Harvard_drs_53261115_新刻麻衣相神異賦_v.2.pdf#page=9) 30 页，9–10、15。篇名、图签、山林重注、辅角发际与邻文见 [067 旧注](../research/RESEARCH-NOTE-067-GCA-002-SHANLIN-ZHONG-OR-XIAN.md) 及 [068 篇名](../research/RESEARCH-NOTE-068-SHISHI-AND-SHENYI-ALIGNED-PASSAGES.md)。只核相关册，不据两文件断全套册数。
@@ -2259,6 +2265,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 [数字正文](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdkybyfdhl)，同歌亲戚擡、雨中鷄。汇编与前书传承待证，不作独立效验样本。
 
 ## S-194｜《公笃相法》卷二、三数字见证组
+
+2026-12-31 续核435–436：[物46–48](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=46)、[50](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=50)零起45/46/47/49实际图，49及145/146截图失败。49文字层1044–1051可读胡须续注与52句364字自述；50实见银匙歌另题。按46–48红字实际复数13四句组，52句364字。S-001未核。
 
 2026-12-31 续核433–434：[物46–48](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=46)、[277–278](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=277)、[286–287](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=286)零起45/46/47/276/277/285/286实图；49零起48失败。山根、眉交、乍逢及上亭45、气色表45/35/20、全身形质及面部分表。S-001、原刊未核，不改原权重表。
 

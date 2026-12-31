@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[435 金锁赋娇嫩及胡须名物](../research/RESEARCH-NOTE-435-GCA-141-142-JINSUOFU-COMPLEXION-AND-FACIAL-HAIR-TERMS.md) · [436 金锁赋篇末与句字数](../research/RESEARCH-NOTE-436-GCA-143-JINSUOFU-CLOSING-AND-VERSE-COUNT.md)。
+
 [433 山根释词及眉交](../research/RESEARCH-NOTE-433-GCA-137-138-ROOT-SEMANTICS-AND-BROW-COMMENTARY.md) · [434 久看与上亭分母](../research/RESEARCH-NOTE-434-GCA-139-140-OBSERVATION-DURATION-AND-UPPER-REGION-WEIGHT.md)。
 
 [431 早页橘皮桃花、红黄脂膏](../research/RESEARCH-NOTE-431-GCA-133-134-EARLY-PAGE-ANALOGIES-AND-RED-YELLOW-VARIANTS.md) · [432 时代范围及金锁赋开篇](../research/RESEARCH-NOTE-432-GCA-135-136-ERA-SCOPE-AND-JINSUOFU-OPENING.md)。
@@ -122,9 +124,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-433–434。新增GCA-137至140；S-194物46–48/277–278/286–287实图、49失败，S-146物73/74实图，S-150幅61实图及未校配页，S-178三册著录可得但PDF及Original file失败。山根释词、眉交重排、乍逢满面/满座及47上亭45与气色45/35/20、形质10/100与10/70分母区分。未改权重表；接#568成功。
+435–436。新增GCA-141至143；S-194物46–48/50、S-146物73–75及S-150幅61实际图，49/145/146、S-178缩图及劝学入口失败。神嫩/色嫩、火形限定、琵/髭及四浓分层；陈本13组52句364字与49文字层自述相合，秦校16组64句448字；新增16组篇章索引，三组相对不见（前二已有136）。433秦校山根联必/足回填，未认定改写人。接#569成功。
 
-WP-002P继续：以金锁赋物48–49与秦校74、集成61及可得明刻为锚，检查280/281五组表及130/074后补未登记的上下停、色须等解释差异，优先篇末题界；物49失败限文字层，有新入口再升级。GCA-137–140早刻、面/座、47的45分口径及改写责任待证，S-178三册PDF失败。石室赋原刊初版、缺图及429固定快照保持开放，不重复旧案、不改权重表或个人评分。
+WP-002P继续：金锁赋逐组达到篇末、计数完成，49图及早刊仍开放；转麻衣银匙歌，先核陈本50–53、秦校74–77、集成61–62及086/088/090/091/130、412/422等旧案。先审股肱无包/股毛无包、头痕瘢剥、郎君面语境，再按同位正文/注/题界推进。GCA-141–143琵/髭、父母/父在、49原页、原刊初版及删改责任未决；石室赋旧缺图与429快照保留。不循环失败入口、不改权重表或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
