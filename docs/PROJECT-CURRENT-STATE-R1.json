@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "393–394。S-150幅53原图、S-194物34/131–134/140直接页图；新增GCA-067真颧假颧的位置限定、068井灶仰露及狮形火形例外，区分整体与局部分类。S-160第三册狮鼻图仅检索，截图失败。接#545成功。",
-    "next_work_package": "WP-002P继续：核卷二物35腰圆背厚、骨耸神清等旧文与陈批的条件和范围，优先直接书影；GCA-067/068早刻与狮形火形例外出处待证，已记录孔/堵疑字。此前五形、气色、部位等未决保留，不重复失败入口，不做统一定位图或个人评分。",
+    "summary": "395。新增GCA-069/070，S-150幅53直接书影，S-194物35/56/286文字层，35原图及用户件读取失败；腰背最轻点与原身体表18项30分复算、腰臀背脊合4分及八项1分比较；骨耸神清旧注若居官与陈氏品级分层。接#546成功。",
+    "next_work_package": "WP-002P继续：核卷二物35须黄睛赤及陈批银面须黄例外，查旧注、须色与银面旧文，接307物名比喻；若无新原图按数字层登记或转下一有书影纠正条。GCA-069/070陈本35高清原页、独立早刻及具体底本未得；此前未决照存，不改测量表、不建统一定位图或个人评分。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "393–394。S-150幅53原图、S-194物34/131–134/140直接页图；新增GCA-067真颧假颧的位置限定、068井灶仰露及狮形火形例外，区分整体与局部分类。S-160第三册狮鼻图仅检索，截图失败。接#545成功。",
+  "last_completed_work_unit": "395。新增GCA-069/070，S-150幅53直接书影，S-194物35/56/286文字层，35原图及用户件读取失败；腰背最轻点与原身体表18项30分复算、腰臀背脊合4分及八项1分比较；骨耸神清旧注若居官与陈氏品级分层。接#546成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -430,7 +430,8 @@
     "390：S-150幅52颈项旧注，S-194物32/74两次称医家大椎，38回指、112中峰骨另语境。S-541甲乙经第六天柱第七大椎第八大杼分列，原医籍图未取；S-230 WHO提取与S-671定位参照不等疗效证据。S-146二册物28仅提取、物150截图失败、S-001未复得。GCA-065保留实际所引医书与早印未决。",
     "391：S-150幅52图及未校配页录䤹、旧注疏薄，注中金前未识字小图失败；S-095数字鎪鐡，S-099/147搜索提取鍍/錦未核图；S-194物32镂铁释锈铁、纯水不忌及祥云紫霞。S-672–675字书工艺参照不能定具体旧工艺；S-001未复得，GCA-066开放。",
     "392：S-194物32–33、178–181、274、277、283九页实见，紫色/紫沉、云霞比喻与综合评价不能互换。物179细笔及物284提取紫霰/彤云待独立高清图；284截图失败。S-150旧注本轮未重取，S-001未恢复。GCA-066不关闭。",
-    "393–394：S-150幅53及S-194物34/131–134/140直接书影；近眼角/近法令的真假颧、井灶左右合称/仰露/狮鼻与狮形火形例外分层；34批语露堵疑字待早刊，S-160第三册物5截图失败，未定早期狮鼻图露孔与例外出处；S-001未恢复，物35截图失败。"
+    "393–394：S-150幅53及S-194物34/131–134/140直接书影；近眼角/近法令的真假颧、井灶左右合称/仰露/狮鼻与狮形火形例外分层；34批语露堵疑字待早刊，S-160第三册物5截图失败，未定早期狮鼻图露孔与例外出处；S-001未恢复，物35截图失败。",
+    "395：S-150幅53图腰背骨神两联，旧注腰腹肩背及若居官；S-194物35文字层有最轻点、品级等，截图34与另一路径失败，用户件页35请求失败；为/篇、方/力待原页。物286身体表18项合30，腰臀背脊各2、另八项1，定性轻重与严格最小值不互换。GCA-069/070开放。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -866,7 +867,8 @@
     "research/RESEARCH-NOTE-391-GCA-066-SOU-LOU-XIU-IRON-AND-COLOR-SIMILES.md",
     "research/RESEARCH-NOTE-392-ZIXIA-CLOUD-SIMILES-AND-COLOR-OBSERVATION-LAYERS.md",
     "research/RESEARCH-NOTE-393-GCA-067-CHEEKBONE-HEIGHT-AND-RELATIVE-POSITION.md",
-    "research/RESEARCH-NOTE-394-GCA-068-NOSTRIL-EXPOSURE-AND-FORM-EXCEPTIONS.md"
+    "research/RESEARCH-NOTE-394-GCA-068-NOSTRIL-EXPOSURE-AND-FORM-EXCEPTIONS.md",
+    "research/RESEARCH-NOTE-395-GCA-069-070-WAIST-BACK-WEIGHTS-AND-CLEAR-SPIRIT.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -894,7 +896,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "393–394新增GCA-067/068，真颧假颧与井灶例外取得同位和同书页图；早期出处及观察定义仍待，未冻结。",
+    "WP-002P": "395新增GCA-069/070，旧赋同位直接图与陈本数字层对读，既有身体表复算；物35图及早刻未决，主线继续。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

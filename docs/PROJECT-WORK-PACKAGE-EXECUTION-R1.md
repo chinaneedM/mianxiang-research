@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[395 腰背轻重与骨耸神清](../research/RESEARCH-NOTE-395-GCA-069-070-WAIST-BACK-WEIGHTS-AND-CLEAR-SPIRIT.md)。
+
 [393 真颧假颧位置限定](../research/RESEARCH-NOTE-393-GCA-067-CHEEKBONE-HEIGHT-AND-RELATIVE-POSITION.md) · [394 井灶仰露与例外](../research/RESEARCH-NOTE-394-GCA-068-NOSTRIL-EXPOSURE-AND-FORM-EXCEPTIONS.md)。
 
 [392 紫霞云霞与气色观察层](../research/RESEARCH-NOTE-392-ZIXIA-CLOUD-SIMILES-AND-COLOR-OBSERVATION-LAYERS.md)。
@@ -78,9 +80,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-393–394。S-150幅53原图、S-194物34/131–134/140直接页图；新增GCA-067真颧假颧的位置限定、068井灶仰露及狮形火形例外，区分整体与局部分类。S-160第三册狮鼻图仅检索，截图失败。接#545成功。
+395。新增GCA-069/070，S-150幅53直接书影，S-194物35/56/286文字层，35原图及用户件读取失败；腰背最轻点与原身体表18项30分复算、腰臀背脊合4分及八项1分比较；骨耸神清旧注若居官与陈氏品级分层。接#546成功。
 
-WP-002P继续：核卷二物35腰圆背厚、骨耸神清等旧文与陈批的条件和范围，优先直接书影；GCA-067/068早刻与狮形火形例外出处待证，已记录孔/堵疑字。此前五形、气色、部位等未决保留，不重复失败入口，不做统一定位图或个人评分。
+WP-002P继续：核卷二物35须黄睛赤及陈批银面须黄例外，查旧注、须色与银面旧文，接307物名比喻；若无新原图按数字层登记或转下一有书影纠正条。GCA-069/070陈本35高清原页、独立早刻及具体底本未得；此前未决照存，不改测量表、不建统一定位图或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
