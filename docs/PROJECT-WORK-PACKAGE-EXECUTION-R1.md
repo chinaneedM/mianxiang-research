@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[380 三山三套释名](../research/RESEARCH-NOTE-380-GCA-055-THREE-MOUNTAINS-THREE-DISTINCT-REGION-SETS.md) · [381 两凹注文与眉批](../research/RESEARCH-NOTE-381-GCA-056-TWO-CONCAVITIES-AND-MARGINAL-GLOSS.md)。
+
 [379 小说两系统与旧赋九处对读](../research/RESEARCH-NOTE-379-JINPINGMEI-TWO-RECENSIONS-AND-SHENYI-LOCAL-READINGS.md)。
 
 [377 眉抽二尾与根有三纹](../research/RESEARCH-NOTE-377-GCA-053-054-TWO-BROW-ENDS-AND-THREE-ROOT-LINES.md) · [378 金瓶梅第二十九回传播旁证](../research/RESEARCH-NOTE-378-JINPINGMEI-CHAPTER29-PHYSIOGNOMY-TEXT-RECEPTION.md)。
@@ -60,9 +62,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-379。词话与崇祯数字录文、18793数字赋文九处限定对读，5实词差、1异体差、3同；四九/三九、七七/鸡犬分层。S-665故宫介休本正式目录，S-087/088提取核既有研究与底本限制。目标原页未取。接#536成功。
+380–381。S-150幅57、S-146二册物55–57、S-189物149、S-194物22/42–43/275/319原页图实见；新增GCA-055三山三套释名、056两凹正文注文眉批；7条参照表区分明释与头顶语境。接#537成功。
 
-WP-002P继续：小说传播支线已限定九项，暂封存待原叶；停止重复失败入口。转入下一未充分覆盖的陈氏纠正条，优先具备独立书影、同联上下文及陈氏原页的案例；GCA-053/054及早期水镜、文兴堂、五形计量、水青等未决保留。
+WP-002P继续：以三山/两凹为锚，优先核同位早期神异赋夹注、眉批及天地相朝在五岳、十二宫的具体用法；查三台与三山是否分用，若无新原叶转入下一可核纠正条。GCA-055/056及此前未决条保留；不制作统一位置图。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

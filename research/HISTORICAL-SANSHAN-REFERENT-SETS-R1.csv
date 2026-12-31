@@ -1,0 +1,8 @@
+id,source,locator,term,layer,comparison_set,status,original_anchor
+M01,S-150,473册57幅上栏,三山突闊,正文后注,额;左颧;右颧,explicit_set,额与两颧
+M02,S-146,二册55/印54,三山高闊,註云,额;左颧;右颧,explicit_set,额与两颧
+M03,S-189,149/印131,三山突潤,释名,左颧;右颧;鼻,explicit_set,两颧一鼻
+M04,S-194,42,三山突阔,公笃批语,额;鼻;颏,explicit_set,南岳;土星;北岳
+M05,S-194,22,聚顶起三山,头顶部语境,,context_only,百会
+M06,S-194,275,百会三山而伏犀,严品,,context_only,百会;伏犀
+M07,S-194,319,三山突顶,火形段,,context_only,突顶

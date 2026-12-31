@@ -214,3 +214,6 @@ jobs:
 
       - name: Verify historical Jinpingmei textual anchor comparison
         run: python -B research/verify_jinpingmei_ch29_local_readings.py
+
+      - name: Verify historical three-mountains scoped referent comparison
+        run: python -B research/verify_historical_sanshan_referents.py
