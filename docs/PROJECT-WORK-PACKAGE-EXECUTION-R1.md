@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[393 真颧假颧位置限定](../research/RESEARCH-NOTE-393-GCA-067-CHEEKBONE-HEIGHT-AND-RELATIVE-POSITION.md) · [394 井灶仰露与例外](../research/RESEARCH-NOTE-394-GCA-068-NOSTRIL-EXPOSURE-AND-FORM-EXCEPTIONS.md)。
+
 [392 紫霞云霞与气色观察层](../research/RESEARCH-NOTE-392-ZIXIA-CLOUD-SIMILES-AND-COLOR-OBSERVATION-LAYERS.md)。
 
 [391 䤹鎪镂锈与比喻取义](../research/RESEARCH-NOTE-391-GCA-066-SOU-LOU-XIU-IRON-AND-COLOR-SIMILES.md)。
@@ -76,9 +78,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-392。S-194物32–33、178–181、274、277、283九页截图实见，紫霞比喻、红类紫色、紫沉、明润与综合气色权重分层；物284紫霰仅提取待图。续GCA-066及十四色台账，不重复新增案例。接#544成功。
+393–394。S-150幅53原图、S-194物34/131–134/140直接页图；新增GCA-067真颧假颧的位置限定、068井灶仰露及狮形火形例外，区分整体与局部分类。S-160第三册狮鼻图仅检索，截图失败。接#545成功。
 
-WP-002P继续：GCA-066的云霞语义子专题暂封存，旧罕字及金工注待新原叶；转回卷二其他尚未充分审计的批注，优先同位旧图及作者明确改释，已有紫霞、十四色、五形及部位未决分别保留。停止重复失败入口，不绘统一定位图或评分器。
+WP-002P继续：核卷二物35腰圆背厚、骨耸神清等旧文与陈批的条件和范围，优先直接书影；GCA-067/068早刻与狮形火形例外出处待证，已记录孔/堵疑字。此前五形、气色、部位等未决保留，不重复失败入口，不做统一定位图或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

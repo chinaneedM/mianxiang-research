@@ -363,6 +363,8 @@
 - 限制：序言表达编者／序作者立场，不是预测效度的独立证据；需核对具体版本、序作者和刊刻年代。
 
 
+2026-12-31 续核394：[SDZJ0174相鼻数字正文](https://www.shidianguji.com/book/SDZJ0174/chapter/1k2ktflb8kvex)，不昂不露、兰台廷尉相应等短语。只用数字层，不据同一书题推定与所核各古本同版。
+
 ## S-035｜《贩书偶记校证》所载《神相铁关刀》1877年目录条目（二手转录）
 
 - 目录分类：子部—术数类—命书相书之属，条目编号A10.1.4.006。
@@ -1769,6 +1771,8 @@
 
 2026-12-31 续核391：[幅52](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/52)157–159配页未校，䤹铁与疏薄、明润红黄；点击整页书影成功，罕字细笔及注中金前未识字的小图仍待，后者点击失败。
 
+2026-12-31 续核393–394：[473册幅53](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/53)配页119–132未校，本轮点击1920宽书影成功，上栏双颧峰峦隆高及井灶鼻窍、仰露注文。影印及数字层分存。
+
 ## S-151｜天一阁藏《人倫大統賦》二卷
 
 - [影印件](https://upload.wikimedia.org/wikipedia/commons/a/a1/Tianyige-330000-1705-0001055_人倫大統賦二卷_金張行簡撰_元薛延年注_清陸心源編_清光緒刻本.pdf#page=20)，Tianyige-330000-1705-0001055，49 页。著录清陆心源编、光绪刻本。PDF 5 右题金张行简撰、元薛延年注。
@@ -1870,6 +1874,8 @@
 - 2026-12-29 · S-160 续核（178）。哈佛 53262204 《神相全编》第一册幅 [40](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page40-1280px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)至 [41](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page41-1280px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)《论气色》交节、天时、人身及五形生克。[42](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page42-1280px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)左半卷一题，[49](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page49-960px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)右半相五德配五行第三，[51](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page51-960px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)左末土定不移，[52](<https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf/page52-1920px-Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf.jpg>)右半《秘诀》小注丙丁、一季主事、十八日的圈点。第九册卷十一 [19](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Harvard_drs_53262204_神相全編_v.9卷之十一.pdf/page19-1920px-Harvard_drs_53262204_神相全編_v.9卷之十一.pdf.jpg>)左半《气色论》一行、鸡鸣、黄属土、十八日，[20](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Harvard_drs_53262204_神相全編_v.9卷之十一.pdf/page20-1920px-Harvard_drs_53262204_神相全編_v.9卷之十一.pdf.jpg>)右半青色、蚕丝、尘污及《断四季论》至左半。此两幅实见书影，补 163 的提取文字。
 
 - 2026-12-29 · S-160 续核（179）。[哈佛明刊第八册](<https://commons.wikimedia.org/wiki/File:Harvard_drs_53262204_神相全編_v.8卷之十.pdf>)卷十 [28](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Harvard_drs_53262204_神相全編_v.8卷之十.pdf/page28-960px-Harvard_drs_53262204_神相全編_v.8卷之十.pdf.jpg>)、[29](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Harvard_drs_53262204_神相全編_v.8卷之十.pdf/page29-960px-Harvard_drs_53262204_神相全編_v.8卷之十.pdf.jpg>)、[30](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Harvard_drs_53262204_神相全編_v.8卷之十.pdf/page30-960px-Harvard_drs_53262204_神相全編_v.8卷之十.pdf.jpg>)、[31](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Harvard_drs_53262204_神相全編_v.8卷之十.pdf/page31-960px-Harvard_drs_53262204_神相全編_v.8卷之十.pdf.jpg>)，第 28 幅右《又论四时气色》，第 29 幅右末起夏，左版有黄白、先吉后凶、先凶后吉及紫色等，第 30 幅右秋左冬，第 31 幅左换《辨色歌》。同书第九册卷十一 [19](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Harvard_drs_53262204_神相全編_v.9卷之十一.pdf/page19-1920px-Harvard_drs_53262204_神相全編_v.9卷之十一.pdf.jpg>)、[20](<https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Harvard_drs_53262204_神相全編_v.9卷之十一.pdf/page20-960px-Harvard_drs_53262204_神相全編_v.9卷之十一.pdf.jpg>) 印一八、一九，前幅左《气色论》，后幅右另题《断四季论》，左版秋冬后接歌。明本卷十《辨四时诗》一段未得原页，下文只据《集成》标明该段的色数。
+
+2026-12-31 续核394：[哈佛53262204第三册物5](https://upload.wikimedia.org/wikipedia/commons/1/12/Harvard_drs_53262204_神相全編_v.3卷之三、卷之四.pdf#page=5)检索及PDF工具提取定位鼻形图，零起4截图失败，不以自动图像摘要认定狮鼻孔形或原刻文字。
 
 ## S-161｜宝翰楼《神相全編》卷三、五
 
@@ -2255,6 +2261,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 2026-12-31 续核391：公开338页排本物32实际截图31，镂铁释锈铁、如纯水不忌、祥云释紫霞；物274/283紫霞仅全文检索定位，未取该两页新图。未恢复S-001原件。
 
 2026-12-31 续核392：S-194公开338页件物32–33、178–181、274、277、283实际取得截图31–32、177–180、273、276、282（0起），紫霞三处检索命中均有页图，紫沉及红类紫色明释；284文字提取行6718紫霰，截图283失败。179比喻细笔及284原字待核，未恢复S-001字节。
+
+2026-12-31 续核393–394：S-194公开338页件物34、131–134、140（零起33、130–133、139）实际截图成功，真假颧、井灶合称/单侧及狮鼻露孔与34狮形火形例外。物35截图失败，34露堵疑字未核早刊，未恢复S-001原始字节。
 
 ## S-195｜陈钊《相理衡真》识典数字正文
 
