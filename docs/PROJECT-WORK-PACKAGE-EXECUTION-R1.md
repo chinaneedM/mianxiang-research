@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[384 三光与六府](../research/RESEARCH-NOTE-384-THREE-LIGHTS-AND-SIX-FU-IN-ONE-COUPLET.md) · [385 粗骨格与批语条件](../research/RESEARCH-NOTE-385-COARSE-BONES-AND-THE-SCOPE-OF-OLD-COMMENTARY.md)。
+
 [382 三台三堂与三峰语境](../research/RESEARCH-NOTE-382-THREE-TERRACES-THREE-HALLS-AND-THREE-PEAKS.md) · [383 相朝并拱与相等](../research/RESEARCH-NOTE-383-CHAO-GONG-RELATIONAL-TERMS-AND-TWO-CONCAVITIES.md)。
 
 [380 三山三套释名](../research/RESEARCH-NOTE-380-GCA-055-THREE-MOUNTAINS-THREE-DISTINCT-REGION-SETS.md) · [381 两凹注文与眉批](../research/RESEARCH-NOTE-381-GCA-056-TWO-CONCAVITIES-AND-MARGINAL-GLOSS.md)。
@@ -64,9 +66,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-382–383。S-102物73、S-189物149–150三山/三台/三堂同位，S-150幅52旧注两辅额角与S-194物33陈批分查，新增GCA-057；14条词项语境记录。S-194物79/175/275、S-150幅57核三峰称谓、头顶及相朝/相等关系。接#538成功。
+384–385。S-194物28–29截图实见，三光明亮/三停光明、六府三组释名及粗筋骨批评；S-150幅50未校配页、S-095上卷数字正文同位对读。新增GCA-058/059/060，旧注条件与陈氏反驳范围分层。接#539成功。
 
-WP-002P继续：三山、三台、两凹释名暂封存待更早原叶及明确定义，保留GCA-055/056/057未决；转入下一有独立书影及陈氏原页的纠正条，优先卷二石室赋尚未充分核对的部位或批语。停止重复失败入口，不启动统一定位图。
+WP-002P继续：GCA-058/059/060旧赋原页待新入口，福星/福堂与六府旧注不擅校。优先转入卷二其他有直接页证的纠正条；既有三山三台两凹、文学旁证、早期水镜与五形争点保持未决。停止重复失败原页请求。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
