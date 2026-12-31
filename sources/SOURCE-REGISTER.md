@@ -1658,6 +1658,8 @@
 
 ## S-146｜中国国家图书馆《麻衣相法》秦慎安校勘本
 
+2026-12-31 续核439–440：[二册物75](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=75)、[77](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=77)零起74/76实际图，76截图失败。75右首“至顴邊”，订正437–438摘要误归秦校额边；眼帶花、眼下凹時组、下頭尖及反伏吟同位；77尾另题。
+
 2026-12-31 续核437–438：[二册物74/75/77](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=74)零起73/74/76实际截图成功，卷五印十七、十八、二十；物76失败。74银匙歌另题及股毛无包、头痕瘢剥、郎君面；75眉毛至额边、禾仓及眼下凹时组；77篇尾邻题。090既有76原图记录保留，不冒称本轮重取。
 
 2026-12-31 续核435–436：[二册物73–75](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=73)零起72/73/74实际截图；卷五印十六至十八。73/74合16四句组，银匙歌另题在74；75已续银匙。73山根联本轮优先读必，433保留原读并续证。
@@ -1739,6 +1741,8 @@
 - 学术论文转印。图注标明 1585、清江书堂、内阁文库 305 函 290 号。仅使用可见的眉相一开，不作全书检查。与六卷本对照见札记 053。
 
 ## S-150｜《钦定古今图书集成》中华书局影印第 473 册
+
+2026-12-31 续核439–440：[幅61](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/61)、[幅62](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/62)图像链接25/24实际取得1920书影，配页121/112行未校。额边、趫大等仅录文层，缩显细字不强定；S-201第3185册PDF入口失败。
 
 2026-12-31 续核437–438：[幅61](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/61)未校配页121行及图像链接25实际取得整幅书影，股肱无毛、如杖为配页读法，细字不据缩图定稿；[幅62](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/62)仅本轮未校配页112行，090既有图不冒充本轮实图。
 
@@ -2269,6 +2273,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 [数字正文](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdkybyfdhl)，同歌亲戚擡、雨中鷄。汇编与前书传承待证，不作独立效验样本。
 
 ## S-194｜《公笃相法》卷二、三数字见证组
+
+2026-12-31 续核439–440：[物50/53/133](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=50)零起49/52/132实际图，51/52截图失败，1077–1125文字层；50下至颧、眼代花、四力、下剧及局部省文，133两/三曲异组；53另题达摩。另一面相手相分类PDF入口失败，未核S-001。
 
 2026-12-31 续核437–438：[物50](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=50)、[53](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=53)零起49/52实际图；51/52零起50/51截图失败，文字层1077以后可定位。50银匙歌题、开篇七组、股肱与禾仓释语，53另题达摩相法。98/286仅本轮文字层辅助，不作新原图。S-001未核。
 

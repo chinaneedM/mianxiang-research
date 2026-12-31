@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[439 眉间断及眼带花](../research/RESEARCH-NOTE-439-GCA-148-149-YINCHIGE-BROW-DIRECTION-AND-EYE-TERMS.md) · [440 省文、上下库与反伏吟](../research/RESEARCH-NOTE-440-GCA-150-151-YINCHIGE-OMITTED-STANZA-AND-STOREHOUSE-CURVES.md)。
+
 [437 银匙歌股肱及头痕](../research/RESEARCH-NOTE-437-GCA-144-145-YINCHIGE-LIMB-AND-SCAR-TERMS.md) · [438 郎君面及禾仓异释](../research/RESEARCH-NOTE-438-GCA-146-147-YINCHIGE-LANGJUN-AND-HECANG-NOMENCLATURE.md)。
 
 [435 金锁赋娇嫩及胡须名物](../research/RESEARCH-NOTE-435-GCA-141-142-JINSUOFU-COMPLEXION-AND-FACIAL-HAIR-TERMS.md) · [436 金锁赋篇末与句字数](../research/RESEARCH-NOTE-436-GCA-143-JINSUOFU-CLOSING-AND-VERSE-COUNT.md)。
@@ -126,9 +128,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-437–438。新增GCA-144至147；S-194物50/53、S-146物74/75/77、S-150幅61实际图，陈本51/52及秦校76截图失败，集成62未校配页。股肱/股毛、包/毛、轴/杖与手足肚分释；头痕瘢剥、郎君面及禾仓三说；物98/286、52仅本轮文字层互证。开篇七组已定位，未闭合全篇。接#570成功。
+439–440。新增GCA-148至151；S-194物50/53/133、S-146物75/77、S-150幅61/62实图；51/52、秦校76及另PDF、S-201入口失败。秦校至顴邊订正438旧摘要，额边为配页/数字读法；带/代、四力、眼下凹时相对省文、下头/下剧、上下库及反伏吟文注分存；51/52仍文字层。接#571成功。
 
-WP-002P继续：银匙歌陈本50末至51–52文字层、秦校75–77与集成61–62，优先眉间断、眼带/代花、羊睛及下头/下剧、眼下凹时相对不见候选，再核上下库、反吟伏吟、气色譬喻及篇末。先与412/422、086/088/090/091/130及251去重；陈本53另题实图已得，51/52及秦校76图有可靠新入口再核，旧刊原刊、毛/包、禾仓据书与具体改释责任开放。石室赋、金锁赋旧缺口与固定索引保留，不循环失败入口、不改权重表或个人评分。
+WP-002P继续：银匙歌51–52余组，薄纱染皂、眼下颧前/额前、发际寒毛、文星及豹齿/豹指等；秦校75/77、090既有76图及集成61–62对照，先与既有亲情雨中鸡、命符、反伏吟等去重；清点局部省文与53/秦校77篇末边界。GCA-148–151额/颧、带/代、四力、下剧、上下库等原刊初版及改写责任未决，51/52及秦校76本轮未得图。新可靠入口再核，石室赋及金锁赋既有缺口与固定索引保留，不循环失败入口、不改权重表或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
