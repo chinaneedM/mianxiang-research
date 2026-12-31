@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "386–387。S-150幅51原图取得，S-194物6–7、10、31、38、238、289、296直接页图；新增GCA-061悬壁/悬璧及奴仆宫局部释名、062边地辅骨年龄改释与图签统率分层。接#540成功。",
-    "next_work_package": "WP-002P继续：优先审查卷二物32附近尚未充分覆盖的旧注与陈批，如法令/螣蛇等历史用典、名物与作者反驳。GCA-061/062早刻及年龄改释机制仍待证；此前三光六府、三山三台、五形等未决照存，不反复请求失效入口，不修改统一部位图。",
+    "summary": "388–389。S-150幅52原图与S-194物10、32截图实见，新增GCA-063邓通法令/周亚夫典故、064螣蛇梁武死因叙事及陈批；正史数字文核相者姓名、章帝/景帝和口纹证据边界，班超邻联接S-121/122既有研究。接#541成功。",
+    "next_work_package": "WP-002P继续：优先核卷二物32天柱倾欹与医家大椎称名、旧赋注及陈氏同书用法；GCA-063/064早刻与叙事传承未证，人物用典暂限现有对读，不重复扩展。此前三山三台、五形、早期版本与部位疑点保持未决，不启动统一定位图。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "386–387。S-150幅51原图取得，S-194物6–7、10、31、38、238、289、296直接页图；新增GCA-061悬壁/悬璧及奴仆宫局部释名、062边地辅骨年龄改释与图签统率分层。接#540成功。",
+  "last_completed_work_unit": "388–389。S-150幅52原图与S-194物10、32截图实见，新增GCA-063邓通法令/周亚夫典故、064螣蛇梁武死因叙事及陈批；正史数字文核相者姓名、章帝/景帝和口纹证据边界，班超邻联接S-121/122既有研究。接#541成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -425,7 +425,8 @@
     "380–381：S-150幅57与S-146物55释三山额两颧，S-189物149释两颧一鼻，S-194物42释南岳土星北岳；同书22/275/319头顶部语境不补三点。S-146物57眉批有中间凹面、天庭地阁相拱等，末字与来源待核；两凹具体部位不定。早期胡本20图失败，未复得S-001。",
     "382–383：柳庄两民国排印本三山、三台均两颧一鼻，三堂两福堂一印堂；《集成》幅52三台旧注两辅及额角，陈物33司空至印堂及两福堂骨。S-174脑后三台、HY1392掌纹为数字文；陈物79称谓、175头顶三峰有页图。两凹相朝/并拱不等于明确坐标，早刻及眉批谱系待证。",
     "384–385：S-194物28–29直接页图；S-150幅50未校录文和S-095上卷数字正文，原图及S-146/S-147入口失败。福星/福堂未定刻字，六府天仓与边城骨范围待核，粗骨格旧注气肉不称与陈氏筋骨粗反例的共同条件未证。GCA-058/059/060开放。",
-    "386–387：S-150幅51中栏悬壁为奴婢宫，下栏边地四起旧注列天庭山林郊外，辅骨释两辅角元骨；S-194物10/31/38/238对应悬壁、悬璧、地阁、浊关的局部称名，不统一定位。31正文过五十/三九与批语29、18、23及6/289/296岁次统率分开；未得改释计算机制。早刻图、S-001未复得。幅50仍失败，不升级384–385字证。"
+    "386–387：S-150幅51中栏悬壁为奴婢宫，下栏边地四起旧注列天庭山林郊外，辅骨释两辅角元骨；S-194物10/31/38/238对应悬壁、悬璧、地阁、浊关的局部称名，不统一定位。31正文过五十/三九与批语29、18、23及6/289/296岁次统率分开；未得改释计算机制。早刻图、S-001未复得。幅50仍失败，不升级384–385字证。",
+    "388–389：S-150幅52、S-194物10/32直接图证，旧注许负相邓通、章帝罢钱与史记汉书无名相者及景帝铸钱案不合；周亚夫许负指口是另一传记。梁武史传所核段落无螣蛇纹，不能据困病定单一死因。旧本的螣/滕/腾字形、口反测量与作者倍的量纲未定；史传仅数字层，S-001未复得。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -854,7 +855,9 @@
     "research/RESEARCH-NOTE-384-THREE-LIGHTS-AND-SIX-FU-IN-ONE-COUPLET.md",
     "research/RESEARCH-NOTE-385-COARSE-BONES-AND-THE-SCOPE-OF-OLD-COMMENTARY.md",
     "research/RESEARCH-NOTE-386-GCA-061-XUANBI-WALL-JADE-AND-SERVANT-PALACE.md",
-    "research/RESEARCH-NOTE-387-GCA-062-BIANDI-FUJIAO-AGE-CLAUSES-AND-CHART-LAYERS.md"
+    "research/RESEARCH-NOTE-387-GCA-062-BIANDI-FUJIAO-AGE-CLAUSES-AND-CHART-LAYERS.md",
+    "research/RESEARCH-NOTE-388-GCA-063-FALING-ENTRY-DENG-TONG-AND-ZHOU-YAFU.md",
+    "research/RESEARCH-NOTE-389-GCA-064-TENGSHE-LIANG-WUDI-AND-HISTORICAL-ALLUSIONS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -882,7 +885,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "386–387新增GCA-061/062，取得旧赋与公笃直接页图，悬壁/悬璧名物及年龄改释分层；早刻与局部边界仍待证，未冻结。",
+    "WP-002P": "388–389新增GCA-063/064，法令入口、螣蛇及史传用典分层；陈本与旧赋书影取得，历史原叶与叙事传承未证，主线继续。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

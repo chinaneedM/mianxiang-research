@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[388 法令入口与邓通周亚夫](../research/RESEARCH-NOTE-388-GCA-063-FALING-ENTRY-DENG-TONG-AND-ZHOU-YAFU.md) · [389 螣蛇与梁武帝用典](../research/RESEARCH-NOTE-389-GCA-064-TENGSHE-LIANG-WUDI-AND-HISTORICAL-ALLUSIONS.md)。
+
 [386 悬壁悬璧与奴仆宫](../research/RESEARCH-NOTE-386-GCA-061-XUANBI-WALL-JADE-AND-SERVANT-PALACE.md) · [387 边地辅骨的年龄改释](../research/RESEARCH-NOTE-387-GCA-062-BIANDI-FUJIAO-AGE-CLAUSES-AND-CHART-LAYERS.md)。
 
 [384 三光与六府](../research/RESEARCH-NOTE-384-THREE-LIGHTS-AND-SIX-FU-IN-ONE-COUPLET.md) · [385 粗骨格与批语条件](../research/RESEARCH-NOTE-385-COARSE-BONES-AND-THE-SCOPE-OF-OLD-COMMENTARY.md)。
@@ -68,9 +70,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-386–387。S-150幅51原图取得，S-194物6–7、10、31、38、238、289、296直接页图；新增GCA-061悬壁/悬璧及奴仆宫局部释名、062边地辅骨年龄改释与图签统率分层。接#540成功。
+388–389。S-150幅52原图与S-194物10、32截图实见，新增GCA-063邓通法令/周亚夫典故、064螣蛇梁武死因叙事及陈批；正史数字文核相者姓名、章帝/景帝和口纹证据边界，班超邻联接S-121/122既有研究。接#541成功。
 
-WP-002P继续：优先审查卷二物32附近尚未充分覆盖的旧注与陈批，如法令/螣蛇等历史用典、名物与作者反驳。GCA-061/062早刻及年龄改释机制仍待证；此前三光六府、三山三台、五形等未决照存，不反复请求失效入口，不修改统一部位图。
+WP-002P继续：优先核卷二物32天柱倾欹与医家大椎称名、旧赋注及陈氏同书用法；GCA-063/064早刻与叙事传承未证，人物用典暂限现有对读，不重复扩展。此前三山三台、五形、早期版本与部位疑点保持未决，不启动统一定位图。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
