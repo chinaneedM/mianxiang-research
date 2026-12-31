@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[427 鼠獐蜂鲇取象](../research/RESEARCH-NOTE-427-GCA-129-130-ANIMAL-IMAGES-AND-EYE-MOUTH-TERMS.md) · [428 僧道段及石室赋篇末](../research/RESEARCH-NOTE-428-GCA-131-132-MONASTIC-SECTION-AND-SHISHIFU-CLOSING.md)。
+
 [425 骨轻眉神与声肤省文](../research/RESEARCH-NOTE-425-GCA-125-126-LIGHT-BONES-BROW-SPIRIT-AND-OMITTED-VOICE-SKIN.md) · [426 交叉异文与形神筋骨](../research/RESEARCH-NOTE-426-GCA-127-128-EARLY-VARIANTS-AND-FORM-SPIRIT-COMMENTARY.md)。
 
 [423 睛青清、文笔文说与面颐](../research/RESEARCH-NOTE-423-GCA-121-122-EYE-CLARITY-LITERARY-SPEECH-AND-CHIN-VARIANTS.md) · [424 言貌合批及得意遭窘移接](../research/RESEARCH-NOTE-424-GCA-123-124-SPEECH-EXPRESSION-AND-RELOCATED-COUPLETS.md)。
@@ -114,9 +116,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-425–426。新增GCA-125至128；秦校S-146物56–58/60–63实际图（59未请求），S-095物13图、12/14失败，S-150幅57图及58未校配页、58图失败，S-194物44/46图、45失败。骨轻手硬/肉浮、眉和/清及声肤省文、明刻婦/秦校赤旧证、形神筋骨释义；423睛清旧证回填。接#564成功。
+427–428。新增GCA-129至132；S-146物66–69/71–73实际图、70失败；S-095物20直接图、17–19/21–22失败；S-150幅58/59未校配页、59图失败；S-194物44/46实际图、45仅文字层。鼠獐蜂鲇比拟、僧道段范围与省文、运限根基及篇末金锁赋接缝分存。接#565成功。
 
-WP-002P继续：陈本物44末至45/46、S-095下卷数字273–328、S-150幅58–59与S-146卷五后页，先去重再审眼光如鼠/獐睛、蜂目/鲇口及僧道专篇形名、省文和篇末边界。流年、五形、巨鳌既有案仅互引。GCA-125–128原刊初版、交叉异文、末字、改释责任未决；S-095物12/14、幅58、陈本45图未得，不重复未变入口，不改统一定位或个人评分。
+WP-002P继续：石室赋本轮逐联已至篇末，先做篇内覆盖/重复与未核原页清点，互引068/289/297/298等；分别登记直接图、文字层与未覆盖段。优先新入口补S-194物45、S-146物70、S-095物17–19/21–22、S-150幅59；初版原刊及改写责任仍开放。不循环失败入口；按实际缺口补证或进入金锁赋首组（秦校73–74、陈本46–47），先与280/281等去重，不改统一定位图或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

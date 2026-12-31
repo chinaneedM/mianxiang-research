@@ -1021,6 +1021,8 @@
 
 ## S-095｜NLC-CN 善本号18793二卷本《新刊图相麻衣相法》
 
+2026-12-31 续核427–428：从馆藏Original file进入28页下卷，[物20](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=20)零起19实际图，17–19、21–22截图失败。20运限与俗同、辨根基、心田及五岳气色，污损及水印保留；[识典下卷](https://www.shidianguji.com/zh/book/NGJ89241199903149974518/chapter/1lq8kgwg2g56c)273–372仅数字文，不能替代动物及僧道段目标图。
+
 2026-12-31 续核425–426：馆藏页Original file进入28页下卷，[物13](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=13)零起12实际图，12/14失败。右下兇婦、眼下睛黃，声肤题签、形神筋骨及污损夹注。识典183–205数字歸/晴与图不同，不以数字代原字。
 
 2026-12-31 续核423–424：从[馆藏著录](https://commons.wikimedia.org/wiki/File:NLC892-411999031499-74519_新刊圖相麻衣相法_第2冊.pdf)Original file链接40进入28页PDF，[物11](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=11)、[13](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=13)零起10/12实际截图成功，12/14失败。11右半睛青文笔、面大颐丰，左半容貌及骨发；13左半得意/遭窘、眼光嘴趫。识典156–205仅数字层，头丰不得覆盖图字。
@@ -1656,6 +1658,8 @@
 
 ## S-146｜中国国家图书馆《麻衣相法》秦慎安校勘本
 
+2026-12-31 续核427–428：二册[物66–69](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=66)及[物71–73](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=71)零起65–68/70–72截图成功，物70零起69失败；印九至十二、十四至十六，68动物段与僧道范围注，69局部旧联，71限运根基，72–73赋尾及金锁赋题。
+
 2026-12-31 续核425–426：二册115物理页，[物56/57/58](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=56)及[物60–63](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=60)零起55/56/57/59/60/61/62截图成功，59未请求。58卷五印一睛清、文笔、面大頤豐；60–62印三至五骨轻手硬、眉秀神和、声肤、凶歸眼赤、形神筋骨；63印六五形相邻。秦校版本身份沿原登记。
 
 - 第一册 PDF 37、149 及第二册 79–80 另核《人面总论》、歌及两太阳的分组，见札记 060。
@@ -1725,6 +1729,8 @@
 - 学术论文转印。图注标明 1585、清江书堂、内阁文库 305 函 290 号。仅使用可见的眉相一开，不作全书检查。与六卷本对照见札记 053。
 
 ## S-150｜《钦定古今图书集成》中华书局影印第 473 册
+
+2026-12-31 续核427–428：[幅58](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/58)、[幅59](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/59)未校配页；59图链22失败，仅文字层107–190；鼠獐蜂鲇、僧道、赋尾顺序可供对照但未见图。
 
 2026-12-31 续核425–426：[幅57](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/57)182–196未校配页及整幅图（链接22）成功；[幅58](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/58)105–117配页，图链22失败。骨眉、声肤、形神筋骨等保留未校字。
 
@@ -2243,6 +2249,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 [数字正文](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdkybyfdhl)，同歌亲戚擡、雨中鷄。汇编与前书传承待证，不作独立效验样本。
 
 ## S-194｜《公笃相法》卷二、三数字见证组
+
+2026-12-31 续核427–428：[物44](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=44)、[46](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=46)零起43/45实际截图成功，45零起44失败；949–981文字层补续注与僧道末段、作者自述接缝，45不称原图。46实见金锁赋另题；S-001未恢复。
 
 2026-12-31 续核425–426：[物44](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=44)、[物46](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=46)零起43/45实际图；45零起44失败，932–980文字层。眉秀神清、骨轻肉浮、凶妇眼赤、唇掀喉结、儒愚及修订自述可核；逐字责任仍待原刊，S-001未核。
 
