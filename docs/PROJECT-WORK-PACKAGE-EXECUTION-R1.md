@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[457 论语知人及伦理语境](../research/RESEARCH-NOTE-457-GCA-175-176-ZASHUO-ANALECTS-OBSERVATION-AND-ETHICAL-CONTEXT.md) · [458 孟子、经典组合及戏妆例证](../research/RESEARCH-NOTE-458-GCA-177-ZASHUO-MENCIUS-EYES-AND-CROSS-CLASSIC-EXPLANATION.md)。
+
 [455 第五章名物、骨肉异文](../research/RESEARCH-NOTE-455-GCA-171-172-DAMO-FIFTH-CHAPTER-REGION-AND-BONE-FLESH-VARIANTS.md) · [456 相行相坐与杂说篇界](../research/RESEARCH-NOTE-456-GCA-173-174-DAMO-MOVEMENT-SITTING-AND-ZASHUO-BOUNDARY.md)。
 
 [453 六役与心镜歌四句](../research/RESEARCH-NOTE-453-GCA-170-SIX-ROLES-HEART-MIRROR-SONG-AND-ANNOTATION-SCOPE.md) · [454 六役释语及篇章编号](../research/RESEARCH-NOTE-454-DAMO-CHAPTER-NUMBERING-AND-SIX-ROLES-COMMENTARY-LAYERS.md)。
@@ -144,9 +146,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-455–456。新增GCA-171至174；陈本72–74/76实图、75截图失败仅文字层；秦校139直链失败，141检索入口PDF文字层可得，139–141截图失败、142印42实图；NA09052 188–278数字。陵冢及印庭/印堂、堂舍/泪堂、先头/先额、紧/枯、相行/相形、相坐安久/强健与达摩后段/杂说篇界分存。接#579成功。
+457–458。新增GCA-175至177；S-194物76/77实图，75/78截图失败仅文字层，替代75入口失败。论语为政古注/朱子语类与陈氏视观察三层转译、述而坦荡/戚戚及中人扩释、孟子眸子/胖子疑字与听言、下章恭俭反问；大学、素问引文及戏妆例证分层，351/153旧案互引。新增经典数字源S-694–697。接#580成功。
 
-WP-002P继续：转杂说第一至第三（75–78），核《论语·为政》《述而》《孟子·离娄上》原文及古注、陈氏转译和形貌与实际行为不一致的论述；先与卷四初札、115及既有心相、神态、儒家引句研究去重。GCA-171–174陈本75、秦校139–141原页、早刊、实际底本与编辑责任未定；有新可靠入口再补。不循环失败路径、不改权重表或个人评分。
+WP-002P继续：杂说第四及辨正第一（78–80），以78文字层与79/80实际原页为锚，核发式、政治风俗、木形比类、相由心变及祸福无门引文；先去重GCA-031/049、153/351、283/284、374及卷四初札，区分修养、形态变化、命运观与人物史证。GCA-175–177原刊、75/78原图及经典直接据本待证；可靠新入口才补，不循环失败路径，不改权重表或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

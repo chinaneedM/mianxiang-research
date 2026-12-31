@@ -2298,6 +2298,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 ## S-194｜《公笃相法》卷二、三数字见证组
 
+2026-12-31 续核457–458：[物76/77](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=76)零起75/76实际图；75/78零起74/77截图失败，1686–1757文字层；另一分类路径加75锚点打开失败。杂说一至三，76貌与心/形与事不一致的文字，77孟子引文胖子疑字、注眸子；78戏妆及发式仅提取层。S-001未核。
+
 2026-12-31 续核455–456：[物72–74](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=72)零起71–73及[物76](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=76)零起75实际图；75零起74截图失败、1667–1692文字层。第五章、相骨先额、相肉不浮不枯、相坐要强健及杂说衔接。S-001未核。
 
 2026-12-31 续核453–454：[物67–74](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=67)零起66–73实际图；75零起74失败。69–72六役及陈氏补形色解释，67精艺之五、72红题第五章、73后续、74相骨。第五红题天/夭字形候读保留。S-001本轮未核。
@@ -3483,6 +3485,8 @@ S-158 [秦校本幅 19](<https://upload.wikimedia.org/wikipedia/commons/6/61/NLC
 国图 NLC416-13jh001889-46477 [《五種遺規》第 3 卷文件](<https://commons.wikimedia.org/wiki/File:NLC416-13jh001889-46477_五種遺規_第3卷.pdf>)内印《訓俗遺規》卷一，实见 [29](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/NLC416-13jh001889-46477_五種遺規_第3卷.pdf/page29-500px-NLC416-13jh001889-46477_五種遺規_第3卷.pdf.jpg>)、[30](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/NLC416-13jh001889-46477_五種遺規_第3卷.pdf/page30-500px-NLC416-13jh001889-46477_五種遺規_第3卷.pdf.jpg>)、[33](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/NLC416-13jh001889-46477_五種遺規_第3卷.pdf/page33-500px-NLC416-13jh001889-46477_五種遺規_第3卷.pdf.jpg>)、[34](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/NLC416-13jh001889-46477_五種遺規_第3卷.pdf/page34-500px-NLC416-13jh001889-46477_五種遺規_第3卷.pdf.jpg>)、[39](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/NLC416-13jh001889-46477_五種遺規_第3卷.pdf/page39-500px-NLC416-13jh001889-46477_五種遺規_第3卷.pdf.jpg>)。29 印二四，题下记名摶，另起「弘謀按」及「謂相從心生」。30 印二五，按毕另起「心者貌之根」，「發」「出納」「消沮閉藏」等字。33、34 见获救、救患扶灾。39 印三四，「骨格步位」至收篇并换题《袁氏世範》。据后印本核清人编书，未作清初刻。[网络录文](<https://www.taolibrary.com/category/category90/c90017.htm>)本次行 2240–2247、2329、2376、2467–2477 供检索，不另计版本。见 153。
 
 ## S-373｜《荀子·非相》与《孟子·离娄上》论心、眸子
+
+2026-12-31 续核458：[离娄上](<https://zh.wikisource.org/wiki/孟子/離婁上>)第15/16章数字235、241行，眸子、听言及相邻恭俭/声音笑貌反问。赵岐注、朱熹集注补证见S-696；不以古籍伦理论述证明现代人格识别。
 
 [《荀子》非相篇](<https://zh.wikisource.org/wiki/荀子/非相篇>)本次行 113 相形、论心、择术。[《孟子集注》卷七](<https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/孟子集注卷七>)行 144 胸中正与眸子。仅取数字录文，分别对 S-371 卷四、S-001 物理 92 黑字。见 153。
 
@@ -4764,6 +4768,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 ## S-647｜《礼记·大学》诚意段
 
+2026-12-31 续核458：[同段](<https://zh.wikisource.org/zh-hant/禮記/大學>)重新取得数字文，诚于中形于外接慎独，陈本77已另起公笃曰；351既有引文案保留，不重复立案。
+
 [数字文本](https://zh.wikisource.org/zh-hant/禮記/大學)。慎独前“诚于中，形于外”，与陈氏三处引语对，见 351。非古本异文裁定。
 
 ## S-648｜《孟子·告子下》淳于髡问
@@ -4953,6 +4959,22 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-693｜教育部《异体字字典》迍字词义
 
 [B05064](https://dict.variants.moe.edu.tw/dictView.jsp?educode=B05064)，迍音zhūn，迍邅为处境艰险、前进困难。线上字书参照，非《神异赋》早刻定字证据。见407。
+
+## S-694｜《论语·为政》视观察的注疏、集注与朱子语类
+
+[阮元校刻本卷二](<https://zh.wikisource.org/wiki/論語注疏_(阮元校刻本)/卷二>)、[朱熹集注为政](<https://ctext.org/si-shu-zhang-ju-ji-zhu/wei-zheng-di-er/zh>)、[朱子语类同章](<https://ctext.org/text.pl?if=gb&node=589132&remap=gb>)。所为、经从、动机、习熟安处等不同阐释，数字文已核；无新古刻原页，不定陈氏直接据本。见457。
+
+## S-695｜《论语》述而、学而、公冶长的相关语境
+
+[述而注疏](https://ctext.org/lunyu-zhushu/shu-er)、[述而集注](https://ctext.org/si-shu-zhang-ju-ji-zhu/shu-er-di-qi/zh)、[学而](https://ctext.org/analects/xue-er/zh)、[公冶长](https://ctext.org/analects/gong-ye-chang/zhs)数字文。坦荡/戚戚、贫富问答与听言观行分章保存，最后一条仅旁证非陈氏明确引文。见457。
+
+## S-696｜《孟子·离婁上》眸子及恭俭古注
+
+[阮元校刻本卷七下](<https://zh.wikisource.org/zh/孟子注疏_(阮元校刻本)/卷七下>)、[朱熹集注离娄上](https://www.chineseclassic.com/content/72)数字文，15/16章；眸为瞳、瞭/眊、听言、相邻恭俭语境。与S-373互引，不计为新古刻实物；简繁转换了/瞭不径定版本异文。见458。
+
+## S-697｜《素问·灵兰秘典论》君主之官
+
+[中国哲学书电子化计划数字文](https://ctext.org/wiki.pl?chapter=318321&if=gb&remap=gb)第1–13行，十二官语境与陈本77引语比较；仅历史文本来源，非现代医学证据。见458。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
