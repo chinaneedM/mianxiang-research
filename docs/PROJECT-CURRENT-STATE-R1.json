@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "380–381。S-150幅57、S-146二册物55–57、S-189物149、S-194物22/42–43/275/319原页图实见；新增GCA-055三山三套释名、056两凹正文注文眉批；7条参照表区分明释与头顶语境。接#537成功。",
-    "next_work_package": "WP-002P继续：以三山/两凹为锚，优先核同位早期神异赋夹注、眉批及天地相朝在五岳、十二宫的具体用法；查三台与三山是否分用，若无新原叶转入下一可核纠正条。GCA-055/056及此前未决条保留；不制作统一位置图。",
+    "summary": "382–383。S-102物73、S-189物149–150三山/三台/三堂同位，S-150幅52旧注两辅额角与S-194物33陈批分查，新增GCA-057；14条词项语境记录。S-194物79/175/275、S-150幅57核三峰称谓、头顶及相朝/相等关系。接#538成功。",
+    "next_work_package": "WP-002P继续：三山、三台、两凹释名暂封存待更早原叶及明确定义，保留GCA-055/056/057未决；转入下一有独立书影及陈氏原页的纠正条，优先卷二石室赋尚未充分核对的部位或批语。停止重复失败入口，不启动统一定位图。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "380–381。S-150幅57、S-146二册物55–57、S-189物149、S-194物22/42–43/275/319原页图实见；新增GCA-055三山三套释名、056两凹正文注文眉批；7条参照表区分明释与头顶语境。接#537成功。",
+  "last_completed_work_unit": "382–383。S-102物73、S-189物149–150三山/三台/三堂同位，S-150幅52旧注两辅额角与S-194物33陈批分查，新增GCA-057；14条词项语境记录。S-194物79/175/275、S-150幅57核三峰称谓、头顶及相朝/相等关系。接#538成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -422,7 +422,8 @@
     "375–376：S-146物138第四条贪已复核，陈本69贫；1925见证不能定1922前读法。S-171物56一行真/主，S-297物113仅提取二行真/主（截图失败），S-174一行真/王。S-660狩野本目录备注宝历六年、年代栏不明，直接访问拒绝，未核原页。S-164目录两页图复核非新古本正文。",
     "377–378：S-194物36/207实见；旧赋眉二角/二尾注义、山根耗散及陈氏次数说的前代同位证据待核。S-150/147/099本轮截图失败；S-661/662小说提取层可见相邻句，09物16截图失败；S-001库检索成功但页图调用失败。小说非效验案例。",
     "379：S-664九个数字录文锚点中五词形差、一异体、三同；词话录文自述大安配补底本，不等介休本。S-665故宫平图020272-020291正式目录可见，原始资料只到检索首页；S-095、150目标图与论文截图失败，年龄及福堂等异文不定早本。",
-    "380–381：S-150幅57与S-146物55释三山额两颧，S-189物149释两颧一鼻，S-194物42释南岳土星北岳；同书22/275/319头顶部语境不补三点。S-146物57眉批有中间凹面、天庭地阁相拱等，末字与来源待核；两凹具体部位不定。早期胡本20图失败，未复得S-001。"
+    "380–381：S-150幅57与S-146物55释三山额两颧，S-189物149释两颧一鼻，S-194物42释南岳土星北岳；同书22/275/319头顶部语境不补三点。S-146物57眉批有中间凹面、天庭地阁相拱等，末字与来源待核；两凹具体部位不定。早期胡本20图失败，未复得S-001。",
+    "382–383：柳庄两民国排印本三山、三台均两颧一鼻，三堂两福堂一印堂；《集成》幅52三台旧注两辅及额角，陈物33司空至印堂及两福堂骨。S-174脑后三台、HY1392掌纹为数字文；陈物79称谓、175头顶三峰有页图。两凹相朝/并拱不等于明确坐标，早刻及眉批谱系待证。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -845,7 +846,9 @@
     "research/RESEARCH-NOTE-378-JINPINGMEI-CHAPTER29-PHYSIOGNOMY-TEXT-RECEPTION.md",
     "research/RESEARCH-NOTE-379-JINPINGMEI-TWO-RECENSIONS-AND-SHENYI-LOCAL-READINGS.md",
     "research/RESEARCH-NOTE-380-GCA-055-THREE-MOUNTAINS-THREE-DISTINCT-REGION-SETS.md",
-    "research/RESEARCH-NOTE-381-GCA-056-TWO-CONCAVITIES-AND-MARGINAL-GLOSS.md"
+    "research/RESEARCH-NOTE-381-GCA-056-TWO-CONCAVITIES-AND-MARGINAL-GLOSS.md",
+    "research/RESEARCH-NOTE-382-THREE-TERRACES-THREE-HALLS-AND-THREE-PEAKS.md",
+    "research/RESEARCH-NOTE-383-CHAO-GONG-RELATIONAL-TERMS-AND-TWO-CONCAVITIES.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -873,7 +876,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "380–381新增GCA-055/056，三山三套释名与两凹眉批原页核定；早刻及具体部位边界待证，未冻结。",
+    "WP-002P": "382–383新增GCA-057三台释名，完成三山/三台/三堂/三峰语境和相朝关系分层；早刻及两凹位置未决，子议题暂封存，主线继续。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

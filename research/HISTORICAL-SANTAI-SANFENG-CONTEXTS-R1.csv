@@ -1,0 +1,15 @@
+id,source,locator,term,object_scope,explicit_referents,evidence_layer,remarks
+T01,S-102,物73/印61,三山,face_group,两颧;鼻,direct_image,同页三山突阔;颧字细笔可复核
+T02,S-102,物73/印61,三台,face_group,两颧;鼻,direct_image,左末栏
+T03,S-102,物73/印61,三堂,face_group,两福堂;印堂,direct_image,左末栏
+T04,S-189,物149/印131,三山,face_group,两颧;鼻,direct_image,突润
+T05,S-189,物150/印132,三台,face_group,两颧;鼻,direct_image,卷终
+T06,S-189,物150/印132,三堂,face_group,两福堂;印堂,direct_image,卷终
+T07,S-150,473册幅52下栏,三台宫,face_region,两辅;额角,direct_image,旧注;额角单复数未定
+T08,S-194,物33,三台,face_region,司空至印堂;两福堂骨,direct_image,区间和双侧骨名
+T09,S-174,卷二数字录文66–67,仰月三台;脑骨三台,posterior_head_context,,digital_text,脑后星台语境;具体形制未列
+T10,S-174,卷三数字录文;尧封段,三台骨,posterior_head_context,,digital_text,故事;二环与三台数目不直接换算
+T11,S-194,物175,三峰,vertex_context,,direct_image,百会起顶;两侧凸突如角
+T12,S-194,物79,三峰祖师,person_title,,direct_image,人物称谓;不定具体人
+T13,S-192,HY1392卷八数字录文102–106,三峰纹,palm_context,,digital_text,巽离坤;未取掌图
+T14,S-171,卷二物61/印57,三星枕;偃月枕,posterior_head_context,,direct_image,邻近词负对照;不改称三台
