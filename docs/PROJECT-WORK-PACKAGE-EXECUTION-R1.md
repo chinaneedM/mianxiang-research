@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[449 司空虎耳、蚕囊及卧蚕](../research/RESEARCH-NOTE-449-GCA-166-167-DAMO-THIRD-CHAPTER-COLOUR-LAYERS-AND-WOCAN.md) · [450 神色听言、局部省文及三脱篇界](../research/RESEARCH-NOTE-450-GCA-168-169-DAMO-THIRD-CHAPTER-LISTENING-AND-OMISSION-AUDIT.md)。
+
 [447 驿马丝色及气色异文](../research/RESEARCH-NOTE-447-GCA-161-163-DAMO-THIRD-CHAPTER-COLOUR-AND-COMMENTARY-BOUNDARIES.md) · [448 破船真玉及篇末编订声明](../research/RESEARCH-NOTE-448-GCA-164-165-DAMO-THIRD-CHAPTER-ANALOGIES-AND-EDITORIAL-CLAIMS.md)。
 
 [445 辅角边驿与方向词](../research/RESEARCH-NOTE-445-GCA-156-157-DAMO-SECOND-CHAPTER-FUJIAO-BIANYI-AND-TEXTUAL-DIRECTIONS.md) · [446 年龄基准、局部省文及清浊语境](../research/RESEARCH-NOTE-446-GCA-158-160-DAMO-SECOND-CHAPTER-AGE-BASES-OMISSIONS-AND-CONTEXT.md)。
@@ -136,9 +138,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-447–448。新增GCA-161至165；S-194物61/63–66实图，62截图失败仅文字层；NA09052卷四94–174数字，秦校PDF/Original file及文兴堂39入口失败，沿307/357/358前证。双马浮丝/驿马黄丝、青聚/青黑与黄浮/黄紫、青白交加/糠粃、破船真玉及66篇末编辑声明分存；045/050/051续证不重复立案。接#575成功。
+449–450。新增GCA-166至169；陈本63–66实图、62截图失败；另一分类PDF经63检索入口恢复文字层，仍非独立版本及原图。NA09052 125–182数字，秦校134仅检索片段、PDF失败。司空虎耳主次色与蚕囊/子宫、奸门卧蚕文注、神色听言、五形年龄长段局部不见；66三脱3×9=27原图续证360/GCA-020，不重立。接#576成功。
 
-WP-002P继续：达摩第三章余组61–66，先与416/426、133/074/360/358去重，再核司空虎耳、奸门纹冲/杀缕、卧蚕厚润、神色及听言文注与局部省文；物62与秦校133–137有可靠新入口再补，文兴堂旧图沿前证。随后核第三章末与第四章三脱篇界，查360/361/375既有计字及异文。GCA-161–165原刊、早刻、62印面、实际据本及改释责任开放；不重复045/050/051，不循环失败入口，不改权重表或个人评分。
+WP-002P继续：转第四章三脱与第五章三疑，陈本66–68、秦校一册138、NA09052卷四176–186，先查360/361及计字表；复核原句/拟句/注释、字数及篇界，既有GCA-020只补证，有实质新问题才新增编号。GCA-166–169的陈本62、秦校134等印面、原刊早刻、实际底本及编辑责任开放；有新入口再补图，不循环失败路径，不改权重表或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

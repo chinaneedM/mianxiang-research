@@ -1658,6 +1658,8 @@
 
 ## S-146｜中国国家图书馆《麻衣相法》秦慎安校勘本
 
+2026-12-31 续核449–450：[第一册物134](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=134)搜索返回提取片段可定位司空虎耳、奸门卧蚕及神色听言，PDF直接打开失败，不作本轮印面证。
+
 2026-12-31 续核447–448：第一册馆藏著录153页、1925年、秦慎安校、文明书局；[物131链接](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=131)及Original file链接39本轮失败，445前次130–132及307/357/358所核相关页仍为历史图证，不冒称重取。
 
 2026-12-31 续核445–446：第一册无片段PDF直链及129/130的960px缩图失败；经检索[物131入口](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=131)打开PDF成功，零起129/130/131截图实际取得物130–132（卷三印三〇至三二），131题总诀第二、132题总诀第三。馆藏153页、秦慎安校、文明书局1925。前后版本责任不由秦校晚印决定。
@@ -2288,6 +2290,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 ## S-194｜《公笃相法》卷二、三数字见证组
 
+2026-12-31 续核449–450：[物63–66](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=63)零起62–65实际图，62零起61失败、1369–1376文字层；另一分类PDF[物63检索入口](https://vr-d.com/pdf-file/%E9%9D%A2%E7%9B%B8%E6%89%8B%E7%9B%B8%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=63)成功打开文字层（1421–1430等），零起61截图仍失败。不比定文件字节或增加独立版本数。66第四章三脱三条27字复算，与360/361互引；S-001未核。
+
 2026-12-31 续核447–448：[物61](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=61)、[63–66](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=63)零起60/62/63/64/65截图成功，62零起61失败、1352–1376文字层。驿马黄丝、青黑黄紫、红紫拟改、破船真玉、篇末评及第四章题；S-001未核。
 
 2026-12-31 续核445–446：[物57/58](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=57)、[60/61](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=60)零起56/57/59/60实际图；59零起58初次及另页片段入口截图失败，仅1277–1301文字层。辅角天庭、边驿、眉纹方向、30与46提前量、正堂孩运及清浊地形、第二章末及第三章题。S-001未核。
@@ -2793,6 +2797,8 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 S-095[明本小序](<https://www.shidianguji.com/zh/book/NGJ89241199903149974518/chapter/1mk415hvk47qr>)数字太宗；[集成艺术典636卷](<https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第636卷>)神异赋序太祖；[宋史卷457陈摶传](<https://www.shidianguji.com/zh/book/LS0020/chapter/LS0020_1910>)、[长编卷25](<https://skqs.dazhishi.com/show_axyqxjwmdq.html>)数字文本记太宗时期984赐号。原刻未核，不以赐号吻合证明其他授业故事。详114。
 
 ## S-248｜五法与总诀的整篇和片段
+
+2026-12-31 续核449–450：[NA09052卷四](https://www.shidianguji.com/zh/book/NA09052/chapter/1m584rnfjlfd5)125–182行数字层，司空虎耳、奸门卧蚕、听言、五形年龄长段及三脱邻接；未获新旧刻原页。
 
 2026-12-31 续核447–448：[NA09052卷四](https://www.shidianguji.com/zh/book/NA09052/chapter/1m584rnfjlfd5)94–174行实际数字正文总诀第三，176另起三脱；双马浮丝、青聚黄浮、青白交加及破船真玉等，同位异文按数字层保留，不充旧刻原图。
 
