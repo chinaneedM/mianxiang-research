@@ -1658,6 +1658,8 @@
 
 ## S-146｜中国国家图书馆《麻衣相法》秦慎安校勘本
 
+2026-12-31 续核451–452：第一册直接物138链接及Commons Original file 39先失败；三脱三疑同句检索命中[物138](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=138)后打开成功，零起136/137实图即物137/138、卷三印三七三八。138三脱、三疑、六役及总诀第四边界；第三脱恶/有变故、三疑常暂身、少侵/小病立至层别。馆藏153页、1925、秦慎安校勘、文明书局。
+
 2026-12-31 续核449–450：[第一册物134](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=134)搜索返回提取片段可定位司空虎耳、奸门卧蚕及神色听言，PDF直接打开失败，不作本轮印面证。
 
 2026-12-31 续核447–448：第一册馆藏著录153页、1925年、秦慎安校、文明书局；[物131链接](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=131)及Original file链接39本轮失败，445前次130–132及307/357/358所核相关页仍为历史图证，不冒称重取。
@@ -2290,6 +2292,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 ## S-194｜《公笃相法》卷二、三数字见证组
 
+2026-12-31 续核451–452：[物66–69](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=66)零起65–68实际图。66三脱27，67三疑原24拟15，68声明与释义、猜校，69卷四另题及六役。S-001未取原件字节。
+
 2026-12-31 续核449–450：[物63–66](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=63)零起62–65实际图，62零起61失败、1369–1376文字层；另一分类PDF[物63检索入口](https://vr-d.com/pdf-file/%E9%9D%A2%E7%9B%B8%E6%89%8B%E7%9B%B8%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=63)成功打开文字层（1421–1430等），零起61截图仍失败。不比定文件字节或增加独立版本数。66第四章三脱三条27字复算，与360/361互引；S-001未核。
 
 2026-12-31 续核447–448：[物61](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=61)、[63–66](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=63)零起60/62/63/64/65截图成功，62零起61失败、1352–1376文字层。驿马黄丝、青黑黄紫、红紫拟改、破船真玉、篇末评及第四章题；S-001未核。
@@ -2797,6 +2801,8 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 S-095[明本小序](<https://www.shidianguji.com/zh/book/NGJ89241199903149974518/chapter/1mk415hvk47qr>)数字太宗；[集成艺术典636卷](<https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第636卷>)神异赋序太祖；[宋史卷457陈摶传](<https://www.shidianguji.com/zh/book/LS0020/chapter/LS0020_1910>)、[长编卷25](<https://skqs.dazhishi.com/show_axyqxjwmdq.html>)数字文本记太宗时期984赐号。原刻未核，不以赐号吻合证明其他授业故事。详114。
 
 ## S-248｜五法与总诀的整篇和片段
+
+2026-12-31 续核451–452：[NA09052卷四](https://www.shidianguji.com/zh/book/NA09052/chapter/1m584rnfjlfd5)176–186数字正文，三脱第三条数字止善、注无有变故与秦校实图恶/有不同；三疑连排、数字千/于疑读。未核目标原叶，不据数字层定旧印异字。
 
 2026-12-31 续核449–450：[NA09052卷四](https://www.shidianguji.com/zh/book/NA09052/chapter/1m584rnfjlfd5)125–182行数字层，司空虎耳、奸门卧蚕、听言、五形年龄长段及三脱邻接；未获新旧刻原页。
 
@@ -4755,6 +4761,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 [四库本录文](<https://zh.wikisource.org/zh-hant/日知錄_%28四庫全書本%29/卷01>)。听言、眸子下“夫诚于中必形于外”，用作有必字的平行例，不定陈氏所据。见 351。
 
 ## S-650｜《故宫珍本丛刊》第 424 册所影京都文兴堂本《增释麻衣相法全编》
+
+2026-12-31 续核451–452：[合印著录](https://commons.wikimedia.org/wiki/File:GGZBCK424_新刊校正增釋合併麻衣先生人相編_神相水鏡集_太極數_太極數.pdf)477页、光绪八年京都文兴堂刊本五卷及其他书合印；Original file链接39失败，未获三脱/三疑目标原页。
 
 [扫描目录](<https://commons.wikimedia.org/wiki/File:GGZBCK424_新刊校正增釋合併麻衣先生人相編_神相水鏡集_太極數_太極數.pdf>) · [书名页](https://upload.wikimedia.org/wikipedia/commons/0/0a/GGZBCK424_新刊校正增釋合併麻衣先生人相編_神相水鏡集_太極數_太極數.pdf#page=1)。光绪壬午年重镌，海南出版社 2000 年影印本。物 1、2、8、9 的题名、图与行款，37–40 达磨相诀，见 355–358；物 2 流年图取点用 1920 × 2770 渲染件。与 S-092 第三方目录分列。S-080＝088 所评介的 S-087 注 24 明指本册。不据年、题或版式合并 S-082＝135 与 S-163。未上传合印本。
 

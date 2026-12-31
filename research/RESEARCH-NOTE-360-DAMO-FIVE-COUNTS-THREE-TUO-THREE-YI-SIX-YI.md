@@ -60,3 +60,5 @@ T：陈本返回页和秦校原页直接对读；三脱、三疑与六役计字�
 > 2026-12-31 续核[375](RESEARCH-NOTE-375-QIN-MAYI-SIX-ROLES-GREED-POVERTY-AND-COMMENTARY.md)：S-146物138直接截图重新取得，第四条貪可辨，与陈本69贫分存。第六条奸与死亦复核。早印未获，不据六役字数定原义。
 
 > 2026-12-31 续核[450](RESEARCH-NOTE-450-GCA-168-169-DAMO-THIRD-CHAPTER-LISTENING-AND-OMISSION-AUDIT.md)：S-194物66零起65本轮直接图，第四章题、总名、三条红句与后注可分层，逐句复算9+9+9=27；NA09052 176–182数字文第三条阴阳、注另说左右。秦校138原图沿前期记录，本轮未取新图。此为既有GCA-020续证，非新增案例，不作实际健康或结果判断。
+
+> 2026-12-31 续核[451](RESEARCH-NOTE-451-DAMO-THREE-TUO-QIN-PRIMARY-PAGE-AND-CONTEXT-VARIANTS.md)、[452](RESEARCH-NOTE-452-DAMO-THREE-DOUBTS-CLAUSE-ORDER-AND-EXPLICIT-REVISION.md)：S-194物66–69及S-146物137/138重新实际取得书影；秦校第三脱末恶、圈后有变故，NA09052数字层止善、无有变故。三疑两本排序不同，67原24拟15、68解释及猜校直接复核。既有31条计字表JavaScript复算138 base/15 edit/6 comment，无长度错误；S-650目标页未得。GCA-020续证，不增编号。

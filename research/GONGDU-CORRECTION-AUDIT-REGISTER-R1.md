@@ -638,6 +638,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-31 续证 [443](RESEARCH-NOTE-443-DAMO-SEVEN-CLAUSES-ADDITION-CLAIM-AND-SCATTERED-WITNESSES.md) · [444](RESEARCH-NOTE-444-DAMO-TWENTY-FOUR-CHARACTER-COLLISIONS-AND-PARTITION-BOUNDARIES.md)：S-194物53–57实际图、S-150幅24实图/31未校配页、NA09052与HY1392/SDZJ0174数字层。54明确增14；56的24只计字，不是增24声明；57五神五眼各24合48。两套分组分母及第五法边界沿115；现代混合读法片段及日本木板本目录为候选，不增独立旧刻数。秦校目标图、集成31图、原刊与改写责任开放。E 无。不新增编号。
 
+2026-12-31 续证 [451](RESEARCH-NOTE-451-DAMO-THREE-TUO-QIN-PRIMARY-PAGE-AND-CONTEXT-VARIANTS.md) · [452](RESEARCH-NOTE-452-DAMO-THREE-DOUBTS-CLAUSE-ORDER-AND-EXPLICIT-REVISION.md)：S-194物66–69、S-146物137/138实际图；NA09052数字176–186，秦校138第三脱末恶、注有变故，与数字止善、无有异。三疑常暂身/暂常身，原24拟15，67–68明确声明与猜校、旧注相应分存。9项对读索引，既有31行计字实跑138 base/15 edit/6 comment无长度错。S-650仅目录、目标PDF失败；早刊原刊、实际底本及编辑责任仍开放。E 无，不新增编号。
+
 ## 二十五、案例 GCA-021｜水镜人名、书名与成书推断
 
 [128 人名、内题和断代](RESEARCH-NOTE-128-SHUIJING-NAMES-LAYERS-AND-DATING.md)。T 见陈本 212–213、300。S-172 卷三印四六李白、哥舒翰、郭子仪同段，前接提督马进宝。另核九名中的其余六名，赵普未定位。H 据 S-268 可识陈氏所指司马徽，未见署名著述的同代记载。若为这一系书，陈氏指出唐宋史事晚出有据，推至元明不足，含马事的一层至少涉及清初。L 不涉及部位。C 题名可以用典，卷首、序文、市场题名与托名作者分存。E 不涉及个人效验。待核同题四册石印本、赵普和早刻。

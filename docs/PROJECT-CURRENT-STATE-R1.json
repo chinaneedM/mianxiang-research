@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "449–450。新增GCA-166至169；陈本63–66实图、62截图失败；另一分类PDF经63检索入口恢复文字层，仍非独立版本及原图。NA09052 125–182数字，秦校134仅检索片段、PDF失败。司空虎耳主次色与蚕囊/子宫、奸门卧蚕文注、神色听言、五形年龄长段局部不见；66三脱3×9=27原图续证360/GCA-020，不重立。接#576成功。",
-    "next_work_package": "WP-002P继续：转第四章三脱与第五章三疑，陈本66–68、秦校一册138、NA09052卷四176–186，先查360/361及计字表；复核原句/拟句/注释、字数及篇界，既有GCA-020只补证，有实质新问题才新增编号。GCA-166–169的陈本62、秦校134等印面、原刊早刻、实际底本及编辑责任开放；有新入口再补图，不循环失败路径，不改权重表或个人评分。",
+    "summary": "451–452。GCA-020续证不增编号；S-194物66–69实图；秦校第一册经138检索结果恢复PDF，137/138实图，直接链接及Original file先失败；S-650目录可见、目标PDF失败。三脱27及旧图补足恶/有变故与数字异写，三疑常暂身/暂常身、24原诀与15拟句、68明确释义/猜校；9项对读索引，既有31行计字复算138 base/15 edit/6 comment无长度错。接#577成功。",
+    "next_work_package": "WP-002P继续：转卷四六役，陈本69–72、秦校一册138已取图及NA09052 186等，先核360/361/375及既有计字表，六个六字红题与秦校有主/无主注语范围、专/事、贫/贪、死/奸等旧案只补证，再按杂说及辨正篇序推进。GCA-020、第三章62及前篇缺图、S-650目标页、早刊原刊与实际据本开放，有可靠新入口再核。不重复既有案例，不改权重表或个人评分。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "449–450。新增GCA-166至169；陈本63–66实图、62截图失败；另一分类PDF经63检索入口恢复文字层，仍非独立版本及原图。NA09052 125–182数字，秦校134仅检索片段、PDF失败。司空虎耳主次色与蚕囊/子宫、奸门卧蚕文注、神色听言、五形年龄长段局部不见；66三脱3×9=27原图续证360/GCA-020，不重立。接#576成功。",
+  "last_completed_work_unit": "451–452。GCA-020续证不增编号；S-194物66–69实图；秦校第一册经138检索结果恢复PDF，137/138实图，直接链接及Original file先失败；S-650目录可见、目标PDF失败。三脱27及旧图补足恶/有变故与数字异写，三疑常暂身/暂常身、24原诀与15拟句、68明确释义/猜校；9项对读索引，既有31行计字复算138 base/15 edit/6 comment无长度错。接#577成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -460,7 +460,8 @@
     "443–444：陈本53–57及集成24实图；集成31未校录文，1920/960图失败；秦校PDF/Original file/126/127缩图失败，沿112/115前证。相神增14与目形24计数分存，57五神五眼各24合48；NA09052、HY1392/SDZJ0174数字文，现代混合读法仅检索片段，韩国藏日本木板本仅目录及未核搜索片段。七首字本、早刻原刊、改写及传本未决，GCA-020续证非新增编号。",
     "445–446：陈本57/58/60/61实际图，59初次及页片段入口截图失败；秦校第一册130–132图由物131检索入口恢复，129/130缩图失败。NA09052数字87–94。辅角天庭/边驿、眉角/尾及竪/坚方向，30/46提前量与47条件算术、耳当/正堂、晚运省文候选、清浊地形四项。原刊早刻、实际据本、具体改释责任、59原字及年龄口径未定；GCA-156–160开放。",
     "447–448：陈本61/63/64/65/66实际图，62截图失败仅1352–1376文字层；NA09052总诀第三数字94–174，秦校目标PDF及Original file、文兴堂39入口失败。驿马丝色、印堂青聚/青黑、年寿黄浮/黄紫、青白交加无败/忽败、糠粃、破船真玉及篇末声明待早刻与实际据本；045/050/051回核不重复。GCA-161–165开放。",
-    "449–450：陈本63–66实际图，62截图失败；替代分类PDF经新检索入口获文字层但截图失败，非独立传本。NA09052 125–182数字，秦校134搜索提取片段、PDF失败。颜色主次、蚕囊/子宫、奸门卧蚕、神色听言及五形年龄段局部不见；GCA-166–169开放，66三脱计字续证既有020。原刊、实际底本、逐句改释责任与目标原图待证。"
+    "449–450：陈本63–66实际图，62截图失败；替代分类PDF经新检索入口获文字层但截图失败，非独立传本。NA09052 125–182数字，秦校134搜索提取片段、PDF失败。颜色主次、蚕囊/子宫、奸门卧蚕、神色听言及五形年龄段局部不见；GCA-166–169开放，66三脱计字续证既有020。原刊、实际底本、逐句改释责任与目标原图待证。",
+    "451–452：陈本66–69、秦校137/138实图；秦校直接入口失败后检索页恢复，S-650仅目录原PDF失败。NA09052数字三脱缺恶/无有与秦校有不同；三疑次序、原/拟、旧注与改义猜校、六役邻界分存。既有31行计字实算，新增9项对读索引；GCA-020续证。早刻、S-001原刊、实际据本、转录层及改写责任开放。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -952,7 +953,9 @@
     "research/RESEARCH-NOTE-447-GCA-161-163-DAMO-THIRD-CHAPTER-COLOUR-AND-COMMENTARY-BOUNDARIES.md",
     "research/RESEARCH-NOTE-448-GCA-164-165-DAMO-THIRD-CHAPTER-ANALOGIES-AND-EDITORIAL-CLAIMS.md",
     "research/RESEARCH-NOTE-449-GCA-166-167-DAMO-THIRD-CHAPTER-COLOUR-LAYERS-AND-WOCAN.md",
-    "research/RESEARCH-NOTE-450-GCA-168-169-DAMO-THIRD-CHAPTER-LISTENING-AND-OMISSION-AUDIT.md"
+    "research/RESEARCH-NOTE-450-GCA-168-169-DAMO-THIRD-CHAPTER-LISTENING-AND-OMISSION-AUDIT.md",
+    "research/RESEARCH-NOTE-451-DAMO-THREE-TUO-QIN-PRIMARY-PAGE-AND-CONTEXT-VARIANTS.md",
+    "research/RESEARCH-NOTE-452-DAMO-THREE-DOUBTS-CLAUSE-ORDER-AND-EXPLICIT-REVISION.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -980,7 +983,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "449–450达摩第三章补审，新增GCA-166至169；63–66原图、62文字层、旧数字文与搜索片段分级。第四章原图27字复核回填360/GCA-020，转三脱三疑，不冻结。",
+    "WP-002P": "451–452达摩第四、五章直接图续审GCA-020，9项原/拟索引及31条既有计字复算；未增编号，转卷四六役，未冻结。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

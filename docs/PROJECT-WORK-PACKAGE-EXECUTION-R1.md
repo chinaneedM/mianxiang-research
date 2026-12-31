@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[451 三脱秦校原图及数字异写](../research/RESEARCH-NOTE-451-DAMO-THREE-TUO-QIN-PRIMARY-PAGE-AND-CONTEXT-VARIANTS.md) · [452 三疑原诀拟句及编辑声明](../research/RESEARCH-NOTE-452-DAMO-THREE-DOUBTS-CLAUSE-ORDER-AND-EXPLICIT-REVISION.md)。
+
 [449 司空虎耳、蚕囊及卧蚕](../research/RESEARCH-NOTE-449-GCA-166-167-DAMO-THIRD-CHAPTER-COLOUR-LAYERS-AND-WOCAN.md) · [450 神色听言、局部省文及三脱篇界](../research/RESEARCH-NOTE-450-GCA-168-169-DAMO-THIRD-CHAPTER-LISTENING-AND-OMISSION-AUDIT.md)。
 
 [447 驿马丝色及气色异文](../research/RESEARCH-NOTE-447-GCA-161-163-DAMO-THIRD-CHAPTER-COLOUR-AND-COMMENTARY-BOUNDARIES.md) · [448 破船真玉及篇末编订声明](../research/RESEARCH-NOTE-448-GCA-164-165-DAMO-THIRD-CHAPTER-ANALOGIES-AND-EDITORIAL-CLAIMS.md)。
@@ -138,9 +140,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-449–450。新增GCA-166至169；陈本63–66实图、62截图失败；另一分类PDF经63检索入口恢复文字层，仍非独立版本及原图。NA09052 125–182数字，秦校134仅检索片段、PDF失败。司空虎耳主次色与蚕囊/子宫、奸门卧蚕文注、神色听言、五形年龄长段局部不见；66三脱3×9=27原图续证360/GCA-020，不重立。接#576成功。
+451–452。GCA-020续证不增编号；S-194物66–69实图；秦校第一册经138检索结果恢复PDF，137/138实图，直接链接及Original file先失败；S-650目录可见、目标PDF失败。三脱27及旧图补足恶/有变故与数字异写，三疑常暂身/暂常身、24原诀与15拟句、68明确释义/猜校；9项对读索引，既有31行计字复算138 base/15 edit/6 comment无长度错。接#577成功。
 
-WP-002P继续：转第四章三脱与第五章三疑，陈本66–68、秦校一册138、NA09052卷四176–186，先查360/361及计字表；复核原句/拟句/注释、字数及篇界，既有GCA-020只补证，有实质新问题才新增编号。GCA-166–169的陈本62、秦校134等印面、原刊早刻、实际底本及编辑责任开放；有新入口再补图，不循环失败路径，不改权重表或个人评分。
+WP-002P继续：转卷四六役，陈本69–72、秦校一册138已取图及NA09052 186等，先核360/361/375及既有计字表，六个六字红题与秦校有主/无主注语范围、专/事、贫/贪、死/奸等旧案只补证，再按杂说及辨正篇序推进。GCA-020、第三章62及前篇缺图、S-650目标页、早刊原刊与实际据本开放，有可靠新入口再核。不重复既有案例，不改权重表或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
