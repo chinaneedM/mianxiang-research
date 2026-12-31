@@ -839,3 +839,11 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 2026-12-31 文献续审 [373](RESEARCH-NOTE-373-SHUIJING-JAPANESE-CATALOGUE-DATES-AND-IIIF-LOCATORS.md)、[374](RESEARCH-NOTE-374-ALTERNATIVE-FACSIMILE-ROUTES-FOR-GONGDU-MAYI-SHUIJING.md)。S-170新manifest、1752/1756分册目录及重刊术藏替代通道，未见新目标原图，不升级旧字证。GCA-020、021及五形主客史证开放。
 
 2026-12-31 续核 [375](RESEARCH-NOTE-375-QIN-MAYI-SIX-ROLES-GREED-POVERTY-AND-COMMENTARY.md)、[376](RESEARCH-NOTE-376-SHUIJING-ONE-OR-TWO-TRUE-FORMS-AND-NEW-REPOSITORY.md)。秦校物138原图见贪/奸，陈本69见贫/死；S-171物56印52一行真/主，S-174数字一/王，S-297提取二/主，后者未取原图。S-660狩野文库目录为新取证路线。H/E开放。
+
+## 五十七、案例 GCA-053｜眉抽二尾与欢娱之评
+
+[377](RESEARCH-NOTE-377-GCA-053-054-TWO-BROW-ENDS-AND-THREE-ROOT-LINES.md)。T 陈本物36截图直接证正文与反驳；旧赋配页/数字提取有二角回指、首尾齐秀，原图待。H 早刻及陈氏所据本未定。L 两角、二尾、分叉不能径等同。C 自乐与家庭和睦不是同一结果变量，僧道限定未获旧文。E 无。
+
+## 五十八、案例 GCA-054｜根有三纹与成败数
+
+[377](RESEARCH-NOTE-377-GCA-053-054-TWO-BROW-ENDS-AND-THREE-ROOT-LINES.md)、[378](RESEARCH-NOTE-378-JINPINGMEI-CHAPTER29-PHYSIOGNOMY-TEXT-RECEPTION.md)。T 陈本物36、207直接图，旧赋耗散据数字/提取；207明列横纹与挫折次数。H 未获前代同位一对一数值关系；小说第29回文字提取提供传播旁证，原图待。L 山根与纹向、侵断、计数定义分开。C 耗散、成败和挫折不同，不能据同书复述判效。E 无，小说不作现实样本。
