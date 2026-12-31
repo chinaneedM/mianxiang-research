@@ -1291,3 +1291,23 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 一百六十四、案例 GCA-160｜达摩第二章清浊四项及地形语境
 
 [446](RESEARCH-NOTE-446-GCA-158-160-DAMO-SECOND-CHAPTER-AGE-BASES-OMISSIONS-AND-CONTEXT.md)。T 秦校132、陈本60/61实图与NA09052数字。H 早刻、地形含义、扩注责任待证。L 清浊、真伪、内外、地形、反正及篇末时代自述分开。C 不将古书地域评价转化为个人或地域群体属性判断。E 无。
+
+## 一百六十五、案例 GCA-161｜达摩第三章双马浮丝/驿马黄丝
+
+[447](RESEARCH-NOTE-447-GCA-161-163-DAMO-THIRD-CHAPTER-COLOUR-AND-COMMENTARY-BOUNDARIES.md)。T S-194物61实图、NA09052 100–102数字。H 原刊、旧刻印面、移注责任未定。L 部位、颜色、形态词、正文/注分存。C 不重复156，不由外观推断个人结果。E 无。
+
+## 一百六十六、案例 GCA-162｜印堂青聚/青黑与年寿黄浮/黄紫
+
+[447](RESEARCH-NOTE-447-GCA-161-163-DAMO-THIRD-CHAPTER-COLOUR-AND-COMMENTARY-BOUNDARIES.md)。T 陈本61实图、62文字层，NA09052 105数字。H 早本、实际据本、升迁语境与改写责任待证。L 色词、聚浮、部位、正文/注分开。C 不重复050，不作个体预测。E 无。
+
+## 一百六十七、案例 GCA-163｜印堂青白交加与糠粃比拟的文注层
+
+[447](RESEARCH-NOTE-447-GCA-161-163-DAMO-THIRD-CHAPTER-COLOUR-AND-COMMENTARY-BOUNDARIES.md)。T 陈本62文字层，NA09052 115–117数字。H 62印面、无败/忽败及原刊待证。L 色彩、时序、颗粒、观察语汇和正文/注分开。C 不冒称原图，不以外貌推断人生结果。E 无。
+
+## 一百六十八、案例 GCA-164｜破船真玉比拟与形色相对条件
+
+[448](RESEARCH-NOTE-448-GCA-164-165-DAMO-THIRD-CHAPTER-ANALOGIES-AND-EDITORIAL-CLAIMS.md)。T S-194物63实图、NA09052 148–156数字。H 埋出/埋山、旧文断裂、原刊及解释形成待证。L 比喻、形质/气色、暂时性、原文/注分开。C 不重复桃花橘皮旧案，不造个体评价矩阵。E 无。
+
+## 一百六十九、案例 GCA-165｜第三章篇末编订声明与拟改类型
+
+[448](RESEARCH-NOTE-448-GCA-164-165-DAMO-THIRD-CHAPTER-ANALOGIES-AND-EDITORIAL-CLAIMS.md)。T 陈本65/66实图及NA09052数字；045/050/051前期旧本图证。H 原刊、实际据本、具体改字责任待证。L 拟改、过重、不验、自述最验、篇界分别存证。C 不重立045/050/051、不以经验自述证效验。E 无。

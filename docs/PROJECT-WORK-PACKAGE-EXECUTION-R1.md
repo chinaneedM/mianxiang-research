@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[447 驿马丝色及气色异文](../research/RESEARCH-NOTE-447-GCA-161-163-DAMO-THIRD-CHAPTER-COLOUR-AND-COMMENTARY-BOUNDARIES.md) · [448 破船真玉及篇末编订声明](../research/RESEARCH-NOTE-448-GCA-164-165-DAMO-THIRD-CHAPTER-ANALOGIES-AND-EDITORIAL-CLAIMS.md)。
+
 [445 辅角边驿与方向词](../research/RESEARCH-NOTE-445-GCA-156-157-DAMO-SECOND-CHAPTER-FUJIAO-BIANYI-AND-TEXTUAL-DIRECTIONS.md) · [446 年龄基准、局部省文及清浊语境](../research/RESEARCH-NOTE-446-GCA-158-160-DAMO-SECOND-CHAPTER-AGE-BASES-OMISSIONS-AND-CONTEXT.md)。
 
 [443 两组七则及增字声明](../research/RESEARCH-NOTE-443-DAMO-SEVEN-CLAUSES-ADDITION-CLAIM-AND-SCATTERED-WITNESSES.md) · [444 字数、分母及篇界](../research/RESEARCH-NOTE-444-DAMO-TWENTY-FOUR-CHARACTER-COLLISIONS-AND-PARTITION-BOUNDARIES.md)。
@@ -134,9 +136,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-445–446。新增GCA-156至160；陈本57/58/60/61实图、59两入口截图失败；秦校经物131检索入口恢复PDF，130–132实图，129/130缩图失败；NA09052卷四87–94数字。辅角天庭与边驿、眉角/尾及竪/坚方向、30与46年龄举例及47条件试算、耳当/正堂与晚运局部省文候选、清浊地形四项；不重复既有权重、五露案。接#574成功。
+447–448。新增GCA-161至165；S-194物61/63–66实图，62截图失败仅文字层；NA09052卷四94–174数字，秦校PDF/Original file及文兴堂39入口失败，沿307/357/358前证。双马浮丝/驿马黄丝、青聚/青黑与黄浮/黄紫、青白交加/糠粃、破船真玉及66篇末编辑声明分存；045/050/051续证不重复立案。接#575成功。
 
-WP-002P继续：达摩第三章61–66，秦校132–134及NA09052卷四94以后，先与303/304、357/358/359、卷三首读及漆面/铁面、天仓、印堂、年寿、驿马、清薄等旧案去重；优先正文/陈批回指的漆面/铁面、升迁/超陞及青黑/青紫等候选，再核局部省文和原文/夹注重组。GCA-156–160陈本59原页、原刊早刻、年龄口径及改释责任未决；旧篇缺图、固定索引保留，新可靠入口再补，不循环失败入口、不改权重表或个人评分。
+WP-002P继续：达摩第三章余组61–66，先与416/426、133/074/360/358去重，再核司空虎耳、奸门纹冲/杀缕、卧蚕厚润、神色及听言文注与局部省文；物62与秦校133–137有可靠新入口再补，文兴堂旧图沿前证。随后核第三章末与第四章三脱篇界，查360/361/375既有计字及异文。GCA-161–165原刊、早刻、62印面、实际据本及改释责任开放；不重复045/050/051，不循环失败入口，不改权重表或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
