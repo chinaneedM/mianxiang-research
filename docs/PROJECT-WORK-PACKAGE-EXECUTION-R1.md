@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[417 甲匮兰台与背肩](../research/RESEARCH-NOTE-417-GCA-109-110-JIAKUI-LANTAI-AND-BACK-SHOULDER.md) · [418 手形比喻及手掌权重口径](../research/RESEARCH-NOTE-418-GCA-111-112-PALM-METAPHORS-AND-WEIGHT-SCOPE.md)。
+
 [415 头颧额及声音异文](../research/RESEARCH-NOTE-415-GCA-105-106-HEAD-CHEEK-FOREHEAD-AND-VOICE-TERMS.md) · [416 山根夫星及泪堂范围](../research/RESEARCH-NOTE-416-GCA-107-108-SHANGEN-SPOUSE-STAR-AND-LEITANG-SCOPE.md)。
 
 [413 脚颈与肩眉](../research/RESEARCH-NOTE-413-GCA-101-102-LEG-FOOT-NECK-AND-SHOULDER-BROW.md) · [414 剑鼻蜂睛与旧赋篇界](../research/RESEARCH-NOTE-414-GCA-103-104-NOSE-EYE-GLOSSES-AND-SECTION-BOUNDARIES.md)。
@@ -104,9 +106,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-415–416。新增GCA-105至108；S-095明刻下卷物5实际图及S-194物40/42/73实际图，41/59仅文字层；S-150幅56未校配页。头/颧、额大/雄、声粗/浊/响/秀/雄/暴、山根/夫星专部兼论、部位停匀/泪堂不冲分存。物73同页奸门专部与印堂兼论直接图。接#559成功。
+417–418。新增GCA-109至112；S-194物17/42/131/286实际图，41/201文字层；S-150幅56未校配页、S-095/HY1392数字文，S-095物6/7替代缩略图失败。甲匮/兰台及兰合、肩圆/背圆/皆圆、绵囊/锦囊、手掌辅助与两手表内3/100、3/30分母独立。接#560成功。
 
-WP-002P继续：以物41文字层及42图、S-150幅56与S-095下卷为锚，先去重再核甲匮/兰台、背圆/肩圆、绵囊/锦囊与手掌权重。GCA-105–108早刻其他叶、原刊、贵/贤、专部兼论范围及不冲具体指义未决；S-095物4/6/7、S-194物41/59及幅56图失败，优先替代图源，不重复未变入口，不改统一定位图或个人评分。
+WP-002P继续：物42–43、S-150幅56–57及S-095下卷99后，先与三山、四渎、鼻曲、两凹、声形既有案去重；再审满月红莲、榴齿/灶门释形与男女范围、罗汉/判官形名。GCA-109–112原刊、甲匮侧别、兰合/兰台、背/肩/皆、绵/锦原字与两手内部分配未决；41/201及S-095物6/7图未得，不重复未变入口，不改统一定位图或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
