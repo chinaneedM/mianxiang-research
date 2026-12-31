@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[429 石室赋阶段索引](../research/RESEARCH-NOTE-429-SHISHIFU-STAGE-COVERAGE-AND-CASE-REFERENCE-AUDIT.md) · [430 开篇体用及时间尺度](../research/RESEARCH-NOTE-430-SHISHIFU-OPENING-TIME-SCALE-AND-EARLY-WITNESSES.md)。
+
 [427 鼠獐蜂鲇取象](../research/RESEARCH-NOTE-427-GCA-129-130-ANIMAL-IMAGES-AND-EYE-MOUTH-TERMS.md) · [428 僧道段及石室赋篇末](../research/RESEARCH-NOTE-428-GCA-131-132-MONASTIC-SECTION-AND-SHISHIFU-CLOSING.md)。
 
 [425 骨轻眉神与声肤省文](../research/RESEARCH-NOTE-425-GCA-125-126-LIGHT-BONES-BROW-SPIRIT-AND-OMITTED-VOICE-SKIN.md) · [426 交叉异文与形神筋骨](../research/RESEARCH-NOTE-426-GCA-127-128-EARLY-VARIANTS-AND-FORM-SPIRIT-COMMENTARY.md)。
@@ -116,9 +118,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-427–428。新增GCA-129至132；S-146物66–69/71–73实际图、70失败；S-095物20直接图、17–19/21–22失败；S-150幅58/59未校配页、59图失败；S-194物44/46实际图、45仅文字层。鼠獐蜂鲇比拟、僧道段范围与省文、运限根基及篇末金锁赋接缝分存。接#565成功。
+429–430。固定8c2b5c9台账实查132唯一编号、274去重文件名关系/214文件全存在；96石室赋候选、36其他或跨篇，22物理页索引中25/30无专属锚点非零研究。新增案例/页段CSV及复算脚本，JavaScript实查，Python待独立复验。S-194物25–27、S-146物1–3实际图；30/35/45及秦校4失败；开篇体用与持久主暂补证，不增GCA。接#566成功。
 
-WP-002P继续：石室赋本轮逐联已至篇末，先做篇内覆盖/重复与未核原页清点，互引068/289/297/298等；分别登记直接图、文字层与未覆盖段。优先新入口补S-194物45、S-146物70、S-095物17–19/21–22、S-150幅59；初版原刊及改写责任仍开放。不循环失败入口；按实际缺口补证或进入金锁赋首组（秦校73–74、陈本46–47），先与280/281等去重，不改统一定位图或个人评分。
+WP-002P继续：据429页段索引与430开篇补证，优先补27–30页低密度/无专属锚点段，核25开篇以外的同位句及30盛衰语境；既有068/298、384–387去重，044与092–094关联不重复计证。35/41/45及秦校70、明刻17–19/21–22、集成59图待新入口；原刊初版及改写责任开放。覆盖索引非全文校勘率，不循环失败入口，若无新增图即保留限制并转金锁赋46–47与秦校73–74，先查280/281。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
