@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "396。新增GCA-071须黄睛赤及银面金须。S-150幅53、S-189物45–46、S-194物197四页图；柳庄金鬚/提取金鬢订明，须髯承浆/地阁与陈145数字释名分层。陈23/35/145–146截图失败；NA09051数字文及S-676张氏笔记传播旁证。接#547成功。",
-    "next_work_package": "WP-002P继续：核卷二35相邻口唇皮皱/反皱、鱼尾多纹及陈批时代差异，先与286既有鱼尾研究去重，再查同位旧注；若新图不可得按数字层登记或转下一可核条。GCA-071早刻、须髯及金发原字待证，其他疑点照存，不重复失效入口，不建统一定位图或个人评分。",
+    "summary": "397。新增GCA-072/073口唇皮皱/反皱、鱼尾多纹及结果条件。S-150幅53、S-194物117实际图；陈35文字层739–741，截图失败；旧注通仙录及鱼尾笏纹疑字、女格乱世和寿/安逸分查。与286既有交爻研究去重。接#548成功。",
+    "next_work_package": "WP-002P继续：核卷二35邻联二眉散乱、两目雌雄及陈批的眉部络名、眼形与神态限定，先与既有眉目相神研究去重；有直接图优先，无图明确登记数字层或转下一可核条。GCA-072/073陈35原图、通仙录及笏纹入口/入目疑字待证；此前未决照存，不重复失败入口，不建统一定位图或个人评分。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "396。新增GCA-071须黄睛赤及银面金须。S-150幅53、S-189物45–46、S-194物197四页图；柳庄金鬚/提取金鬢订明，须髯承浆/地阁与陈145数字释名分层。陈23/35/145–146截图失败；NA09051数字文及S-676张氏笔记传播旁证。接#547成功。",
+  "last_completed_work_unit": "397。新增GCA-072/073口唇皮皱/反皱、鱼尾多纹及结果条件。S-150幅53、S-194物117实际图；陈35文字层739–741，截图失败；旧注通仙录及鱼尾笏纹疑字、女格乱世和寿/安逸分查。与286既有交爻研究去重。接#548成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -432,7 +432,8 @@
     "392：S-194物32–33、178–181、274、277、283九页实见，紫色/紫沉、云霞比喻与综合评价不能互换。物179细笔及物284提取紫霰/彤云待独立高清图；284截图失败。S-150旧注本轮未重取，S-001未恢复。GCA-066不关闭。",
     "393–394：S-150幅53及S-194物34/131–134/140直接书影；近眼角/近法令的真假颧、井灶左右合称/仰露/狮鼻与狮形火形例外分层；34批语露堵疑字待早刊，S-160第三册物5截图失败，未定早期狮鼻图露孔与例外出处；S-001未恢复，物35截图失败。",
     "395：S-150幅53图腰背骨神两联，旧注腰腹肩背及若居官；S-194物35文字层有最轻点、品级等，截图34与另一路径失败，用户件页35请求失败；为/篇、方/力待原页。物286身体表18项合30，腰臀背脊各2、另八项1，定性轻重与严格最小值不互换。GCA-069/070开放。",
-    "396：S-189物45–46印29–30实际书影金鬚，工具提取误金鬢；承浆鬚/地阁髯与S-194物145文字层承浆髯/地阁须有别。陈35、23、145–146截图失败，146金发待原图；S-295卷上283数字文与柳庄相近，未核古刻。S-676张氏笔记及1876目录非原刻字证；未恢复S-001。GCA-071开放。"
+    "396：S-189物45–46印29–30实际书影金鬚，工具提取误金鬢；承浆鬚/地阁髯与S-194物145文字层承浆髯/地阁须有别。陈35、23、145–146截图失败，146金发待原图；S-295卷上283数字文与柳庄相近，未核古刻。S-676张氏笔记及1876目录非原刻字证；未恢复S-001。GCA-071开放。",
+    "397：S-150幅53与S-194物117实际书影；陈35文字层739–741，截图34失败。皮皱/反皱观察边界、旧注通仙录独立来源及鱼尾笏纹入口/入目原字待证；S-146二册35、S-178二册6及S-147物60仅检索。鱼尾35多纹与117方向/交叉区分，寿与安逸不互换。GCA-072/073开放，S-001原件未恢复。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -870,7 +871,8 @@
     "research/RESEARCH-NOTE-393-GCA-067-CHEEKBONE-HEIGHT-AND-RELATIVE-POSITION.md",
     "research/RESEARCH-NOTE-394-GCA-068-NOSTRIL-EXPOSURE-AND-FORM-EXCEPTIONS.md",
     "research/RESEARCH-NOTE-395-GCA-069-070-WAIST-BACK-WEIGHTS-AND-CLEAR-SPIRIT.md",
-    "research/RESEARCH-NOTE-396-GCA-071-BEARD-COLOR-SILVER-FACE-AND-GOLDEN-BEARD.md"
+    "research/RESEARCH-NOTE-396-GCA-071-BEARD-COLOR-SILVER-FACE-AND-GOLDEN-BEARD.md",
+    "research/RESEARCH-NOTE-397-GCA-072-073-LIP-WRINKLES-FISHTAIL-AND-ERA-CONDITIONS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -898,7 +900,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "396新增GCA-071，旧赋与柳庄原图、陈本197原图支持银面金须语境对读；陈35/145–146原页、早刻和传承待证，主线继续。",
+    "WP-002P": "397新增GCA-072/073，旧赋与公笃117实际图、35数字层分查口唇纹与鱼尾条件；早刻、陈35图及引书待证，未冻结。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

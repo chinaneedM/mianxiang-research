@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[397 口唇皮皱反皱与鱼尾条件](../research/RESEARCH-NOTE-397-GCA-072-073-LIP-WRINKLES-FISHTAIL-AND-ERA-CONDITIONS.md)。
+
 [396 须黄与银面金须、须髯名物](../research/RESEARCH-NOTE-396-GCA-071-BEARD-COLOR-SILVER-FACE-AND-GOLDEN-BEARD.md)。
 
 [395 腰背轻重与骨耸神清](../research/RESEARCH-NOTE-395-GCA-069-070-WAIST-BACK-WEIGHTS-AND-CLEAR-SPIRIT.md)。
@@ -82,9 +84,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-396。新增GCA-071须黄睛赤及银面金须。S-150幅53、S-189物45–46、S-194物197四页图；柳庄金鬚/提取金鬢订明，须髯承浆/地阁与陈145数字释名分层。陈23/35/145–146截图失败；NA09051数字文及S-676张氏笔记传播旁证。接#547成功。
+397。新增GCA-072/073口唇皮皱/反皱、鱼尾多纹及结果条件。S-150幅53、S-194物117实际图；陈35文字层739–741，截图失败；旧注通仙录及鱼尾笏纹疑字、女格乱世和寿/安逸分查。与286既有交爻研究去重。接#548成功。
 
-WP-002P继续：核卷二35相邻口唇皮皱/反皱、鱼尾多纹及陈批时代差异，先与286既有鱼尾研究去重，再查同位旧注；若新图不可得按数字层登记或转下一可核条。GCA-071早刻、须髯及金发原字待证，其他疑点照存，不重复失效入口，不建统一定位图或个人评分。
+WP-002P继续：核卷二35邻联二眉散乱、两目雌雄及陈批的眉部络名、眼形与神态限定，先与既有眉目相神研究去重；有直接图优先，无图明确登记数字层或转下一可核条。GCA-072/073陈35原图、通仙录及笏纹入口/入目疑字待证；此前未决照存，不重复失败入口，不建统一定位图或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
