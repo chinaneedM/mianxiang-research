@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[421 旧赋省文及形质词](../research/RESEARCH-NOTE-421-GCA-117-118-OMITTED-COUPLETS-AND-FORM-TERMS.md) · [422 鼻背与动物取象](../research/RESEARCH-NOTE-422-GCA-119-120-NASAL-BACK-AND-ANIMAL-ANALOGY-SCOPES.md)。
+
 [419 满月红莲与榴齿](../research/RESEARCH-NOTE-419-GCA-113-114-MOON-LOTUS-AND-POMEGRANATE-ANALOGIES.md) · [420 灶门及罗汉判官](../research/RESEARCH-NOTE-420-GCA-115-116-STOVE-ARHAT-JUDGE-AND-IMAGE-BOUNDARIES.md)。
 
 [417 甲匮兰台与背肩](../research/RESEARCH-NOTE-417-GCA-109-110-JIAKUI-LANTAI-AND-BACK-SHOULDER.md) · [418 手形比喻及手掌权重口径](../research/RESEARCH-NOTE-418-GCA-111-112-PALM-METAPHORS-AND-WEIGHT-SCOPE.md)。
@@ -108,9 +110,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-419–420。新增GCA-113至116；S-095明刻下卷物8/9/10直接图，6/7仍失败；S-150幅57整图及未校配页；S-194物42/43/133图、144文字层。满月/红莲、榴齿、灶门男女范围、罗汉/判官分释；418绵囊旧刻直接图回填。接#561成功。
+421–422。新增GCA-117至120；S-095明刻下卷物9/10/11实际图，12图失败；S-150幅57书影/未校配页，S-194物42/43/133实际图、45图失败。形神声气局部省文与重组、棚紧/綳急、恢弘/清奇、神癡/淡、鼻背两联及獐鼠马蛇释形维度分存。接#562成功。
 
-WP-002P继续：以物42末、43、S-095物9/10与S-150幅57为锚，去重后审面皮绷急、骨格恢弘/清奇、形体局促/气宇轩昂、鼻梁露骨/背脊成坑，再核獐头鼠目、马面蛇睛及形清神浊/人小声洪的相邻省文。GCA-113–116实际据本、改释责任及旧图签完整性未决；S-095物6/7、陈本41/144目标图未得，不重复未变入口，不改统一定位图或个人评分。
+WP-002P继续：以物43末至44、S-095物11–12、S-150幅57–58为锚，先去重再审睛青/睛清、口阔与文笔/文说、面大颐丰/面方颐大、言泛貌和合批与得意/失意联的移接。既有巨鳌、龙骨、日月角、两凹、骨粗仅互引。GCA-117–120原刊、实际据本、改写责任、形体/形骸及旧刻细笔未决；S-095物12、陈本45图未得，不重复未变入口，不改统一定位或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
