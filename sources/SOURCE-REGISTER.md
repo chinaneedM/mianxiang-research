@@ -5016,6 +5016,26 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [方潇论文转文](https://www.aisixiang.com/data/162808.html)正文95行援引观云（蒋智由）1903《新民丛报》评论。原刊、篇名期号、完整语境待核；仅接受史线索，不作颅相学或犯罪预测效验。见462续证。
 
+## S-705｜长沼美香子2014年日英骨相学翻译史研究
+
+[期刊页](https://www.jstage.jst.go.jp/article/its/14/0/14_1407/_article/-char/ja/)，DOI 10.50837/its.1407，14卷115–138。[PDF英文路径](https://www.jstage.jst.go.jp/article/its/14/0/14_1407/_pdf/-char/en)零起0/7实见印115/122；8/18失败，[日文路径](https://www.jstage.jst.go.jp/article/its/14/0/14_1407/_pdf/-char/ja)提取乱码且8/9/18截图失败。4.1–4.4及附注28数字层；论文引1876日译及英原文、1866相脑学线索。现代学术研究非日英原叶。见463。
+
+## S-706｜日本1866年《生理発蒙》馆藏线索
+
+[早稻田大学古典籍ヤ03 01069](https://www.wul.waseda.ac.jp/kotenseki/html/ya03/ya03_01069/index.html)检索著录1866、Lubach著、岛村译、13卷及图式；直接页面失败，目标相脑学原叶未见，词语依S-705。另[北海道大学目录](https://www.lib.hokudai.ac.jp/en/collections/sapp-agr-col/list4/)检索有1876长谷川泰译本。见463。
+
+## S-707｜Chambers英语百科不同刊本目录
+
+[1857伦敦爱丁堡本](https://books.google.com/books/about/Chambers_s_Information_for_the_People.html?id=slnkqdusnegC)目录Phrenology353；[1857费城本](https://books.google.com/books?id=DfhpWjE5r-YC)目录337；[1842卷2](https://books.google.com/books/about/Chambers_s_Information_for_the_People.html?id=rzhH_kqIyZ4C)目录129/145。Google Books著录，PA353/PA337目标打开失败，实际版次与日译所据待核。见463。
+
+## S-708｜丁韪良1898《性学举隅》相脑篇
+
+[识典HY5785卷上](https://www.shidianguji.com/book/HY5785/chapter/1l3ct4ldmvaco)实际数字276–293行第十五章论相脑；[哈佛DRS430992628著录](<https://commons.wikimedia.org/wiki/File:Harvard_drs_430992628_性學舉隅.pdf>)1898上海广学会，文件336物理页，Original file及IIIF/Alma入口失败，未将数字文同该件原印比定。[阎书昌2011心理学报研究](https://journal.psych.ac.cn/xlxb/CN/Y2011/V43/I01/101)检索摘要，直接打开失败。见464。仅历史接受史，不作外貌或头骨属性判断依据。
+
+## S-709｜风萍生1919《手相学》同作者出版书影
+
+[国图NLC416-17jh002536-110009](<https://commons.wikimedia.org/wiki/File:NLC416-17jh002536-110009_手相學.pdf>)著录1919、商务印书馆、载体131页，数字144页。[实际PDF](https://upload.wikimedia.org/wikipedia/commons/2/22/NLC416-17jh002536-110009_%E6%89%8B%E7%9B%B8%E5%AD%B8.pdf)零起0/1/2/3/4/143图成功，141失败；物2封面、物3–5序印一至三，物4编译自述、物5民国七年春节后一日（署名候读）。0/143不取文字。另[1919内务公报66期物88](https://upload.wikimedia.org/wikipedia/commons/f/f3/NLC404-01J000620-12705_%E5%85%A7%E5%8B%99%E5%85%AC%E5%A0%B1_1919%E5%B9%B466%E6%9C%9F.pdf#page=88)3133–3148提取层列同名作者及出版社，87截图失败、日期乱序，非原印定读。此序非《骨相学》序。见464。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
