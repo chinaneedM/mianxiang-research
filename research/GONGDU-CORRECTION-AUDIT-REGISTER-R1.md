@@ -818,6 +818,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 - C　陈氏自定分法多见，但“古人皆以”未定范围。[合称与分说](RESEARCH-NOTE-353-QI-SE-SHENG-YIN-WHOLE-AND-PART-BEFORE-AND-AFTER.md)、“盛世偏重”与[五条用神](RESEARCH-NOTE-354-TIANDAO-FIVE-PERIODS-AND-TWO-WEIGHT-SCHEMES.md)各有条件，禁作全书单值替换。
 - E　可见表现、能否可靠识别、识别后能否推知其他事情分开。未检验后两项。
 
+2027-01-01 续核[461](RESEARCH-NOTE-461-GCA-181-NEIXIANG-WEIGHT-AND-LIUZHUANG-HAIR-COUNTEREXAMPLE.md)：S-194 81/82本轮文字层与既有286分值表相互参照；身体3/10、两手3/100及身体子表两手3/30分别存证，不将附属品或精神声音擅配固定分数。不新增049编号。E 无。
+
 ## 五十四、案例 GCA-050｜陈氏疑紫误红与旧文超迁的条件
 
 [357](RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md)。T 陈 63 初疑、66 总结。H [文兴堂](RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md)39 下、秦校 135 同见红。L 两本都把白与不白同迁、超迁相对，陈本较短。C 改一色不能还原整条，未获所据短本。E 无。
@@ -1377,3 +1379,11 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 一百八十四、案例 GCA-180｜辨正第二论语人生阶段的年龄与语义改释
 
 [460](RESEARCH-NOTE-460-GCA-179-180-HEART-CHANGE-AND-LIFE-STAGE-REINTERPRETATION.md)。T 陈本80实际图、S-694经典及古注数字，五项算术差12/13/14/15/约20。H 直接据本、事件定义与年龄统计待证。L 原典修养阶段、陈氏时代语境与数字分存。C 不重复446、不把例数作人口常模或个人预测公式。E 无。
+
+## 一百八十五、案例 GCA-181｜辨正第四单部位概括与柳庄毛发比较的范围反证
+
+[461](RESEARCH-NOTE-461-GCA-181-NEIXIANG-WEIGHT-AND-LIUZHUANG-HAIR-COUNTEREXAMPLE.md)。T S-189物72印56实际图，S-194物81–82本轮文字层，S-195数字及医籍互证。H 1925秦校晚出，早印、实际底本、衡真原页与批评适用范围待证。L 单项/组合、观察部位与文献语境分开。C 不把陈氏“多据”改写为全称，不以毛发或其他外貌推断现实个人结果。E 无。
+
+## 一百八十六、案例 GCA-182｜辨正第五中西骨相名词与风萍生1919著录本候选
+
+[462](RESEARCH-NOTE-462-GCA-182-PHRENOLOGY-1919-FENG-PINGSHENG-ACQUISITIVENESS-CANDIDATE.md)。T S-194物82文字层，S-701书目及蓄财检索正文，S-702欧洲颅相学历史研究。H S-701刊记、目标原图、作者实际据本与传播链均未定。L 蓄财欲望、实际资源及传统财库名物不同；五项竞争假说与验收门槛分存。C 不以概念近似证明同源，不以颅骨或相貌判断个人属性或结果。E 无。

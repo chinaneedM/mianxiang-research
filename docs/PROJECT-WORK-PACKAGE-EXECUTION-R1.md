@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+2027-01-01 续核：[461 内相分母及柳庄原图](../research/RESEARCH-NOTE-461-GCA-181-NEIXIANG-WEIGHT-AND-LIUZHUANG-HAIR-COUNTEREXAMPLE.md) · [462 1919骨相学候选与传播假说](../research/RESEARCH-NOTE-462-GCA-182-PHRENOLOGY-1919-FENG-PINGSHENG-ACQUISITIVENESS-CANDIDATE.md)。
+
 [459 发式、制度及木形比类](../research/RESEARCH-NOTE-459-GCA-178-HAIR-POLICY-AND-PLANT-ANALOGY.md) · [460 相由心变及人生阶段改释](../research/RESEARCH-NOTE-460-GCA-179-180-HEART-CHANGE-AND-LIFE-STAGE-REINTERPRETATION.md)。
 
 [457 论语知人及伦理语境](../research/RESEARCH-NOTE-457-GCA-175-176-ZASHUO-ANALECTS-OBSERVATION-AND-ETHICAL-CONTEXT.md) · [458 孟子、经典组合及戏妆例证](../research/RESEARCH-NOTE-458-GCA-177-ZASHUO-MENCIUS-EYES-AND-CROSS-CLASSIC-EXPLANATION.md)。
@@ -148,9 +150,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-459–460。新增GCA-178至180；陈本79/80实图、78截图失败仅1751–1767文字层；清初政令/1912申报与医家易学发余比类数字源S-698–700。发式制度与五形宜忌分层；辨正第一形质心志行为际遇与定数论证区分，153/283/284旧案不重立；80孔子五阶段18/27/36/45/约50与原义对照及差值12/13/14/15/约20，新增固定5项索引。接#581成功。
+461–462。2027-01-01续审，新增GCA-181/182；陈本80–82本轮文字层，截图及替代入口失败，沿前期原图；秦校柳庄72印56实际图，眉鼻耳毫与枕骨等比较为陈氏单部位概括的范围反证，衡真数字及医籍补证分级。049续核3/10、两手3/100与子表3/30；新增S-701风萍生1919著录《骨相学》蓄财款候选，目标135文字层、图及刊记未得，S-702欧洲历史研究；五项传播假说索引，不定具体据本与源流。接#582成功。
 
-WP-002P继续：辨正第三、第四（80–82），先复核GCA-049及350/351、158/401、369/434等；核内相外相、有名有质/无质、单独附属品和测量三分语境，眉鼻耳毫及柳庄衡真引文。82辨正第五中西骨相学源流另作文献考据。GCA-178–180原刊、78原图、直接据本及历史经验资料开放；可靠新入口才补，不重复旧案、不改权重表或个人评分。
+WP-002P继续：辨正第五中西骨相源流独立考据，优先S-701风萍生《骨相学》封面/序/刊记及蓄财检索页135可靠新原图，核日文/西文底本、同名早书及其《手相学》候选；查晚清《性学举隅》相脑原文、鬼谷氏书目与原典，按462五假说区分。随后辨正第六、七的财富来源与起运历法，先去重292/071/121及共同基础索引。GCA-181/182旧刻、实际据本、传播链、80–82原图及早刊开放；不循环失败入口，不更改权重表或建立个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

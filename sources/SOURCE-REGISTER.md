@@ -2212,6 +2212,8 @@ Kevin A. Hallgren, 2012. [Computing Inter-Rater Reliability for Observational Da
 
 ## S-189｜文明书局《柳莊相法》
 
+2027-01-01 续核461：[物72](https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=72)检索入口打开PDF成功，零起71实际图，印五六；眉长而寿不长问答明确比较眉鼻耳毫、枕骨及其他条件。搜索提取鬓与现代录文能/难差异，以实际图为准；版权页年份沿旧登记，早印同位页未核。
+
 [NLC416-13jh001257-42702 版权页](https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=151)题《柳莊相法（全二冊）》，民国十四年十二月（1925）。校勘者江甯秦慎安。文明书局印刷、发行，列上海文明书局、上海中华书局等发行所。141、144–145 对读《秘傳口訣》，见 077、078。
 
 ### 077、078、080 所阅分页面图
@@ -2297,6 +2299,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 [数字正文](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdkybyfdhl)，同歌亲戚擡、雨中鷄。汇编与前书传承待证，不作独立效验样本。
 
 ## S-194｜《公笃相法》卷二、三数字见证组
+
+2027-01-01 续核461–462：物80–82无片段及[81](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=81)/[82](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=82)检索入口文字层可读，零起79–81截图均失败，另一分类82入口失败；沿352/398/401/460先前原图。辨正三四、五两手3/100及骨相学、蓄财骨；103鬼谷氏仅搜索返回，不冒称本轮图。S-001未核。
 
 2026-12-31 续核459–460：[物79](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=79)、[物80](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=80)零起78/79实际图，78零起77截图失败、1751–1767文字层；杂说第四、辨正第一二及80第三起界。80五阶段数18/27/36/45/五十左右；S-001未核。
 
@@ -2457,6 +2461,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 2026-12-31 续核411–412：公开338页物18/19/40/43/118/133/200（零起17/18/39/42/117/132/199）实际截图成功，41/119截图失败，119仅文字层2746–2763。寿根、肉流、目浮四白、凶愚、鼻曲三凹、数目组及削/陷保留原字。S-001未恢复。
 
 ## S-195｜陈钊《相理衡真》识典数字正文
+
+2027-01-01 续核461：[卷四五官总论短页](https://www.shidianguji.com/zh/mid-page/7722240558705573915)检索片段见眉根于肝等，直接打开失败；[现代网络录文](https://www.yiqibazi.com/MianXiang/10912.html)见五官总论及毛发语境，非原叶。S-196/197目标原页未核。
 
 [雨中鸡与肉背尸行问答](https://www.shidianguji.com/zh/mid-page/7722240558072905755)，[丰背鹅行与内背尸行](https://www.shidianguji.com/zh/mid-page/7722240558073135131)，[形态变化问答](https://www.shidianguji.com/mid-page/7722240558072725531)。三段同书数字见证，书页、刊年及具体底版待核，未确认与 S-196 同版。
 
@@ -4896,6 +4902,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 ## S-677｜素问阴阳应象大论与集成所引皮毛、忧思数字文
 
+2027-01-01 续核461：[五藏生成](https://ctext.org/huangdi-neijing/wu-cang-sheng-cheng/zhs)及[补注释文](https://ctext.org/wiki.pl?chapter=127219&if=gb&remap=gb)、[阴阳应象大论平行段](https://ctext.org/text.pl?if=gb&node=82259&show=parallel)搜索数字文，皮毛、肺忧与脾思分项；互引GCA-074/398，非陈氏所引确切底本或现代医证。
+
 [识典YCM294300320卷二](https://www.shidianguji.com/book/YCM294300320/chapter/1mdma0c5ut1rn)中央/西方两段分别列思与忧、皮毛；[集成341卷](https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第341卷)情志门及[231卷](https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第231卷)皮门引经与注文。数字文本，未获古刻目标图，不证陈氏实际所据版。见398。
 
 ## S-678｜灵枢阴阳二十五人眉毛描述数字正文
@@ -4991,6 +4999,14 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-700｜发为血余的医籍词语与木、发比拟
 
 [小儿卫生总微论方卷二](https://ctext.org/wiki.pl?chapter=232639&if=en)7行、[本草求真上编卷五](https://ctext.org/wiki.pl?chapter=431693&if=en)173行、[周易义海撮要卷九](https://ctext.org/wiki.pl?chapter=823797&if=gb)29–30行数字文。仅词语平行及不同取象，不定陈氏直接据本，不当现代医学或相术效验。见459。
+
+## S-701｜风萍生编《骨相學》1919著录本
+
+[国图NLC416-01jh000369-10156著录](https://commons.wikimedia.org/wiki/File:NLC416-01jh000369-10156_骨相學.pdf)，商务印书馆、1919、234页载体，文件251页与10834928字节为站点信息，未实测。第二编目录第十款蓄财；Original file链接39失败，检索[物135](https://upload.wikimedia.org/wikipedia/commons/3/3c/NLC416-01jh000369-10156_骨相學.pdf#page=135)成功打开提取层2202–2208，截图零起134/250/13及135缩图失败。名词Acquisitiveness及欲望语义；应用编3025–3038反单项局限。刊记、序、目标印面和陈氏实际据本未定。[复刻说明](https://store.showwe.tw/books.aspx?b=10719)为现代出版介绍，不作原书或传承直接证据。见462。
+
+## S-702｜欧洲颅相学史的现代研究与馆藏说明
+
+[Science Museum Group](<https://collection.sciencemuseumgroup.org.uk/objects/co134363/phrenological-head-of-francis-gall>)、[Stanley Finger 2023 Cambridge章节](<https://www.cambridge.org/core/books/abs/mark-twain-dr-oliver-wendell-holmes-and-the-head-readers/birth-of-a-controversial-doctrine/9F1E112884EC640C0D92C4836687C579>)、[NPS历史说明](https://www.nps.gov/articles/000/phrenology-in-victorian-america.htm)。Gall于18世纪末发展理论、1805与Spurzheim开展欧洲传播的背景；现代研究说明颅相学的伪科学性质。这些不是陈氏据本，不证明中国至欧洲或欧洲经日本至中国的具体链条。见462。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
