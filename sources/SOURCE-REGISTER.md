@@ -1661,6 +1661,8 @@
 
 2026-12-30 续核　物 134–135、137 印堂红、颧颐白及眉肩，见 357–358。
 
+2026-12-31 续核375：第一册物138印38本轮PDF截图实见，三脱阴阳/注左右、六役第四贪、第六奸。S-001返回66–70页图，69贫/死；未复得私有原始字节。见375。
+
 ## S-147｜《欽定古今圖書集成》第3184册，艺术典卷六百三十六
 
 - [NLC892-411999021002-92809 扫描](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC892-411999021002-92809_欽定古今圖書集成_第3184冊.pdf#page=54)共90页。第54页左「山林在郊外髮際之間」。夹注详[札记051](../research/RESEARCH-NOTE-051-SHENYI-FU-PARALLEL-GLOSSES.md)。
@@ -1861,6 +1863,8 @@
 
 - 千葉謙悟《加州大學柏克萊分校藏傅蘭雅文庫（John Fryer Collection）目錄（上）》，《或問》36，2019，[页 118–119，PDF 4–5](https://www2.kansai-u.ac.jp/shkky/wakumon/no-36/10chiba.pdf#page=4)。1886 江左书林本及异题见 061。非原件影印。
 
+2026-12-31 续核375：千叶2019 PDF物4–5/印118–119两页截图实见，1745.7954.1886 FRYER，光绪丙戌江左书林、23×14cm、24字×12行，OskiCat/简目异题增补麻衣神相全编。仅目录图证。
+
 ## S-165｜星相研究社编著《麻衣相術秘訣》
 
 - [NCL-9910007424](https://upload.wikimedia.org/wikipedia/commons/8/89/NCL-9910007424_麻衣相術秘訣.pdf#page=139)，春明书店，民国三七年七月三版。本次核 Commons 1920 像素宽预览 139、155。只用于核「馬乃遷移之地」及其邻句，非和刻本证据。
@@ -1919,6 +1923,8 @@ NLC 15jh007760，[99042](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC
 2026-12-30 续核　上册 99042 物 37 印二一及 48 印三二，鼻与天柱、鼻梁与伏犀。见 328。
 
 2026-12-30 续核363：99043物49、55–59，印45、51–55实见，物56印52左起三栏原字主，57–58顺逆合及五音另段。与S-174卷二287–306对照，目录题1925；非1922前的直接原页。
+
+2026-12-31 续核376：99043物56–57（零起55–56）截图再次实际取得，印52原印一行真及多者为主，印53顺逆合。S-174一/王及S-297二/主数字层对读。
 
 ## S-172｜神相水鏡集，文明书局下册
 
@@ -2817,6 +2823,8 @@ NLC403-312001075153-9073 [物理 4，版心三](<https://upload.wikimedia.org/wi
 - 2026-12-29 · S-297 续核（164）。SSID-13003388 《神相水鏡集全編》卷二 [88](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page88-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[89](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page89-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[90](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page90-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[94](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page94-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>) 此次实见页图。篇题、声先变、语终留余响、声与音问答、无商则乾、声乾与有声无韵。
 
 - 2026-12-29 · S-297 续核（170）。SSID-13003388 卷二 [92](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page92-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[93](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page93-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>)、[94](<https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf/page94-500px-SSID-13003388_神相水鏡集全編_卷2.pdf.jpg>) 影像。第 92 幅「其說不然」，第 93 幅「夫宮人商聲」及土子、土鬼，第 94 幅右起第三栏末「木為上財」，与 99043 的「水為土財」逐字对看。
+
+2026-12-31 续核376：[物113](https://upload.wikimedia.org/wikipedia/commons/0/09/SSID-13003388_神相水鏡集全編_卷2.pdf#page=113)PDF提取1177行二行真者、多者为主。目标截图112–113及物113缩图失败。[文件说明](https://commons.wikimedia.org/wiki/File:SSID-13003388_神相水鏡集全編_卷2.pdf)141页、扫叶书房、不列刊年。非同位已见图像。
 
 ## S-298｜吴珫《三才廣記》NLC892-CBM1375-371618
 
@@ -4527,6 +4535,10 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 ## S-659｜《重刊术藏》二手目录及卷内定位
 
 [白云深处人家目录](https://homeinmists.ilotus.org/docs/TaoitArtCanon.htm)，同站[目录页面](https://homeinmists.ilotus.org/網站公告/道家資訊/道學圖書出版信息/《重刊術藏》/)检视452–475行，74文兴堂起001/文成堂135，75公笃民国排印起001，77锦文堂衡真001，79聚盛堂水镜177；广告著录九州出版社、2019.05，未核版权页。与S-092/093目录可能同源；未取得所收原页，非新古本见证。见374。
+
+## S-660｜东北大学狩野文库《水鏡集 約篇問難篇（人相水鏡集）》目录
+
+[10010000006608](https://touda.tohoku.ac.jp/portal/item/10010000006608)，检索结果列大璞道士订、五册，狩野亨吉旧藏，2/3893/5、TT21246909、BKE0010324、SEQ 02-002679，备注宝历六年大阪涩川清右卫门等；出版年字段仍不明。页面直接打开访问拒绝，未取得原图/IIIF。与S-170松野本分存，不据此确定同版。见376。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 

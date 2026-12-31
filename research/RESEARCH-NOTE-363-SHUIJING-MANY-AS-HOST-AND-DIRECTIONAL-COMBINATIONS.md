@@ -30,3 +30,5 @@ S-194 [265](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%8
 卷十一271明确另论一主兼二客，列木、金为主两组；卷十三318的三形相匀与271所举主客明确的三形不同。326归纳三形相争看多寡相犯相混，并未提供测量阈值。两卷的完整句组计数另见[364](RESEARCH-NOTE-364-GONGDU-THIRTY-FIVE-FORM-CASES-AND-THREE-FORM-SCOPE.md)。
 
 H仍开放：继续找S-170或S-211可核的早印目标叶，判共同文字出现的年代；追查S-210与水镜是否同源、相互录入或改编；核出生节令及方位五音有序判断是否有早本同段支持。E无。
+
+> 2026-12-31 续核[376](RESEARCH-NOTE-376-SHUIJING-ONE-OR-TWO-TRUE-FORMS-AND-NEW-REPOSITORY.md)：S-171物56–57原图再次取得，主及一行真均可辨。S-297物113提取二行真，原图失败，不定异文。新增东北大学狩野本目录S-660。
