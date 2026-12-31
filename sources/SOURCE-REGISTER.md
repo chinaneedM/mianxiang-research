@@ -1021,6 +1021,8 @@
 
 ## S-095｜NLC-CN 善本号18793二卷本《新刊图相麻衣相法》
 
+2026-12-31 续核423–424：从[馆藏著录](https://commons.wikimedia.org/wiki/File:NLC892-411999031499-74519_新刊圖相麻衣相法_第2冊.pdf)Original file链接40进入28页PDF，[物11](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=11)、[13](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=13)零起10/12实际截图成功，12/14失败。11右半睛青文笔、面大颐丰，左半容貌及骨发；13左半得意/遭窘、眼光嘴趫。识典156–205仅数字层，头丰不得覆盖图字。
+
 2026-12-31 续核421–422：直接PDF入口失败，从[馆藏著录](https://commons.wikimedia.org/wiki/File:NLC892-411999031499-74519_新刊圖相麻衣相法_第2冊.pdf)Original file重开，28页，[物9](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=9)、[10](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=10)、[11](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=11)零起8/9/10实际截图成功，12失败。9左半形清神浊、人小声洪、头面宽厚、神气澄清；10面皮綳急续注、恢弘及鼻背；11鼠目马面蛇睛续文。水印破损保留；[识典](https://www.shidianguji.com/zh/book/NGJ89241199903149974518/chapter/1lq8kgwg2g56c)126–168仅数字辅助。
 
 2026-12-31 续核419–420：从馆藏页Original file重新进入28页PDF，[下卷8](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=8)、[9](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=9)、[10](https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC892-411999031499-74519_%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf#page=10)零起7/8/9实际截图成功，6/7失败。8绵囊旧字、满月红莲；9榴子灶门及罗汉判官合注、三山四渎；10邻联。人物图签、水印、破损保留。未声称重新取得S-001或下载文件哈希。
@@ -1720,6 +1722,8 @@
 
 ## S-150｜《钦定古今图书集成》中华书局影印第 473 册
 
+2026-12-31 续核423–424：[幅57](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/57)159–196未校配页与图像22实见整幅；[幅58](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/58)105–117未校配页，图像22失败。57语言、面颐、巨鳌等次序及58得意遭窘移接对读，58不冒称见图。
+
 2026-12-31 续核421–422：[幅57](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/57)128–157未校配页及图像链接22实际取得整幅书影；形神声气、面皮骨格、鼻背、四动物形名。未校录文不替代细字原刻。
 
 2026-12-31 续核419–420：[幅57](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/57)109–126未校配页及[1920书影](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gujin_Tushu_Jicheng%2C_Volume_473_%281700-1725%29.djvu/page57-1920px-Gujin_Tushu_Jicheng%2C_Volume_473_%281700-1725%29.djvu.jpg)实际成功，满月红莲、榴齿灶门、罗汉判官、三山四渎邻接。影印年代及细笔沿既有证据。
@@ -2233,6 +2237,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 [数字正文](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdkybyfdhl)，同歌亲戚擡、雨中鷄。汇编与前书传承待证，不作独立效验样本。
 
 ## S-194｜《公笃相法》卷二、三数字见证组
+
+2026-12-31 续核423–424：[物43](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=43)、[44](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=44)零起42/43截图均成功，919–947文字层辅助。睛清口阔/批日阔、文说、面方颐大/批面大颐方、言泛貌和合批、得意失意移接保留。S-001未核。
 
 2026-12-31 续核421–422：公开338页物42/43/133（零起41/42/132）实际截图成功，物45零起44失败；899–929、3098–3103等文字层辅助。棚紧、清奇、神淡、鼻背及四形名分释保留原字；45不称原页已核。S-001未核。
 
