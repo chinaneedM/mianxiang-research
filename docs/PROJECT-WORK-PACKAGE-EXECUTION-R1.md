@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[396 须黄与银面金须、须髯名物](../research/RESEARCH-NOTE-396-GCA-071-BEARD-COLOR-SILVER-FACE-AND-GOLDEN-BEARD.md)。
+
 [395 腰背轻重与骨耸神清](../research/RESEARCH-NOTE-395-GCA-069-070-WAIST-BACK-WEIGHTS-AND-CLEAR-SPIRIT.md)。
 
 [393 真颧假颧位置限定](../research/RESEARCH-NOTE-393-GCA-067-CHEEKBONE-HEIGHT-AND-RELATIVE-POSITION.md) · [394 井灶仰露与例外](../research/RESEARCH-NOTE-394-GCA-068-NOSTRIL-EXPOSURE-AND-FORM-EXCEPTIONS.md)。
@@ -80,9 +82,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-395。新增GCA-069/070，S-150幅53直接书影，S-194物35/56/286文字层，35原图及用户件读取失败；腰背最轻点与原身体表18项30分复算、腰臀背脊合4分及八项1分比较；骨耸神清旧注若居官与陈氏品级分层。接#546成功。
+396。新增GCA-071须黄睛赤及银面金须。S-150幅53、S-189物45–46、S-194物197四页图；柳庄金鬚/提取金鬢订明，须髯承浆/地阁与陈145数字释名分层。陈23/35/145–146截图失败；NA09051数字文及S-676张氏笔记传播旁证。接#547成功。
 
-WP-002P继续：核卷二物35须黄睛赤及陈批银面须黄例外，查旧注、须色与银面旧文，接307物名比喻；若无新原图按数字层登记或转下一有书影纠正条。GCA-069/070陈本35高清原页、独立早刻及具体底本未得；此前未决照存，不改测量表、不建统一定位图或个人评分。
+WP-002P继续：核卷二35相邻口唇皮皱/反皱、鱼尾多纹及陈批时代差异，先与286既有鱼尾研究去重，再查同位旧注；若新图不可得按数字层登记或转下一可核条。GCA-071早刻、须髯及金发原字待证，其他疑点照存，不重复失效入口，不建统一定位图或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
