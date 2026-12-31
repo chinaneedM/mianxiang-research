@@ -211,3 +211,6 @@ jobs:
 
       - name: Verify historical form-color triple crosswalk
         run: python -B research/verify_historical_form_color_triples.py
+
+      - name: Verify historical Jinpingmei textual anchor comparison
+        run: python -B research/verify_jinpingmei_ch29_local_readings.py

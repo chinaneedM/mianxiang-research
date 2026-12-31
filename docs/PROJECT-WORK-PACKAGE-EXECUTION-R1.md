@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[379 小说两系统与旧赋九处对读](../research/RESEARCH-NOTE-379-JINPINGMEI-TWO-RECENSIONS-AND-SHENYI-LOCAL-READINGS.md)。
+
 [377 眉抽二尾与根有三纹](../research/RESEARCH-NOTE-377-GCA-053-054-TWO-BROW-ENDS-AND-THREE-ROOT-LINES.md) · [378 金瓶梅第二十九回传播旁证](../research/RESEARCH-NOTE-378-JINPINGMEI-CHAPTER29-PHYSIOGNOMY-TEXT-RECEPTION.md)。
 
 [375 秦校六役贪与贫](../research/RESEARCH-NOTE-375-QIN-MAYI-SIX-ROLES-GREED-POVERTY-AND-COMMENTARY.md) · [376 水镜一行真与二行真](../research/RESEARCH-NOTE-376-SHUIJING-ONE-OR-TWO-TRUE-FORMS-AND-NEW-REPOSITORY.md)。
@@ -58,9 +60,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-377–378。S-194物36、207截图实见；增GCA-053眉抽二尾、054山根三纹次数说，旧赋耗散与陈氏成败分查。金瓶梅词话29回NCL-08629等提取旁证，回接梁、佐藤已有研究。接#535成功。
+379。词话与崇祯数字录文、18793数字赋文九处限定对读，5实词差、1异体差、3同；四九/三九、七七/鸡犬分层。S-665故宫介休本正式目录，S-087/088提取核既有研究与底本限制。目标原页未取。接#536成功。
 
-WP-002P继续：优先按第29回邻句与已核神异赋原文做限定对读，寻找可用早刻目标叶；无图则转入下一个未充分覆盖纠正条。GCA-053/054旧赋图、词话09物16及S-001原件待核。此前早期水镜、文兴堂、五形计量及水青未决事项保持开放，停止无变化重复请求。
+WP-002P继续：小说传播支线已限定九项，暂封存待原叶；停止重复失败入口。转入下一未充分覆盖的陈氏纠正条，优先具备独立书影、同联上下文及陈氏原页的案例；GCA-053/054及早期水镜、文兴堂、五形计量、水青等未决保留。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

@@ -1,0 +1,10 @@
+id,anchor,shenyifa_digital,wanli_digital,chongzhen_digital,shenyifa_locator,wanli_locator,chongzhen_locator,novel_comparison
+J01,眉尾,眉抽二尾,眉抽二尾,眉生二尾,S-095数录414,S-664词话382,S-664崇祯128,lexical_difference
+J02,三纹句中词,中主,中年,中歲,S-095数录418,S-664词话382,S-664崇祯128,lexical_difference
+J03,手足句谓词,觀乎,勸乎,觀於,S-095数录74,S-664词话382,S-664崇祯128,lexical_difference
+J04,黄色句位置词,高廣,高廣,高曠,S-095数录175,S-664词话382,S-664崇祯128,lexical_difference
+J05,福堂句,福堂潤澤,福堂明潤,福星明潤,S-095数录135,S-664词话397,S-664崇祯146,lexical_difference
+J06,山根年龄词,四九,三九,三九,S-095数录189,S-664词话397,S-664崇祯146,same_novel_reading
+J07,法令时数词,七七,鷄犬之年,雞犬之年,S-095数录191,S-664词话397,S-664崇祯146,graphic_difference_only
+J08,月孛句光字后,光隆,光輝,光輝,S-095数录477,S-664词话391,S-664崇祯138,same_novel_reading
+J09,年宫句,潤澤,潤秀,潤秀,S-095数录477,S-664词话391,S-664崇祯138,same_novel_reading

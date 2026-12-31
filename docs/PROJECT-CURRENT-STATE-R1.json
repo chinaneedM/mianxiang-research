@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "377–378。S-194物36、207截图实见；增GCA-053眉抽二尾、054山根三纹次数说，旧赋耗散与陈氏成败分查。金瓶梅词话29回NCL-08629等提取旁证，回接梁、佐藤已有研究。接#535成功。",
-    "next_work_package": "WP-002P继续：优先按第29回邻句与已核神异赋原文做限定对读，寻找可用早刻目标叶；无图则转入下一个未充分覆盖纠正条。GCA-053/054旧赋图、词话09物16及S-001原件待核。此前早期水镜、文兴堂、五形计量及水青未决事项保持开放，停止无变化重复请求。",
+    "summary": "379。词话与崇祯数字录文、18793数字赋文九处限定对读，5实词差、1异体差、3同；四九/三九、七七/鸡犬分层。S-665故宫介休本正式目录，S-087/088提取核既有研究与底本限制。目标原页未取。接#536成功。",
+    "next_work_package": "WP-002P继续：小说传播支线已限定九项，暂封存待原叶；停止重复失败入口。转入下一未充分覆盖的陈氏纠正条，优先具备独立书影、同联上下文及陈氏原页的案例；GCA-053/054及早期水镜、文兴堂、五形计量、水青等未决保留。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "377–378。S-194物36、207截图实见；增GCA-053眉抽二尾、054山根三纹次数说，旧赋耗散与陈氏成败分查。金瓶梅词话29回NCL-08629等提取旁证，回接梁、佐藤已有研究。接#535成功。",
+  "last_completed_work_unit": "379。词话与崇祯数字录文、18793数字赋文九处限定对读，5实词差、1异体差、3同；四九/三九、七七/鸡犬分层。S-665故宫介休本正式目录，S-087/088提取核既有研究与底本限制。目标原页未取。接#536成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -420,7 +420,8 @@
     "371–372：S-189与S-653物69印53同木少金多且栏次相同，NA09051录水少，早本待证。S-654道光三卷目录可见、PDF与2/3缩图失败。S-150第5幅15色词实见，S-655数字引文同词并题神相全编，目标叶未读。S-001仅178页视图86，原始字节未复得；水青克字待早印，分母暂封存未决。",
     "373–374：S-170新版manifest首末canvas1/173，旧CODH174幅；新目录100标宝历二年，整体著录六年。S-656/657为目录层，物件及分册刊记待原图；S-650物40及聚盛堂目标图仍受阻，S-658/659仅丛书目录与起页，不得定新异文或同版。",
     "375–376：S-146物138第四条贪已复核，陈本69贫；1925见证不能定1922前读法。S-171物56一行真/主，S-297物113仅提取二行真/主（截图失败），S-174一行真/王。S-660狩野本目录备注宝历六年、年代栏不明，直接访问拒绝，未核原页。S-164目录两页图复核非新古本正文。",
-    "377–378：S-194物36/207实见；旧赋眉二角/二尾注义、山根耗散及陈氏次数说的前代同位证据待核。S-150/147/099本轮截图失败；S-661/662小说提取层可见相邻句，09物16截图失败；S-001库检索成功但页图调用失败。小说非效验案例。"
+    "377–378：S-194物36/207实见；旧赋眉二角/二尾注义、山根耗散及陈氏次数说的前代同位证据待核。S-150/147/099本轮截图失败；S-661/662小说提取层可见相邻句，09物16截图失败；S-001库检索成功但页图调用失败。小说非效验案例。",
+    "379：S-664九个数字录文锚点中五词形差、一异体、三同；词话录文自述大安配补底本，不等介休本。S-665故宫平图020272-020291正式目录可见，原始资料只到检索首页；S-095、150目标图与论文截图失败，年龄及福堂等异文不定早本。"
   ],
   "recent_research_notes": [
     "research/RESEARCH-NOTE-001-POPULATION-VARIATION-AND-AESTHETIC-TRAJECTORY.md",
@@ -840,7 +841,8 @@
     "research/RESEARCH-NOTE-375-QIN-MAYI-SIX-ROLES-GREED-POVERTY-AND-COMMENTARY.md",
     "research/RESEARCH-NOTE-376-SHUIJING-ONE-OR-TWO-TRUE-FORMS-AND-NEW-REPOSITORY.md",
     "research/RESEARCH-NOTE-377-GCA-053-054-TWO-BROW-ENDS-AND-THREE-ROOT-LINES.md",
-    "research/RESEARCH-NOTE-378-JINPINGMEI-CHAPTER29-PHYSIOGNOMY-TEXT-RECEPTION.md"
+    "research/RESEARCH-NOTE-378-JINPINGMEI-CHAPTER29-PHYSIOGNOMY-TEXT-RECEPTION.md",
+    "research/RESEARCH-NOTE-379-JINPINGMEI-TWO-RECENSIONS-AND-SHENYI-LOCAL-READINGS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -868,7 +870,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "377–378新增GCA-053/054，两处陈本页图、旧赋数字层及小说传播旁证；旧刻与次数出处未决，未冻结。",
+    "WP-002P": "379完成小说两版本系统数字层九处对读，补故宫正式目录及论文引用范围；原叶未取，文学旁证支线暂封存，主线继续。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

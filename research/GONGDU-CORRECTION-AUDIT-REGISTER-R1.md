@@ -847,3 +847,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 五十八、案例 GCA-054｜根有三纹与成败数
 
 [377](RESEARCH-NOTE-377-GCA-053-054-TWO-BROW-ENDS-AND-THREE-ROOT-LINES.md)、[378](RESEARCH-NOTE-378-JINPINGMEI-CHAPTER29-PHYSIOGNOMY-TEXT-RECEPTION.md)。T 陈本物36、207直接图，旧赋耗散据数字/提取；207明列横纹与挫折次数。H 未获前代同位一对一数值关系；小说第29回文字提取提供传播旁证，原图待。L 山根与纹向、侵断、计数定义分开。C 耗散、成败和挫折不同，不能据同书复述判效。E 无，小说不作现实样本。
+
+2026-12-31 续核 [379](RESEARCH-NOTE-379-JINPINGMEI-TWO-RECENSIONS-AND-SHENYI-LOCAL-READINGS.md)。S-664词话、崇祯两数字文与S-095数字赋文九处限定对读，含抽/生、中年/中岁、四九/三九、七七/鸡犬；S-665介休本正式目录与大安配补录文分层。未取新目标原页，非早本同位定字或效验。GCA-053/054开放，文学支线暂封存。
