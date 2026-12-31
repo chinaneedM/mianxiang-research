@@ -39,3 +39,5 @@ S-595 [灵匣解说](https://lnka.tw/amp/article/ma-yi-xiang-mysterious-stone-ch
 ## 四、怎样复查
 
 [十四条索引](SHISHIFU-REGION-LOCATORS-R1.csv)接回[图文行长](SHENXIANG-HY1392-DIAGRAM-TEXT-LINE-SIZES-R1.csv)及[歌序](SHENXIANG-HY1392-SONG-TO-DIAGRAM-INDEX-R1.csv)。在仓库根运行 `python -B research/verify_shishifu_region_locators.py` 检查编号覆盖、分行、起字与额角重名。另可传 `--diagram local.tsv`，每行由图签检视号、制表符、该行文字组成，取 107–332 的非空文本行，不含行首 L 和冒号。本次已用这一输入复核十四项原字。自动检查没有判定别名、空间坐标或应验。
+
+> 2026-12-31 续核[409](RESEARCH-NOTE-409-GCA-093-094-ROADS-PALACE-AND-CHENGJIANG-SCOPES.md)：304四句基础对勘正式纳入GCA-093/094，不重复宣称发现。S-194物39与207本轮实见，207另述承浆横纹下反；幅55整图取得，旧刻PDF未复得，原旧图证据维持。位置、深陷、方向及名称分别存。

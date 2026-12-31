@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[409 道路宫室与承浆范围](../research/RESEARCH-NOTE-409-GCA-093-094-ROADS-PALACE-AND-CHENGJIANG-SCOPES.md) · [410 眼堂、人中与保寿神眉](../research/RESEARCH-NOTE-410-GCA-095-096-YANTANG-RENZHONG-GUIYA-AND-SHENMEI.md)。
+
 [407 神态、血色与步态文注](../research/RESEARCH-NOTE-407-GCA-089-090-EXPRESSION-GAIT-AND-COMMENTARY-TRANSFERS.md) · [408 华盖及流魄游魂](../research/RESEARCH-NOTE-408-GCA-091-092-HUAGAI-AND-LIUPO-YOUHUN-CONTEXTS.md)。
 
 [405 胸背、鬓毛与手筋续核](../research/RESEARCH-NOTE-405-GCA-086-087-CHEST-BACK-AND-HAIR-COMMENTARY-LAYERS.md) · [406 神光与鬼色释义](../research/RESEARCH-NOTE-406-GCA-088-SHENGUANG-GUISE-AND-OBSERVATION-SCOPE.md)。
@@ -96,9 +98,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-407–408。新增GCA-089至092，S-194物38/39、S-146二册物43–45及S-150幅55实际图；幅54仅未校配页，263–264文字层。醉愁旧注文与陈本正文、迍/忧及龙骧/端庄、华盖傍/间和流魄游魂分查；S-693迍字书。接#555成功。
+409–410。新增正式GCA-093至096，304道路宫室、耳根承浆基础对照纳入台账并补207纹相图证；眼堂丰厚/过厚、人中偏斜/太偏及鬼牙、保寿/神眉/神者数字异读。S-194物39/40/207与S-150幅55实际图，137/143仅文字；旧刻PDF及18793目标图失败。接#556成功。
 
-WP-002P继续：39道路昏惨/额角昏惨、宫室燥炎/法令燥炎，继查耳根黑子、承浆深纹、眼堂人中及鬼牙、保寿/神眉，先与GCA-082、既有承浆与骨眉案去重；同位书影优先，未得原图按文字层登记。GCA-089–092引经出处、迍/忧、傍/间、实际底本及各名物范围待证；不重复失败入口、不建统一定位图或个人评分。
+WP-002P继续：以已见物40为锚，核耳根高骨寿堂/寿根、骨格精神/神清及肉地浊浮/肉流浊厚，再审四白、鼻三凹、三尖六削、四正五端，先与既有GCA及札记去重。GCA-093–096早刻、道路宫室范围、承浆形态判据及保寿/神眉/神者原字未决；不重复失败入口、不建统一定位图或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
