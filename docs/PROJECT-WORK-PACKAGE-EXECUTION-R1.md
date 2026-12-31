@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[386 悬壁悬璧与奴仆宫](../research/RESEARCH-NOTE-386-GCA-061-XUANBI-WALL-JADE-AND-SERVANT-PALACE.md) · [387 边地辅骨的年龄改释](../research/RESEARCH-NOTE-387-GCA-062-BIANDI-FUJIAO-AGE-CLAUSES-AND-CHART-LAYERS.md)。
+
 [384 三光与六府](../research/RESEARCH-NOTE-384-THREE-LIGHTS-AND-SIX-FU-IN-ONE-COUPLET.md) · [385 粗骨格与批语条件](../research/RESEARCH-NOTE-385-COARSE-BONES-AND-THE-SCOPE-OF-OLD-COMMENTARY.md)。
 
 [382 三台三堂与三峰语境](../research/RESEARCH-NOTE-382-THREE-TERRACES-THREE-HALLS-AND-THREE-PEAKS.md) · [383 相朝并拱与相等](../research/RESEARCH-NOTE-383-CHAO-GONG-RELATIONAL-TERMS-AND-TWO-CONCAVITIES.md)。
@@ -66,9 +68,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-384–385。S-194物28–29截图实见，三光明亮/三停光明、六府三组释名及粗筋骨批评；S-150幅50未校配页、S-095上卷数字正文同位对读。新增GCA-058/059/060，旧注条件与陈氏反驳范围分层。接#539成功。
+386–387。S-150幅51原图取得，S-194物6–7、10、31、38、238、289、296直接页图；新增GCA-061悬壁/悬璧及奴仆宫局部释名、062边地辅骨年龄改释与图签统率分层。接#540成功。
 
-WP-002P继续：GCA-058/059/060旧赋原页待新入口，福星/福堂与六府旧注不擅校。优先转入卷二其他有直接页证的纠正条；既有三山三台两凹、文学旁证、早期水镜与五形争点保持未决。停止重复失败原页请求。
+WP-002P继续：优先审查卷二物32附近尚未充分覆盖的旧注与陈批，如法令/螣蛇等历史用典、名物与作者反驳。GCA-061/062早刻及年龄改释机制仍待证；此前三光六府、三山三台、五形等未决照存，不反复请求失效入口，不修改统一部位图。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
