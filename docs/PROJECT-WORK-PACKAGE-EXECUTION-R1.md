@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+2027-01-01：[465 财富来源13/12与卷九11](../research/RESEARCH-NOTE-465-GCA-183-WEALTH-SOURCE-CLASSIFICATION-AND-CROSS-VOLUME-SCOPE.md) · [466 三正、四时与定根语义](../research/RESEARCH-NOTE-466-GCA-184-THREE-CALENDAR-STARTS-AND-AGE-OFFSET-SEMANTICS.md)。
+
 2027-01-01：[463 骨相学译名及英日版次](../research/RESEARCH-NOTE-463-PHRENOLOGY-TRANSLATION-TERMS-AND-ENGLISH-JAPANESE-EDITION-WITNESSES.md) · [464 相脑与风萍生同作者原图](../research/RESEARCH-NOTE-464-MARTIN-1898-XIANGNAO-AND-FENG-PINGSHENG-PREFACE-WITNESSES.md)。
 
 2027-01-01 续核：[461 内相分母及柳庄原图](../research/RESEARCH-NOTE-461-GCA-181-NEIXIANG-WEIGHT-AND-LIUZHUANG-HAIR-COUNTEREXAMPLE.md) · [462 1919骨相学候选与传播假说](../research/RESEARCH-NOTE-462-GCA-182-PHRENOLOGY-1919-FENG-PINGSHENG-ACQUISITIVENESS-CANDIDATE.md)。
@@ -152,9 +154,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-463–464。GCA-182续证不新增编号；S-705长沼2014日英翻译史论文印115/122实图、其余数字层；S-706日本1866生理发蒙著录及相脑学论文线索；S-707英语1842/1857版目录定位；S-708丁韪良1898性学举隅书目与论相脑数字正文；S-709风萍生1919手相学物2–5实图，序署1918且提编译，公报仅提取层。1919骨相学下载失败、日英目标原页及1903原刊未得；更新五假说及9节点索引，未证直传。接#584成功。
+465–466。GCA-183/184：S-194物83–85、198–199实际图；用户上传件83–85页图同版式，服务178页与既有338指纹冲突未重验。辨正六总叙12、正文13，兄弟项总叙未独列；卷九11条合分互见，卷九首轮札记卷二误指卷四已续记。三正/四时/生诞/闰余/形数分层，金三新增篇内锚点；S-710–712经注、三正解释史、现代节气角度。13行及12行索引，45/15度复算通过；未证唯一月界、计岁公式或效验。接#585成功。
 
-WP-002P继续：转辨正第六、第七83–85，先去重071/121/233/235/292及共同基础索引、既有财富来源与测量表，核十三类社会经济来源的原文分组（不作面貌财运预测）、历法起运中的四时/节气/三正/数理口径，区分历史主张与可复算内容。GCA-182源流保留：S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；有可靠新入口再补，不循环旧失败路径。不重复旧案、不改权重表或个人评分。
+WP-002P继续：卷四五形取义及五形变通说（物85起，先核篇界至卷五）；去重165/369及卷十一五形纯一、兼体和既有五行关系表，区分本体/颜色/部位/主客等角色、核原页与内部反例，不建立外貌人格或个人评分。GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

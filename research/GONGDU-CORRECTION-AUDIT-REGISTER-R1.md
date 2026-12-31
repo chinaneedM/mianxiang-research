@@ -1391,3 +1391,11 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 GCA-182续证：[462](RESEARCH-NOTE-462-GCA-182-PHRENOLOGY-1919-FENG-PINGSHENG-ACQUISITIVENESS-CANDIDATE.md)增S-703、704，1876日译著录、1857英文原版馆方说明及1903中国接受史二手引文，未形成直接传播链。不增编号。E 无。
 
 > 2027-01-01 GCA-182续证：[463](RESEARCH-NOTE-463-PHRENOLOGY-TRANSLATION-TERMS-AND-ENGLISH-JAPANESE-EDITION-WITNESSES.md)、[464](RESEARCH-NOTE-464-MARTIN-1898-XIANGNAO-AND-FENG-PINGSHENG-PREFACE-WITNESSES.md)：S-705日英翻译史论文115/122实图；1866日本相脑学研究线索及书目，1898中国相脑数字正文及初版著录，风萍生1919手相学物2–5原图/1918序。五假说B、D补证，A仍无直传链；S-701下载失败，目标原印待。9项时间节点索引，不增编号。E 无。
+
+## 一百八十七、案例 GCA-183｜辨正第六财富来源分类的总叙与跨卷差异
+
+[465](RESEARCH-NOTE-465-GCA-183-WEALTH-SOURCE-CLASSIFICATION-AND-CROSS-VOLUME-SCOPE.md)。T S-194物83–84、198–199实际图；总叙12项、正文13编号、第九未独列；卷九11条存在合并与交叠。H 所批近世对象/原版未定。L 社会经济来源、时间、迁移和家庭资源不可视作互斥；C 不以外貌预测财产或建立评分。E 无。
+
+## 一百八十八、案例 GCA-184｜辨正第七三正、岁首与定根时间口径
+
+[466](RESEARCH-NOTE-466-GCA-184-THREE-CALENDAR-STARTS-AND-AGE-OFFSET-SEMANTICS.md)。T S-194物84–85实际图，金三、木马局疑读；S-710/711经注与解释史、S-712现代节气坐标。H 具体古历、三正月界及原本未定。L 角距45/15可复算，月段、太阳节气、闰余、年龄数、兼体分别存证。C 不以历法类比证明个体起运，不改既有表。E 无。
