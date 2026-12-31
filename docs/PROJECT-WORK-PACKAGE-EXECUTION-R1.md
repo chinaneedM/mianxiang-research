@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[398 眉肺络与两目雌雄](../research/RESEARCH-NOTE-398-GCA-074-075-BROW-LUNG-COLLATERAL-AND-EYE-ASYMMETRY.md)。
+
 [397 口唇皮皱反皱与鱼尾条件](../research/RESEARCH-NOTE-397-GCA-072-073-LIP-WRINKLES-FISHTAIL-AND-ERA-CONDITIONS.md)。
 
 [396 须黄与银面金须、须髯名物](../research/RESEARCH-NOTE-396-GCA-071-BEARD-COLOR-SILVER-FACE-AND-GOLDEN-BEARD.md)。
@@ -84,9 +86,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-397。新增GCA-072/073口唇皮皱/反皱、鱼尾多纹及结果条件。S-150幅53、S-194物117实际图；陈35文字层739–741，截图失败；旧注通仙录及鱼尾笏纹疑字、女格乱世和寿/安逸分查。与286既有交爻研究去重。接#548成功。
+398。新增GCA-074/075，S-150幅53、S-194物81/128/222实际图；物35/127仅文字层，截图失败。81余考眉属肺络及内经引述，与S-677/678素问皮毛忧思、灵枢眉毛及S-232经/别络分查；两目雌雄旧注大小与陈批神态分层。接#549成功。
 
-WP-002P继续：核卷二35邻联二眉散乱、两目雌雄及陈批的眉部络名、眼形与神态限定，先与既有眉目相神研究去重；有直接图优先，无图明确登记数字层或转下一可核条。GCA-072/073陈35原图、通仙录及笏纹入口/入目疑字待证；此前未决照存，不重复失败入口，不建统一定位图或个人评分。
+WP-002P继续：核卷二35–36脸上青光、准头赤色及陈批的原文条件，先与既有气色审计去重；幼生斑点、老多毫毛先核GCA-033覆盖范围。GCA-074/075陈35/127原图、早刻、肺络推导实际依据仍待证；此前疑点保留，不重复失效入口，不建统一定位图或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
