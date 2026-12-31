@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[453 六役与心镜歌四句](../research/RESEARCH-NOTE-453-GCA-170-SIX-ROLES-HEART-MIRROR-SONG-AND-ANNOTATION-SCOPE.md) · [454 六役释语及篇章编号](../research/RESEARCH-NOTE-454-DAMO-CHAPTER-NUMBERING-AND-SIX-ROLES-COMMENTARY-LAYERS.md)。
+
 [451 三脱秦校原图及数字异写](../research/RESEARCH-NOTE-451-DAMO-THREE-TUO-QIN-PRIMARY-PAGE-AND-CONTEXT-VARIANTS.md) · [452 三疑原诀拟句及编辑声明](../research/RESEARCH-NOTE-452-DAMO-THREE-DOUBTS-CLAUSE-ORDER-AND-EXPLICIT-REVISION.md)。
 
 [449 司空虎耳、蚕囊及卧蚕](../research/RESEARCH-NOTE-449-GCA-166-167-DAMO-THIRD-CHAPTER-COLOUR-LAYERS-AND-WOCAN.md) · [450 神色听言、局部省文及三脱篇界](../research/RESEARCH-NOTE-450-GCA-168-169-DAMO-THIRD-CHAPTER-LISTENING-AND-OMISSION-AUDIT.md)。
@@ -140,9 +142,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-451–452。GCA-020续证不增编号；S-194物66–69实图；秦校第一册经138检索结果恢复PDF，137/138实图，直接链接及Original file先失败；S-650目录可见、目标PDF失败。三脱27及旧图补足恶/有变故与数字异写，三疑常暂身/暂常身、24原诀与15拟句、68明确释义/猜校；9项对读索引，既有31行计字复算138 base/15 edit/6 comment无长度错。接#577成功。
+453–454。新增GCA-170（心镜歌跨书四句）；陈本67–74实图、75失败，秦校138检索入口恢复实图，S-172卷三84印75实见心镜歌四句24字对应秦六役1/2/6/3，SSID物110文字层无图。秦有主则虚也/无主则实也注语作用域未定，既有375异文只续证。70–72陈氏补形色释语；67精艺之五与72实际第五章另题纠正前期简称，六役72中部结束。6项索引。接#578成功。
 
-WP-002P继续：转卷四六役，陈本69–72、秦校一册138已取图及NA09052 186等，先核360/361/375及既有计字表，六个六字红题与秦校有主/无主注语范围、专/事、贫/贪、死/奸等旧案只补证，再按杂说及辨正篇序推进。GCA-020、第三章62及前篇缺图、S-650目标页、早刊原刊与实际据本开放，有可靠新入口再核。不重复既有案例，不改权重表或个人评分。
+WP-002P继续：陈本72下–74达摩第五章及相骨段，秦校138以后、NA09052 188–247对照，先与既有婚姻名物、耳眉、骨肉等文献案去重；优先篇界、先头/先额等原文异文及原文/注释，75图失败有新入口再核；随后杂说《论语》三层观察引句原义与陈氏转译。GCA-170四句先后来源、注语作用域、秦第五条疑字、S-001/S-650早印及原刊开放；不重复既有案例，不改权重表或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

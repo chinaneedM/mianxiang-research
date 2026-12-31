@@ -640,6 +640,8 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 
 2026-12-31 续证 [451](RESEARCH-NOTE-451-DAMO-THREE-TUO-QIN-PRIMARY-PAGE-AND-CONTEXT-VARIANTS.md) · [452](RESEARCH-NOTE-452-DAMO-THREE-DOUBTS-CLAUSE-ORDER-AND-EXPLICIT-REVISION.md)：S-194物66–69、S-146物137/138实际图；NA09052数字176–186，秦校138第三脱末恶、注有变故，与数字止善、无有异。三疑常暂身/暂常身，原24拟15，67–68明确声明与猜校、旧注相应分存。9项对读索引，既有31行计字实跑138 base/15 edit/6 comment无长度错。S-650仅目录、目标PDF失败；早刊原刊、实际底本及编辑责任仍开放。E 无，不新增编号。
 
+2026-12-31 续证 [453](RESEARCH-NOTE-453-GCA-170-SIX-ROLES-HEART-MIRROR-SONG-AND-ANNOTATION-SCOPE.md) · [454](RESEARCH-NOTE-454-DAMO-CHAPTER-NUMBERING-AND-SIX-ROLES-COMMENTARY-LAYERS.md)：陈本69–72及秦校138原图，专/事、贫/贪、死/奸及秦双行小注的作用域分存；69第五条天/夭与秦末字近疾候读。67精艺之五、72另题第五章，不把精艺序数作章号。跨书四句新证另列170；不重复既有异文。E 无。
+
 ## 二十五、案例 GCA-021｜水镜人名、书名与成书推断
 
 [128 人名、内题和断代](RESEARCH-NOTE-128-SHUIJING-NAMES-LAYERS-AND-DATING.md)。T 见陈本 212–213、300。S-172 卷三印四六李白、哥舒翰、郭子仪同段，前接提督马进宝。另核九名中的其余六名，赵普未定位。H 据 S-268 可识陈氏所指司马徽，未见署名著述的同代记载。若为这一系书，陈氏指出唐宋史事晚出有据，推至元明不足，含马事的一层至少涉及清初。L 不涉及部位。C 题名可以用典，卷首、序文、市场题名与托名作者分存。E 不涉及个人效验。待核同题四册石印本、赵普和早刻。
@@ -1331,3 +1333,7 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 [450](RESEARCH-NOTE-450-GCA-168-169-DAMO-THIRD-CHAPTER-LISTENING-AND-OMISSION-AUDIT.md)。T 陈本64实际图、NA09052 163–165数字。H 旧本印面、局部省文与编排责任待证。L 前后邻句、原文/注、篇序与条件分存。C 不从局部未见推全书删除，不重立五形和年龄旧案或生成个体规则。E 无。
 
 > GCA-020 续证：[450](RESEARCH-NOTE-450-GCA-168-169-DAMO-THIRD-CHAPTER-LISTENING-AND-OMISSION-AUDIT.md) 实见陈本66第四章另题及三脱三条9+9+9=27；NA09052数字第三条阴阳、注左右。沿360/361，不重复立案。
+
+## 一百七十四、案例 GCA-170｜六役与《心镜歌》四句的平行文及注语范围
+
+[453](RESEARCH-NOTE-453-GCA-170-SIX-ROLES-HEART-MIRROR-SONG-AND-ANNOTATION-SCOPE.md)。T S-146第一册138、S-194物69–72、S-172物84印75实际图；四句对应秦六役1/2/6/3，四句24字、六句36字；SSID-13003389仅文字层。H 早刻、传承方向及题署待证。L 引语、排列、原文/小注、作用域及疑字分存。C 不重复375既有字词案、不把历史外貌或结果命题用于现实个人。E 无。

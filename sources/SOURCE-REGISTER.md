@@ -1658,6 +1658,8 @@
 
 ## S-146｜中国国家图书馆《麻衣相法》秦慎安校勘本
 
+2026-12-31 续核453–454：[物138](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=138)直接打开先失败，经同句检索结果打开成功，零起137实际图；三疑、六役、总诀第四相邻。有主则虚也与无主则实也小注、第五条末字近疾候读，作用域及字形待清本。
+
 2026-12-31 续核451–452：第一册直接物138链接及Commons Original file 39先失败；三脱三疑同句检索命中[物138](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=138)后打开成功，零起136/137实图即物137/138、卷三印三七三八。138三脱、三疑、六役及总诀第四边界；第三脱恶/有变故、三疑常暂身、少侵/小病立至层别。馆藏153页、1925、秦慎安校勘、文明书局。
 
 2026-12-31 续核449–450：[第一册物134](https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=134)搜索返回提取片段可定位司空虎耳、奸门卧蚕及神色听言，PDF直接打开失败，不作本轮印面证。
@@ -2074,6 +2076,8 @@ NLC 15jh007760，[99042](https://upload.wikimedia.org/wikipedia/commons/4/47/NLC
 
 ## S-172｜神相水鏡集，文明书局下册
 
+2026-12-31 续核453：[43059物84印75](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86_%E7%AC%AC1%E5%8D%B7.pdf#page=84)实际零起83书影，“心鏡歌曰”四句对应秦校六役1/2/6/3；另[SSID-13003389物110](https://upload.wikimedia.org/wikipedia/commons/f/fc/SSID-13003389_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%95%9C%E9%9B%86%E5%85%A8%E7%BC%96_%E5%8D%B73.pdf#page=110)仅数字文字层、截图失败，不确认该本印字/刊年。四句与六句的先后源流仍待早刊，不认定独立传承数。
+
 NLC 13jh000627，[43059](https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-13jh000627-43059_神相水鏡集_第1卷.pdf)、[43060](https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_神相水鏡集_第2卷.pdf#page=61)，93、62 页。文件题第1、2卷，实际下册卷三、四起。第二件 61 页刊记 1925 年 12 月，未与上册作同一馆藏号处理。
 
 - 2026-12-29 · S-172 续核（133）。43060 [物理3](<https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86_%E7%AC%AC2%E5%8D%B7.pdf#page=3>)印一题卷四《永樂百問》，[8](<https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86_%E7%AC%AC2%E5%8D%B7.pdf#page=8>)至[9](<https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86_%E7%AC%AC2%E5%8D%B7.pdf#page=9>)印六至七有十八贵相中的五岳、五官、五露，[41](<https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86_%E7%AC%AC2%E5%8D%B7.pdf#page=41>)至[42](<https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC416-13jh000627-43060_%E7%A5%9E%E7%9B%B8%E6%B0%B4%E9%8F%A1%E9%9B%86_%E7%AC%AC2%E5%8D%B7.pdf#page=42>)印三九至四〇论五小、五极。实见原图，后段提取误读的「五露」不采。
@@ -2291,6 +2295,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 [数字正文](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdkybyfdhl)，同歌亲戚擡、雨中鷄。汇编与前书传承待证，不作独立效验样本。
 
 ## S-194｜《公笃相法》卷二、三数字见证组
+
+2026-12-31 续核453–454：[物67–74](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=67)零起66–73实际图；75零起74失败。69–72六役及陈氏补形色解释，67精艺之五、72红题第五章、73后续、74相骨。第五红题天/夭字形候读保留。S-001本轮未核。
 
 2026-12-31 续核451–452：[物66–69](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=66)零起65–68实际图。66三脱27，67三疑原24拟15，68声明与释义、猜校，69卷四另题及六役。S-001未取原件字节。
 
@@ -2801,6 +2807,8 @@ NLC511-034031612010066-54218 [第120页](<https://upload.wikimedia.org/wikipedia
 S-095[明本小序](<https://www.shidianguji.com/zh/book/NGJ89241199903149974518/chapter/1mk415hvk47qr>)数字太宗；[集成艺术典636卷](<https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第636卷>)神异赋序太祖；[宋史卷457陈摶传](<https://www.shidianguji.com/zh/book/LS0020/chapter/LS0020_1910>)、[长编卷25](<https://skqs.dazhishi.com/show_axyqxjwmdq.html>)数字文本记太宗时期984赐号。原刻未核，不以赐号吻合证明其他授业故事。详114。
 
 ## S-248｜五法与总诀的整篇和片段
+
+2026-12-31 续核453–454：[NA09052卷四](https://www.shidianguji.com/zh/book/NA09052/chapter/1m584rnfjlfd5)186、188、228–230数字文：六役缺漏异写、总诀第四/第五及先头次鼻位置；数字段落不能替代旧刻或与陈本章号机械对应。
 
 2026-12-31 续核451–452：[NA09052卷四](https://www.shidianguji.com/zh/book/NA09052/chapter/1m584rnfjlfd5)176–186数字正文，三脱第三条数字止善、注无有变故与秦校实图恶/有不同；三疑连排、数字千/于疑读。未核目标原叶，不据数字层定旧印异字。
 

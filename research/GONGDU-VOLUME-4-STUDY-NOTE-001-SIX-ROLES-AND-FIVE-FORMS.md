@@ -282,3 +282,5 @@
 - 将五形和五形变通整理为可复算的形式规则，保留其历史属性和待验证状态。
 
 > 2026-12-31 续核：[367](RESEARCH-NOTE-367-VOLUME-FOUR-FORM-COLOR-TWENTY-FIVE-RELATIONS-AND-WATER-WOOD.md)分开25形色项与卷十三形令色；[368](RESEARCH-NOTE-368-FIVE-LOCAL-CONTROLS-AND-UNRESOLVED-COMPONENT-MEASURES.md)核五个局部相克、耳目配属和半/四分、微量口径。原始计量方法仍缺，不由首轮现代形式化构想代替原文定义。
+
+> 2026-12-31 结构校记[454](RESEARCH-NOTE-454-DAMO-CHAPTER-NUMBERING-AND-SIX-ROLES-COMMENTARY-LAYERS.md)：公开排本物72六役末评后实际另红题达摩相法 第五章，73续此篇；74起相骨等短句。故首轮目录“六役69–73”只是粗略范围，六役本身在72中部结束。物75本轮截图失败，杂说起界待进一步原图核查。67“精艺之五”与72“第五章”不得混称。
