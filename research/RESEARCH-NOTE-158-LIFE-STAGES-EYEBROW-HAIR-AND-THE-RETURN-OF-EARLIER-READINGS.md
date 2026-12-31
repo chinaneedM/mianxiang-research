@@ -48,3 +48,5 @@
 陈氏篇末批评拘执。L22 的旧本已经列朝上，L23 要先分清是否两个条件，L24 陈氏反驳的女条又与三份旧书不合。至此可校正的，是把红字、旧本和批语视作两边原封不动对话的做法。哪种说法具有预测效验，三组均无独立资料。
 
 2026-12-29 续校　[查全篇页位与检索方法](RESEARCH-NOTE-156-LIUZHUANG-45-RED-GROUPS-THREE-EDITIONS-AND-COMMENTARY.md)。
+
+> 2026-12-31 续核[401](RESEARCH-NOTE-401-GCA-080-SPOTS-HAIR-AGE-AND-REGION-CONDITIONS.md)、[402](RESEARCH-NOTE-402-GCA-081-EAR-WHITENESS-OUYANG-XIU-AND-HISTORICAL-CONTEXT.md)：卷二35幼生斑点/老多毫毛及36耳白过面与形神相称是另一同位句；前案卷五眉毫、女老不落发、耳白唇色仍按原编号保留，不重复计为同一纠正。35文字层，36实际图；幅54旧注仅数字层。

@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[401 斑点毫毛年龄与部位](../research/RESEARCH-NOTE-401-GCA-080-SPOTS-HAIR-AGE-AND-REGION-CONDITIONS.md) · [402 耳白故事、官职及盛衰语境](../research/RESEARCH-NOTE-402-GCA-081-EAR-WHITENESS-OUYANG-XIU-AND-HISTORICAL-CONTEXT.md)。
+
 [399 青光句读与准头赤色](../research/RESEARCH-NOTE-399-GCA-076-077-QINGGUANG-JIJI-AND-NASAL-RED.md) · [400 小巧声形倍数与手足准库](../research/RESEARCH-NOTE-400-GCA-078-079-SMALL-FORM-VOICE-RATIO-AND-LIMB-SCOPE.md)。
 
 [398 眉肺络与两目雌雄](../research/RESEARCH-NOTE-398-GCA-074-075-BROW-LUNG-COLLATERAL-AND-EYE-ASYMMETRY.md)。
@@ -88,9 +90,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-399–400。新增GCA-076至079，S-150幅53与S-194物36/131/132/179/180/191直接图；汲汲/级级句读、酒后赤与十四色、圆融/圆隆声形倍数、手脚粗大/手足粗硬及准库分层。幅54仅未校配页，35截图失败；S-679辞典新源。接#550及共享索引#551成功。
+401–402。新增GCA-080/081，S-150幅53及S-194物36/81/82/298/299实际图；35与幅54仅文字层，截图/图入口失败。面多/幼生、耳有/老多、恐/必分查；耳白欧阳故事S-680–686数字文、实际官职与声名、神称及盛衰世范围分层。接#552成功。
 
-WP-002P继续：35幼生斑点、老多毫毛与GCA-033不同同位句，按旧注及陈批限定核；36耳白过面、神称于形及盛衰世，优先实际书影。GCA-076至079早刻、汲汲断句、准库合称及声形倍数口径待证；此前各未决照存，不改权重表、不重复眉二尾三纹案，不绘统一定位图或个人评分。
+WP-002P继续：核36末足生黑子、辅插长骨同位旧注及李光粥/李光弼、安禄山用典，先与既有痣相、边城骨及史传研究去重；继查36–37丹田出声与脑后横生。有新图优先，无图分层登记，不重复失败入口。GCA-080/081陈35、幅54图、引书及此格回指和时代指标待证；此前未决照存，不绘统一定位图或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
