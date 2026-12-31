@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+[455 第五章名物、骨肉异文](../research/RESEARCH-NOTE-455-GCA-171-172-DAMO-FIFTH-CHAPTER-REGION-AND-BONE-FLESH-VARIANTS.md) · [456 相行相坐与杂说篇界](../research/RESEARCH-NOTE-456-GCA-173-174-DAMO-MOVEMENT-SITTING-AND-ZASHUO-BOUNDARY.md)。
+
 [453 六役与心镜歌四句](../research/RESEARCH-NOTE-453-GCA-170-SIX-ROLES-HEART-MIRROR-SONG-AND-ANNOTATION-SCOPE.md) · [454 六役释语及篇章编号](../research/RESEARCH-NOTE-454-DAMO-CHAPTER-NUMBERING-AND-SIX-ROLES-COMMENTARY-LAYERS.md)。
 
 [451 三脱秦校原图及数字异写](../research/RESEARCH-NOTE-451-DAMO-THREE-TUO-QIN-PRIMARY-PAGE-AND-CONTEXT-VARIANTS.md) · [452 三疑原诀拟句及编辑声明](../research/RESEARCH-NOTE-452-DAMO-THREE-DOUBTS-CLAUSE-ORDER-AND-EXPLICIT-REVISION.md)。
@@ -142,9 +144,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-453–454。新增GCA-170（心镜歌跨书四句）；陈本67–74实图、75失败，秦校138检索入口恢复实图，S-172卷三84印75实见心镜歌四句24字对应秦六役1/2/6/3，SSID物110文字层无图。秦有主则虚也/无主则实也注语作用域未定，既有375异文只续证。70–72陈氏补形色释语；67精艺之五与72实际第五章另题纠正前期简称，六役72中部结束。6项索引。接#578成功。
+455–456。新增GCA-171至174；陈本72–74/76实图、75截图失败仅文字层；秦校139直链失败，141检索入口PDF文字层可得，139–141截图失败、142印42实图；NA09052 188–278数字。陵冢及印庭/印堂、堂舍/泪堂、先头/先额、紧/枯、相行/相形、相坐安久/强健与达摩后段/杂说篇界分存。接#579成功。
 
-WP-002P继续：陈本72下–74达摩第五章及相骨段，秦校138以后、NA09052 188–247对照，先与既有婚姻名物、耳眉、骨肉等文献案去重；优先篇界、先头/先额等原文异文及原文/注释，75图失败有新入口再核；随后杂说《论语》三层观察引句原义与陈氏转译。GCA-170四句先后来源、注语作用域、秦第五条疑字、S-001/S-650早印及原刊开放；不重复既有案例，不改权重表或个人评分。
+WP-002P继续：转杂说第一至第三（75–78），核《论语·为政》《述而》《孟子·离娄上》原文及古注、陈氏转译和形貌与实际行为不一致的论述；先与卷四初札、115及既有心相、神态、儒家引句研究去重。GCA-171–174陈本75、秦校139–141原页、早刊、实际底本与编辑责任未定；有新可靠入口再补。不循环失败路径、不改权重表或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
