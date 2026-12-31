@@ -1658,6 +1658,8 @@
 
 ## S-146｜中国国家图书馆《麻衣相法》秦慎安校勘本
 
+2026-12-31 续核441–442：[物75](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=75)、[77](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=77)零起74/76截图成功，75左栏薄纱、颧前、左颧骨出；77另题相形气色赋。76截图及替代960px缩图失败，馆藏著录115页、1925、秦慎安校、文明书局。
+
 2026-12-31 续核439–440：[二册物75](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=75)、[77](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=77)零起74/76实际图，76截图失败。75右首“至顴邊”，订正437–438摘要误归秦校额边；眼帶花、眼下凹時组、下頭尖及反伏吟同位；77尾另题。
 
 2026-12-31 续核437–438：[二册物74/75/77](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=74)零起73/74/76实际截图成功，卷五印十七、十八、二十；物76失败。74银匙歌另题及股毛无包、头痕瘢剥、郎君面；75眉毛至额边、禾仓及眼下凹时组；77篇尾邻题。090既有76原图记录保留，不冒称本轮重取。
@@ -1741,6 +1743,8 @@
 - 学术论文转印。图注标明 1585、清江书堂、内阁文库 305 函 290 号。仅使用可见的眉相一开，不作全书检查。与六卷本对照见札记 053。
 
 ## S-150｜《钦定古今图书集成》中华书局影印第 473 册
+
+2026-12-31 续核441–442：[幅61](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/61)、[幅62](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/62)图像25/24取得实际书影；未校配页121/112行与HY1392数字文对照，豹齿细字不据缩图强定；62接张行简人伦大统赋上。
 
 2026-12-31 续核439–440：[幅61](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/61)、[幅62](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/62)图像链接25/24实际取得1920书影，配页121/112行未校。额边、趫大等仅录文层，缩显细字不强定；S-201第3185册PDF入口失败。
 
@@ -2264,6 +2268,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 
 ## S-192｜《神相全编·银匙歌》数字读法
 
+2026-12-31 续核441–442：[HY1392金锁赋附银匙歌](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90wfkz8euc)提取行11–21，实际逐句数字层复算152句1064字位含2□；不认作秦校本的独立原图计数。
+
 [金鎖賦附银匙歌](https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90wfkz8euc)、[单篇入口](https://www.shidianguji.com/book/HY1392/chapter/1mb90wfkz8rhg)。同书入口，不作两本；亲戚檯／台、雨中鷄／鸡，图像待核。见 086。
 
 2026-12-30 续核　本次对读金锁赋五组，兼查[神主眼有七相](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90w4j332uh>)检视 7 以下达摩题署的具体范围。见 281–282。
@@ -2273,6 +2279,8 @@ Commons 文件的 JPEG 分页呈现，按原文件路径将 /commons/ 换成 /co
 [数字正文](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdkybyfdhl)，同歌亲戚擡、雨中鷄。汇编与前书传承待证，不作独立效验样本。
 
 ## S-194｜《公笃相法》卷二、三数字见证组
+
+2026-12-31 续核441–442：[物50/53](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=50)、[275/276](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=275)零起49/52/274/275实际图；51/52截图失败，1053–1122文字层计数84句588字位，53另题达摩。275薄纱染皂与尘点，276四方浮白；50四力保留不改。S-001未核。
 
 2026-12-31 续核439–440：[物50/53/133](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=50)零起49/52/132实际图，51/52截图失败，1077–1125文字层；50下至颧、眼代花、四力、下剧及局部省文，133两/三曲异组；53另题达摩。另一面相手相分类PDF入口失败，未核S-001。
 
