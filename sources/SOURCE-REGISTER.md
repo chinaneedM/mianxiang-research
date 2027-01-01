@@ -6525,3 +6525,8 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 识典古籍[卷上《论声》](https://www.shidianguji.com/book/NGJ89241199902182475178/chapter/1lozfc1bzd69s)、[目录／序](https://www.shidianguji.com/book/NGJ89241199902182475178/chapter/1lozfbxo42iw)。页面题署“[明]刘伯温编”，卷上题记“檇李亚泉吴缉校刻”；序署“林居洞隐居士”，末称“大宋乙丑仲秋望序”，并称搜集古今相法、编为上下二卷。二手书目线索著录明吴缉刻本、二卷二册（见[古籍书目记录](https://www.guoxuedashi.com/shumu/gj-190370h.html)），尚未取得国家图书馆原始目录或完整原刻扫描，故版本身份与纪年未定。
 
 卷上《论声》数字文本作“又声者分三主，可决成败。声出高者，初主强，中声薄者，中主强，后声微细者，晚年卑”，与S-158《太清神鉴》六卷本三主段共享骨架；异文有“初声高／声出高”“后声微／后声微细”，且五音分类与后续结果语句有多处不同。S-537作为《太清神鉴录》二卷独立文本见证登记，不与S-158、S-319六卷本合并。详见[827](../research/RESEARCH-NOTE-827-GCA-446-TAIQING-SHENJIANLU-THREE-MASTERS-WITNESS.md)。
+
+
+## S-538｜《太清神鉴录（太清神鉴）》清抄本目录线索
+
+国学大师／古籍书目记录[482914k](https://www.guoxuedashi.com/shumu/482914k.html)及[190371i](https://www.guoxuedashi.com/shumu/190371i.html)著录“□□辑”，清抄本，题《太清神鉴录（太清神鉴）》二卷，括注“大清神鉴，六卷”。当前只有二手目录线索，未取得馆藏单位、索书号或正文影像。与S-537明吴缉刻本分开登记；不得把S-538视为S-537的清抄本或把目录括注直接解释为卷数对应关系。见[828](../research/RESEARCH-NOTE-828-GCA-447-TAIQING-SHENJIANLU-SAME-TITLE-RECORDS.md)。
