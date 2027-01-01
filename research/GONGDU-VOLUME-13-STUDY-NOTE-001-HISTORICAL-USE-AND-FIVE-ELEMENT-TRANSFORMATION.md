@@ -120,6 +120,8 @@
 
 物301先释红、赤、紫、躁、绛。下文浮、沉、定三行都按红、紫、赤、躁、绛列足十五名。两处否定句原写无比色，试读为无此色。参[原字与读法](RESEARCH-NOTE-745-GCA-373-BI-CI-AND-FOUR-NEGATIVES.md)、[卷八与卷十三的八段对照](RESEARCH-NOTE-746-GCA-374-FIFTEEN-RED-TERMS-AND-THREE-GAPS.md)。能列出名称，并不能据此确定观察者能否一致辨认。
 
+物313「燥浮」的释语只写光感，未见远近两次观察。卷八腻色也有浮光。参[题首、句末与例词](GONGDU-V8-V13-EXAMPLE-ROWS-R1.md)。
+
 ### 5.3 十一项识相要点
 
 作者归纳：

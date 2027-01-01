@@ -1743,3 +1743,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [743 麻衣四引与纲要十项](RESEARCH-NOTE-743-GCA-371-MAYI-FOUR-AND-GONGDU-TEN.md)、[744 眼神七十四种的回指](RESEARCH-NOTE-744-GCA-372-EYE-COUNTS-AND-UNRESOLVED-LINKS.md)。GCA-371 十项中前四归名，秦校肉、《集成》皮肉与物34形分记。GCA-372 五数合七十四，卷六有三十四题，卷十一的五项及四境遇不能直接认定为上篇。E 无。
 
 > 2027-01-01 [745 无比色的四个否定句](RESEARCH-NOTE-745-GCA-373-BI-CI-AND-FOUR-NEGATIVES.md)、[746 十五色名与三处缺项](RESEARCH-NOTE-746-GCA-374-FIFTEEN-RED-TERMS-AND-THREE-GAPS.md)。GCA-373 订正182否定句、浮句起字，原读与拟读分验。GCA-374 四组八段，绛沉并见，S-187少三处，合并少两种。E 无。
+
+> 2027-01-01 附校　GCA-374 续核 [题首、句末与例词](GONGDU-V8-V13-EXAMPLE-ROWS-R1.md)。T 五份卷八录文的十条首尾，八同二异。L 释色语只收紧接色名者。C 题首亦、陈待版面。E 无。

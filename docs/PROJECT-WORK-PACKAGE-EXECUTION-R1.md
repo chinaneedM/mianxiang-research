@@ -38,6 +38,8 @@
 
 2027-01-01：[745 无比色的四个否定句](../research/RESEARCH-NOTE-745-GCA-373-BI-CI-AND-FOUR-NEGATIVES.md) · [746 十五色名与三处缺项](../research/RESEARCH-NOTE-746-GCA-374-FIFTEEN-RED-TERMS-AND-THREE-GAPS.md)。
 
+2027-01-01 附校　[题首、句末与例词](../research/GONGDU-V8-V13-EXAMPLE-ROWS-R1.md) · [两卷三处缺项图](../assets/research/gongdu-v8-v13-example-rows-r1.svg)。
+
 2027-01-01：[743 麻衣四引与纲要十项](../research/RESEARCH-NOTE-743-GCA-371-MAYI-FOUR-AND-GONGDU-TEN.md) · [744 眼神七十四种的回指](../research/RESEARCH-NOTE-744-GCA-372-EYE-COUNTS-AND-UNRESOLVED-LINKS.md)。
 
 2027-01-01：[741 七段用神的二十八项与三十句](../research/RESEARCH-NOTE-741-GCA-369-SEVEN-ERAS-AND-THIRTY-CLAUSES.md) · [742 乌珠清蚓与蚓盘](../research/RESEARCH-NOTE-742-GCA-370-QING-YIN-AND-EYE-RINGS.md)。
