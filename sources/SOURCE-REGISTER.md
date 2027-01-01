@@ -5530,6 +5530,18 @@ S-282 续核（580）：[物5](<https://commons.wikimedia.org/w/index.php?page=5
 
 S-206、206b 续核582：[物1](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=1>)、[物3](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=3>)、[物7](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=7>)、[物48](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=48>)，另件[物1](<https://commons.wikimedia.org/wiki/File:SSID-12987483_醫經精義_上、下.pdf>)、[物3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物4](<https://commons.wikimedia.org/w/index.php?page=4&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物5](<https://commons.wikimedia.org/w/index.php?page=5&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物7](<https://commons.wikimedia.org/w/index.php?page=7&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物48](<https://commons.wikimedia.org/w/index.php?page=48&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物117](<https://commons.wikimedia.org/w/index.php?page=117&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物118](<https://commons.wikimedia.org/w/index.php?page=118&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物120](<https://commons.wikimedia.org/w/index.php?page=120&title=File:SSID-12987483_醫經精義_上、下.pdf>)。两件题秦伯未、大達。署序年月分开登记。
 
+## S-808、808b｜《中西匯通醫經精義》SSID-12151914、12151915
+
+上 [物2](<https://commons.wikimedia.org/w/index.php?page=2&title=File:SSID-12151914_中西匯通醫經精義_上.pdf>)、[物3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:SSID-12151914_中西匯通醫經精義_上.pdf>)、[物4](<https://commons.wikimedia.org/w/index.php?page=4&title=File:SSID-12151914_中西匯通醫經精義_上.pdf>)、[物7](<https://commons.wikimedia.org/w/index.php?page=7&title=File:SSID-12151914_中西匯通醫經精義_上.pdf>)，下 [物2](<https://commons.wikimedia.org/w/index.php?page=2&title=File:SSID-12151915_中西匯通醫經精義_下.pdf>)、[物47](<https://commons.wikimedia.org/w/index.php?page=47&title=File:SSID-12151915_中西匯通醫經精義_下.pdf>)、[物49](<https://commons.wikimedia.org/w/index.php?page=49&title=File:SSID-12151915_中西匯通醫經精義_下.pdf>)、[物51](<https://commons.wikimedia.org/w/index.php?page=51&title=File:SSID-12151915_中西匯通醫經精義_下.pdf>)。示谕禀词及年款与 [联合目录](<https://catalog.digitalarchives.tw/item/00/7f/7a/8a.html>) 相参，未证原配及实印年。另续核 S-221 [物6](<https://commons.wikimedia.org/w/index.php?page=6&title=File:NLC416-18jh000777-104656_中西匯通醫經精義.pdf>)。见 584–585。
+
+## S-809、809b｜《中西匯通醫經精義》SSID-13351519、13351520
+
+卷上 [物3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:SSID-13351519_中西匯通醫經精義_卷上.pdf>)、[物5](<https://commons.wikimedia.org/w/index.php?page=5&title=File:SSID-13351519_中西匯通醫經精義_卷上.pdf>) 题渝城瀛洲书屋藏板、民国三年季冬月新刊，卷下 [物3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:SSID-13351520_中西匯通醫經精義_卷下.pdf>)、[物55](<https://commons.wikimedia.org/w/index.php?page=55&title=File:SSID-13351520_中西匯通醫經精義_卷下.pdf>)、[物57](<https://commons.wikimedia.org/w/index.php?page=57&title=File:SSID-13351520_中西匯通醫經精義_卷下.pdf>)、[物60](<https://commons.wikimedia.org/w/index.php?page=60&title=File:SSID-13351520_中西匯通醫經精義_卷下.pdf>)、[物62](<https://commons.wikimedia.org/w/index.php?page=62&title=File:SSID-13351520_中西匯通醫經精義_卷下.pdf>) 分件记录。见 584–585。
+
+## S-810｜方与方舟的训诂对照
+
+[说文方部](<https://zh.wikisource.org/zh-hant/說文解字/08>)、[异体字字典 A01759](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=19320&la=0>)、[尔雅释水](<https://zh.wikisource.org/zh-hant/尔雅>)。仅核训义，未用作医经部位证据。S-805 续核 [推拿抉微](<https://zh.wikisource.org/zh-hant/推拿抉微>) 涂氏驳唐段。见 585。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
