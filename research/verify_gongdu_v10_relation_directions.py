@@ -33,7 +33,7 @@ def relation(a: str, b: str) -> str:
 
 def verify() -> None:
     rows = load()
-    assert len(rows) == 16
+    assert len(rows) == 18
     for row in rows:
         c, b = row["颜色行"], row["部位行"]
         t = SEASONS[row["季名"]]
