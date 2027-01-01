@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 600" width="1140" height="600" role="img" aria-labelledby="title desc">
+<title id="title">年寿在鼻梁何处，谁将胆写在两侧</title>
+<desc id="desc">三栏分列《灵枢》、唐宗海和陈公笃。经文只说肝左，唐注扩为左右，陈氏以胆配中段。各栏自上而下阅读，没有人体比例。</desc>
+<rect width="1140" height="600" fill="#fbf8ef"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#192d38">
+<text x="48" y="60" font-size="33" font-weight="700">年寿与胆的位置</text>
+<text x="1092" y="59" font-size="18" text-anchor="end">卷十　｜　同栏上下读，框的位置不代表人体坐标</text>
+<path d="M48 88H1092 M48 492H1092" stroke="#6f8481" stroke-width="2"/>
+<g transform="translate(48,0)">
+<text x="0" y="137" font-size="26" font-weight="700">《灵枢》五色</text>
+<rect x="0" y="164" width="332" height="68" rx="5" fill="#eaedeb"/>
+<text x="166" y="207" font-size="23" text-anchor="middle">下极　心</text>
+<rect x="0" y="248" width="332" height="68" rx="5" fill="#d9e9e6"/>
+<text x="166" y="291" font-size="23" text-anchor="middle">直下　肝</text>
+<rect x="0" y="332" width="332" height="68" rx="5" fill="#f2dfd0"/>
+<text x="166" y="375" font-size="23" text-anchor="middle">肝左　胆</text>
+<text x="0" y="446" fill="#50646c" font-size="18">S-208　物 89</text>
+</g>
+<g transform="translate(404,0)">
+<text x="0" y="137" font-size="26" font-weight="700">唐宗海注</text>
+<rect x="0" y="164" width="332" height="68" rx="5" fill="#eaedeb"/>
+<text x="166" y="207" font-size="23" text-anchor="middle">下极即山根</text>
+<rect x="0" y="248" width="332" height="68" rx="5" fill="#d9e9e6"/>
+<text x="166" y="291" font-size="23" text-anchor="middle">年寿即鼻梁，配肝</text>
+<rect x="0" y="332" width="332" height="68" rx="5" fill="#f2dfd0"/>
+<text x="166" y="375" font-size="23" text-anchor="middle">鼻梁左右应胆</text>
+<text x="0" y="446" fill="#50646c" font-size="18">S-282　物 82</text>
+</g>
+<g transform="translate(760,0)">
+<text x="0" y="137" font-size="26" font-weight="700">陈公笃自说</text>
+<rect x="0" y="164" width="332" height="68" rx="5" fill="#eaedeb"/>
+<text x="166" y="207" font-size="23" text-anchor="middle">两目及上下配肝</text>
+<rect x="0" y="248" width="332" height="68" rx="5" fill="#d9e9e6"/>
+<text x="166" y="291" font-size="23" text-anchor="middle">鼻梁中段为年寿</text>
+<rect x="0" y="332" width="332" height="68" rx="5" fill="#f2dfd0"/>
+<text x="166" y="375" font-size="23" text-anchor="middle">中段与胆相通</text>
+<text x="0" y="446" fill="#50646c" font-size="18">S-194　物 225、233</text>
+</g>
+<text x="48" y="533" font-size="21" fill="#894221">“泪堂下勾陈之侧”出自陈氏反问，唐注用的是鼻梁左右。</text>
+<text x="48" y="573" font-size="19">经文没有明说左右皆胆。陈氏的“皆在两侧”承上文肝肺，所指仍宜存疑。只示历史用语。</text>
+</g>
+</svg>

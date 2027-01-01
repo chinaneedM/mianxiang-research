@@ -5514,6 +5514,12 @@ S-150 第473册[幅10](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,
 
 [识典 HY1392 卷五](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90wbsiyucr>)304行。续S-146 [秦校卷四印四四](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=45>)实图，接S-194物38、243–244与263。未以相近的赋句代替“三天”署引。
 
+## S-805｜《推拿抉微》望形察色与唐注分层
+
+[维基文库通行文字](<https://zh.wikisource.org/zh-hant/推拿抉微>)，望形察色直下至方上诸条。经云、唐容川曰、涂蔚生曰分别记。转引层，未核初刊。见581。
+
+S-282 续核（580）：[物5](<https://commons.wikimedia.org/w/index.php?page=5&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物28](<https://commons.wikimedia.org/w/index.php?page=28&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物29](<https://commons.wikimedia.org/w/index.php?page=29&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物80](<https://commons.wikimedia.org/w/index.php?page=80&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物81](<https://commons.wikimedia.org/w/index.php?page=81&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物82](<https://commons.wikimedia.org/w/index.php?page=82&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物83](<https://commons.wikimedia.org/w/index.php?page=83&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)。两面重出，胆字据影订提取。卷上十一在相邻位置未见。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
