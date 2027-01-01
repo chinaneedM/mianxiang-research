@@ -19,3 +19,25 @@ for r in rows:
         assert r[f"jicheng_{col}"] == r[f"zhou_{col}"]
 assert sum(r[f"jicheng_{c}"] == r[f"zhou_{c}"] for r in rows for c in ("base", "paired", "avoided")) == 15
 print("Five historical triples, 15 matching terms, distinct evidence layers verified.")
+
+# Check separate manual collations against the previous digital transcription.
+# Two scans of a shared layout do not establish two independent traditions.
+with p.with_name("ZHOU-FORM-COLOR-VOICE-PLATES-R1.csv").open(encoding="utf-8", newline="") as f:
+    plates = list(csv.DictReader(f))
+sources = {"S-655": "12151392", "S-655b": "12498961"}
+voices = dict(zip("水火木金土", ("圆急又飘扬", "焦烈", "高畅", "和润", "深厚如发瓮中")))
+lookup = {row["form"]: row for row in rows}
+assert len(plates) == 2 * len(rows)
+assert {(r["source"], r["form"]) for r in plates} == {
+    (s, form) for s in sources for form in cycle
+}
+for r in plates:
+    form = r["form"]
+    assert r["ssid"] == sources[r["source"]]
+    assert r["page"] == ("35" if form == "水" else "36")
+    for field in ("base", "paired", "avoided"):
+        assert r[field] == lookup[form]["zhou_" + field]
+    assert r["voice_form"] == form and r["voice_words"] == voices[form]
+    assert r["web_voice_form"] == ("水" if form == "木" else form)
+    assert (r["closing"], r["web_closing"]) == ("右", "上")
+print("Two scans: 15 color terms each. Wood voice and closing markers kept separate from web text.")

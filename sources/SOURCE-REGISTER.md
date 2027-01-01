@@ -5566,6 +5566,16 @@ SSID-12151393 [物8](<https://commons.wikimedia.org/w/index.php?page=8&title=Fil
 
 [四库本灵枢经卷一](<https://zh.wikisource.org/zh-hant/靈樞經_(四庫全書本)/卷01>)、[灵枢集注本输](<https://www.shidianguji.com/zh/mid-page/7662122951287275571>) 电子对校。仅证方下有文。589。
 
+## S-655、655b 续｜周学海上卷原页
+
+SSID-12151392 [物3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:SSID-12151392_形色外診簡摩_卷上.pdf>)、[物5](<https://commons.wikimedia.org/w/index.php?page=5&title=File:SSID-12151392_形色外診簡摩_卷上.pdf>)、[物6](<https://commons.wikimedia.org/w/index.php?page=6&title=File:SSID-12151392_形色外診簡摩_卷上.pdf>)、[物35](<https://commons.wikimedia.org/w/index.php?page=35&title=File:SSID-12151392_形色外診簡摩_卷上.pdf>)、[物36](<https://commons.wikimedia.org/w/index.php?page=36&title=File:SSID-12151392_形色外診簡摩_卷上.pdf>)、[物37](<https://commons.wikimedia.org/w/index.php?page=37&title=File:SSID-12151392_形色外診簡摩_卷上.pdf>)，SSID-12498961 [物4](<https://commons.wikimedia.org/w/index.php?page=4&title=File:SSID-12498961_形色外診簡摩_上.pdf>)、[物5](<https://commons.wikimedia.org/w/index.php?page=5&title=File:SSID-12498961_形色外診簡摩_上.pdf>)、[物35](<https://commons.wikimedia.org/w/index.php?page=35&title=File:SSID-12498961_形色外診簡摩_上.pdf>)、[物36](<https://commons.wikimedia.org/w/index.php?page=36&title=File:SSID-12498961_形色外診簡摩_上.pdf>)。[电子本](<https://jicheng.tw/tcm/book/形色外診簡摩/index.html>) 声名、收束差异见590。
+
+## S-818｜公笃命门第十八平行录文
+
+[劝学](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf21.html>)、[繁体第十卷](<https://nangwol.com/post/2891>)、[诚易堂](<https://blog.sina.com.cn/s/blog_5bc171940101enmg.html>)、[易德轩](<https://xm.yi958.com/gsqm/9315>)、[法海经藏](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)。保留运、诊与二不的交叉差异。非独立初刊。591。
+
+S-150 续核 [473册第17幅](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/17>)、[卷632](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第632卷>)，与 [三清本](<https://sanqing.com.tw/en/鬼谷子相法全書/>)、[网络录文](<https://libokang.com/zh-hant/classics/mianxiang/the-complete-compilation-of-divine-physiognomy/>) 对照。592。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
