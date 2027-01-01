@@ -33,3 +33,5 @@ T 秦校本能支持陈氏题名下确有此句，补遗另列十五项。H 所�
 > 2027-01-01　[719 两表关系语与法令两腮](RESEARCH-NOTE-719-GCA-347-TWO-FACE-TABLES-AND-COMBINED-CLAUSE.md)、[720 船行两处必要考查](RESEARCH-NOTE-720-GCA-348-BOAT-TRAVEL-WATER-AND-SECONDARY-RELATIONS.md)。第四五法27项关系语对读。物193先腮后法令，与286合句、287拆句互证。人中承浆相邻两条均言船行，水行各处另读。
 
 > 2027-01-01　[743 麻衣四引与纲要十项](RESEARCH-NOTE-743-GCA-371-MAYI-FOUR-AND-GONGDU-TEN.md)、[744 眼神七十四种的回指](RESEARCH-NOTE-744-GCA-372-EYE-COUNTS-AND-UNRESOLVED-LINKS.md)。十项中四处归名麻衣，秦校第四项为肉。卷六三十四题连续，卷十三三十一种与七十四相扣，卷十一二十格待证。
+
+> 2027-01-01　[747 十一则的条件与结语](RESEARCH-NOTE-747-GCA-375-ELEVEN-CLOSINGS-AND-SIX-REVERSALS.md)、[748 九条部位与十五问](RESEARCH-NOTE-748-GCA-376-NINE-CLAUSES-AND-FIFTEEN-QUESTIONS.md)。十一则中七处认定确实，第十则认定在结论处。第四则与补遗一逐字倒排，部位和事项全同者只人中与子女。

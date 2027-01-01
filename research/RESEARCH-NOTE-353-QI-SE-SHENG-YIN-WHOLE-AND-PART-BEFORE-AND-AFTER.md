@@ -35,3 +35,5 @@
 复核见[脚本](verify_tiandao_priorities.py)开头四行输出，续见[354](RESEARCH-NOTE-354-TIANDAO-FIVE-PERIODS-AND-TWO-WEIGHT-SCHEMES.md)。日数及先后天归属只记录原说，不作生理机制或效验解释。
 
 > 2027-01-01　[707 五句与十五项](RESEARCH-NOTE-707-GCA-335-MAYI-FIVE-CLAUSES-AND-GONGDU-FIFTEEN.md)、[708 五例回查](RESEARCH-NOTE-708-GCA-336-FIVE-CONTROLLING-TONES-AND-TEN-CLOSINGS.md)。物302音克形五例，按相同音行及形对回十段皆减，按题名只有三例同名。声音合用与形音相合分读。
+
+> 2027-01-01　[747 十一则的条件与结语](RESEARCH-NOTE-747-GCA-375-ELEVEN-CLOSINGS-AND-SIX-REVERSALS.md)、[748 九条部位与十五问](RESEARCH-NOTE-748-GCA-376-NINE-CLAUSES-AND-FIFTEEN-QUESTIONS.md)。十一则中七处认定确实，第十则认定在结论处。第四则与补遗一逐字倒排，部位和事项全同者只人中与子女。

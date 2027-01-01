@@ -122,20 +122,12 @@
 
 物313「燥浮」的释语只写光感，未见远近两次观察。卷八腻色也有浮光。参[题首、句末与例词](GONGDU-V8-V13-EXAMPLE-ROWS-R1.md)。
 
-### 5.3 十一项识相要点
+### 5.3 十一则的先后及条件
 
-作者归纳：
-1. 目神分类；
-2. 红色辨别；
-3. 五形分类；
-4. 部位界限；
-5. 目神的重要性；
-6. 气色吉凶；
-7. 声音结果；
-8. 精神蕴藏；
-9. 加减乘除；
-10. 生克反推；
-11. 厄年用途。
+第一、二分别讲目神、红色。第三至八依次讲形格、部位、目神、气色、声音、精神。末三讲加减、生克反推、厄年。前两条以“十分成绩”收，后九条都说“自无错误”，第十条的“认定”却在结论处。篇末另列五种用途。
+
+- [十一则逐句表](GONGDU-V13-CLOSINGS-R1.csv)及[第十条的六处反字](RESEARCH-NOTE-747-GCA-375-ELEVEN-CLOSINGS-AND-SIX-REVERSALS.md)。没有给出选择反例的统一条件。
+- [部位与事项两段对读](RESEARCH-NOTE-748-GCA-376-NINE-CLAUSES-AND-FIFTEEN-QUESTIONS.md)。第四条九例与《补遗第一》十五问逐字倒排，只有人中、子女两列都相同。奸门和鱼尾同论妻妾，仍要保留各句的部位和纹路之别。
 
 ### 5.4 研究价值与风险
 
@@ -338,3 +330,5 @@
 > 2027-01-01　[743 麻衣四引与纲要十项](RESEARCH-NOTE-743-GCA-371-MAYI-FOUR-AND-GONGDU-TEN.md)、[744 眼神七十四种的回指](RESEARCH-NOTE-744-GCA-372-EYE-COUNTS-AND-UNRESOLVED-LINKS.md)。十项中四处归名麻衣，秦校第四项为肉。卷六三十四题连续，卷十三三十一种与七十四相扣，卷十一二十格待证。
 
 > 2027-01-01　[745 无比色的四个否定句](RESEARCH-NOTE-745-GCA-373-BI-CI-AND-FOUR-NEGATIVES.md)、[746 十五色名与三处缺项](RESEARCH-NOTE-746-GCA-374-FIFTEEN-RED-TERMS-AND-THREE-GAPS.md)。物180、181、301四处无比色，S-187作无此色。订正182引文、原序表及图。卷八绛沉与浮露并存，S-187两卷均少紫沉。
+
+> 2027-01-01　[747 十一则的条件与结语](RESEARCH-NOTE-747-GCA-375-ELEVEN-CLOSINGS-AND-SIX-REVERSALS.md)、[748 九条部位与十五问](RESEARCH-NOTE-748-GCA-376-NINE-CLAUSES-AND-FIFTEEN-QUESTIONS.md)。十一则中七处认定确实，第十则认定在结论处。第四则与补遗一逐字倒排，部位和事项全同者只人中与子女。

@@ -37,3 +37,5 @@ S-194 物理页[301](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%
 T 五色释词、例词与缺项分开。H 传本依赖待核。L 形容语不可直接代远近结果。C 待绛沉例示、三处缺项所据书影。E 无。
 
 > 2027-01-01 附校　[题首、句末与例词](GONGDU-V8-V13-EXAMPLE-ROWS-R1.md)。卷八新增 S-186。另检五份录文的十处题首与句末，四份《补遗第五》的六条用词，图示两卷缺项位置。
+
+> 2027-01-01　[747 十一则的条件与结语](RESEARCH-NOTE-747-GCA-375-ELEVEN-CLOSINGS-AND-SIX-REVERSALS.md)、[748 九条部位与十五问](RESEARCH-NOTE-748-GCA-376-NINE-CLAUSES-AND-FIFTEEN-QUESTIONS.md)。十一则中七处认定确实，第十则认定在结论处。第四则与补遗一逐字倒排，部位和事项全同者只人中与子女。
