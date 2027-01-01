@@ -5592,6 +5592,16 @@ Harvard drs 428497820 [物31](<https://commons.wikimedia.org/w/index.php?page=31
 
 [难经正义卷三](<https://zh.wikisource.org/zh/難經正義/卷三_論臟腑>)、[三十六难](<https://www.shidianguji.com/zh/mid-page/7721128465567940634>)。两电子入口只核引文边界。595。
 
+## S-822、822b｜《经穴彙解》卷三腹部名表
+
+WUL-ya09 00491 早稻田 [物22](<https://commons.wikimedia.org/w/index.php?page=22&title=File:WUL-ya09_00491_経穴彙解_3.pdf>)、[物23](<https://commons.wikimedia.org/w/index.php?page=23&title=File:WUL-ya09_00491_経穴彙解_3.pdf>)，NAJDA-195-0106 [物22](<https://commons.wikimedia.org/w/index.php?page=22&title=File:NAJDA-195-0106_経穴彙解3.pdf>)、[物23](<https://commons.wikimedia.org/w/index.php?page=23&title=File:NAJDA-195-0106_経穴彙解3.pdf>)、[物24](<https://commons.wikimedia.org/w/index.php?page=24&title=File:NAJDA-195-0106_経穴彙解3.pdf>)。核阴交、气海、石门、关元名下小字、按语和次叶承接。596–597。
+
+## S-823｜四条别名和引据
+
+[普济本事方](<https://jicheng.tw/tcm/book/普濟本事方/index.html>)、[针灸甲乙经卷三](<https://www.shidianguji.com/zh/book/NGJ89241199902053787577/chapter/1ln2az3t3rvoo>)、[癸辛杂识前集](<https://zh.wikisource.org/zh-hant/癸辛雜識_(四庫全書本)/前集>)、[经穴纂要](<https://jicheng.tw/tcm/book/經穴纂要/index.html>)。另续 S-782 [四库本卷一](<https://zh.wikisource.org/zh-hant/鍼灸資生經_(四庫全書本)/卷1>)、[另一录文](<https://zh.wikisource.org/zh-hant/針灸資生經>) 与 [普济方卷415](<https://zh.wikisource.org/wiki/普濟方_(四庫全書本)/卷415>)。电子文本比对，二、三寸分存。596。
+
+S-099 续看 [物32](<https://commons.wikimedia.org/w/index.php?page=32&title=File:NLC416-13jh001662-59167_神相全編.pdf>)、[物33](<https://commons.wikimedia.org/w/index.php?page=33&title=File:NLC416-13jh001662-59167_神相全編.pdf>)、[物34](<https://commons.wikimedia.org/w/index.php?page=34&title=File:NLC416-13jh001662-59167_神相全編.pdf>)，对照 [论声音电子录文](<https://www.arteducation.com.tw/guwen/bookv_46653FD803893E4FA7086FB6634935C8.html>)。597。 S-160 续核第一册 [物37](<https://commons.wikimedia.org/w/index.php?page=37&title=File:Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf>)、[物38](<https://commons.wikimedia.org/w/index.php?page=38&title=File:Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf>)，明刊小注位置一致，字迹详597。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
