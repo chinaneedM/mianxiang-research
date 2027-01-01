@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="690" viewBox="0 0 1120 690" role="img" aria-labelledby="title desc">
+<title id="title">同一羽喻，两种光泽</title>
+<desc id="desc">卷十物理页240把乌鸦之翎羽列在明润下，把地灰之浸湿列在惨滞下。卷十一物理页256把两者与钱纸焚灰并列在黑黯不润、滞而无光之下。图中连线只表示语句归属。</desc>
+<rect width="1120" height="690" fill="#fcfaf5"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#172e3a">
+<text x="56" y="52" font-size="18" fill="#8d482f" letter-spacing="3">公笃相法　／　卷十与卷十一对读</text>
+<text x="54" y="111" font-size="39" font-family="Noto Serif CJK SC, SimSun, serif" font-weight="bold">同一羽喻，两种光泽</text>
+<text x="56" y="153" font-size="20">横读看同一物象归在哪一句。竖读看每页把几个譬喻放在一起。</text>
+<path d="M56 181H1064 M56 563H1064" stroke="#b9b2a6" stroke-width="1.6"/>
+<g text-anchor="middle">
+<g font-size="21" font-weight="bold">
+<text x="217" y="226">卷十　物理页 240</text>
+<text x="560" y="226">喻体</text>
+<text x="905" y="226">卷十一　物理页 256</text>
+</g>
+<g fill="none" stroke-width="2.8">
+<path d="M360 296H439 M681 296H716Q744 296 744 324V394 M681 394H764 M681 492H716Q744 492 744 464V394" stroke="#9c674d"/>
+<path d="M360 492H439" stroke="#57767a"/>
+</g>
+<rect x="74" y="257" width="286" height="78" rx="6" fill="#e6efeb"/>
+<rect x="74" y="453" width="286" height="78" rx="6" fill="#e6efeb"/>
+<rect x="764" y="310" width="282" height="168" rx="6" fill="#f4e6d9"/>
+<g fill="white" stroke="#b5b6ae" stroke-width="1.5">
+<rect x="439" y="263" width="242" height="66" rx="33"/>
+<rect x="439" y="361" width="242" height="66" rx="33"/>
+<rect x="439" y="459" width="242" height="66" rx="33"/>
+</g>
+<g font-size="23" font-weight="bold">
+<text x="217" y="305">黑而明润</text>
+<text x="217" y="501">黑而惨滞</text>
+<text x="905" y="382">黑黯不润</text>
+<text x="905" y="425">滞而无光</text>
+</g>
+<g font-size="22">
+<text x="560" y="304">乌鸦之翎羽</text>
+<text x="560" y="402">钱纸焚化之灰</text>
+<text x="560" y="500">浸湿的地灰</text>
+</g>
+<text x="217" y="401" font-size="18" fill="#566369">本页黑色段未举钱纸</text>
+</g>
+<text x="56" y="609" font-size="20" font-weight="bold">羽喻的修饰语相反。湿灰在两页都落在失润一边。</text>
+<text x="56" y="648" font-size="17" fill="#51636a">物 240「地灰之浸湿」，物 256「浸湿之地灰」。图内底色仅区分段落，不代表原物色样。</text>
+</g>
+</svg>

@@ -50,7 +50,7 @@
 3. 枯色
 4. 惨色
 5. 腻色
-6. 白色（原文“自色”等 OCR 疑字需校勘）
+6. 自色（物256第24行原题，校读白色。见[655](RESEARCH-NOTE-655-GCA-283-SIX-COLOURS-TWO-COUNTS.md)）
 
 作者进一步按四时轻重调整，例如某色在对应季节可能减等，但仍认为具有危险意义。
 
@@ -210,3 +210,5 @@
 > 2027-01-01　[551 宝仓的两处第八条](RESEARCH-NOTE-551-GCA-212-BAOCANG-WEIFEI-AND-WEIFU.md)。255、264所系原字两存，不当作同一行的版本异文。
 
 > 2027-01-01　[552 分节页码与分题](RESEARCH-NOTE-552-GCA-213-V11-TWO-SETS-OF-TWELVE.md) · [553 关系对读](RESEARCH-NOTE-553-GCA-213-RELATION-PAIRS-AND-READING-TRIALS.md)。254–255 与262–265 两组十二项分录，后者跨页三条。两节同名处仍可能换范围、换所系或增减关系。
+
+> 2027-01-01　[655 自色及两个二时](RESEARCH-NOTE-655-GCA-283-SIX-COLOURS-TWO-COUNTS.md)、[656 乌羽与湿灰对读图](RESEARCH-NOTE-656-GCA-284-CROW-FEATHERS-AND-WET-ASH.md)。原页复核原题自色。两处二时分读，物240与256乌羽有修饰语冲突。
