@@ -1011,3 +1011,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 按D8原文解析行5788、5789–5790，新增夏令青气与秋令青气两条：夏令木气生火，记C生T，原文“木气受泄，主不大害”；秋令金克木，记T克C，原文“木气受克，虽有疾厄而不至危险”。不得把夏令“受泄”误写成“受克”。
 - [GONGDU-V10-THREE-NODE-DIRECTED-RELATIONS-R1.csv](../research/GONGDU-V10-THREE-NODE-DIRECTED-RELATIONS-R1.csv)与[verify_gongdu_v10_directed_relations.py](../research/verify_gongdu_v10_directed_relations.py)已更新；卷十有向关系总量由16项改为18项：D8 6、D9 8、C22 4。
 - 独立结构复核：18项均按木火土金水循环重算，C—B、C—T方向标签无误；D9黑惨四季组与D8夏秋新增分支均通过。
+
+
+### GCA-414｜卷十有向关系组合与结果词的充分性审计
+
+- 新增 [793](../research/RESEARCH-NOTE-793-GCA-414-VOLUME10-DIRECTED-RELATIONS-INSUFFICIENT-OUTCOME.md)。对照D8、D9、C22发现，同一C—B／C—T有向关系组合仍可能出现不同结果：例如C克B、色受时令生，D8冬青主死，而D9夏黄与C22夏黄分别作无危险／虽病不危；D9黑水春令C生T危险，秋令T生C可救。
+- 结论：有向关系是必要字段但非充分模型；颜色形态修饰、部位语境、条目类型和原文结果词必须独立保存。D8黑色春令结局词列为待复核，不用于规则归纳。
+- 下一动作：继续逐条复核D8黑色春令及颜色修饰原句；若无统一公式明文，冻结逐条条件规则，不拟合单一三节点公式。
