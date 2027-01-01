@@ -6426,3 +6426,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 卷八第五章S-194物理页190–191一致，解析行号存在早期4485–4508与GCA-413所记4662–4685两套冲突。未取得两套解析版本的原始输出，故不裁定谁错；矩阵及五形两读表已显式标记，物理页为主锚。
 - 见[805](../research/RESEARCH-NOTE-805-GCA-428-VOLUME8-LINE-ANCHOR-CONFLICT.md)。
+
+
+### 2027-01-01 续核｜GCA-428／429页行锚
+
+- 卷八物理页190–191为主锚，解析行4485–4508与4662–4685冲突保留；卷十D8/D9/C22行锚5783–5801、5633–5640与物理页244–245、236–237对应；卷十二十类6574–6673连续；卷十三25条7766–8033连续。
+- 新增verify_gongdu_cross_volume_source_anchors.py；详见[805](RESEARCH-NOTE-805-GCA-428-VOLUME8-LINE-ANCHOR-CONFLICT.md)、[806](RESEARCH-NOTE-806-GCA-429-CROSS-VOLUME-SOURCE-ANCHOR-REVIEW.md)。
