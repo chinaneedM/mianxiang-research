@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="844" viewBox="0 0 1320 844" role="img" aria-labelledby="t d">
+<title id="t">《测量活法详解》第二与第三的同文分布</title>
+<desc id="d">《详解第二》的十二品加两段不列品，按行对照《详解第三》的十二条。四字及以上同文三十三格，含评语十三格。第二的三十分一行对应第三的第五、六、七条。</desc>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1320" height="844" rx="0" fill="#f9f8f3" />
+<text x="38" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#0b726c" >公笃相法   /   卷十二      ·      详解第二与第三</text>
+<text x="36" y="95" text-anchor="start" font-size="37" font-weight="700" fill="#142f38" >同一句评语，落在第几条？</text>
+<rect x="666" y="69" width="26" height="22" rx="5" fill="#0b726c" />
+<text x="705" y="87" text-anchor="start" font-size="18" font-weight="600" fill="#142f38" >含相同评语  13 格</text>
+<circle cx="922" cy="80" r="6" fill="#869ca7"/>
+<text x="942" y="87" text-anchor="start" font-size="17" font-weight="500" fill="#465e69" >只有数词、算法用语或残句  20 格</text>
+<rect x="36" y="124" width="860" height="54" rx="5" fill="#142f38" />
+<text x="52" y="158" text-anchor="start" font-size="18" font-weight="600" fill="#ffffff" >详解第二</text>
+<text x="196" y="158" text-anchor="start" font-size="17" font-weight="400" fill="#ffffff" >原分数词</text>
+<text x="341" y="147" text-anchor="start" font-size="14" font-weight="400" fill="#d6ede9" >详解第三  /  条次</text>
+<text x="351" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >1</text>
+<text x="398" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >2</text>
+<text x="445" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >3</text>
+<text x="492" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >4</text>
+<text x="539" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >5</text>
+<text x="586" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >6</text>
+<text x="633" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >7</text>
+<text x="680" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >8</text>
+<text x="727" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >9</text>
+<text x="774" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >10</text>
+<text x="821" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >11</text>
+<text x="868" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="white" >12</text>
+<rect x="36" y="183" width="860" height="38" rx="0" fill="#f0ede6" />
+<text x="52" y="208" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-1">特等上上品</text>
+<text x="196" y="208" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-1">得一百分</text>
+<rect x="337" y="190" width="28" height="24" rx="5" fill="#0b726c" id="cell-1-1"/>
+<rect x="516" y="183" width="46" height="38" rx="0" fill="#f7e5db" />
+<rect x="36" y="222" width="860" height="38" rx="0" fill="#f0ede6" />
+<text x="52" y="247" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-2">特等上中品</text>
+<text x="196" y="247" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-2">得九十分</text>
+<rect x="516" y="222" width="46" height="38" rx="0" fill="#f7e5db" />
+<rect x="36" y="261" width="860" height="38" rx="0" fill="#f0ede6" />
+<text x="52" y="286" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-3">特等上下品</text>
+<text x="196" y="286" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-3">得八十分</text>
+<rect x="384" y="268" width="28" height="24" rx="5" fill="#0b726c" id="cell-3-2"/>
+<circle id="cell-3-3" cx="445" cy="280" r="6" fill="#869ca7"/>
+<rect x="516" y="261" width="46" height="38" rx="0" fill="#f7e5db" />
+<rect x="36" y="300" width="860" height="38" rx="0" fill="#fff" />
+<rect x="36" y="299" width="860" height="1" rx="0" fill="#a5b2af" />
+<text x="52" y="325" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-4">上等上上品</text>
+<text x="196" y="325" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-4">得七十分</text>
+<rect x="431" y="307" width="28" height="24" rx="5" fill="#0b726c" id="cell-4-3"/>
+<circle id="cell-4-4" cx="492" cy="319" r="6" fill="#869ca7"/>
+<rect x="516" y="300" width="46" height="38" rx="0" fill="#f7e5db" />
+<rect x="36" y="339" width="860" height="38" rx="0" fill="#fff" />
+<text x="52" y="364" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-5">上等上中品</text>
+<text x="196" y="364" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-5">得六十分</text>
+<rect x="478" y="346" width="28" height="24" rx="5" fill="#0b726c" id="cell-5-4"/>
+<rect x="516" y="339" width="46" height="38" rx="0" fill="#f7e5db" />
+<circle id="cell-5-5" cx="539" cy="358" r="6" fill="#869ca7"/>
+<rect x="36" y="378" width="860" height="38" rx="0" fill="#fff" />
+<text x="52" y="403" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-6">上等上下品</text>
+<text x="196" y="403" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-6">得五十分</text>
+<rect x="516" y="378" width="46" height="38" rx="0" fill="#f7e5db" />
+<rect x="525" y="385" width="28" height="24" rx="5" fill="#0b726c" id="cell-6-5"/>
+<rect x="36" y="417" width="860" height="38" rx="0" fill="#f0ede6" />
+<rect x="36" y="416" width="860" height="1" rx="0" fill="#a5b2af" />
+<text x="52" y="442" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-7">中等上上品</text>
+<text x="196" y="442" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-7">得四十分</text>
+<rect x="516" y="417" width="46" height="38" rx="0" fill="#f7e5db" />
+<rect x="525" y="424" width="28" height="24" rx="5" fill="#0b726c" id="cell-7-5"/>
+<rect x="572" y="424" width="28" height="24" rx="5" fill="#0b726c" id="cell-7-6"/>
+<circle id="cell-7-7" cx="633" cy="436" r="6" fill="#869ca7"/>
+<circle id="cell-7-8" cx="680" cy="436" r="6" fill="#869ca7"/>
+<rect x="36" y="456" width="860" height="38" rx="0" fill="#e6f3ee" />
+<text x="52" y="481" text-anchor="start" font-size="16" font-weight="600" fill="#142f38" id="grade-8">中等上中品</text>
+<text x="196" y="481" text-anchor="start" font-size="16" font-weight="600" fill="#0b726c" id="value-8">得三十分</text>
+<circle id="cell-8-1" cx="351" cy="475" r="6" fill="#869ca7"/>
+<circle id="cell-8-2" cx="398" cy="475" r="6" fill="#869ca7"/>
+<rect x="516" y="456" width="46" height="38" rx="0" fill="#f7e5db" />
+<rect x="525" y="463" width="28" height="24" rx="5" fill="#0b726c" id="cell-8-5"/>
+<rect x="572" y="463" width="28" height="24" rx="5" fill="#0b726c" id="cell-8-6"/>
+<rect x="619" y="463" width="28" height="24" rx="5" fill="#0b726c" id="cell-8-7"/>
+<rect x="36" y="495" width="860" height="38" rx="0" fill="#f0ede6" />
+<text x="52" y="520" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-9">中等上下品</text>
+<text x="196" y="520" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-9">得二十分</text>
+<circle id="cell-9-2" cx="398" cy="514" r="6" fill="#869ca7"/>
+<circle id="cell-9-3" cx="445" cy="514" r="6" fill="#869ca7"/>
+<circle id="cell-9-4" cx="492" cy="514" r="6" fill="#869ca7"/>
+<rect x="516" y="495" width="46" height="38" rx="0" fill="#f7e5db" />
+<circle id="cell-9-5" cx="539" cy="514" r="6" fill="#869ca7"/>
+<circle id="cell-9-7" cx="633" cy="514" r="6" fill="#869ca7"/>
+<rect x="666" y="502" width="28" height="24" rx="5" fill="#0b726c" id="cell-9-8"/>
+<circle id="cell-9-9" cx="727" cy="514" r="6" fill="#869ca7"/>
+<rect x="36" y="534" width="860" height="38" rx="0" fill="#fff" />
+<rect x="36" y="533" width="860" height="1" rx="0" fill="#a5b2af" />
+<text x="52" y="559" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-10">下等上上品</text>
+<text x="196" y="559" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-10">而得十分</text>
+<rect x="516" y="534" width="46" height="38" rx="0" fill="#f7e5db" />
+<rect x="713" y="541" width="28" height="24" rx="5" fill="#0b726c" id="cell-10-9"/>
+<rect x="760" y="541" width="28" height="24" rx="5" fill="#0b726c" id="cell-10-10"/>
+<rect x="36" y="573" width="860" height="38" rx="0" fill="#fff" />
+<text x="52" y="598" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-11">下等上中品</text>
+<text x="196" y="598" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-11">而无分数</text>
+<rect x="516" y="573" width="46" height="38" rx="0" fill="#f7e5db" />
+<circle id="cell-11-9" cx="727" cy="592" r="6" fill="#869ca7"/>
+<circle id="cell-11-10" cx="774" cy="592" r="6" fill="#869ca7"/>
+<rect x="36" y="612" width="860" height="38" rx="0" fill="#fff" />
+<text x="52" y="637" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-12">下等上下品</text>
+<text x="196" y="637" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-12">而欠十分</text>
+<rect x="516" y="612" width="46" height="38" rx="0" fill="#f7e5db" />
+<circle id="cell-12-9" cx="727" cy="631" r="6" fill="#869ca7"/>
+<rect x="36" y="651" width="860" height="38" rx="0" fill="#fff" />
+<rect x="36" y="650" width="860" height="1" rx="0" fill="#a5b2af" />
+<text x="52" y="676" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-13">不列品之一</text>
+<text x="196" y="676" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-13">而欠分数</text>
+<rect x="516" y="651" width="46" height="38" rx="0" fill="#f7e5db" />
+<circle id="cell-13-9" cx="727" cy="670" r="6" fill="#869ca7"/>
+<circle id="cell-13-12" cx="868" cy="670" r="6" fill="#869ca7"/>
+<rect x="36" y="690" width="860" height="38" rx="0" fill="#fff" />
+<text x="52" y="715" text-anchor="start" font-size="16" font-weight="400" fill="#142f38" id="grade-14">不列品之二</text>
+<text x="196" y="715" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" id="value-14">而欠分数之多</text>
+<rect x="516" y="690" width="46" height="38" rx="0" fill="#f7e5db" />
+<circle id="cell-14-9" cx="727" cy="709" r="6" fill="#869ca7"/>
+<circle id="cell-14-12" cx="868" cy="709" r="6" fill="#869ca7"/>
+<rect x="921" y="124" width="362" height="604" rx="8" fill="#ffffff" />
+<text x="944" y="163" text-anchor="start" font-size="21" font-weight="700" fill="#0b726c" >横读  /  得三十分</text>
+<text x="944" y="203" text-anchor="start" font-size="17" font-weight="400" fill="#142f38" >第五条　富贵双全</text>
+<text x="944" y="235" text-anchor="start" font-size="17" font-weight="400" fill="#142f38" >第六条　富贵双全、名士名流</text>
+<text x="944" y="267" text-anchor="start" font-size="17" font-weight="400" fill="#142f38" >第七条　文至厅道、武至师旅</text>
+<rect x="944" y="295" width="312" height="1" rx="0" fill="#c9d7d2" />
+<text x="944" y="336" text-anchor="start" font-size="21" font-weight="700" fill="#a33b1f" >竖读  /  第五条</text>
+<text x="944" y="376" text-anchor="start" font-size="17" font-weight="400" fill="#142f38" >五十分　五福兼全</text>
+<text x="944" y="408" text-anchor="start" font-size="17" font-weight="400" fill="#142f38" >四十分　名将九卿</text>
+<text x="944" y="440" text-anchor="start" font-size="17" font-weight="400" fill="#142f38" >三十分　富贵双全</text>
+<rect x="944" y="468" width="312" height="1" rx="0" fill="#c9d7d2" />
+<text x="944" y="512" text-anchor="start" font-size="21" font-weight="700" fill="#142f38" >用原句复查</text>
+<text x="944" y="554" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" >详解第三第五条明列五十至六十。</text>
+<text x="944" y="586" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" >与前篇四十分段同见「名将九卿」，</text>
+<text x="944" y="618" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" >前篇的四十分却在此范围之外。</text>
+<text x="944" y="650" text-anchor="start" font-size="16" font-weight="400" fill="#465e69" ></text>
+<text x="944" y="682" text-anchor="start" font-size="16" font-weight="600" fill="#0b726c" >同文可供查读，不能据以换分。</text>
+<rect x="36" y="753" width="1247" height="1" rx="0" fill="#a5b2af" />
+<text x="38" y="785" text-anchor="start" font-size="17" font-weight="400" fill="#465e69" >每格只记一处段条交会。句内至少连续四字相同才标记，空白仍可能有近义或异文。末两行另计，不增列品级。</text>
+<text x="38" y="817" text-anchor="start" font-size="15" font-weight="400" fill="#465e69" >据物理页 283–286 校读    ·    WP-002P    /    历史文本对读，未检验现实效验</text>
+</g></svg>
