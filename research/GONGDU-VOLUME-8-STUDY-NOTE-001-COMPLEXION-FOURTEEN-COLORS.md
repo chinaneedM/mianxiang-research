@@ -231,3 +231,5 @@
 > 2027-01-01 [664 八项与七章](RESEARCH-NOTE-664-GCA-292-EIGHT-TOPICS-AND-SEVEN-CHAPTERS.md)。S-824另有总结性短评，评中次序与该转录自己的章号不合。
 
 > 2027-01-01 续核　[667 第五份转录](RESEARCH-NOTE-667-GCA-295-FIFTH-WITNESS-AT-FIXED-SITES.md)用旧表51处复查，国印三处谋中间缺一处。另见[668 奸门重文](RESEARCH-NOTE-668-GCA-296-JIANMEN-REPEATED-CLAUSES.md)，位次偏移33字，原表仍按原四份计。
+
+> 2027-01-01 附校　[卷八59处定位](GONGDU-V8-59-SITES-R1.md)与[三卷筋字八句图](GONGDU-JIN-EIGHT-PHRASES-R1.md)。与667重合39处，增加《轻重诀》20处。物187第40条保留色。仅卷十一两句同见露与斜插。待《秘诀》连续书影及筋痕范围明文。

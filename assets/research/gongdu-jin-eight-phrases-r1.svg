@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="786" viewBox="0 0 1100 786" role="img" aria-labelledby="title desc">
+<title id="title">三卷八处筋字的方向与显露用语</title>
+<desc id="desc">左列录底稿，右列录另一转录，最后三列逐字标出底稿有没有下、斜、露。图只比句中用字。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}</style>
+<rect x="0" y="0" width="1100" height="786" fill="#faf9f4"/>
+<text x="40" y="48" fill="#126b61" font-size="18" font-weight="600">《公笃相法》   /   卷八、卷十、卷十一</text>
+<text x="40" y="100" fill="#1a3245" font-size="34" font-weight="700">“下插”“斜露”“斜插”各说了什么？</text>
+<text x="40" y="139" fill="#485e6a" font-size="19" font-weight="400">八处语句按篇次排列，右三列只检查底稿的原字。空格表示句内未写，不能据此反推实际方向。</text>
+<rect x="40" y="164" width="1020" height="48" fill="#1a3245"/>
+<text x="54" y="196" fill="white" font-size="18" font-weight="600">号</text>
+<text x="101" y="196" fill="white" font-size="18" font-weight="600">卷次 · 条目</text>
+<text x="260" y="196" fill="white" font-size="18" font-weight="600">底稿用字</text>
+<text x="559" y="196" fill="white" font-size="18" font-weight="600">S-824 对文</text>
+<text x="887" y="196" fill="white" font-size="18" font-weight="600">下</text>
+<text x="949" y="196" fill="white" font-size="18" font-weight="600">斜</text>
+<text x="1011" y="196" fill="white" font-size="18" font-weight="600">露</text>
+<rect x="40" y="212" width="1020" height="53" fill="#f0f0e9"/>
+<text x="54" y="246" fill="#126b61" font-size="18" font-weight="700">A</text>
+<text x="101" y="246" fill="#1a3245" font-size="19" font-weight="400">卷八 · 蚕囊</text>
+<text id="A-base" x="260" y="246" fill="#1a3245" font-size="19" font-weight="400">青赤筋直露下插</text>
+<text id="A-alt" x="559" y="246" fill="#99421e" font-size="19" font-weight="400">青赤直露下插</text>
+<rect x="877" y="220" width="40" height="38" fill="#daece6"/>
+<text id="A-0" x="887" y="246" fill="#126b61" font-size="19" font-weight="700">下</text>
+<rect x="1001" y="220" width="40" height="38" fill="#daece6"/>
+<text id="A-2" x="1011" y="246" fill="#126b61" font-size="19" font-weight="700">露</text>
+<rect x="40" y="266" width="1020" height="53" fill="#faf9f4"/>
+<text x="54" y="300" fill="#126b61" font-size="18" font-weight="700">B</text>
+<text x="101" y="300" fill="#1a3245" font-size="19" font-weight="400">卷八 · 蚕囊</text>
+<text id="B-base" x="260" y="300" fill="#1a3245" font-size="19" font-weight="400">赤青筋弯曲下插</text>
+<text id="B-alt" x="559" y="300" fill="#99421e" font-size="19" font-weight="400">赤青筋湾曲下插</text>
+<rect x="877" y="274" width="40" height="38" fill="#daece6"/>
+<text id="B-0" x="887" y="300" fill="#126b61" font-size="19" font-weight="700">下</text>
+<rect x="40" y="320" width="1020" height="53" fill="#f0f0e9"/>
+<text x="54" y="354" fill="#126b61" font-size="18" font-weight="700">C</text>
+<text x="101" y="354" fill="#1a3245" font-size="19" font-weight="400">卷八 · 蚕囊</text>
+<text id="C-base" x="260" y="354" fill="#1a3245" font-size="19" font-weight="400">青赤筋平横而露</text>
+<text id="C-alt" x="559" y="354" fill="#1a3245" font-size="19" font-weight="400">青赤筋平横而露</text>
+<rect x="1001" y="328" width="40" height="38" fill="#daece6"/>
+<text id="C-2" x="1011" y="354" fill="#126b61" font-size="19" font-weight="700">露</text>
+<rect x="40" y="374" width="1020" height="53" fill="#faf9f4"/>
+<rect x="40" y="374" width="1020" height="1" fill="#95a8a8"/>
+<text x="54" y="408" fill="#126b61" font-size="18" font-weight="700">D</text>
+<text x="101" y="408" fill="#1a3245" font-size="19" font-weight="400">卷八 · 元武</text>
+<text id="D-base" x="260" y="408" fill="#1a3245" font-size="19" font-weight="400">青赤筋下插</text>
+<text id="D-alt" x="559" y="408" fill="#1a3245" font-size="19" font-weight="400">青赤筋下插</text>
+<rect x="877" y="382" width="40" height="38" fill="#daece6"/>
+<text id="D-0" x="887" y="408" fill="#126b61" font-size="19" font-weight="700">下</text>
+<rect x="40" y="428" width="1020" height="53" fill="#f0f0e9"/>
+<rect x="40" y="428" width="1020" height="1" fill="#95a8a8"/>
+<text x="54" y="462" fill="#126b61" font-size="18" font-weight="700">E</text>
+<text x="101" y="462" fill="#1a3245" font-size="19" font-weight="400">卷十 · 元武</text>
+<text id="E-base" x="260" y="462" fill="#1a3245" font-size="19" font-weight="400">青筋斜露</text>
+<text id="E-alt" x="559" y="462" fill="#1a3245" font-size="19" font-weight="400">青筋斜露</text>
+<rect x="939" y="436" width="40" height="38" fill="#daece6"/>
+<text id="E-1" x="949" y="462" fill="#126b61" font-size="19" font-weight="700">斜</text>
+<rect x="1001" y="436" width="40" height="38" fill="#daece6"/>
+<text id="E-2" x="1011" y="462" fill="#126b61" font-size="19" font-weight="700">露</text>
+<rect x="40" y="482" width="1020" height="53" fill="#faf9f4"/>
+<text x="54" y="516" fill="#126b61" font-size="18" font-weight="700">F</text>
+<text x="101" y="516" fill="#1a3245" font-size="19" font-weight="400">卷十 · 元武</text>
+<text id="F-base" x="260" y="516" fill="#1a3245" font-size="19" font-weight="400">赤筋斜露</text>
+<text id="F-alt" x="559" y="516" fill="#99421e" font-size="19" font-weight="400">赤筋斜霹</text>
+<rect x="939" y="490" width="40" height="38" fill="#daece6"/>
+<text id="F-1" x="949" y="516" fill="#126b61" font-size="19" font-weight="700">斜</text>
+<rect x="1001" y="490" width="40" height="38" fill="#daece6"/>
+<text id="F-2" x="1011" y="516" fill="#126b61" font-size="19" font-weight="700">露</text>
+<rect x="40" y="536" width="1020" height="53" fill="#f0f0e9"/>
+<rect x="40" y="536" width="1020" height="1" fill="#95a8a8"/>
+<text x="54" y="570" fill="#126b61" font-size="18" font-weight="700">G</text>
+<text x="101" y="570" fill="#1a3245" font-size="19" font-weight="400">卷十一 · 玄武</text>
+<text id="G-base" x="260" y="570" fill="#1a3245" font-size="19" font-weight="400">枯腻惨各色。而露筋络斜插</text>
+<text id="G-alt" x="559" y="570" fill="#1a3245" font-size="19" font-weight="400">枯腻惨各色，而露筋络斜插</text>
+<rect x="939" y="544" width="40" height="38" fill="#daece6"/>
+<text id="G-1" x="949" y="570" fill="#126b61" font-size="19" font-weight="700">斜</text>
+<rect x="1001" y="544" width="40" height="38" fill="#daece6"/>
+<text id="G-2" x="1011" y="570" fill="#126b61" font-size="19" font-weight="700">露</text>
+<rect x="40" y="590" width="1020" height="53" fill="#faf9f4"/>
+<text x="54" y="624" fill="#126b61" font-size="18" font-weight="700">H</text>
+<text x="101" y="624" fill="#1a3245" font-size="19" font-weight="400">卷十一 · 玄武</text>
+<text id="H-base" x="260" y="624" fill="#1a3245" font-size="19" font-weight="400">赤黑而露筋络斜插</text>
+<text id="H-alt" x="559" y="624" fill="#1a3245" font-size="19" font-weight="400">赤黑而露筋络斜插</text>
+<rect x="939" y="598" width="40" height="38" fill="#daece6"/>
+<text id="H-1" x="949" y="624" fill="#126b61" font-size="19" font-weight="700">斜</text>
+<rect x="1001" y="598" width="40" height="38" fill="#daece6"/>
+<text id="H-2" x="1011" y="624" fill="#126b61" font-size="19" font-weight="700">露</text>
+<rect x="40" y="649" width="1020" height="2" fill="#9db0ae"/>
+<text x="40" y="686" fill="#126b61" font-size="18" font-weight="700">取字依据</text>
+<text x="40" y="718" fill="#485e6a" font-size="17" font-weight="400">卷八取劝学网《秘诀》二十一、二十二条，卷十及卷十一取用户本第 251、265 页。棕色表示字形有差。</text>
+<text x="40" y="750" fill="#485e6a" font-size="17" font-weight="400">G 句跨句号才出现“露”。H 句在句号前已经写出“露”。两处均须读到“斜插”。</text>
+</svg>

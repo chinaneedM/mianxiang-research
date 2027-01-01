@@ -1645,3 +1645,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [667 卷八旧表五十一处再核一份](RESEARCH-NOTE-667-GCA-295-FIFTH-WITNESS-AT-FIXED-SITES.md)、[668 奸门三十三字重文与三种起点](RESEARCH-NOTE-668-GCA-296-JIANMEN-REPEATED-CLAUSES.md)。GCA-295 国印三谋有空有，十七处色词未同一字。GCA-296 奸门第十五连重33字，六种折法同文。E 无。
 
 > 2027-01-01 [669 两份卷十一的四十五段](RESEARCH-NOTE-669-GCA-297-TWO-SCRIPTS-FORTY-FIVE-UNITS.md)、[670 优伶涂红与南岳所指](RESEARCH-NOTE-670-GCA-298-STAGE-RED-AND-NANYUE.md)。GCA-297 45段保留应徵例外。GCA-298 印堂向上至额，舞台用红不当作自然征候。E 无。
+
+> 2027-01-01 附校　[卷八59处定位](GONGDU-V8-59-SITES-R1.md)与[三卷筋字八句图](GONGDU-JIN-EIGHT-PHRASES-R1.md)。与667重合39处，增加《轻重诀》20处。物187第40条保留色。仅卷十一两句同见露与斜插。待《秘诀》连续书影及筋痕范围明文。
