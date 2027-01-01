@@ -6354,3 +6354,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 将“我”明确固定为卷十三第二步的时令T，与气色C比较。25格五种有向关系各5格，逐项并列《淮南子》壮生死囚老、《五行大义》王相死囚休、《公笃》分例相旺废囚死与卷末类名相气吐气废气囚气死气；独立复核通过。
 - 结论只确认关系位置对齐；《公笃》第二步仅“克我／囚”与前两书保持同字，其余术语有差异。未据此断定直接传承或同义。见[796](../research/RESEARCH-NOTE-796-GCA-419-THREE-SYSTEM-SECOND-STEP-TERM-ALIGNMENT.md)。
+
+
+### 2027-01-01 续研｜GCA-420第一步F—T与两步参照对象
+
+- 新增GONGDU-HUAINANZI-WUXINGDAYI-FIRST-STEP-TERM-CROSSWALK-R1.csv，固定第一步“我”为形质F，按F—T方向重新排列淮南子、五行大义、公笃第一步五关系术语；25格五方向各5格，校验通过。
+- 新增GONGDU-V13-TWO-STEP-REFERENCE-AND-OUTPUT-R1.csv，明确第一步“我”=F、第二步“我”=T；五关系类名同一，但“我生”第一步总说“大吉”、第二步“大旺”，分例词旺、卷末类名吐气分层保存。详见[797](../research/RESEARCH-NOTE-797-GCA-420-FIRST-STEP-FORM-SEASON-TERM-CROSSWALK.md)。
