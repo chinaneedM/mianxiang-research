@@ -5576,6 +5576,22 @@ SSID-12151392 [物3](<https://commons.wikimedia.org/w/index.php?page=3&title=Fil
 
 S-150 续核 [473册第17幅](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/17>)、[卷632](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第632卷>)，与 [三清本](<https://sanqing.com.tw/en/鬼谷子相法全書/>)、[网络录文](<https://libokang.com/zh-hant/classics/mianxiang/the-complete-compilation-of-divine-physiognomy/>) 对照。592。
 
+## S-811c｜《类经》藏象类与图翼对读
+
+Harvard drs 430542558 第二册 [物2](<https://commons.wikimedia.org/w/index.php?page=2&title=File:Harvard_drs_430542558_類經_v.2.pdf>)、[物3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:Harvard_drs_430542558_類經_v.2.pdf>)、[物6](<https://commons.wikimedia.org/w/index.php?page=6&title=File:Harvard_drs_430542558_類經_v.2.pdf>)、[物7](<https://commons.wikimedia.org/w/index.php?page=7&title=File:Harvard_drs_430542558_類經_v.2.pdf>)，参 S-811b [物34](<https://commons.wikimedia.org/w/index.php?page=34&title=File:Harvard_drs_430542904_類經_v.19.pdf>)、[物35](<https://commons.wikimedia.org/w/index.php?page=35&title=File:Harvard_drs_430542904_類經_v.19.pdf>)。S-773 续核 [《陈修园医书》胃说](<https://www.shidianguji.com/zh/book/YCM294300274/chapter/1l0k2ua1e20b3>)、[卷一](<https://www.theqi.com/cmed/oldbook/book264/b264_01.html>)、[维基录文](<https://zh.wikisource.org/zh-hant/醫學實在易>)。593。
+
+## S-819｜唇、侠口与唇色
+
+[经络全书](<https://zh.wikisource.org/zh-hant/經絡全書>)、[经络攷](<https://zh.wikisource.org/zh-hant/經絡攷>)、[望诊遵经](<https://zh.wikisource.org/zh-hant/望診遵經>)。电子对读，保留官、本及部位差。593–594。
+
+## S-820｜《证治准绳》第二册男女二海
+
+Harvard drs 428497820 [物31](<https://commons.wikimedia.org/w/index.php?page=31&title=File:Harvard_drs_428497820_證治準繩_v.2.pdf>)，[同档提取](<https://upload.wikimedia.org/wikipedia/commons/4/4a/Harvard_drs_428497820_證治準繩_v.2.pdf#page=31>) 倒置一二，依影。[NAJDA 提取](<https://upload.wikimedia.org/wikipedia/commons/2/25/NAJDA-別043-0011_程氏医彀医類13.pdf#page=63>) 待核版心。595。
+
+## S-821｜三十六难引文止处
+
+[难经正义卷三](<https://zh.wikisource.org/zh/難經正義/卷三_論臟腑>)、[三十六难](<https://www.shidianguji.com/zh/mid-page/7721128465567940634>)。两电子入口只核引文边界。595。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
