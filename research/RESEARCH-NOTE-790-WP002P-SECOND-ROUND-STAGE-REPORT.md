@@ -109,3 +109,7 @@ T 本轮完成五章关系规则的结构审计和关键行锚建设。H 若干�
 ### GCA-413后续校正
 
 卷十季节关系表在第二轮方向审计中补入D8夏、秋青气分支，解析行5788、5789–5790；总量由16项更新为18项，D8/D9/C22=6/8/4。D8夏为木气受泄（C生T），秋为木气受克（T克C）。此前表格总量与脚本断言由GCA-413修订，详见[792](RESEARCH-NOTE-792-GCA-413-D8-SUMMER-AUTUMN-SEASONAL-BRANCHES.md)。
+
+### GCA-413／414阶段报告续修
+
+卷十季节关系例已由16项修订为18项，D8／D9／C22分别6／8／4，D8夏、秋青气分支已补入。GCA-414进一步指出，有向关系虽是必要字段，但相同C—B／C—T组合仍可出现不同结果，必须同时保存颜色修饰、部位语境、条目类型与原文结果词。早先任何将卷十规则简化为单一二值或三节点公式的表达均不作为最终模型。详见[792](RESEARCH-NOTE-792-GCA-413-D8-SUMMER-AUTUMN-SEASONAL-BRANCHES.md)、[793](RESEARCH-NOTE-793-GCA-414-VOLUME10-DIRECTED-RELATIONS-INSUFFICIENT-OUTCOME.md)。
