@@ -6390,3 +6390,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 卷九形质F、精神S、气色C、声音V的有余／不足／合度是多变量组合，不是单一五行有向边。跨卷矩阵新增一条摘要，I无固定“我”，Agent／Patient不适用。
 - 跨卷矩阵更新为40行：卷八20、卷九1、卷十4、卷十二5、卷十三10；校验器同步更新。见[801](../research/RESEARCH-NOTE-801-GCA-424-VOLUME9-MULTIVARIABLE-RELATIONS-IN-CROSS-VOLUME-MATRIX.md)。
+
+
+### 2027-01-01 续研｜GCA-424卷九合度复合关系
+
+- 卷九《变通秘法》五组两项合度已拆为五行V9-COMPOSITE并入跨卷矩阵：形色、声神、神色、神形、声形。未列色声第六组，不从其他页“有余／合分”补造合度。Agent/Patient不适用，方向状态为非五行有向边。
+- 跨卷矩阵现44行：卷八20、卷九5、卷十4、卷十二5、卷十三10；见[800](../research/RESEARCH-NOTE-800-GCA-424-VOLUME9-COMPOSITE-RELATIONS-IN-CROSS-VOLUME-MATRIX.md)。
