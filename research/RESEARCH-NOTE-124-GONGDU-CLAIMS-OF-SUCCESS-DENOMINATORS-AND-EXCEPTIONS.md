@@ -92,3 +92,5 @@
 > 2027-01-01　[749 次乱捷径与异录年数](RESEARCH-NOTE-749-GCA-377-JIEJING-AND-FIVE-PERIOD-READINGS.md)、[750 三项与三度的先后](RESEARCH-NOTE-750-GCA-378-THREE-SHIFTS-AND-FIVE-FORMS.md)。次乱快捷方式另见捷径，疑词汇转换。天道五时与生机三段按前后方向均无整组全同，五项格局未定。
 
 > 2027-01-01　[753 先后与见孝服](RESEARCH-NOTE-753-GCA-381-PARENT-ORDER-AND-LATE-MOURNING.md)、[754 棱泪断句与泪堂异读](RESEARCH-NOTE-754-GCA-382-BROW-END-OR-TEAR-HALL.md)。补遗第四前五条例分核。第三条异录在棱后断、下读泪堂，物41、196、199分证，小露与不露待决。第四自叙无之四，第五另录重六。
+
+> 2027-01-01　[755 财源与四处当业](RESEARCH-NOTE-755-GCA-383-WEALTH-OR-LIVELIHOOD-AND-FOUR-READINGS.md)、[756 三次回指与然而有](RESEARCH-NOTE-756-GCA-384-THREE-REPETITIONS-AND-NINTH-TRANSITION.md)。六七条收入与积蓄分读，七、八、十六、十九当业另录皆富业。八末观另作额，循重文拟颧。第九转折为然而有。

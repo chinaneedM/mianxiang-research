@@ -28,3 +28,5 @@
 [核验脚本](verify_gongdu_v13_era_pairs.py)默认检查表、顺序和指纹。另传 `--text` 加去行号的 S-194 行7054–7109 文本，可从句式重取两列。本次逐行一致。把仪彩换仪表、删奇俗一问、肥改胆、鸟改乌、刚躁改刚勇，五份单改测试均被拒。拟校不写入原读列。
 
 T 七段原读分列。H 尚不能据所列相书确认各代实况。L 无分值和统一换算式。C 待五代未有及羁术异本。E 无。
+
+> 2027-01-01　[755 财源与四处当业](RESEARCH-NOTE-755-GCA-383-WEALTH-OR-LIVELIHOOD-AND-FOUR-READINGS.md)、[756 三次回指与然而有](RESEARCH-NOTE-756-GCA-384-THREE-REPETITIONS-AND-NINTH-TRANSITION.md)。六七条收入与积蓄分读，七、八、十六、十九当业另录皆富业。八末观另作额，循重文拟颧。第九转折为然而有。
