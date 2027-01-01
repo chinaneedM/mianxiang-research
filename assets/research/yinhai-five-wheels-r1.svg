@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">《银海精微》五轮的四种写法</title>
+<desc id="desc">上海本卷上物理页十、十二、十三的术语对照。用一眼示意五类名物，比较总论、图下文、图内字和歌诀。上胃下脾、黑睛属肾两个差异单列。</desc>
+<style>
+text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#183b44}
+.h{font-weight:700;font-size:42px}.body{font-size:24px}.sm{font-size:20px}.lab{font-size:25px;font-weight:600}.muted{fill:#45636b}.c{fill:#994322}.t{fill:#116560}.rule{stroke:#c5d2cf;stroke-width:1.4}.wire{fill:none;stroke:#357570;stroke-width:2.2;stroke-linejoin:round}
+</style>
+<rect width="1440" height="900" fill="#fbfaf6"/>
+<path d="M64 44H112" stroke="#156862" stroke-width="6"/>
+<text x="128" y="52" class="sm t">面相研究　/　图文校勘　　564</text>
+<text x="64" y="119" class="h">《银海精微》五轮的四种写法</text>
+<text x="1376" y="112" class="sm muted" text-anchor="end">上海本卷上　物理页 10、12、13</text>
+<path d="M64 151H1376" class="rule"/>
+<text x="64" y="208" class="lab">图下五条怎样分部</text>
+<text x="64" y="245" class="sm muted">用一眼示意词义，不分人物左右</text>
+<g transform="translate(16,0)">
+<path d="M103 464Q293 235 535 459Q305 637 103 464Z" fill="#d8e9e3"/>
+<path d="M103 464Q296 292 535 459Q316 594 103 464Z" fill="#fffefa" stroke="#214e53" stroke-width="3.5"/>
+<circle cx="315" cy="452" r="71" fill="#8ab9ac" stroke="#214e53" stroke-width="3"/>
+<circle cx="315" cy="452" r="30" fill="#214e53"/>
+<path d="M103 464L131 442L136 481Z M535 459L507 439L503 477Z" fill="#b86d4b"/>
+<path d="M233 320V345L270 370 M214 575V544L261 533 M97 380V419L123 462 M524 380V421L516 457 M118 575V521L181 455 M400 574V540L356 490" class="wire"/>
+<path d="M446 321V355L315 452" stroke="#204e54" stroke-width="2.4" fill="none"/>
+<g fill="#165950"><circle cx="270" cy="370" r="5"/><circle cx="261" cy="533" r="5"/><circle cx="181" cy="455" r="5"/><circle cx="356" cy="490" r="5"/></g>
+<circle cx="315" cy="452" r="5" fill="#fff"/>
+<g class="body" text-anchor="middle"><text x="233" y="308">上胞</text><text x="446" y="308">瞳人</text><text x="95" y="368">眦</text><text x="525" y="368">眦</text><text x="118" y="607">白仁</text><text x="214" y="607">下胞</text><text x="400" y="607">黑精</text></g>
+</g>
+<path d="M610 192V633" class="rule"/>
+<text x="650" y="208" class="lab">同一部位在各处怎么写</text>
+<text x="650" y="245" class="sm muted">总论用词与图下文并列，橙色标出需要回读原页之处</text>
+<rect x="650" y="281" width="726" height="54" fill="#e2ebe7"/>
+<g class="sm t"><text x="666" y="316">轮名</text><text x="776" y="316">总论及图下文</text><text x="1014" y="316">图内脏腑字</text><text x="1195" y="316">图后歌诀</text></g>
+<g class="body"><text x="666" y="374">肉轮</text><text x="776" y="374">上下胞　脾</text><text x="1014" y="374" class="c">上胃下脾</text><text x="1195" y="374" class="c">脾、胃并见</text></g><path d="M650 395H1376" class="rule"/>
+<g class="body"><text x="666" y="436">血轮</text><text x="776" y="436">两眦　　心</text><text x="1014" y="436" class="t">心</text><text x="1195" y="436" class="muted">眼中赤脉</text></g><path d="M650 457H1376" class="rule"/>
+<g class="body"><text x="666" y="498">气轮</text><text x="776" y="498">白仁　　肺</text><text x="1014" y="498" class="t">肺</text><text x="1195" y="498" class="muted">白睛属肺</text></g><path d="M650 519H1376" class="rule"/>
+<g class="body"><text x="666" y="560">风轮</text><text x="776" y="560">乌睛／黑精　肝</text><text x="1014" y="560" class="t">肝</text><text x="1195" y="560" class="muted">肝主风轮</text></g><path d="M650 581H1376" class="rule"/>
+<g class="body"><text x="666" y="622">水轮</text><text x="776" y="622">瞳人　　肾</text><text x="1014" y="622" class="t">肾</text><text x="1195" y="622" class="c">黑睛属肾</text></g><path d="M650 643H1376" class="rule"/>
+<path d="M64 683H1376" class="rule"/>
+<text x="64" y="733" class="lab c">上胃下脾</text>
+<text x="64" y="774" class="body">图内分上下，图下注合说两胞属脾。</text>
+<text x="740" y="733" class="lab c">黑睛属肾</text>
+<text x="740" y="774" class="body">歌诀未写瞳人，不能直接给黑睛换字。</text>
+<text x="64" y="855" class="sm muted">S-784　《银海精微》卷上《五轮八廓总论》《五轮图式》《五轮之图》　·　现代对读示意，图形、颜色与引线均为编者所加。</text>
+</svg>

@@ -5426,6 +5426,26 @@ NLC011-411999031716-812 [物23](<https://commons.wikimedia.org/w/index.php?page=
 
 [物4](<https://commons.wikimedia.org/w/index.php?page=4&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物5](<https://commons.wikimedia.org/w/index.php?page=5&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物50](<https://commons.wikimedia.org/w/index.php?page=50&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物51](<https://commons.wikimedia.org/w/index.php?page=51&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物55](<https://commons.wikimedia.org/w/index.php?page=55&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物56](<https://commons.wikimedia.org/w/index.php?page=56&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物61](<https://commons.wikimedia.org/w/index.php?page=61&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)。图签、歌、考正穴法分录。562、563。
 
+## S-784｜上海《银海精微二卷》卷上
+
+[物10](<https://commons.wikimedia.org/w/index.php?page=10&title=File:Shanghai_銀海精微二卷.pdf>)、[物11](<https://commons.wikimedia.org/w/index.php?page=11&title=File:Shanghai_銀海精微二卷.pdf>)、[物12](<https://commons.wikimedia.org/w/index.php?page=12&title=File:Shanghai_銀海精微二卷.pdf>)、[物13](<https://commons.wikimedia.org/w/index.php?page=13&title=File:Shanghai_銀海精微二卷.pdf>)书影，图式、图下分条和歌诀分开。[识典 SK1427](<https://www.shidianguji.com/zh/book/SK1427/chapter/1jzzwa8vo0f1u>)、[文渊阁页录952](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0735冊.djvu/952 ; rewritten summary of https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0735冊.djvu/952>)用于查读，不另计刊本数。564。
+
+## S-785｜《银海精微》卷一 SSID-12130665
+
+[物7](<https://commons.wikimedia.org/w/index.php?page=7&title=File:SSID-12130665_銀海精微_卷1.pdf>)、[物10](<https://commons.wikimedia.org/w/index.php?page=10&title=File:SSID-12130665_銀海精微_卷1.pdf>)、[物11](<https://commons.wikimedia.org/w/index.php?page=11&title=File:SSID-12130665_銀海精微_卷1.pdf>)、[物12](<https://commons.wikimedia.org/w/index.php?page=12&title=File:SSID-12130665_銀海精微_卷1.pdf>)预览实图。只据所见题署与文字，不定成书年代。564。
+
+## S-786｜《银海精微》卷上 SSID-12661983
+
+[物2](<https://commons.wikimedia.org/w/index.php?page=2&title=File:SSID-12661983_銀海精微.pdf>)、[物3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:SSID-12661983_銀海精微.pdf>)、[物5](<https://commons.wikimedia.org/w/index.php?page=5&title=File:SSID-12661983_銀海精微.pdf>)、[物6](<https://commons.wikimedia.org/w/index.php?page=6&title=File:SSID-12661983_銀海精微.pdf>)、[物7](<https://commons.wikimedia.org/w/index.php?page=7&title=File:SSID-12661983_銀海精微.pdf>)预览实图。与前两份文件同见总论及歌诀不同用词。564。
+
+## S-787｜《灵枢经》卷十二大惑论第八十
+
+[NLC416-18jh000789-104668 物134](<https://upload.wikimedia.org/wikipedia/commons/4/47/NLC416-18jh000789-104668_靈樞經.pdf#page=134>)实图。五藏六府精气及骨、筋、血、气、肌肉一段，未将歌中五轮补入经文。565。
+
+## S-788｜《御纂医宗金鉴》编辑眼科心法要诀
+
+[识典 SK1502](<https://www.shidianguji.com/zh/book/SK1502/chapter/1laqnufhnpxd4>)第7–33行及21行后《五轮之图》图链实见，按篇题引用。无固定效期的图片链接仅保留章节入口。[眼科心法另一录文](<https://theqi.com/cmed/oldbook/eye.html>)辅助查八廓。565。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
