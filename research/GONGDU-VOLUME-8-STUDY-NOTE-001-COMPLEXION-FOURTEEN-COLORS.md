@@ -233,3 +233,5 @@
 > 2027-01-01 续核　[667 第五份转录](RESEARCH-NOTE-667-GCA-295-FIFTH-WITNESS-AT-FIXED-SITES.md)用旧表51处复查，国印三处谋中间缺一处。另见[668 奸门重文](RESEARCH-NOTE-668-GCA-296-JIANMEN-REPEATED-CLAUSES.md)，位次偏移33字，原表仍按原四份计。
 
 > 2027-01-01 附校　[卷八59处定位](GONGDU-V8-59-SITES-R1.md)与[三卷筋字八句图](GONGDU-JIN-EIGHT-PHRASES-R1.md)。与667重合39处，增加《轻重诀》20处。物187第40条保留色。仅卷十一两句同见露与斜插。待《秘诀》连续书影及筋痕范围明文。
+
+> 2027-01-01　[719 两表关系语与法令两腮](RESEARCH-NOTE-719-GCA-347-TWO-FACE-TABLES-AND-COMBINED-CLAUSE.md)、[720 船行两处必要考查](RESEARCH-NOTE-720-GCA-348-BOAT-TRAVEL-WATER-AND-SECONDARY-RELATIONS.md)。第四五法27项关系语对读。物193先腮后法令，与286合句、287拆句互证。人中承浆相邻两条均言船行，水行各处另读。

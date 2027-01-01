@@ -1709,3 +1709,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [717 乘除词序与相抵](RESEARCH-NOTE-717-GCA-345-CHENGCHU-WORD-ORDER-AND-BALANCE.md)、[718 颈项归表和两处二十八](RESEARCH-NOTE-718-GCA-346-NECK-ALLOCATION-AND-GROUP-ORDER.md)。GCA-345 相抵有多种结果，同段乘除加减倒序。GCA-346 颈项在身体细表，最多次多按组可解，两个二十八分成员有别。E 无。
 
 > 2027-01-01 · GCA-339、342–344 附校 [十二品与十二条同文图及差值检验](GONGDU-V12-GRADE-PHRASES-R1.md)。十三格含评语，八格可核明列总分，固定平移不能全合。E 无。
+
+> 2027-01-01 [719 两表关系语与法令两腮](RESEARCH-NOTE-719-GCA-347-TWO-FACE-TABLES-AND-COMBINED-CLAUSE.md)、[720 船行两处必要考查](RESEARCH-NOTE-720-GCA-348-BOAT-TRAVEL-WATER-AND-SECONDARY-RELATIONS.md)。GCA-347 两表同名十项，合句与分句另有反序旁证。GCA-348 物193船行两条与物39并举，子女船行优先并读。E 无。

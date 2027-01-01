@@ -29,3 +29,5 @@ S-146《麻衣相法》第一册卷三[物128](<https://upload.wikimedia.org/wik
 T 秦校本能支持陈氏题名下确有此句，补遗另列十五项。H 所用底本、写定先后、圈后文字作者未定。L 同句不能证明整段传抄。C 若见五句也分寿与寿征的早刊，再评两表的亲疏。E 无。
 
 > 2027-01-01 · [求全与声、音分读](GONGDU-QIUQUAN-VOICE-WITNESSES-R1.md) · [形质和声音换位](GONGDU-FORM-VOICE-EXCHANGE-R1.md)。补秦校篇题、陈本第四法接总诀及《太乙》三处。
+
+> 2027-01-01　[719 两表关系语与法令两腮](RESEARCH-NOTE-719-GCA-347-TWO-FACE-TABLES-AND-COMBINED-CLAUSE.md)、[720 船行两处必要考查](RESEARCH-NOTE-720-GCA-348-BOAT-TRAVEL-WATER-AND-SECONDARY-RELATIONS.md)。第四五法27项关系语对读。物193先腮后法令，与286合句、287拆句互证。人中承浆相邻两条均言船行，水行各处另读。
