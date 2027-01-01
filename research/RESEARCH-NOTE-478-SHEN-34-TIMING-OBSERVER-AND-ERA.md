@@ -26,3 +26,5 @@
 若将来做授权材料的复标，先把可见时点、持续区间、方向次序、情境依据、观看者自述和作者归因分栏。单帧缺失的历史变化记未知，观看者感受需要另有记录。不得由个人眼貌推断性格、诊断、诚信或生活结果。
 
 > 2027-01-01　[741 七段用神的二十八项与三十句](RESEARCH-NOTE-741-GCA-369-SEVEN-ERAS-AND-THIRTY-CLAUSES.md)、[742 乌珠清蚓与蚓盘](RESEARCH-NOTE-742-GCA-370-QING-YIN-AND-EYE-RINGS.md)。总叙七组各四项，分条两周和六朝隋唐各五问。物174两见乌珠玄黄有蚓，物300鸟疑乌，清蚓保留。
+
+> 2027-01-01　[743 麻衣四引与纲要十项](RESEARCH-NOTE-743-GCA-371-MAYI-FOUR-AND-GONGDU-TEN.md)、[744 眼神七十四种的回指](RESEARCH-NOTE-744-GCA-372-EYE-COUNTS-AND-UNRESOLVED-LINKS.md)。十项中四处归名麻衣，秦校第四项为肉。卷六三十四题连续，卷十三三十一种与七十四相扣，卷十一二十格待证。

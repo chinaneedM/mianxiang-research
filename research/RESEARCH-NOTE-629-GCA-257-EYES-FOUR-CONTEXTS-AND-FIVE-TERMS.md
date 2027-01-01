@@ -30,3 +30,5 @@ D10 用「皆」总断，卷十一同名四列仍各有写「有救」的一端�
 > 2027-01-01 续见[638 机枢的第一字与四项次序](RESEARCH-NOTE-638-GCA-266-EYE-ORDER-AND-DIRECTION.md)。231另有娈字，未径改变。
 
 > 2027-01-01　[683 睢水与追车](RESEARCH-NOTE-683-GCA-311-SUI-RIVER-AND-PURSUIT.md)、[684 濮阳与黄马](RESEARCH-NOTE-684-GCA-312-PUYANG-HORSE-AND-FIRE.md)。危中与脱险后分列，平时神色不得从结局逆推。
+
+> 2027-01-01　[743 麻衣四引与纲要十项](RESEARCH-NOTE-743-GCA-371-MAYI-FOUR-AND-GONGDU-TEN.md)、[744 眼神七十四种的回指](RESEARCH-NOTE-744-GCA-372-EYE-COUNTS-AND-UNRESOLVED-LINKS.md)。十项中四处归名麻衣，秦校第四项为肉。卷六三十四题连续，卷十三三十一种与七十四相扣，卷十一二十格待证。
