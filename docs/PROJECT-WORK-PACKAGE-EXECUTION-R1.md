@@ -1026,3 +1026,7 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 25格校验通过：五种有向关系各5格，方向按木火土金水循环复算；淮南子“壮生死囚老”、五行大义“王相死囚休”、公笃第二步分例“相旺废囚死”及卷末类名“相气吐气废气囚气死气”逐项对齐。
 - 结论：同一关系位置下，《淮南子》与《五行大义》词形对应；《公笃》第二步只有“克我／囚”保持同字，其余四类出现术语差异。只能确认关系位置对应，不能据此断定直接传承或完全同义。
 - 下一动作：为第一步F—T另建对应表，明确“我”改为形质F；再与第二步T—C并列，审查卷末五关系类名究竟是双步骤通用术语还是以某一步为主。
+
+- 新增 [797](../research/RESEARCH-NOTE-797-GCA-420-FIRST-STEP-FORM-SEASON-TERM-CROSSWALK.md)、[GONGDU-HUAINANZI-WUXINGDAYI-FIRST-STEP-TERM-CROSSWALK-R1.csv](../research/GONGDU-HUAINANZI-WUXINGDAYI-FIRST-STEP-TERM-CROSSWALK-R1.csv) 与 [verify_gongdu_historical_first_step_terms.py](../research/verify_gongdu_historical_first_step_terms.py)。以形质F为第一步“我”，将25个F—T关系方向重新定向；五关系各5格，脚本复核通过。
+- 新增 [GONGDU-V13-TWO-STEP-REFERENCE-AND-OUTPUT-R1.csv](../research/GONGDU-V13-TWO-STEP-REFERENCE-AND-OUTPUT-R1.csv) 与 [verify_gongdu_v13_two_step_reference_outputs.py](../research/verify_gongdu_v13_two_step_reference_outputs.py)，并列第一步F—T、第二步T—C的“我”参照对象、原句关系、总说结果、分例词与卷末类名。两步“我”分别为F与T；“我生”第一步总说“大吉”，第二步“大旺”，不得合并。
+- 下一动作：将第一步与第二步两张25格表、卷十三125段分释、338页卷末类名整合为统一术语总表；对照S-194可定位行锚及S-001既有原页记录，保留S-001当前无法重新取原始字节的限制。
