@@ -29,3 +29,5 @@
 所以脾、心二说均有可查语境，仍不能从陈氏一个并列短语恢复“上脾下心”或相反的分唇表。另查气海、血海在医书中怎样并称，见 [595](RESEARCH-NOTE-595-GCA-230-QIHAI-XUEHAI-AND-NANJING.md)。
 
 T 七页与医书平行。H 待丹经所指、陈氏用本及命恨早刊。L 限全口与上下次序。C 七页二十二行可逐项核对。E 无，唇色不作为诊病、生育或品行判断依据。
+
+> 2027-01-01 补证　[645](RESEARCH-NOTE-645-GCA-273-LIP-PARALLEL-READINGS.md) 另见 S-824 同句作命根，仍待早刊。[646](RESEARCH-NOTE-646-GCA-274-LIP-SUBJECT-AND-SCOPE.md) 分开通称、凡男女与两唇。
