@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="800" viewBox="0 0 1180 800" role="img" aria-labelledby="title desc">
+<title id="title">卷五骨相图说的四种空间叙述</title>
+<desc id="desc">第七式逐处上行，第八式明确分为二支，第十八式另述连带，第三十二式用直横两项描述丁字。阅读顺序不表示实际空间坐标。</desc>
+<defs>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#136960"/></marker>
+<style>
+text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#172f39;font-size:20px}
+.main{font-weight:700;font-size:32px}.label{font-weight:700;font-size:22px}.sub{font-size:17px;fill:#48616b}
+.node{fill:#e1f0ed;stroke:#8bbfb8;stroke-width:1.3}.link{stroke:#136960;stroke-width:2.5;fill:none;marker-end:url(#arr)}
+.aside{stroke:#9d562e;fill:none;stroke-width:2.5;stroke-dasharray:6 5}.alt{fill:#fff1df;stroke:#daa67e}
+</style></defs>
+<rect width="1180" height="800" fill="#f7f7f2"/>
+<text x="42" y="50" class="main">《骨相图说》里的起、分、止与连带</text>
+<text x="44" y="86" class="sub">卷五　物 105–113　／　现代文字关系图　　实箭头按叙述顺序阅读，虚线表示另说。图中位置不对应人体坐标。</text>
+<rect x="40" y="112" width="1100" height="150" rx="12" fill="#fff"/><text x="60" y="169" class="label">07　辅角插天骨</text><text x="61" y="203" class="sub">物 105</text>
+<rect x="40" y="275" width="1100" height="150" rx="12" fill="#fff"/><text x="60" y="332" class="label">08　双龙金锁骨</text><text x="61" y="366" class="sub">物 106</text>
+<rect x="40" y="438" width="1100" height="150" rx="12" fill="#fff"/><text x="60" y="495" class="label">18　锐角长寿骨</text><text x="61" y="529" class="sub">物 109</text>
+<rect x="40" y="601" width="1100" height="150" rx="12" fill="#fff"/><text x="60" y="658" class="label">32　垂针骨</text><text x="61" y="692" class="sub">物 113</text>
+<rect x="280" y="139" width="130" height="50" rx="7" class="node"/>
+<text x="345" y="171" class="" text-anchor="middle">眉尾三棱</text>
+<rect x="463" y="139" width="94" height="50" rx="7" class="node"/>
+<text x="510" y="171" class="" text-anchor="middle">福堂</text>
+<rect x="605" y="139" width="94" height="50" rx="7" class="node"/>
+<text x="652" y="171" class="" text-anchor="middle">边城</text>
+<rect x="747" y="139" width="94" height="50" rx="7" class="node"/>
+<text x="794" y="171" class="" text-anchor="middle">山林</text>
+<rect x="892" y="139" width="150" height="50" rx="7" class="node"/>
+<text x="967" y="171" class="" text-anchor="middle">鬓曲之上</text>
+<path d="M410 164H461" class="link"/>
+<path d="M557 164H603" class="link"/>
+<path d="M699 164H745" class="link"/>
+<path d="M841 164H890" class="link"/>
+<path d="M967 189V203" class="aside"/>
+<rect x="844" y="201" width="246" height="50" rx="7" class="alt"/>
+<text x="967" y="233" class="" text-anchor="middle">另有上插至百会者</text>
+<text x="545" y="232" class="sub" text-anchor="middle">长短分说另记，不能要求各例都到百会。</text>
+<rect x="280" y="323" width="156" height="50" rx="7" class="node"/>
+<text x="358" y="355" class="" text-anchor="middle">发际风府</text>
+<rect x="488" y="323" width="170" height="50" rx="7" class="node"/>
+<text x="573" y="355" class="" text-anchor="middle">平耳栏处分开</text>
+<path d="M436 348H485" class="link"/>
+<path d="M658 348L744 316" class="link"/>
+<path d="M658 348L744 380" class="link"/>
+<rect x="746" y="291" width="198" height="50" rx="7" class="node"/>
+<text x="845" y="323" class="" text-anchor="middle">直骨之一上插至巅</text>
+<rect x="746" y="355" width="198" height="50" rx="7" class="node"/>
+<text x="845" y="387" class="" text-anchor="middle">直骨之二上插至巅</text>
+<text x="1035" y="356" class="sub" text-anchor="middle">未明言合拢</text>
+<rect x="287" y="467" width="160" height="50" rx="7" class="node"/>
+<text x="367" y="499" class="" text-anchor="middle">福堂骨后</text>
+<rect x="506" y="467" width="164" height="50" rx="7" class="node"/>
+<text x="588" y="499" class="" text-anchor="middle">耳廓之上</text>
+<rect x="722" y="467" width="194" height="50" rx="7" class="node"/>
+<text x="819" y="499" class="" text-anchor="middle">绕入耳后高骨止</text>
+<path d="M447 492H504" class="link"/>
+<path d="M670 492H720" class="link"/>
+<path d="M819 517V529" class="aside"/>
+<rect x="701" y="529" width="236" height="50" rx="7" class="alt"/>
+<text x="819" y="561" class="" text-anchor="middle">另言与寿骨连带</text>
+<text x="467" y="559" class="sub" text-anchor="middle">连带不等于改记终点。</text>
+<rect x="302" y="618" width="342" height="50" rx="7" class="node"/>
+<text x="473" y="650" class="" text-anchor="middle">直骨　从发际风府上插</text>
+<rect x="302" y="681" width="342" height="50" rx="7" class="node"/>
+<text x="473" y="713" class="" text-anchor="middle">横骨　平耳廓后过去</text>
+<path d="M644 643L742 673" class="link"/>
+<path d="M644 706L742 677" class="link"/>
+<rect x="744" y="650" width="218" height="50" rx="7" class="node"/>
+<text x="853" y="682" class="" text-anchor="middle">合述为丁字形</text>
+<text x="1040" y="682" class="sub" text-anchor="middle">上止未明</text>
+<text x="45" y="783" class="sub">据 S-194 排本编制　·　标号依红题　·　第 28 式黑字亦称十八，由式名区别　·　未复原古图或设定比例</text></svg>

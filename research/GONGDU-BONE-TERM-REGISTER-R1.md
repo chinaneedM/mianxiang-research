@@ -87,3 +87,5 @@
 [物 62–63 的 28 条称名](RESEARCH-NOTE-322-TIEGUANDAO-NAMING-CLAUSES-AND-COLUMN-BREAKS.md)及[逐栏表](TIEGUANDAO-42701-BONE-NAMING-R1.csv)与陈氏 34 式分开计。日月角为父母骨，耳后称寿星骨。山林冢墓丰满称慕道骨，山林骨起又称隐逸骨。原先以为物 63 写日月角骨的记录已经撤回。晚富骨末一字的形体参照见[323](RESEARCH-NOTE-323-TIEGUANDAO-LATE-FORTUNE-CHIN-READING.md)。
 
 > 续210（2026-12-29）：S-001-view178 103–114本轮全12幅核34式起止页，图版未见；6式驴/骢（繁驄）、16式簪/垒候选待高清，早期摘要保留沿革，不作定字。劝学网第一式附图可见但出处未明。详[210](RESEARCH-NOTE-210-THIRTY-FOUR-BONE-FORMS-TEXT-PAGE-AND-MISSING-PLATE-AUDIT.md)及新页次CSV。
+
+> 2027-01-01 [471](RESEARCH-NOTE-471-BONE-FORM-ANCHORS-BRANCHES-AND-LIMITS.md)按红题逐项补[空间关系](GONGDU-V5-BONE-SPATIAL-RELATIONS-R1.csv)及四式文字关系图。图示区分路径、连带及另有分说，不能用作人体坐标。
