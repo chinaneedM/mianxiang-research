@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "493–494。额篇七段华盖骨、纹破与华盖纹分开，直破加倍条件下4/3。颧篇四段加入两颧10%，耳口颧任一统一正倍数均不能同时解释两后表各自三项。接#602成功。",
-    "next_work_package": "WP-002P继续：卷七物140–142发相，核前言医家说与14条页次、461旧例，继人中齿相。华盖倍减范围、百分之十分待异本。GCA-195合称旧例、一字口释义、雷公嘴与覆船图待查。太公对齐待异刊、颜色批评范围与耳3%分母存疑。鼻篇弧峰/准失、分犀、右兰台及财类异文待早本。性倩、金眉王享、早期多男本、眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
+    "summary": "495。补物78图，物140–142发相16条唯F11跨页，纠正上次预告14条。纲目乱髪释名及白髮辨转述分层。接#603成功。",
+    "next_work_package": "WP-002P继续：卷七物142–144相人中、齿相按214核篇界和逐条，查沟洫、水陆、驿马及长近寸旧例。白髮辨原文与卷52印影待补。华盖倍减范围、百分之十分待异本。GCA-195合称旧例、一字口释义、雷公嘴与覆船图待查。太公对齐待异刊、颜色批评范围与耳3%分母存疑。鼻篇弧峰/准失、分犀、右兰台及财类异文待早本。性倩、金眉王享、早期多男本、眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "493–494。额篇七段华盖骨、纹破与华盖纹分开，直破加倍条件下4/3。颧篇四段加入两颧10%，耳口颧任一统一正倍数均不能同时解释两后表各自三项。接#602成功。",
+  "last_completed_work_unit": "495。补物78图，物140–142发相16条唯F11跨页，纠正上次预告14条。纲目乱髪释名及白髮辨转述分层。接#603成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -1005,7 +1005,8 @@
     "research/RESEARCH-NOTE-491-MOUTH-19-AND-EAR-WEIGHT-JOINT-TEST.md",
     "research/RESEARCH-NOTE-492-GCA-195-SQUARE-AND-FOUR-CHARACTER-MOUTH.md",
     "research/RESEARCH-NOTE-493-HUAGAI-BONE-LINE-AND-DOUBLE-FRACTIONS.md",
-    "research/RESEARCH-NOTE-494-CHEEK-EAR-MOUTH-COMMON-SCALE.md"
+    "research/RESEARCH-NOTE-494-CHEEK-EAR-MOUTH-COMMON-SCALE.md",
+    "research/RESEARCH-NOTE-495-HAIR-16-BLOOD-RESIDUE-AND-WHITE-HAIR-DEBATE.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -1033,7 +1034,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "493–494 华盖词义与前业倍减、颧篇三部位统一比例反例。",
+    "WP-002P": "495 GCA-178续，补图与发相16条，比对血余及白发不同论域。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

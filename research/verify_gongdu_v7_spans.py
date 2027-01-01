@@ -1,0 +1,31 @@
+"""Compare focused indexes with the earlier page spans. No subject data."""
+import csv
+from pathlib import Path
+
+
+def read(stem):
+    path = Path(__file__).with_name('GONGDU-' + stem + '-R1.csv')
+    with path.open(encoding='utf-8', newline='') as f:
+        return list(csv.DictReader(f))
+
+
+def verify(rows, original, ids, titles, crossings):
+    def check(condition, why):
+        if not condition:
+            raise ValueError(why)
+    check([r['编号'] for r in rows] == ids, 'number or order')
+    check([r['题名'] for r in rows] == titles.split(), 'heading')
+    check([r['编号'] for r in rows if r['起页'] != r['止页']] == crossings, 'span')
+    selected = [r for r in original if r['编号'] in ids]
+    check(len(selected) == len(rows), 'old length')
+    for new, old in zip(rows, selected):
+        for key in ('编号', '分组', '条次', '起页', '止页'):
+            check(new[key] == old[key], (key, new))
+        check(None not in new and new['分辨条件'] and new['资料限制'], new)
+    print('PASS', ids[0], ids[-1], len(rows), 'across pages', crossings)
+
+
+if __name__ == '__main__':
+    source = read('VOLUME-7-NUMBERED-CLAUSE-SPANS')
+    verify(read('V7-HAIR-16'), source, [f'F{i:02d}' for i in range(1, 17)],
+           '长发 短发 柔细 润泽 粗发 枯发 黑发 黄发 稀少 白发 浓发 落发 碎断 低下 杂花 发高', ['F11'])

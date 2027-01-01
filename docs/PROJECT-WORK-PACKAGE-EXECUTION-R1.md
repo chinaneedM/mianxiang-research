@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+2027-01-01：[495 发相16条与血余释名](../research/RESEARCH-NOTE-495-HAIR-16-BLOOD-RESIDUE-AND-WHITE-HAIR-DEBATE.md)。
+
 2027-01-01：[493 华盖骨与纹](../research/RESEARCH-NOTE-493-HUAGAI-BONE-LINE-AND-DOUBLE-FRACTIONS.md) · [494 耳口颧同表检验](../research/RESEARCH-NOTE-494-CHEEK-EAR-MOUTH-COMMON-SCALE.md)。
 
 2027-01-01：[492 方口与四字口](../research/RESEARCH-NOTE-492-GCA-195-SQUARE-AND-FOUR-CHARACTER-MOUTH.md)。
@@ -188,9 +190,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-493–494。额篇七段华盖骨、纹破与华盖纹分开，直破加倍条件下4/3。颧篇四段加入两颧10%，耳口颧任一统一正倍数均不能同时解释两后表各自三项。接#602成功。
+495。补物78图，物140–142发相16条唯F11跨页，纠正上次预告14条。纲目乱髪释名及白髮辨转述分层。接#603成功。
 
-WP-002P继续：卷七物140–142发相，核前言医家说与14条页次、461旧例，继人中齿相。华盖倍减范围、百分之十分待异本。GCA-195合称旧例、一字口释义、雷公嘴与覆船图待查。太公对齐待异刊、颜色批评范围与耳3%分母存疑。鼻篇弧峰/准失、分犀、右兰台及财类异文待早本。性倩、金眉王享、早期多男本、眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。
+WP-002P继续：卷七物142–144相人中、齿相按214核篇界和逐条，查沟洫、水陆、驿马及长近寸旧例。白髮辨原文与卷52印影待补。华盖倍减范围、百分之十分待异本。GCA-195合称旧例、一字口释义、雷公嘴与覆船图待查。太公对齐待异刊、颜色批评范围与耳3%分母存疑。鼻篇弧峰/准失、分犀、右兰台及财类异文待早本。性倩、金眉王享、早期多男本、眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
