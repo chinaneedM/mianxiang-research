@@ -5474,6 +5474,12 @@ NLC011-411999031716-812 [物23](<https://commons.wikimedia.org/w/index.php?page=
 
 [维基文库](<https://zh.wikisource.org/zh-hant/質疑錄>)197–205行数字文，气与血分说及水木母子。未定底本。
 
+## S-796｜三阳、三阴的眼下左右与眉下分名
+
+续S-197，天津本《相理衡真》第三册283728 [物16](<https://commons.wikimedia.org/w/index.php?page=16&title=File:NLC892-GBZX0301011729-283728_相理衡真_十卷_第3冊.pdf>)，卷三印十五下栏，缩图可见六名与眼下左右，过渡处字细，不采用提取层的“茶服”串。另校[《集成》艺术典六三一](<https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第631卷>)数字文634行的山根一行。
+
+续S-146，秦校二册[物43](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=43>)、[物46](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=46>)、[物89](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=89>)，实见卷四印四二、四五与卷五印三三。相同书目不另计版本。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
