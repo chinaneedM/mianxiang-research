@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "501–502。足相15条，容龟、藏龟与龟纹分开；补473册54、386册89实图，韩公另见张仁愿，陈本148李光祖与36李光粥分存。接#607成功。",
-    "next_work_package": "WP-002P继续：卷七149–151舌、项、脐、肩，补项相8条及篇目表，复核110项。GCA-082李姓与安禄山故事早本、足篇大指土后疑字待查。隐私身体篇维持目录级。GCA-197待不过沟同条件早本、地库弱所批原书和初刊题。GCA-196待大犬清图与马齿米齿同义旧证。两鄂及中瑕待异刊，驿马、人中、陂池关系待早图。白髮辨原文与卷52印影待补。华盖倍减范围、百分之十分待异本。GCA-195合称旧例、一字口释义、雷公嘴与覆船图待查。太公对齐待异刊、颜色批评范围与耳3%分母存疑。鼻篇弧峰/准失、分犀、右兰台及财类异文待早本。性倩、金眉王享、早期多男本、眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
+    "summary": "503–504。项相8条接GCA-005，GCA-198核凤颈条件。卷七8组110编号项与旧表一致，4跨页，6个临时反例全部识别。接#608成功。",
+    "next_work_package": "WP-002P继续：卷七物149–151无编号舌脐肩，续核薄大、纳李、火形肩耸及马周寇准跨卷90、267。GCA-198相法经与三涤待早本。GCA-082李姓与安禄山故事早本、足篇大指土后疑字待查。隐私身体篇维持目录级。GCA-197待不过沟同条件早本、地库弱所批原书和初刊题。GCA-196待大犬清图与马齿米齿同义旧证。两鄂及中瑕待异刊，驿马、人中、陂池关系待早图。白髮辨原文与卷52印影待补。华盖倍减范围、百分之十分待异本。GCA-195合称旧例、一字口释义、雷公嘴与覆船图待查。太公对齐待异刊、颜色批评范围与耳3%分母存疑。鼻篇弧峰/准失、分犀、右兰台及财类异文待早本。性倩、金眉王享、早期多男本、眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "501–502。足相15条，容龟、藏龟与龟纹分开；补473册54、386册89实图，韩公另见张仁愿，陈本148李光祖与36李光粥分存。接#607成功。",
+  "last_completed_work_unit": "503–504。项相8条接GCA-005，GCA-198核凤颈条件。卷七8组110编号项与旧表一致，4跨页，6个临时反例全部识别。接#608成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -1013,7 +1013,9 @@
     "research/RESEARCH-NOTE-499-BEARD-19-AND-FOUR-LOCATION-NAMES.md",
     "research/RESEARCH-NOTE-500-GCA-197-GROOVE-LIP-AND-OFFICE.md",
     "research/RESEARCH-NOTE-501-FOOT-15-AND-TORTOISE-METAPHORS.md",
-    "research/RESEARCH-NOTE-502-AN-LUSHAN-TWO-ZHANG-NAMES-AND-LI-VARIANTS.md"
+    "research/RESEARCH-NOTE-502-AN-LUSHAN-TWO-ZHANG-NAMES-AND-LI-VARIANTS.md",
+    "research/RESEARCH-NOTE-503-GCA-198-PHOENIX-NECK-AND-QUALIFIER-SCOPE.md",
+    "research/RESEARCH-NOTE-504-VOLUME-SEVEN-110-INDEX-RECONCILIATION.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -1041,7 +1043,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "501–502 续GCA-082，足篇范围和洗足故事分证。",
+    "WP-002P": "503–504 GCA-198与GCA-005续。卷七110编号项复核完毕。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
