@@ -1091,3 +1091,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [802](../research/RESEARCH-NOTE-802-GCA-425-VOLUME10-GENERAL-TO-CASE-AUDIT.md) 与 [GONGDU-V10-GENERAL-RULE-TO-CASE-AUDIT-R1.csv](../research/GONGDU-V10-GENERAL-RULE-TO-CASE-AUDIT-R1.csv)。将18个具体分支按总则G1双克、G2色克部位且色不克时令、G3色克时令且色不克部位、G4剩余未决组合分类，数量分别2、10、1、5。
 - 关键结果张力：D8冬青落入G2但具体写“则死”；D9春黑落入G4却列入春夏危亡组；D9夏黑落入G3亦列入危亡组。由此确认有向边是必要字段但非充分结果模型，Q色态、部位语境、分支范围及具体结论须独立保存。
 - 下一动作：完成卷八、卷十二、卷十三矩阵的方向状态／输出词回查；卷八推算边不冒充原句，卷十二得减保留V正／不正条件，卷十三两步I=F/T分开。随后对44行矩阵、GCA-422方向规范、卷十三两步统一术语表执行交叉校验。
+
+
+### GCA-426｜44行跨卷矩阵与17行方向规范表交叉复核
+
+- 新增 [803](../research/RESEARCH-NOTE-803-GCA-426-CROSS-VOLUME-MATRIX-CONSISTENCY-REVIEW.md) 与 [verify_gongdu_cross_volume_relation_consistency.py](../research/verify_gongdu_cross_volume_relation_consistency.py)。远端逐表检查：跨卷矩阵44行（卷八20、卷九5、卷十4、卷十二5、卷十三10）；方向规范表17行（卷八3、卷九5、卷十2、卷十二5、卷十三2）；卷十B—C—T细表18条；卷十二／十三输出对照5行；卷十三两步统一术语表5行。
+- 关键边界复核：卷八推算关系与最忌／次忌输出分列；卷九五组合度为非五行有向边；卷十无害范围未穷举且Q色态保留；卷十二得减受V条件影响；卷十三第一步I=F、第二步I=T。
+- 下一动作：执行原文输出字段与推算关系分列的逐项审计，随后形成WP-002P第二轮综合报告最终验收清单；未决项不因结构校验通过而结案。
