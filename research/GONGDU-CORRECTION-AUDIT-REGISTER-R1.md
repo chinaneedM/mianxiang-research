@@ -1685,3 +1685,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [699 两组寒及眉土冲](RESEARCH-NOTE-699-GCA-327-HAN-ORDER-AND-BROW-CHONG.md)、[700 浊与破锣跨条](RESEARCH-NOTE-700-GCA-328-ZHUO-VOICE-AND-LU-OVERLAP.md)。GCA-327 眉土冲有上冲异文及同书支持，身寒例转举止。GCA-328 浊品破锣与声六相应，不能按同字并声九。E 无。
 
 > 2027-01-01 [701 口与纹及睡时开合](RESEARCH-NOTE-701-GCA-329-CHUIHUO-FUZHOU-AND-SLEEP.md)、[702 分犀与分尸、井灶例外](RESEARCH-NOTE-702-GCA-330-FENXI-FENSHI-AND-JINGZAO.md)。GCA-329 覆舟三用及估眼不改。GCA-330 分犀纹与分尸纹同页并存，井灶有不忌例。E 无。
+
+> 2027-01-01 附校 [破锣、漫散及声六八九对读图](GONGDU-V12-VOICE-SCOPE-R1.md) · [柳庄坐卧、摇足与开口](GONGDU-V12-SLEEP-AND-MOTION-R1.md)。GCA-328 核古喻与声类差异，GCA-329 补秦校卧论启口与眼口两说。E 无。

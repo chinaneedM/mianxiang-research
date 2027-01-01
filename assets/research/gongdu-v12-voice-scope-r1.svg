@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="746" viewBox="0 0 1180 746" role="img" aria-labelledby="title desc">
+<title id="title">破锣、漫散与声六、八、九的比较</title>
+<desc id="desc">声六与声八在火形及水形的得减方向相反。历史文本比较，不用于个人评分。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#193940}.title{font-family:"Noto Serif CJK SC","Songti SC",serif;font-weight:700}.dim{fill:#4b6469}.red{fill:#953d26}.teal{fill:#11655b}.paper{fill:#fcfaf4}</style>
+<rect x="0" y="0" width="1180" height="746" rx="0" fill="#f6f3eb"/>
+<rect x="44" y="36" width="5" height="75" rx="0" fill="#9d472c"/>
+<text x="68" y="53" text-anchor="start" class="red" font-size="18">公笃相法　/　卷十二　　形质与声音对读</text>
+<text x="66" y="104" text-anchor="start" class="title" font-size="34">把「破锣」和「漫散」当成同一类，会差在哪里？</text>
+<rect x="44" y="141" width="353" height="133" rx="11" fill="#fffefa"/>
+<text x="66" y="176" text-anchor="start" class="dim" font-size="19">物 276　浊品</text>
+<text x="66" y="216" text-anchor="start" class="title" font-size="25">嘶断而如破锣</text>
+<text x="66" y="251" text-anchor="start" class="dim" font-size="18">以锣声作比</text>
+<rect x="413" y="141" width="353" height="133" rx="11" fill="#fffefa"/>
+<text x="435" y="176" text-anchor="start" class="dim" font-size="19">物 276　陋品</text>
+<text x="435" y="216" text-anchor="start" class="title" font-size="25">漫散而破锣</text>
+<text x="435" y="251" text-anchor="start" class="dim" font-size="18">两种线索同现</text>
+<rect x="782" y="141" width="353" height="133" rx="11" fill="#fffefa"/>
+<text x="804" y="176" text-anchor="start" class="dim" font-size="19">物 276　露品</text>
+<text x="804" y="216" text-anchor="start" class="title" font-size="25">漫散露声</text>
+<text x="804" y="251" text-anchor="start" class="dim" font-size="18">「漫散」与「散漫」字序相反</text>
+<text x="45" y="321" text-anchor="start" class="title" font-size="24">按形名对齐三条声论的结语</text>
+<text x="811" y="320" text-anchor="start" class="dim" font-size="17">原书物理页 280–282　/　表内用简写</text>
+<text x="48" y="427" text-anchor="start" class="title" font-size="22">六　撕破</text>
+<text x="48" y="453" text-anchor="start" class="dim" font-size="17">承句作嘶破，破锣为又名</text>
+<text x="48" y="501" text-anchor="start" class="title" font-size="22">八　不聚</text>
+<text x="48" y="527" text-anchor="start" class="dim" font-size="17">散漫不收，音先于语尽</text>
+<text x="48" y="575" text-anchor="start" class="title" font-size="22">九　浊杂</text>
+<text x="48" y="601" text-anchor="start" class="dim" font-size="17">多音相合，字句含糊</text>
+<g id="form-1">
+<text x="402" y="376" text-anchor="middle" class="title" font-size="22">木</text>
+<rect x="326" y="402" width="152" height="66" rx="6" fill="#dbece6"/>
+<text x="402" y="442" text-anchor="middle" class="teal" font-size="22">得少</text>
+<rect x="326" y="476" width="152" height="66" rx="6" fill="#dbece6"/>
+<text x="402" y="516" text-anchor="middle" class="teal" font-size="22">得最多</text>
+<rect x="326" y="550" width="152" height="66" rx="6" fill="#fae4d6"/>
+<text x="402" y="590" text-anchor="middle" class="red" font-size="22">减最少</text>
+</g>
+<g id="form-2">
+<text x="563" y="376" text-anchor="middle" class="title" font-size="22">火</text>
+<rect x="487" y="402" width="152" height="66" rx="6" fill="#dbece6"/>
+<text x="563" y="442" text-anchor="middle" class="teal" font-size="22">得多</text>
+<rect x="487" y="476" width="152" height="66" rx="6" fill="#fae4d6"/>
+<text x="563" y="516" text-anchor="middle" class="red" font-size="22">减次</text>
+<rect x="487" y="550" width="152" height="66" rx="6" fill="#fae4d6"/>
+<text x="563" y="590" text-anchor="middle" class="red" font-size="22">减最多</text>
+</g>
+<g id="form-3">
+<text x="724" y="376" text-anchor="middle" class="title" font-size="22">土</text>
+<rect x="648" y="402" width="152" height="66" rx="6" fill="#fae4d6"/>
+<text x="724" y="442" text-anchor="middle" class="red" font-size="22">减次</text>
+<rect x="648" y="476" width="152" height="66" rx="6" fill="#fae4d6"/>
+<text x="724" y="516" text-anchor="middle" class="red" font-size="22">减最少</text>
+<rect x="648" y="550" width="152" height="66" rx="6" fill="#dbece6"/>
+<text x="724" y="590" text-anchor="middle" class="teal" font-size="22">得少</text>
+</g>
+<g id="form-4">
+<text x="885" y="376" text-anchor="middle" class="title" font-size="22">金</text>
+<rect x="809" y="402" width="152" height="66" rx="6" fill="#fae4d6"/>
+<text x="885" y="442" text-anchor="middle" class="red" font-size="22">减最少</text>
+<rect x="809" y="476" width="152" height="66" rx="6" fill="#fae4d6"/>
+<text x="885" y="516" text-anchor="middle" class="red" font-size="22">减最多</text>
+<rect x="809" y="550" width="152" height="66" rx="6" fill="#dbece6"/>
+<text x="885" y="590" text-anchor="middle" class="teal" font-size="22">得多</text>
+</g>
+<g id="form-5">
+<text x="1046" y="376" text-anchor="middle" class="title" font-size="22">水</text>
+<rect x="970" y="402" width="152" height="66" rx="6" fill="#fae4d6"/>
+<text x="1046" y="442" text-anchor="middle" class="red" font-size="22">减最多</text>
+<rect x="970" y="476" width="152" height="66" rx="6" fill="#dbece6"/>
+<text x="1046" y="516" text-anchor="middle" class="teal" font-size="22">得少</text>
+<rect x="970" y="550" width="152" height="66" rx="6" fill="#fae4d6"/>
+<text x="1046" y="590" text-anchor="middle" class="red" font-size="22">减次</text>
+</g>
+<rect x="45" y="639" width="1088" height="1" rx="0" fill="#b4c3bf"/>
+<text x="46" y="678" text-anchor="start" class="" font-size="20">读法　同一列向下看。第六与第八在火、水两列换向，其余三列方向相同，程度字仍有差别。</text>
+<text x="46" y="716" text-anchor="start" class="dim" font-size="17">第九条用作反例。不能凭「浊」字把声音浊归入浊杂。各格只记录原书措辞，不是个人分值。</text>
+</svg>
