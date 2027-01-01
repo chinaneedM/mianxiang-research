@@ -6188,3 +6188,17 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 | S-161 卷五 PDF | c1f5dff5e5a06c0b7f5ee964dba2ab05f207c546e5e874d70aed98f4741af586 |
 | S-178 第一册 PDF | 7ddfd20f7b2ac109ca454d44f207176ead5d805812da40836886ff322d3a90d9 |
 | S-178 第二册 PDF | 5e8dd5a99fa7d1a3f23445c937f89e847f3ad97b0b55ba3fb6dfc741bd59b3d6 |
+
+
+### 2027-01-01 续核｜GCA-392馆藏目录与版本检索
+
+- 通过公开网页检索未取得1922年《简明相法》馆藏记录或原印本影像；这只表示本轮搜索未命中，不表示馆藏不存在。
+- 已定位中国国家图书馆联机公共目录入口（https://www.nlc.cn/web/select.html）及台湾国家图书馆“中文古籍联合目录”（https://rbook.ncl.edu.tw/NCLSearch/Search/Index/2）。后者支持题名、作者、版本、馆藏地等字段，页面说明汇集103个合作馆、超过84万笔记录；本轮工具无法提交JavaScript交互表单，故未取得题名／作者的实际查询结果。
+- 后出书目线索：集文1982、武陵1987、武陵现代重排1997／2014。均未取得本轮所需版权页与卷八原页，不能替代壬戌《简明相法》或壬申复研本。
+- 详见 [770 目录检索状态](../research/RESEARCH-NOTE-770-GCA-392-LIBRARY-CATALOG-SEARCH-STATUS.md)。
+
+### 2027-01-01 续核｜GCA-393四卷关系矩阵
+
+- 新增 [四卷关系语义矩阵R1](../research/GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv)，39条记录、12字段，覆盖卷八、卷十、卷十二、卷十三；按施事者／承受者保存实际有向关系。
+- 卷十三两步10条关系已校正施受方向；S-001未定位文字片段与S-194可定位行锚分开；矩阵结构检查通过，未把结构检查当作原意或效验验证。
+- 详见 [771 矩阵说明](../research/RESEARCH-NOTE-771-GCA-393-CROSS-VOLUME-SEMANTIC-MATRIX-R1.md)。
