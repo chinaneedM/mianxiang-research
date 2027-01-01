@@ -5700,6 +5700,16 @@ S-194 230–231、242–251、261 及 S-824 中的 Scribd L2196–2215 续核631
 
 复用S-150 [幅52](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/52)下栏实图及未校录文180–192，S-146 [卷四印二九](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=30>)实图及S-591单题本。[HY1392](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90wbsiyucr>)、[SDZJ0174](<https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1kve6e1nshov6>) 卷五L198。[另题全篇卷二](<https://dao.time.actor/shenxiang-quanpian/juan-er>) L794、802只核部分词组。
 
+S-194 125、229、231、245、247–248、257–259，S-824 PDF L1732–1735、1809、2241–2265，详636–638。
+
+## S-838｜《医碥》卷一的覆盖与包裹
+
+[识典 NA06071 卷一](<https://www.shidianguji.com/zh/book/NA06071/chapter/1m7cugm003or7>) L14，肺与心包络同段分述。与S-829卷三不同位置，陈氏用本未证。
+
+## S-839｜《外科选要》火轮与血轮
+
+[识典 BWSID13367178](<https://www.shidianguji.com/zh/book/BWSID13367178/chapter/1mo0uj2dhy7mj>) L574–576及[同站摘录](<https://www.shidianguji.com/zh/mid-page/7722240435951026186>) L22–24为同一入口组。核火轮、黑珠下二名和末列水轮。另对S-788 [《医宗金鉴》](<https://www.shidianguji.com/zh/book/SK1502/chapter/1laqnufhnpxd4>) L13–27，前者尚待原叶校字。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
