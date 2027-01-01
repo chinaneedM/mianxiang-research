@@ -5450,6 +5450,10 @@ NLC011-411999031716-812 [物23](<https://commons.wikimedia.org/w/index.php?page=
 
 [卷七十七](<https://zh.wikisource.org/zh-hant/御纂醫宗金鑑_(四庫全書本)/卷77>)193行“按”，[卷八十](<https://zh.wikisource.org/zh-hant/御纂醫宗金鑑_(四庫全書本)/卷80>)179–184行内外眦。参[刺灸心法要诀](<https://jicheng.tw/tcm/book/醫宗金鑑_條列版/刺灸心法要訣/index.html>)。承 S-788 第48行后《八廓之图》实图与52–66行歌注。按语校数字文，未将搜索所示卷号当作原页题名。566–567。
 
+## S-790｜陈书卷十子母肾疑字的数字文本
+
+[劝学卷十中](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf21.html>)37、52、59行及[法海卷十续](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)51行，接 S-226、744。对读S-194物225、231–232、235，数字文不计独立刊本。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
