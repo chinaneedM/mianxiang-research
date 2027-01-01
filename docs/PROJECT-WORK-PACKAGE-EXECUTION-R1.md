@@ -1061,3 +1061,11 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 复核旧 verify_gongdu_v10_directed_relations.py，修正五行循环中相克delta=2／3施受方向颠倒及D9黑惨筛选字段错误（气色C）。18条原始表与规范化表顺序、解析行完全对齐，36条施受字段一致；D9黑惨四季方向为C生T、C克T、T生C、同。
 - 限制：方向字段不是充分结果公式；Q色态、部位语境和原文合并分支仍须独立保留。D8黑色春令结论仍待复核。
 - 下一动作：按GCA-422规范回查卷八、卷十二、卷十三旧矩阵，重点修正原文输出词与五行推算关系混栏；卷八主语未定、卷十二得减条件、卷十三两步I=F/T分别保留。
+
+
+### GCA-424｜卷九四变量组合纳入跨卷矩阵
+
+- 新增 [801](../research/RESEARCH-NOTE-801-GCA-424-VOLUME9-MULTIVARIABLE-RELATIONS-IN-CROSS-VOLUME-MATRIX.md)。卷九F形质、S精神、C气色、V声音的有余／不足／合度不是单一五行边；按GCA-422标记无固定I、Agent／Patient不适用、方向状态为“非单一五行有向边”。
+- [GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv](../research/GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv)由39行增至40行，覆盖卷八20、卷九1、卷十4、卷十二5、卷十三10。卷九摘要保留12种一项有余一项不足、6种两项有余两项不足、五组明列合度，不补第六组。
+- [verify_gongdu_cross_volume_semantic_matrix.py](../research/verify_gongdu_cross_volume_semantic_matrix.py)已更新为40行并校验卷九非有向边标记；远端表复核40行、14列，各卷计数正确，卷八最忌／次忌输出分别5条。
+- 下一动作：继续回查卷八、卷十二、卷十三既有关系表，统一参照对象I、Agent／Patient、方向状态与原文输出字段；尤其避免把卷八推算关系写进原文输出、把卷十二得减改写为死废囚旺相、把卷十三两步参照对象合并。
