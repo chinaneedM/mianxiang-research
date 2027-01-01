@@ -35,3 +35,5 @@ S-194 [338页公开排本](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E
 [校验程序](verify_gongdu_numeric_scope_and_quality_order.py)核15项次序、7处位置变化、4逆序对、12条口径及六张已有分表的分母与小计关系。其结果仅验证记录的结构，不证明相法效验。后续回查陈氏是否在其他篇中明确给出微、轻、重的计量规则；如无新直接证据，将分数口径标为未决而非补造算法。
 
 > 2027-01-01　[689 两种内外](RESEARCH-NOTE-689-GCA-317-INNER-OUTER-TWO-REFERENTS.md)、[690 清与秀](RESEARCH-NOTE-690-GCA-318-QING-XIU-REPEATED-HEADS.md)。清品得分句和全局四句分录。外清与秀的例目仅眉鼻口三项同名。
+
+> 2027-01-01　[693 收束句及旧表订正](RESEARCH-NOTE-693-GCA-321-FIFTEEN-QUALITY-ENDINGS.md)、[694 十句接字](RESEARCH-NOTE-694-GCA-322-BUZU-TEN-LINKS-HAN-HE.md)。以两序表逐项核收束句。
