@@ -5168,6 +5168,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 [数字正文](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90w4j38ch5>)8行，同序六数，梗米、犬齿。目标点画须据图补证。
 
+2027-01-01 续核499–500。S-194物145–147实图，S-522卷七中3–40。S-150 [幅39](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/39>)原图上栏右段及未校配页123–127，S-726行574–578同源。S-174 [卷一](<https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uydj8233i>)524行按上唇有、髭不过唇定位，未据原刻定句读。S-189物45依396旧图证，S-728同495数字本。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

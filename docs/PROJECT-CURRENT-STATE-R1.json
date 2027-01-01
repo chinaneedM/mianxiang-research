@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "497–498。齿相17条无跨页，六个确数与旧列交五项。GCA-196大犬异读影响是否反驳，书影细点未定。接#605成功。",
-    "next_work_package": "WP-002P继续：卷七145–147髭相，按214核题末字和逐条，接495与461，重点髭髯须胡四名、地库弱与旧说。继足、舌、项。GCA-196待大犬清图与马齿米齿同义旧证。两鄂及中瑕待异刊，驿马、人中、陂池关系待早图。白髮辨原文与卷52印影待补。华盖倍减范围、百分之十分待异本。GCA-195合称旧例、一字口释义、雷公嘴与覆船图待查。太公对齐待异刊、颜色批评范围与耳3%分母存疑。鼻篇弧峰/准失、分犀、右兰台及财类异文待早本。性倩、金眉王享、早期多男本、眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
+    "summary": "499–500。396缺图补齐，排本题愣及金发均实见。H01–19两跨页，前七篇共87个编号条目。GCA-197有官无禄旧语与不过沟条件分离。接#606成功。",
+    "next_work_package": "WP-002P继续：卷七147–151依214与篇目表逐篇接足、舌、项、脐、肩。先查足心明堂、容龟、前掌及五行指序，复核余23项和110项总表。隐私身体篇维持目录级。GCA-197待不过沟同条件早本、地库弱所批原书和初刊题。GCA-196待大犬清图与马齿米齿同义旧证。两鄂及中瑕待异刊，驿马、人中、陂池关系待早图。白髮辨原文与卷52印影待补。华盖倍减范围、百分之十分待异本。GCA-195合称旧例、一字口释义、雷公嘴与覆船图待查。太公对齐待异刊、颜色批评范围与耳3%分母存疑。鼻篇弧峰/准失、分犀、右兰台及财类异文待早本。性倩、金眉王享、早期多男本、眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "497–498。齿相17条无跨页，六个确数与旧列交五项。GCA-196大犬异读影响是否反驳，书影细点未定。接#605成功。",
+  "last_completed_work_unit": "499–500。396缺图补齐，排本题愣及金发均实见。H01–19两跨页，前七篇共87个编号条目。GCA-197有官无禄旧语与不过沟条件分离。接#606成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -1009,7 +1009,9 @@
     "research/RESEARCH-NOTE-495-HAIR-16-BLOOD-RESIDUE-AND-WHITE-HAIR-DEBATE.md",
     "research/RESEARCH-NOTE-496-RENZHONG-TWO-GROOVES-AND-WATER-ROUTES.md",
     "research/RESEARCH-NOTE-497-TEETH-17-AND-TWO-NUMBER-SERIES.md",
-    "research/RESEARCH-NOTE-498-GCA-196-BIG-OR-DOG-TOOTH.md"
+    "research/RESEARCH-NOTE-498-GCA-196-BIG-OR-DOG-TOOTH.md",
+    "research/RESEARCH-NOTE-499-BEARD-19-AND-FOUR-LOCATION-NAMES.md",
+    "research/RESEARCH-NOTE-500-GCA-197-GROOVE-LIP-AND-OFFICE.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -1037,7 +1039,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "497–498 GCA-196 齿篇分项、旧数字序列及大犬异读。",
+    "WP-002P": "499–500 续GCA-071，GCA-197不过沟与有官无禄。前七篇87项。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
