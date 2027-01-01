@@ -33,3 +33,5 @@ python3 research/verify_gongdu_v8_web_variants.py 524.txt 190.txt 186.txt 191.tx
 ```
 
 本次已运行带四份输入的复算并核对表与指纹。源文本未入库。网页改动导致不匹配时须先查边界、水印与字形，不能直接覆盖表。两眉、色名和原页旁证见[512](RESEARCH-NOTE-512-V8-BROW-PARALLELISM-AND-COLOR-VARIANT.md)。
+
+> 2027-01-01 续核　[667 第五份转录](RESEARCH-NOTE-667-GCA-295-FIFTH-WITNESS-AT-FIXED-SITES.md)用旧表51处复查，国印三处谋中间缺一处。另见[668 奸门重文](RESEARCH-NOTE-668-GCA-296-JIANMEN-REPEATED-CLAUSES.md)，位次偏移33字，原表仍按原四份计。
