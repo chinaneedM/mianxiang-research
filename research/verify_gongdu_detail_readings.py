@@ -26,6 +26,20 @@ def verify(rows):
     assert [k for k in keys[:14] if all(v.startswith("两唇") for v in pairs[k])] == ["L10d", "L10f"]
     assert [k for k in keys[:14] if "捞" in pairs[k][0] and "劳" in pairs[k][1]] == ["L9d", "L10e"]
     assert [r["page"] for r in rows[:14]] == ["249"]*5 + ["250"]*9
+    assert keys[14:32] == [part+k for part in ("L11", "L12") for k in "abcdefghi"]
+    for k in ("L11b", "L11d"):
+        assert pairs[k][0].replace("痣", "痔") == pairs[k][1]
+    assert pairs["L11e"] == ("鸡冠牛奶",)*2
+    assert pairs["L11g"] == ("久滞而不敬", "久滞而不散")
+    assert pairs["L12b"] == ("谷道阑门", "谷道闸门")
+    assert [pairs["L12"+k][0] for k in "cdefghi"] == [
+        "红赤之燥色", "黯滞黑惨", "牛马六畜", "奴仆下人拐骗私逃", "因之感受气郁", "半身不遂", "青红黑黯之杂花"]
+    assert all(left == right for left, right in (pairs["L12"+k] for k in "cdefgi"))
+    # L5910 spans two PDF pages. Line counts include headings, from 1 on each page.
+    for r in rows[:32]:
+        n = int(r["web_line"])
+        assert int(r["page"]) == (249 if n < 5910 or r["key"] == "L9e" else 250)
+        assert int(r["s001_row"]) == n - (5884 if r["page"] == "249" else 5909)
 
 
 def collate(rows, stream):

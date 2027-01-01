@@ -20,3 +20,5 @@ S-824 同样需要校读。它在上唇题部作「口上之盾」，在女子�
 [逐处表](GONGDU-V10-DETAIL-READINGS-R1.csv) 首14行与 [复核脚本](verify_gongdu_detail_readings.py)。文字层第5910行跨物249和250，火名在前页末，皮破在后页首。表按页图分记。检索行号只供本次定位，换平台用条头与短语核对。默认检查对照关系和 [594](RESEARCH-NOTE-594-GCA-230-LIPS-DANTIAN-AND-GUANYUAN.md) 的分唇记录。加 `--stdin` 按「来源数字、检索行号、该行原文」三列制表符输入，每来源每行一次。删除 S-824 第2319行的不字后，复核在 L9f 失败。只保存必要短语。
 
 T 同句、同书平行与跨页核读。H 早刊、转录方向待查。L 依旧表。C 否定异文未决。E 无。下接[646](RESEARCH-NOTE-646-GCA-274-LIP-SUBJECT-AND-SCOPE.md)。
+
+> 2027-01-01　[647](RESEARCH-NOTE-647-GCA-275-PINGFAN-AND-TWO-SHAPE-NAMES.md) 补 S-001 页内行位，十四处复核。

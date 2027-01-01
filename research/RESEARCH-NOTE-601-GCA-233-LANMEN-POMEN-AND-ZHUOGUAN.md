@@ -36,3 +36,5 @@ S-811b [物45](<https://commons.wikimedia.org/w/index.php?page=45&title=File:Har
 从这一比较不能推出陈氏直接引错《难经》。该段没有点出四十四难。两腮“最低下”与图签的关系见 [602](RESEARCH-NOTE-602-GCA-233-LOWER-FACE-LABEL-ORDER.md)。
 
 T 陈书三段、两件经释书影、图翼与平行录文。H 异名来源未定。L 历史图位，不作现代解剖判定。C 对象与关系词分开。E 无，传统叙事不用于判断他人行为或身体状况。
+
+> 2027-01-01　[648](RESEARCH-NOTE-648-GCA-276-ZHUOGUAN-AND-THE-CATTLE-CLAUSE.md) S-824 同句另作闸门，未据改阑。
