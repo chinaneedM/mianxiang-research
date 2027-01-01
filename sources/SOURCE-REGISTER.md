@@ -5236,6 +5236,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 2027-01-01 续核 S-194 物205–210页图和文字层，S-527 卷九216–247行、S-186 第19页252–283行。详527–528，三份电子文本未证独立。
 
+2027-01-01 续核 S-102 大达本[物44](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=44>)印三二实图，S-189 秦校本[物79](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=79>)检索文字1250行及[物80](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=80>)实图印六三（后问），S-295 卷上775–784行数字录文。S-194 物13、125、139–140、192、205–207页图。详529–530。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
