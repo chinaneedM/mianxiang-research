@@ -57,6 +57,10 @@ def verify(rows):
     assert [(r["entry"], r["list242"], r["article"]) for r in entries[-4:]] == [
         ("T1", "上勾陈", "上勾陈"), ("T2", "玄武", "元武"),
         ("T3", "宝屏", "宝屏"), ("T4", "生化关", "生化关")]
+    assert keys[51:] == ["T3"+k for k in "abcdefg"] + ["T4"+k for k in "abcdefghi"]
+    assert pairs["T3f"] == ("手足拘擘", "手足拘挛") and pairs["T3g"] == ("腋痈肘疤", "腋痈肘疽")
+    assert pairs["T4b"] == ("为内因之病",)*2 and pairs["T4h"] == ("此气色",)*2
+    assert [pairs["T4"+k][0] for k in "degh"] == ["黄黯黑惨赤光", "如朵云", "平日总以明润", "此气色"]
 
 
 def collate(rows, stream):
@@ -67,6 +71,10 @@ def collate(rows, stream):
         source[layer, n] = body
     needed = {("194", r["web_line"]) for r in rows} | {("824", r["parallel_line"]) for r in rows}
     assert set(source) == needed
+    pdf = source["194", "5947"]
+    parallel = source["824", "2366"] + source["824", "2367"]
+    assert "应证系。为外因之病。盖膈膜" in pdf
+    assert "应证系。盖隔膜" in parallel
     for r in rows:
         assert r["literal"] and r["literal"] in source["194", r["web_line"]], r["key"]
         assert r["parallel"] and r["parallel"] in source["824", r["parallel_line"]], r["key"]
