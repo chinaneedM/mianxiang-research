@@ -1633,3 +1633,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [657 正受两处短读](RESEARCH-NOTE-657-GCA-285-SHOU-THREE-TERMS-TWO-GAPS.md)、[658 应厄与正受分层](RESEARCH-NOTE-658-GCA-286-SHOU-AND-E-YEARS.md)。GCA-285 两处正受连带受缺不同中项。GCA-286 应厄可归正受，回顾三名及本节两种分层。E 无。
 
 > 2027-01-01 [659 五项十七处鸟乌](RESEARCH-NOTE-659-GCA-287-SEVENTEEN-ZHU-READINGS.md)、[660 贯瞳的末未和横直](RESEARCH-NOTE-660-GCA-288-GUANTONG-ENTRY-AND-PASSAGE.md)。GCA-287 十七处底字按邻词复核，联检不统改。GCA-288 四个动词用入，末穿拟未，留总句与分支分歧。E 无。
+
+> 2027-01-01 卷十一附校　[眼神五条收尾及两处异读](GONGDU-V11-EYE-ENDINGS-R1.md)、[十二条色词对照图与34组短句](GONGDU-V11-COLOR-CLAUSES-R1.md)。两份转录各34句，31对同文，天门、交关、生化关三对有异。
