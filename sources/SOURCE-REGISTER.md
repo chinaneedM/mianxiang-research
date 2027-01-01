@@ -5542,6 +5542,18 @@ S-206、206b 续核582：[物1](<https://upload.wikimedia.org/wikipedia/commons/
 
 [说文方部](<https://zh.wikisource.org/zh-hant/說文解字/08>)、[异体字字典 A01759](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=19320&la=0>)、[尔雅释水](<https://zh.wikisource.org/zh-hant/尔雅>)。仅核训义，未用作医经部位证据。S-805 续核 [推拿抉微](<https://zh.wikisource.org/zh-hant/推拿抉微>) 涂氏驳唐段。见 585。
 
+## S-811、812｜《类经》六卷脉色类书影
+
+Harvard drs 430542578 v.3 [物96](<https://commons.wikimedia.org/w/index.php?page=96&title=File:Harvard_drs_430542578_類經_v.3.pdf>)、[物97](<https://commons.wikimedia.org/w/index.php?page=97&title=File:Harvard_drs_430542578_類經_v.3.pdf>)，目录所标天启四年系序年。CADAL06050732 [物70](<https://commons.wikimedia.org/w/index.php?page=70&title=File:CADAL06050732_類經·卷六~卷七.djvu>)、[物77](<https://commons.wikimedia.org/w/index.php?page=77&title=File:CADAL06050732_類經·卷六~卷七.djvu>)、[物78](<https://commons.wikimedia.org/w/index.php?page=78&title=File:CADAL06050732_類經·卷六~卷七.djvu>)、[物79](<https://commons.wikimedia.org/w/index.php?page=79&title=File:CADAL06050732_類經·卷六~卷七.djvu>)，平台列四库全书子部医家类。两见证分栏不同，同一张注。承 S-778 另卷，见 586。
+
+## S-813、814｜方上注文和转引
+
+[条列版](<https://jicheng.tw/tcm/book/類經卷五六色脈篇_條列版/index.html>) 条 25、26、37，[《灵枢识》](<https://cloudtcm.com/library/469/382080>) 五色篇第四十九张云、马云、蒋示吉及简案。[《灵枢悬解》](<https://zh.wikisource.org/zh-hant/灵枢悬解>) 参鼻准两傍及侧面之中。电子文字，不与书影等权。586。
+
+## S-815｜《冯氏锦囊秘录》十六食仓
+
+[数字录文](<https://zh.wikisource.org/wiki/馮氏錦囊秘錄/16>) 两鼻孔旁及近法令，配脾。作为阴性对照，不能替代法令属胃络的直接证据。587。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
