@@ -12,7 +12,7 @@ OLD = BASE / "GONGDU-EARLY-RELATION-TERMS-R1.csv"
 CYCLE = "木火土金水"
 SEASONS = {"春": "木", "夏": "火", "六月": "土", "秋": "金", "冬": "水"}
 TERMS = {
-    "同": ("壮", "王", "相", "相气", "次之"),
+    "同我": ("壮", "王", "相", "相气", "次之"),
     "我生": ("老", "休", "旺", "吐气", "大吉"),
     "我克": ("死", "死", "废", "废气", "次之"),
     "克我": ("囚", "囚", "囚", "囚气", "又次之"),
@@ -22,7 +22,7 @@ TERMS = {
 
 def relation(form: str, season: str) -> str:
     d = (CYCLE.index(season) - CYCLE.index(form)) % 5
-    return ["同", "我生", "我克", "克我", "生我"][d]
+    return ["同我", "我生", "我克", "克我", "生我"][d]
 
 
 def verify() -> None:
@@ -34,7 +34,7 @@ def verify() -> None:
     assert len({(r["时令题名"], r["形质五行F"]) for r in rows}) == 25
 
     counts = Counter(r["有向关系（以F为我）"] for r in rows)
-    assert counts == {"同": 5, "我生": 5, "我克": 5, "克我": 5, "生我": 5}
+    assert counts == {"同我": 5, "我生": 5, "我克": 5, "克我": 5, "生我": 5}
 
     for r in rows:
         t, f = r["时令五行T"], r["形质五行F"]
