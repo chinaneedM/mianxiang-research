@@ -1729,3 +1729,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [733 二十三条的两处收句](RESEARCH-NOTE-733-GCA-361-TWO-CLOSINGS-IN-23-CLAUSES.md)、[734 反加重厄与干乾三异](RESEARCH-NOTE-734-GCA-362-REVERSE-WORDING-AND-THREE-VARIANTS.md)。GCA-361 23条、46个应厄端点，结尾均称应受，五受拟正受。GCA-362 顶加拟顺加，重厄七处不等于相邻端点重合，三处干乾分录。E 无。
 
 > 2027-01-01 附校　GCA-361、362 [两份各二十二处，逐条重合二十一处](GONGDU-V13-SHOU-ENDINGS-R1.md)。S-187 四十六处收语对照，四处异文、一处未见，第三条另见正受。E 无。
+
+> 2027-01-01 [735 印堂代缺与两处重漏](RESEARCH-NOTE-735-GCA-363-YINTANG-AND-TWO-LOCAL-GAPS.md)、[736 西北东南与周维百岁](RESEARCH-NOTE-736-GCA-364-NORTHWEST-AND-A-HUNDRED-YEARS.md)。GCA-363 印堂同列28，S-001耳重二缺三，S-187归来重七十二缺七十一，代缺语两见。GCA-364 物64犹字是类比。物44黑字百岁、浅批印堂28分读，无据新增一格。E 无。
