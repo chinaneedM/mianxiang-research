@@ -6503,3 +6503,6 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - S-528-TX卷四《五形》《论声》《论五音》可区分三层形声规则；《论声》新增“相克则为声者分三主”，并列初、中、后声。其指发声过程还是人生三阶段未定。
 - 见[819](../research/RESEARCH-NOTE-819-GCA-438-TAIQING-VOLUME4-THREE-SHAPE-VOICE-RULE-LAYERS.md)及GONGDU-TAIQING-VOLUME4-THREE-SHAPE-VOICE-RULE-LAYERS-R1.csv。S-160是否只保留第三层，待明刊幅32–33核图；S-158秦校本页71待核。
+
+
+2027-01-01 · S-158 续核（GCA-441）。直接核对秦慎安校本卷四原页：PDF第71页（印三）见《五形》“相生无克”及木形木声例；PDF第80页（印十三）见《论声》“分三主”及“初声高者，初主强；中声薄者，中主强；后声微者，晚年卑”；PDF第81页（印十四）见“五音”段及形声相养相生／相克相犯总则。三层规则均有S-158实体扫描页支持。注意PDF序号不等于印页号。详见[822](../research/RESEARCH-NOTE-822-GCA-441-S158-TAIQING-THREE-LAYER-PRIMARY-PAGE-CHECK.md)。
