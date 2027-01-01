@@ -1637,3 +1637,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 卷十一附校　[眼神五条收尾及两处异读](GONGDU-V11-EYE-ENDINGS-R1.md)、[十二条色词对照图与34组短句](GONGDU-V11-COLOR-CLAUSES-R1.md)。两份转录各34句，31对同文，天门、交关、生化关三对有异。
 
 > 2027-01-01 [661 眼中十二相的题注与起点](RESEARCH-NOTE-661-GCA-289-TWELVE-EYE-CAPTIONS-AND-GLOSSES.md)、[662 赤脉贯瞳三类语境及心镜歌补核](RESEARCH-NOTE-662-GCA-290-RED-LINES-IN-SONGS-AND-BIANXIANG.md)。GCA-289 图题贯与注文至分开，目头所配坎震并存。GCA-290 下贯有上生两文，变相论不移作恒断。GCA-170补核物110。E 无。
+
+> 2027-01-01 [663 五处右评的篇章接缝](RESEARCH-NOTE-663-GCA-291-FIVE-YOUPING-ENDINGS.md)、[664 评中八项和卷八七章](RESEARCH-NOTE-664-GCA-292-EIGHT-TOPICS-AND-SEVEN-CHAPTERS.md)。GCA-291 五处右评保留说话人分层，D 与原位总评共存。GCA-292 评列八项不代章号。E 无。

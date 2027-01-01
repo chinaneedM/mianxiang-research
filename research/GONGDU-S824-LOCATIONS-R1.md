@@ -30,3 +30,5 @@
 ## 卷十一另一次提取
 
 2027-01-01 总5908行的[卷十一配对表](GONGDU-V11-COLOR-CLAUSES-R1.csv)按本次行号独立记录。同一入口另见总5909行结果，春夏冬三时分别在2489与2490。未据这一个定位点推定全段偏移。复查以篇题、条名及前后短语为准。
+
+> 2027-01-01 [663 五处右评](RESEARCH-NOTE-663-GCA-291-FIVE-YOUPING-ENDINGS.md)、[664 卷八的三段](RESEARCH-NOTE-664-GCA-292-EIGHT-TOPICS-AND-SEVEN-CHAPTERS.md)取总5908行。原位锚词和换题见[接缝表](GONGDU-S824-PING-R1.csv)。
