@@ -1661,3 +1661,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [679 有寿有天与有劳有进](RESEARCH-NOTE-679-GCA-307-HEAVEN-OR-EARLY-DEATH-ADVANCE-OR-REST.md)、[680 二客的次序与局数](RESEARCH-NOTE-680-GCA-308-TWO-GUESTS-AND-TWO-OR-THREE.md)。GCA-307 以两处八字同序与异读试校夭逸，贱字不从浅。GCA-308 二三局并存，十二例客字先后与各半对照，非轻重表。E 无。
 
 > 2027-01-01 [681 精神七则与六个反例](RESEARCH-NOTE-681-GCA-309-SPIRIT-SEVEN-AND-SIX-REVERSALS.md)、[682 如入与记忆的校法](RESEARCH-NOTE-682-GCA-310-ENTERING-AND-REMEMBERING.md)。GCA-309 四柱、预算次序与讲解先后不混，七则不均分。GCA-310 如入合校，记忆有同书邻页。补核截至 c52615d 另九个旧校验，七个原脚本，术语与 SHISHIFU 索引两项文件存在性改取该提交递归树核对，未改仓内脚本。E 无。
+
+> 2027-01-01 [683 睢水脱围与途中遇追](RESEARCH-NOTE-683-GCA-311-SUI-RIVER-AND-PURSUIT.md)、[684 濮阳军乱与指黄马](RESEARCH-NOTE-684-GCA-312-PUYANG-HORSE-AND-FIRE.md)。GCA-311 睢水与追车分时，急怒不得移时。GCA-312 濮阳合史名，正文、注与小说问者及主将神色另列。E 无。

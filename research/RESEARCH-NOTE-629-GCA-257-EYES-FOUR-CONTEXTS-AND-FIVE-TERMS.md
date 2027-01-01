@@ -28,3 +28,5 @@ D10 用「皆」总断，卷十一同名四列仍各有写「有救」的一端�
 [校验程序](verify_gongdu_v11_eye_contexts.py)默认对读图、表、顺序。加 `--stdin` 可传 L6119–6175，每行行号、制表符、文字，核起讫、题名、比较词与结语。本轮两种均跑，删一处收束、换一处有无、调一处比较词均被检出。只校文，不测人。
 
 > 2027-01-01 续见[638 机枢的第一字与四项次序](RESEARCH-NOTE-638-GCA-266-EYE-ORDER-AND-DIRECTION.md)。231另有娈字，未径改变。
+
+> 2027-01-01　[683 睢水与追车](RESEARCH-NOTE-683-GCA-311-SUI-RIVER-AND-PURSUIT.md)、[684 濮阳与黄马](RESEARCH-NOTE-684-GCA-312-PUYANG-HORSE-AND-FIRE.md)。危中与脱险后分列，平时神色不得从结局逆推。
