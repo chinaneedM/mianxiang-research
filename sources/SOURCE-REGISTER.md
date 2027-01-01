@@ -6402,3 +6402,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 18个具体B—C—T分支按总则三类及剩余未决类分为G1双克2、G2色克部位且不克时令10、G3色克时令且不克部位1、G4剩余5。D8冬青、D9春黑、D9夏黑显示相同有向关系分类不能单独决定具体结论，Q色态与条目语境不可省略。
 - 新增GONGDU-V10-GENERAL-RULE-TO-CASE-AUDIT-R1.csv；详见[802](../research/RESEARCH-NOTE-802-GCA-425-VOLUME10-GENERAL-TO-CASE-AUDIT.md)。
+
+
+### 2027-01-01 续核｜GCA-426跨卷矩阵交叉复核
+
+- 44行跨卷矩阵、17行方向规范表、卷十18条BCT细表、卷十二／十三输出对照5行、卷十三两步术语表5行，远端读取复核通过；卷八推算边、卷九非有向合度、卷十未穷举无害范围、卷十二V条件、卷十三I=F/T均保留。
+- 详见[803](../research/RESEARCH-NOTE-803-GCA-426-CROSS-VOLUME-MATRIX-CONSISTENCY-REVIEW.md)。
