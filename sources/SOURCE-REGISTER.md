@@ -5342,6 +5342,18 @@ NLC511-023031404016588-25587，[136](<https://upload.wikimedia.org/wikipedia/com
 
 续 S-214、761｜[八十一难经](https://zh.wikisource.org/zh-hant/八十一難經)387、393、616、647–649、804、810，[难经](https://zh.wikisource.org/wiki/難經)369、721。哈佛本[10册27](<https://commons.wikimedia.org/w/index.php?page=27&title=File:Harvard_drs_54026460_鐵王氏秘傳圖註八十一難經評林捷徑統宗_v.10.pdf>)、[10册28](<https://commons.wikimedia.org/w/index.php?page=28&title=File:Harvard_drs_54026460_鐵王氏秘傳圖註八十一難經評林捷徑統宗_v.10.pdf>)、[10册29](<https://commons.wikimedia.org/w/index.php?page=29&title=File:Harvard_drs_54026460_鐵王氏秘傳圖註八十一難經評林捷徑統宗_v.10.pdf>)图文已看，28用1280像素，27、29用960像素。见545。
 
+## S-765｜《针灸大成》卷六国图善本18980
+
+承S-229。著录明万历二十九年赵文炳刊，NLC011-411999031716-812。实核[6册2](<https://commons.wikimedia.org/w/index.php?page=2&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[6册3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[6册4](<https://commons.wikimedia.org/w/index.php?page=4&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[6册6](<https://commons.wikimedia.org/w/index.php?page=6&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)图题与脏条。详546。
+
+## S-766｜《难经集注》与《御纂医宗金鉴》数字见证
+
+[CADAL01036322卷二](<https://www.shidianguji.com/zh/book/CADAL01036322/chapter/1lckems30zxgi>)393行丁曰。[YCM294300021平台卷五十二](<https://www.shidianguji.com/zh/book/YCM294300021/chapter/1mgri4yhayosg>)758–762行连文，字有疑误，分卷沿网页，不与别本强配。与S-761十册第4、5扫大字对照，见547。
+
+## S-767｜居与行、位置与作用的平行文
+
+[医学衷中参西录](<https://zh.wikisource.org/zh-hant/醫學衷中參西錄>)9128行，删文为书中判断。[曹仁伯医案论](<https://jicheng.tw/tcm/book/曹仁伯醫案論/index.html>)92行及[过庭录存](<https://jicheng.tw/tcm/book/過庭錄存/index.html>)33行近乎同文，不叠加。三者只核数字文，未定版次与承袭关系。见547。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
