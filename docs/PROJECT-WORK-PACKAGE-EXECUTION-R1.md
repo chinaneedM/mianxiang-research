@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+2027-01-01：[487 耳篇17条与三分](../research/RESEARCH-NOTE-487-EAR-17-LABELS-AND-THREE-PERCENT.md) · [488 刘备垂肩与柳庄红白](../research/RESEARCH-NOTE-488-GCA-193-LIU-BEI-EARS-AND-LIUZHUANG-COLORS.md) · [489 甘罗、甘茂与太公对齐](../research/RESEARCH-NOTE-489-GCA-194-GAN-LUO-GAN-MAO-AND-QI.md)。
+
 2027-01-01：[485 鼻相题释与纹名](../research/RESEARCH-NOTE-485-NOSE-29-HEADINGS-AND-LINE-NAMES.md) · [486 右兰台与交际财](../research/RESEARCH-NOTE-486-LANTAI-SIDE-AND-WEALTH-WORDS.md)。
 
 2027-01-01：[484 性情条解22组](../research/RESEARCH-NOTE-484-XINGQING-22-PAIRS-AND-READING-DIRECTION.md)。
@@ -180,9 +182,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-485–486。鼻相29条，弧峰/孤峰、准失/准尖题释分存，207分犀/尸复指。实核83、125、131–134、198、207，改右侧名称仍不能合交际财位置。接#598成功。
+487–489。GCA-193、194。耳篇6+11条，3%仅与2/70舍入相容。秦校柳庄72实图。刘备顾耳与垂肩、甘罗上卿与甘茂左丞相分证，太公对齐疑封齐。卷六至136。接#599成功。
 
-WP-002P继续：卷六耳篇物134–136。先核084、120、212、294、295和历史人物旧札，复查耳三分的分母、太公望甘罗及刘备引例、六处十一式和卷七接缝。鼻篇弧峰/准失、分犀、右兰台及财类异文待早本。性倩、金眉王享、早期多男本、眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。
+WP-002P继续：卷六按211、212复算141项覆盖及非编号界，避免将术语索引当全文验收。随即卷七137起口相条解，先核卷七初读、207、212、既有承浆/水星/北岳等同位旧案。太公对齐待异刊、颜色批评范围与耳3%分母存疑。鼻篇弧峰/准失、分犀、右兰台及财类异文待早本。性倩、金眉王享、早期多男本、眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

@@ -1441,3 +1441,7 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [484](RESEARCH-NOTE-484-XINGQING-22-PAIRS-AND-READING-DIRECTION.md)。物128–131与S-518两种录文。22对正文和解释另有收束。第11组解释方向逆转，18组补GCA-189时代条件的同书参照，未另立改古编号。E 无。
 
 > 2027-01-01 [485](RESEARCH-NOTE-485-NOSE-29-HEADINGS-AND-LINE-NAMES.md)、[486](RESEARCH-NOTE-486-LANTAI-SIDE-AND-WEALTH-WORDS.md)续GCA-068、183相关语境。标题与释首两处不合，分犀/尸同段异字。交际财跨卷不同列，未改底本。未确认陈氏主动改古，不增编号。E 无。
+
+## 一百九十六、案例 GCA-193、194｜耳篇三人引例及柳庄解释范围
+
+[487](RESEARCH-NOTE-487-EAR-17-LABELS-AND-THREE-PERCENT.md)分17条与计量口径。[488](RESEARCH-NOTE-488-GCA-193-LIU-BEI-EARS-AND-LIUZHUANG-COLORS.md)、[489](RESEARCH-NOTE-489-GCA-194-GAN-LUO-GAN-MAO-AND-QI.md)为主案。T 物134–136与秦校柳庄72实图。H S-597、627、720–725，史传、笔记与小说分存，未定实际所据及对齐初刊。L 反对由单项解释人物与分条保留红白分开。C 史实、传说均非容貌实测。E 无。
