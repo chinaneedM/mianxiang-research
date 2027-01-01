@@ -1457,3 +1457,7 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [495 发相16条与血余释名](RESEARCH-NOTE-495-HAIR-16-BLOOD-RESIDUE-AND-WHITE-HAIR-DEBATE.md)续GCA-178。T 物78及140–142原图。H S-728数字、729提取。L 发式和长度、医家称名和白发争论分读。E 无。
 
 > 2027-01-01 [496 人中两沟、两鄂与水陆](RESEARCH-NOTE-496-RENZHONG-TWO-GROOVES-AND-WATER-ROUTES.md)。续GCA-095。T 物142–143、173实图。H S-726、730数字正文。L 近寸与一寸、双沟与直纹分辨，两鄂未改。E 无。
+
+## 一百九十八、案例 GCA-196｜大瓣及马齿是否有意反驳旧评
+
+[497 齿相17条与数列](RESEARCH-NOTE-497-TEETH-17-AND-TWO-NUMBER-SERIES.md)、[498 大齿与犬齿](RESEARCH-NOTE-498-GCA-196-BIG-OR-DOG-TOOTH.md)。T 物143–145实图。H S-150幅38见图细点未定，S-731、732数字正文异读。L 羊牛鼠与犬的顺序仅属内证，数列各六项交五项。C 不从比喻或单个异字定同义与反驳。E 无。
