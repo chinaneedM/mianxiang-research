@@ -22,3 +22,5 @@ S-824 同样需要校读。它在上唇题部作「口上之盾」，在女子�
 T 同句、同书平行与跨页核读。H 早刊、转录方向待查。L 依旧表。C 否定异文未决。E 无。下接[646](RESEARCH-NOTE-646-GCA-274-LIP-SUBJECT-AND-SCOPE.md)。
 
 > 2027-01-01　[647](RESEARCH-NOTE-647-GCA-275-PINGFAN-AND-TWO-SHAPE-NAMES.md) 补 S-001 页内行位，十四处复核。
+
+> 2027-01-01 补校　[S-824 四十处重定位与相邻行核对](GONGDU-S824-LOCATIONS-R1.md)。

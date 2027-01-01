@@ -28,3 +28,5 @@ S-001 物250第13–14行，重、轻各有一次「有名曰」。轻支四字�
 [对照表](GONGDU-V10-DETAIL-READINGS-R1.csv) 新增 S-001 行位，含 [645](RESEARCH-NOTE-645-GCA-273-LIP-PARALLEL-READINGS.md) 的14处。第249页26行末看火，第250页1行唇焦皮破，第3行命恨，均与该札记录相符。下接[648](RESEARCH-NOTE-648-GCA-276-ZHUOGUAN-AND-THE-CATTLE-CLAUSE.md)。
 
 T 页图、转录与两书平行。H 俗名和传承未定。L 沿用旧界。C 先分支后分名。E 无，旧医名不作现代诊断。
+
+> 2027-01-01 补校　[S-824 四十处重定位与相邻行核对](GONGDU-S824-LOCATIONS-R1.md)。
