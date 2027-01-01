@@ -958,3 +958,5 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 当前只确认双克是明确高危组合；“相同相生者皆无害”的精确方向和适用范围未定。必须保留C—B、C—T有向关系及颜色修饰，不能压成两个布尔字段。
 - [763](../research/RESEARCH-NOTE-763-GCA-390-BOTH-RELATIONS-REQUIRED-FOR-NO-HARM.md)、[762](../research/RESEARCH-NOTE-762-GCA-390-SHENG-WO-AND-XIANGSHENG-RULES.md)、[774](../research/RESEARCH-NOTE-774-GCA-396-CROSS-VOLUME-RULE-AUDIT-R1.md)、[790](../research/RESEARCH-NOTE-790-WP002P-SECOND-ROUND-STAGE-REPORT.md)已补入修订说明。
 - 下一动作：按有向图例复核卷十16个季节例的全部关系方向和结果词，寻找其他方向组合的反例；不强行建立唯一公式。
+
+- 新增 [verify_gongdu_v10_relation_directions.py](../research/verify_gongdu_v10_relation_directions.py)，按木火土金水循环计算C—B与C—T五种有向关系，复核D8/D9/C22共16项；“生／受生”“克／受克”分别校验。
