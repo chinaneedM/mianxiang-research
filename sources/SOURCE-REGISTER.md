@@ -5642,6 +5642,10 @@ S-818、824 续对。[繁体160、165行](<https://nangwol.com/post/2891>)、[�
 
 S-194、818、824 续。物177与253复核三阴及命门，241全图对242总目。物242「另有标点」与物243、244、246、247分条对照。[S-824](<https://www.scribd.com/document/935621865/公笃相法>) 本次分条提取2105–2381，头尾为祖脉、生化关，组内D11行中起。复算见613–614。
 
+S-791 续，四部丛刊本《难经集注》后册[幅165](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/165>)、[幅166](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/166>)、[幅167](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/167>)、[幅168](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/168>)图，核神圣工巧第十一之六十一难，分经文、杨注、丁注。S-214 [数字文](<https://zh.wikisource.org/zh-hant/八十一難經>)对读。617。
+
+S-194、818、824 续。物243如儿对[繁体165行](<https://nangwol.com/post/2891>)、[法海76行](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)、[001录文63行](<https://www.001h.cn/dianji/公笃相法/第2段-2/>)、[诚易堂146行](<https://blog.sina.com.cn/s/blog_5bc171940101enmg.html>)及[另一文字层2130行](<https://www.scribd.com/document/935621865/公笃相法>)如见。物249宝阙及250血海、屏藩重验。物252望闻对[繁体200行](<https://nangwol.com/post/2891>)、[诚易堂181行](<https://blog.sina.com.cn/s/blog_5bc171940101enmg.html>)及另一层2384里闻。615–617。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
