@@ -5378,6 +5378,26 @@ SSID-13363914 [物19](<https://commons.wikimedia.org/w/index.php?page=19&title=F
 
 [识典《陈修园医书》卷二十四](<https://www.shidianguji.com/zh/book/YCM294300274/chapter/1l0k2ua1e20b3>)、[卷一电子本](<https://www.theqi.com/cmed/oldbook/book264/b264_01.html>)、[二十八种本提取层](<https://upload.wikimedia.org/wikipedia/commons/3/36/SSID-12635407_陳修園醫書二十八種_醫學實在易_卷1-4.pdf#page=16>)。三焦说、命门说与附录分读。557，异字待影。
 
+## S-774｜高士宗《医学真传》卷上部位
+
+YNUTCM 294300267-1 [物2](<https://commons.wikimedia.org/w/index.php?page=2&title=File:YNUTCM-294300267-1醫學真傳（高士宗醫學真傳上卷）75857.pdf>)、[物10](<https://commons.wikimedia.org/w/index.php?page=10&title=File:YNUTCM-294300267-1醫學真傳（高士宗醫學真傳上卷）75857.pdf>)、[物31](<https://commons.wikimedia.org/w/index.php?page=31&title=File:YNUTCM-294300267-1醫學真傳（高士宗醫學真傳上卷）75857.pdf>)、[物32](<https://commons.wikimedia.org/w/index.php?page=32&title=File:YNUTCM-294300267-1醫學真傳（高士宗醫學真傳上卷）75857.pdf>)实见序题、卷首及部位。版心别题保留。[集成录文](<https://jicheng.tw/tcm/book/醫學真傳/index.html>)互校。558–559。
+
+## S-775｜《黄帝素问》卷九刺热篇三十二
+
+NLC511-027032013020376-14171 第2卷文件[物26](<https://upload.wikimedia.org/wikipedia/commons/1/11/NLC511-027032013020376-14171_黃帝素問_第2卷.pdf#page=26>)、[物27](<https://upload.wikimedia.org/wikipedia/commons/1/11/NLC511-027032013020376-14171_黃帝素問_第2卷.pdf#page=27>)实图，[识典卷九](<https://www.shidianguji.com/zh/book/SK1417/chapter/1l94h4n9wqkui>)参看小注。仅记新校正报告，不充作所引书实见。558–559。
+
+## S-776｜高士宗《黄帝素问直解》刺热论
+
+[集成录文](<https://jicheng.tw/tcm/book/黃帝素問直解/index.html>)3729–3734行，分经注，含颊前释颧骨。558–559。
+
+## S-777｜《灵枢经》本输篇末实图
+
+NLC416-01jh006295-78935 [灵枢物14](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_靈樞經.pdf#page=14>)印十一，上栏。[集成录文](<https://jicheng.tw/tcm/book/靈樞/index.html>)37、39行。补S-232。559。
+
+## S-778｜张介宾《类经》藏象类第三
+
+[维基文库](<https://zh.wikisource.org/zh-hant/類經/卷一>)、[中医书和古籍](<https://www.cntcm.org/shu/481-8-3.html>)。两个数字入口计同一注文，少阳解三焦的限定。559。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
