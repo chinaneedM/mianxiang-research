@@ -6263,3 +6263,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - S-194卷六物理页119、解析行2784–2789明列角木、商金、征火、羽水、宫土五音正／不正描述，能与卷十二十类声音前五／后五按音行对齐。卷十二后五条次序重排，代煞／带煞、阖燥／气短等异名保留。
 - 新增GONGDU-V6-V12-VOICE-POSITIVE-NEGATIVE-CROSSWALK-R1.csv；见[782](../research/RESEARCH-NOTE-782-GCA-404-VOLUME6-VOLUME12-POSITIVE-NEGATIVE-VOICE-CROSSWALK.md)。
+
+
+### 2027-01-01 续核｜GCA-404／405声音分类轴
+
+- 卷六解析行2784–2789明确列五音正／不正，卷十二前五／后五十类可按五音逐项对应；卷六解析行2769–2774另列丹田、亶中、咽喉三种发声路径。卷十二行6570–6673又列十类声音。三者是不同分类轴，未发现发声路径与十类声音的一一映射明文。
+- 见[782](../research/RESEARCH-NOTE-782-GCA-404-VOLUME6-VOLUME12-POSITIVE-NEGATIVE-VOICE-CROSSWALK.md)、[783](../research/RESEARCH-NOTE-783-GCA-405-THREE-VOICE-ORIGINS-FIVE-TONES-TEN-CATEGORIES.md)。
