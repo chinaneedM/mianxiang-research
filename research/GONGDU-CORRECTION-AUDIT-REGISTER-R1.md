@@ -1651,3 +1651,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [671 每月、短片与每用](RESEARCH-NOTE-671-GCA-299-TWO-ROUGE-READINGS.md)、[672 成张与膏状的证据](RESEARCH-NOTE-672-GCA-300-SHEET-PASTE-AND-COLOR.md)。GCA-299 上传本每月、短片对另一录文两处每用，甲乙不一律改。GCA-300 染绵、成张各有所据，未见陈氏短片实指。施妆动作不逆推原色。E 无。
 
 > 2027-01-01 [673 五形两组题与百分数](RESEARCH-NOTE-673-GCA-301-FIVE-FORM-HEADS-AND-SHARES.md)、[674 微金与微土](RESEARCH-NOTE-674-GCA-302-WOOD-METAL-FIRE-EARTH.md)。GCA-301 木杉并校，者试读考，百分数不作兼形分量。初札十五品归卷十二。GCA-302 木金权轻与无权分列，微土不能当充分保证。E 无。
+
+> 2027-01-01 [675 各半与各牛逐处图](RESEARCH-NOTE-675-GCA-303-HALF-OR-OX.md)、[676 十条无主客与金主劳贵](RESEARCH-NOTE-676-GCA-304-NO-HOST-AND-GUEST.md)。GCA-303 火金各牛索引从半，另一录文水组未见水土。GCA-304 无主客与客凌其主分层，金主劳贵保留。E 无。

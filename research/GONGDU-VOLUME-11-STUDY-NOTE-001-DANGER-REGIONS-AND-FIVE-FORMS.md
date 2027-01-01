@@ -235,3 +235,5 @@
 > 2027-01-01　[671 每月、短片与每用](RESEARCH-NOTE-671-GCA-299-TWO-ROUGE-READINGS.md)、[672 成张与膏状的证据](RESEARCH-NOTE-672-GCA-300-SHEET-PASTE-AND-COLOR.md)。从卷十一舞台用红回看卷十两处涂唇。保留底本，不以施妆解释未涂饰的颜色。
 
 > 2027-01-01　[673 五形两组题与百分数](RESEARCH-NOTE-673-GCA-301-FIVE-FORM-HEADS-AND-SHARES.md)、[674 微金与微土](RESEARCH-NOTE-674-GCA-302-WOOD-METAL-FIRE-EARTH.md)。更正初札第七节，十五品属卷十二。正不正、兼与不兼、各形人数分开。
+
+> 2027-01-01　[675 各半与各牛逐处图](RESEARCH-NOTE-675-GCA-303-HALF-OR-OX.md)、[676 十条无主客与金主劳贵](RESEARCH-NOTE-676-GCA-304-NO-HOST-AND-GUEST.md)。卷十一二十处明列配对有一处写各牛，另录同序写半。倒序归并仅用于查条，见[对读图](../assets/research/gongdu-equal-pairs-r1.svg)。

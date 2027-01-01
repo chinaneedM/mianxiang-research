@@ -30,4 +30,6 @@ S-194 公开338页排本，本轮实见[268](https://www.vr-d.com/pdf-file/%E7%9
 
 20对各一次，四类方向各5条。人工摘要标签计数：analogy_retained=5；related=8；expanded=1；emphasis_changed=6。该计数只反映本轮编码决策，不能当成两章的相似率或独立观察数据。另有10个各半组是无序，见324–325；原书对此另设竞争、牵制等解释，不能重复加入20条或赋固定比例。
 
-[自动检查](verify_gongdu_ordered_form_relation_crosswalk.py)连接364的编号及页码，复核全覆盖、四类方向和两组反向对照。未提供任何可测成分权重、阈值或效验。后续重点是制化的判据是否在形质、时令及气色的不同章节中同义。 
+[自动检查](verify_gongdu_ordered_form_relation_crosswalk.py)连接364的编号及页码，复核全覆盖、四类方向和两组反向对照。未提供任何可测成分权重、阈值或效验。后续重点是制化的判据是否在形质、时令及气色的不同章节中同义。
+
+> 2027-01-01　[675 二十处各半](RESEARCH-NOTE-675-GCA-303-HALF-OR-OX.md)、[676 十条主客](RESEARCH-NOTE-676-GCA-304-NO-HOST-AND-GUEST.md)。二十处含火金各牛一处校读，补遗第31条末客主另释。
