@@ -1755,3 +1755,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [753 先后与见孝服](RESEARCH-NOTE-753-GCA-381-PARENT-ORDER-AND-LATE-MOURNING.md)、[754 棱泪断句与泪堂异读](RESEARCH-NOTE-754-GCA-382-BROW-END-OR-TEAR-HALL.md)。GCA-381 反先与迟应分记，第二条孝服未指一亲。GCA-382 拟在棱后断，泪堂有平行文，露前字保留两读，另录五六同号。E 无。
 
 > 2027-01-01 [755 财源与四处当业](RESEARCH-NOTE-755-GCA-383-WEALTH-OR-LIVELIHOOD-AND-FOUR-READINGS.md)、[756 三次回指与然而有](RESEARCH-NOTE-756-GCA-384-THREE-REPETITIONS-AND-NINTH-TRANSITION.md)。GCA-383 四处当业另作富业，第六准句试断，七分别记录迁地与环境。GCA-384 八按复述拟颧，另疑男，二疑下。九然而有另标。E 无。
+
+> 2027-01-01 附校　[鱼尾条与小露的字形复核](GONGDU-FISHTAIL-TYPE-R1.md) · [末未、印即测值图](GONGDU-FISHTAIL-TYPE-R1.svg)。GCA-380、382。五处爻字同形不复原交点。棱后移点仍余泪印堂，删字与小改不分别待证。E 无。

@@ -38,3 +38,5 @@ S-194 物理页[63](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%A
 T 图式指语可读，近页未检出独立图。H “平冲”“即”列异读候选。L 叙述与答语分层，未认证实例。C 找到同段带图书影、作者分项问答或可核年谱再分项修订。E 无。
 
 > 2027-01-01　[753 先后与见孝服](RESEARCH-NOTE-753-GCA-381-PARENT-ORDER-AND-LATE-MOURNING.md)、[754 棱泪断句与泪堂异读](RESEARCH-NOTE-754-GCA-382-BROW-END-OR-TEAR-HALL.md)。补遗第四前五条例分核。第三条异录在棱后断、下读泪堂，物41、196、199分证，小露与不露待决。第四自叙无之四，第五另录重六。
+
+> 2027-01-01 附校　[鱼尾条与小露的字形复核](GONGDU-FISHTAIL-TYPE-R1.md) · [末未、印即测值图](GONGDU-FISHTAIL-TYPE-R1.svg)。只核本件排字。异读、断句和图义仍须分别举证。

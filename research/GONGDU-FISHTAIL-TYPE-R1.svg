@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="510" viewBox="0 0 920 510" role="img" aria-labelledby="title desc">
+<title id="title">末、未两横和印、即三处对读</title>
+<desc id="desc">上图横线表示所选直线段跨度。下图比较其纹印与三处参照字的采样点集距离。两图刻度不同。</desc>
+<rect width="920" height="510" fill="#fcfaf5"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#223942">
+<text x="42" y="49" font-size="26" font-weight="bold">同一排本里，怎样辨认两个疑字？</text>
+<text x="42" y="89" font-size="18">一　两横的直线段跨度（pt）</text>
+<text x="45" y="130" font-size="18">物306　目所末覩</text>
+<text x="45" y="169" font-size="16">上横</text>
+<path d="M97 164 h236.90" stroke="#19756e" stroke-width="7"/>
+<text x="353" y="170" font-size="17">10.30</text>
+<text x="45" y="207" font-size="16">下横</text>
+<path d="M97 202 h188.60" stroke="#19756e" stroke-width="7"/>
+<text x="353" y="208" font-size="17">8.20</text>
+<text x="482" y="130" font-size="18">物299　五代未有</text>
+<text x="482" y="169" font-size="16">上横</text>
+<path d="M534 164 h193.20" stroke="#19756e" stroke-width="7"/>
+<text x="790" y="170" font-size="17">8.40</text>
+<text x="482" y="207" font-size="16">下横</text>
+<path d="M534 202 h234.60" stroke="#19756e" stroke-width="7"/>
+<text x="790" y="208" font-size="17">10.20</text>
+<path d="M42 235 H878" stroke="#c5ccca"/>
+<text x="42" y="273" font-size="18">二　以物306「其纹印」的「印」为参照，比较字形距离（pt）</text>
+<text x="45" y="322" font-size="17">物307　印堂</text>
+<path d="M250 316 h17.00" stroke="#19756e" stroke-width="12"/>
+<text x="780" y="322" font-size="17">0.0500</text>
+<text x="45" y="368" font-size="17">物306　庶妻即</text>
+<path d="M250 362 h480.25" stroke="#9d5139" stroke-width="12"/>
+<text x="780" y="368" font-size="17">1.4125</text>
+<text x="45" y="414" font-size="17">物306　即为离异</text>
+<path d="M250 408 h480.25" stroke="#9d5139" stroke-width="12"/>
+<text x="780" y="414" font-size="17">1.4125</text>
+<text x="42" y="471" font-size="16">S-001　按物理页定位。线段只表示测值。字形接近不能判定作者原意。</text>
+</g></svg>
