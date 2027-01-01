@@ -24,3 +24,5 @@ S-194提取4736–4785及 S-527 [劝学网](https://www.quanxue.cn/qt_mingxiang/
 这两组都在各自的格式内列齐。未交代的两项如何处理，另见[523](RESEARCH-NOTE-523-V9-BIANTONG-OVERLAP-COUNTEREXAMPLE.md)。不将标题的「加减乘除」补造成分值。
 
 > 2027-01-01 续[524](RESEARCH-NOTE-524-GCA-164-BROKEN-BOAT-WEAK-AND-ORDINARY.md)。141与522为同一批18条，按原序和页界复验通过。物63、201、218的同一比拟有不同前件，物218三项明写平常。
+
+> 2027-01-01 · [只交换形与声](GONGDU-FORM-VOICE-EXCHANGE-R1.md)。十三换到十七，和互换余欠所得的十八分开。

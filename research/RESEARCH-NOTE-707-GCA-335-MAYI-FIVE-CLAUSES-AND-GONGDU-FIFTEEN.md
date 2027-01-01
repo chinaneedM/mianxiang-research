@@ -27,3 +27,5 @@ S-146《麻衣相法》第一册卷三[物128](<https://upload.wikimedia.org/wik
 旁证限提取层。S-099《神相全编》[物35](<https://upload.wikimedia.org/wikipedia/commons/2/22/NLC416-13jh001662-59167_神相全編.pdf#page=35>) 行805同见五句骨架。S-397《述古丛钞》第38册[物5](<https://upload.wikimedia.org/wikipedia/commons/1/10/NLC892-GBZX0301013580-270406_述古叢鈔三十六種_一百五十卷_第38冊.pdf#page=5>) 行137“书曰”后既见求全，又见士农工商。两处本轮未得可读书影，不能当成另两次逐字核图。
 
 T 秦校本能支持陈氏题名下确有此句，补遗另列十五项。H 所用底本、写定先后、圈后文字作者未定。L 同句不能证明整段传抄。C 若见五句也分寿与寿征的早刊，再评两表的亲疏。E 无。
+
+> 2027-01-01 · [求全与声、音分读](GONGDU-QIUQUAN-VOICE-WITNESSES-R1.md) · [形质和声音换位](GONGDU-FORM-VOICE-EXCHANGE-R1.md)。补秦校篇题、陈本第四法接总诀及《太乙》三处。
