@@ -39,7 +39,7 @@ def verify() -> None:
 
     pairs = read(PAIR)
     assert {r["条号"] for r in pairs} == {"D8", "D9", "C22"}
-    assert sum(r["条号"] == "D8" for r in pairs) == 4
+    assert sum(r["条号"] == "D8" for r in pairs) == 6
     assert sum(r["条号"] == "D9" for r in pairs) == 8
     assert {r["物理页"] for r in pairs if r["条号"] == "D8"} == {"245"}
     assert {r["物理页"] for r in pairs if r["条号"] == "D9"} == {"245"}
