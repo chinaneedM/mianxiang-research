@@ -36,3 +36,5 @@ D6先说低突，三十以上与五十以下成对。转到平而无突，古法
 再核[592](RESEARCH-NOTE-592-GCA-228-ERKONG-AND-ERQIAO-ZHIWAI.md)汇编耳孔、耳前两义。另见[《鬼谷子神奇相法全书》网络录文](<https://libokang.com/zh-hant/classics/mianxiang/guiguzi-s-complete-book-of-marvellous-physiognomy/>)560、569行，耳孔小、耳门如墨、耳前命门分见。即使有「二十之客」等年龄句，也没有同时给出无突和不满三十两项条件。未见能直接落实古法三十的原叶。
 
 T 增两亦及肉的文字见证。H 亦字影印、古法原典待查。L 低、平、无分别记录。C 断语方向与语气不能互换。E 无。
+
+> 2027-01-01 补校　[命门七行异文表及按语](GONGDU-D3-D7-SUPPLEMENT-R1.md)。
