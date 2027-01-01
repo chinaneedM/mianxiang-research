@@ -5502,6 +5502,18 @@ S-150 第473册[幅10](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,
 
 [《素问》第二卷](<https://zh.wikisource.org/wiki/黃帝內經/素問第二卷>)77、84行数字文。另核《集成》第428册[幅27](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_428_(1700-1725).djvu/27>)133–142行、[幅28](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_428_(1700-1725).djvu/28>)105–107行及两幅缩显实图，载《黄帝灵枢经》根结篇第五及注。书影仅核版面与主要词组，未逐字校注。
 
+## S-802｜热论与伤寒论的日次和两感对举
+
+续S-231。[《素问》第九卷](<https://zh.wikisource.org/wiki/黃帝內經/素問第九卷>)131、135、137、156行，[《伤寒论》](<https://zh.wikisource.org/wiki/傷寒論>)364、432–434行。均为数字文，限次序和谓语。
+
+## S-803｜《叶选医衡》论六经无再传
+
+[数字本](<https://zh.wikisource.org/zh-hant/葉選醫衡>)366–369行。引说、设问与本篇反驳分开，未上推为成氏或马氏原文。
+
+## S-804｜华盖与天庭的颜色分配
+
+[识典 HY1392 卷五](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90wbsiyucr>)304行。续S-146 [秦校卷四印四四](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=45>)实图，接S-194物38、243–244与263。未以相近的赋句代替“三天”署引。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
