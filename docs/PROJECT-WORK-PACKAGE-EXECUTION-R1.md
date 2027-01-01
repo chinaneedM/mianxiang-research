@@ -1069,3 +1069,11 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - [GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv](../research/GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv)由39行增至40行，覆盖卷八20、卷九1、卷十4、卷十二5、卷十三10。卷九摘要保留12种一项有余一项不足、6种两项有余两项不足、五组明列合度，不补第六组。
 - [verify_gongdu_cross_volume_semantic_matrix.py](../research/verify_gongdu_cross_volume_semantic_matrix.py)已更新为40行并校验卷九非有向边标记；远端表复核40行、14列，各卷计数正确，卷八最忌／次忌输出分别5条。
 - 下一动作：继续回查卷八、卷十二、卷十三既有关系表，统一参照对象I、Agent／Patient、方向状态与原文输出字段；尤其避免把卷八推算关系写进原文输出、把卷十二得减改写为死废囚旺相、把卷十三两步参照对象合并。
+
+
+### GCA-424｜卷九五组合度复合条件纳入跨卷矩阵
+
+- 新增 [800](../research/RESEARCH-NOTE-800-GCA-424-VOLUME9-COMPOSITE-RELATIONS-IN-CROSS-VOLUME-MATRIX.md)。将卷九《变通秘法》五组两项合度（形色、声神、神色、神形、声形）作为V9-COMPOSITE五条记录并入跨卷矩阵；Agent/Patient不适用，方向状态为非五行有向边。
+- 明确未列第六组“色声合度”。第202页气色与声音有余、第285页合分不能补作合度；不把合度与卷十二得减或卷十三五关系分释互换。
+- 跨卷矩阵由39行增至44行：卷八20、卷九5、卷十4、卷十二5、卷十三10。`verify_gongdu_cross_volume_semantic_matrix.py`与方向规范表同步更新。
+- 下一动作：检查卷十18项B-C-T表与44行矩阵字段一致，并对跨卷矩阵、关系方向规范和卷十三两步术语总表执行最终交叉校验。
