@@ -22,3 +22,5 @@
 S-194提取4736–4785及 S-527 [劝学网](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf19.html) 144–175编号正文各1360码位，去空白而含编号标点，二有复／覆，十三和十六有征／徵。[法海经藏](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/19/) 180–211与排本仅差第十一条缺谋，排本图202可见。其余用字一致不增加独立版本数。
 
 这两组都在各自的格式内列齐。未交代的两项如何处理，另见[523](RESEARCH-NOTE-523-V9-BIANTONG-OVERLAP-COUNTEREXAMPLE.md)。不将标题的「加减乘除」补造成分值。
+
+> 2027-01-01 续[524](RESEARCH-NOTE-524-GCA-164-BROKEN-BOAT-WEAK-AND-ORDINARY.md)。141与522为同一批18条，按原序和页界复验通过。物63、201、218的同一比拟有不同前件，物218三项明写平常。

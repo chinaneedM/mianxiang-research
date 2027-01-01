@@ -32,6 +32,21 @@ def validate(rows):
     return pairs
 
 
+def compare_141(rows):
+    """Independently compare page spans and original order to the earlier 31-row file."""
+    path=Path(__file__).with_name("GONGDU-FOUR-FACTOR-PAIR-PASSAGES-R1.csv")
+    with path.open(encoding="utf-8",newline="") as f:
+        old=[r for r in csv.DictReader(f) if r["记录"].startswith("V9-")]
+    assert len(old)==len(rows)==18
+    char=dict(zip(NAMES,"形神色声"))
+    for n,(r,o) in enumerate(zip(rows,old),1):
+        assert o["记录"]==f"V9-{n:02d}" and int(o["篇内定位"])==n
+        page=r["首"] if r["首"]==r["末"] else r["首"]+"–"+r["末"]
+        assert page==o["物理页"] and o["句式"]=="有余与不足"
+        for new,prev in [("有余原序","第一组原序"),("不足原序","第二组原序")]:
+            assert "".join(char[x] for x in r[new].split("与"))==o[prev]
+
+
 def census(pairs, alphabet):
     counts=Counter()
     overlaps=[]
@@ -51,9 +66,11 @@ def census(pairs, alphabet):
 if __name__=="__main__":
     src=Path(__file__).with_name("GONGDU-V9-BIANTONG-18-R1.csv")
     with src.open(encoding="utf-8",newline="") as f:
-        pairs=validate(list(csv.DictReader(f)))
+        rows=list(csv.DictReader(f))
+    pairs=validate(rows)
+    compare_141(rows)
     binary=census(pairs,(-1,1))
     ternary=census(pairs,(-1,0,1))
     assert binary=={0:2,3:8,5:6}
     assert ternary=={0:31,1:12,2:24,3:8,5:6}
-    print("PASS 12 oriented pairs and 6 complements. Match-count histograms:",dict(binary),dict(ternary))
+    print("PASS 18 rows match note 141, 12 oriented pairs and 6 complements. Match-count histograms:",dict(binary),dict(ternary))
