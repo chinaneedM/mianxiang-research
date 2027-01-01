@@ -39,3 +39,5 @@ S-193 [《集成》艺术典卷637](<https://www.shidianguji.com/zh/book/GJTS17/
 T 新增相书注文与《说苑》分支。H 人物同一以事件定位，直接来源未定。L 仅涉及叙事，不由目光步态判断现实人物意图。C 待卷上赋注原叶及同名异文。E 无。
 
 > 2027-01-01 附校　[晋阳人名、音注与两问](GONGDU-V13-JINYANG-NAME-LAYERS-R1.md) · [两周条两列五项](GONGDU-V13-ZHOU-LISTS-R1.md)。另核《通志》音絺及《氏族典》引文后按，郗的音注与事例姓名分开。
+
+> 2027-01-01　[741 七段用神的二十八项与三十句](RESEARCH-NOTE-741-GCA-369-SEVEN-ERAS-AND-THIRTY-CLAUSES.md)、[742 乌珠清蚓与蚓盘](RESEARCH-NOTE-742-GCA-370-QING-YIN-AND-EYE-RINGS.md)。总叙七组各四项，分条两周和六朝隋唐各五问。物174两见乌珠玄黄有蚓，物300鸟疑乌，清蚓保留。

@@ -1737,3 +1737,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [739 晋阳两次察变与相书注](RESEARCH-NOTE-739-GCA-367-JINYANG-IN-REN-LUN-AND-SHUO-YUAN.md)、[740 察盗两问与周谚的位置](RESEARCH-NOTE-740-GCA-368-THE-PROVERB-BEFORE-AND-AFTER-THE-DEATH.md)。GCA-367 晋阳相书注两问，疵逃、使齐、奔秦分存，两周持得时字旁证。GCA-368 《治要》卷三十四印584周谚在遇害后，《御览》374在前，499未引，果如子言与果为盗所指不同。E 无。
 
 > 2027-01-01 附校　GCA-367 [晋阳人名、音注与两问](GONGDU-V13-JINYANG-NAME-LAYERS-R1.md) · [两周条两列五项](GONGDU-V13-ZHOU-LISTS-R1.md)。正文、音注和校语分存。四份两周条录文，去条号标点各188字，持时与鉴监分见。E 无。
+
+> 2027-01-01 [741 七段用神的二十八项与三十句](RESEARCH-NOTE-741-GCA-369-SEVEN-ERAS-AND-THIRTY-CLAUSES.md)、[742 乌珠清蚓与蚓盘](RESEARCH-NOTE-742-GCA-370-QING-YIN-AND-EYE-RINGS.md)。GCA-369 两汉、秦汉分记，惰拟隋、穹拟穷、肥拟胆、摹拟群。七段二十八项与三十句分列。GCA-370 乌珠有定义，鸟疑乌。玄黄有蚓两见，保留清蚓。圣卫轮与蚓盘色词分存。E 无。
