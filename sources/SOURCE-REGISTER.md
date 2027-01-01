@@ -6251,3 +6251,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - S-194卷十二十类声音分段已定位：6574–6673，十类各5段，覆盖连续无缺口。原表中小题、承句、五音、五形保留各自异字层次。
 - 新增GONGDU-V12-VOICE-LINE-ANCHORS-R1.csv与verify_gongdu_v12_voice_line_anchors.py；见[780](../research/RESEARCH-NOTE-780-GCA-402-VOLUME12-VOICE-50-LINE-ANCHORS.md)。
+
+
+### 2027-01-01 续核｜GCA-402／403卷十二声音表
+
+- 卷十二50段十类声音连续行锚6574–6673已建立。形克音十段单列后，前五类声音结语均为“得分数之少／最少”，后五类均为“减少分数之最少”；十条与原50段表和行锚一致。
+- 新增GONGDU-V12-FORM-CONTROLS-TONE-EXCEPTIONS-R1.csv及verify_gongdu_v12_form_controls_tone.py；详见[781](../research/RESEARCH-NOTE-781-GCA-403-VOLUME12-FORM-CONTROLS-TONE-FLIP.md)。下一步核《声音说》与“正声／不正声”分组的直接对应证据。
