@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="855" viewBox="0 0 1060 855" role="img" aria-labelledby="title desc">
+<title id="title">详解第三的三组同和对读</title>
+<desc id="desc">九十时四项相同，七十时内外各组相同而组内不同，五十时连形质与其余三项的小计都不同。第六条其余三项只有合值。</desc>
+<rect width="1060" height="855" fill="#fbfaf6"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#182f3a">
+<text x="48" y="48" font-size="17" font-weight="500" fill="#13695f" text-anchor="start">公笃相法    /    卷十二    ·    测量活法详解第三                                  物理页 284–285</text>
+<text x="47" y="100" font-size="39" font-weight="700" fill="#182f3a" text-anchor="start">总分相同，能找回哪一条？</text>
+<text x="49" y="138" font-size="20" font-weight="400" fill="#182f3a" text-anchor="start">为逐项比较，统一按形、色、神、声重排。原文第一至三条先列形、神、声、色。</text>
+<path d="M48 161 L1012 161" stroke="#527469"/>
+<text x="90" y="211" font-size="18" font-weight="500" fill="#13695f" text-anchor="middle">列项和</text>
+<text x="203" y="211" font-size="18" font-weight="500" fill="#13695f" text-anchor="middle">原条次</text>
+<text x="352" y="211" font-size="19" font-weight="600" fill="#13695f" text-anchor="middle">形质</text>
+<text x="462" y="211" font-size="19" font-weight="600" fill="#13695f" text-anchor="middle">气色</text>
+<text x="572" y="211" font-size="19" font-weight="600" fill="#45567e" text-anchor="middle">精神</text>
+<text x="682" y="211" font-size="19" font-weight="600" fill="#45567e" text-anchor="middle">声音</text>
+<text x="790" y="211" font-size="18" font-weight="500" fill="#13695f" text-anchor="start">比较结果</text>
+<path d="M48 230 L1012 230" stroke="#c1cdc9"/>
+<text x="90" y="316" font-size="44" font-weight="700" fill="#182f3a" text-anchor="middle">90</text>
+<text x="203" y="283" font-size="21" font-weight="500" fill="#182f3a" text-anchor="middle">第一条</text>
+<rect x="302" y="248" width="100" height="51" rx="5" fill="#e1f0e9"/>
+<text id="r1c1" x="352" y="283" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">30</text>
+<rect x="412" y="248" width="100" height="51" rx="5" fill="#e1f0e9"/>
+<text id="r1c2" x="462" y="283" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">20</text>
+<rect x="522" y="248" width="100" height="51" rx="5" fill="#e4eaf2"/>
+<text id="r1c3" x="572" y="283" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">25</text>
+<rect x="632" y="248" width="100" height="51" rx="5" fill="#e4eaf2"/>
+<text id="r1c4" x="682" y="283" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">15</text>
+<text x="203" y="344" font-size="21" font-weight="500" fill="#182f3a" text-anchor="middle">第二条</text>
+<rect x="302" y="309" width="100" height="51" rx="5" fill="#e1f0e9"/>
+<text id="r2c1" x="352" y="344" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">30</text>
+<rect x="412" y="309" width="100" height="51" rx="5" fill="#e1f0e9"/>
+<text id="r2c2" x="462" y="344" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">20</text>
+<rect x="522" y="309" width="100" height="51" rx="5" fill="#e4eaf2"/>
+<text id="r2c3" x="572" y="344" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">25</text>
+<rect x="632" y="309" width="100" height="51" rx="5" fill="#e4eaf2"/>
+<text id="r2c4" x="682" y="344" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">15</text>
+<text x="790" y="283" font-size="22" font-weight="700" fill="#182f3a" text-anchor="start">四项完全相同</text>
+<text x="790" y="320" font-size="20" font-weight="400" fill="#182f3a" text-anchor="start">收语不同</text>
+<text x="790" y="351" font-size="19" font-weight="400" fill="#476263" text-anchor="start">不能仅凭数认条</text>
+<path d="M48 404 L1012 404" stroke="#c1cdc9"/>
+<text x="90" y="490" font-size="44" font-weight="700" fill="#182f3a" text-anchor="middle">70</text>
+<text x="203" y="457" font-size="21" font-weight="500" fill="#182f3a" text-anchor="middle">第三条</text>
+<rect x="302" y="422" width="100" height="51" rx="5" fill="#e1f0e9"/>
+<text id="r3c1" x="352" y="457" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">20</text>
+<rect x="412" y="422" width="100" height="51" rx="5" fill="#e1f0e9"/>
+<text id="r3c2" x="462" y="457" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">20</text>
+<rect x="522" y="422" width="100" height="51" rx="5" fill="#f6e3d8"/>
+<text id="r3c3" x="572" y="457" font-size="25" font-weight="600" fill="#9a422c" text-anchor="middle">15</text>
+<rect x="632" y="422" width="100" height="51" rx="5" fill="#f6e3d8"/>
+<text id="r3c4" x="682" y="457" font-size="25" font-weight="600" fill="#9a422c" text-anchor="middle">15</text>
+<text x="203" y="518" font-size="21" font-weight="500" fill="#182f3a" text-anchor="middle">第四条</text>
+<rect x="302" y="483" width="100" height="51" rx="5" fill="#e1f0e9"/>
+<text id="r4c1" x="352" y="518" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">20</text>
+<rect x="412" y="483" width="100" height="51" rx="5" fill="#e1f0e9"/>
+<text id="r4c2" x="462" y="518" font-size="25" font-weight="600" fill="#183a42" text-anchor="middle">20</text>
+<rect x="522" y="483" width="100" height="51" rx="5" fill="#f6e3d8"/>
+<text id="r4c3" x="572" y="518" font-size="25" font-weight="600" fill="#9a422c" text-anchor="middle">20</text>
+<rect x="632" y="483" width="100" height="51" rx="5" fill="#f6e3d8"/>
+<text id="r4c4" x="682" y="518" font-size="25" font-weight="600" fill="#9a422c" text-anchor="middle">10</text>
+<text x="790" y="457" font-size="22" font-weight="700" fill="#182f3a" text-anchor="start">两组各自相同</text>
+<text x="790" y="494" font-size="20" font-weight="400" fill="#182f3a" text-anchor="start">外 40，内 30</text>
+<text x="790" y="525" font-size="19" font-weight="400" fill="#9a422c" text-anchor="start">神、声各差 5</text>
+<path d="M48 578 L1012 578" stroke="#c1cdc9"/>
+<text x="90" y="664" font-size="44" font-weight="700" fill="#182f3a" text-anchor="middle">50</text>
+<text x="203" y="631" font-size="21" font-weight="500" fill="#182f3a" text-anchor="middle">第五条</text>
+<rect x="302" y="596" width="100" height="51" rx="5" fill="#f6e3d8"/>
+<text id="r5c1" x="352" y="631" font-size="25" font-weight="600" fill="#9a422c" text-anchor="middle">15</text>
+<rect x="412" y="596" width="100" height="51" rx="5" fill="#f6e3d8"/>
+<text id="r5c2" x="462" y="631" font-size="25" font-weight="600" fill="#9a422c" text-anchor="middle">15</text>
+<rect x="522" y="596" width="100" height="51" rx="5" fill="#f6e3d8"/>
+<text id="r5c3" x="572" y="631" font-size="25" font-weight="600" fill="#9a422c" text-anchor="middle">15</text>
+<rect x="632" y="596" width="100" height="51" rx="5" fill="#f6e3d8"/>
+<text id="r5c4" x="682" y="631" font-size="25" font-weight="600" fill="#9a422c" text-anchor="middle">5</text>
+<text x="203" y="692" font-size="21" font-weight="500" fill="#182f3a" text-anchor="middle">第六条</text>
+<rect x="302" y="657" width="100" height="51" rx="5" fill="#f6e3d8"/>
+<text id="r6c1" x="352" y="692" font-size="25" font-weight="600" fill="#9a422c" text-anchor="middle">25</text>
+<rect x="412" y="657" width="320" height="51" rx="5" fill="#f6e3d8"/>
+<text id="r6c2" x="572" y="692" font-size="20" font-weight="600" fill="#9a422c" text-anchor="middle">色、神、声抵折合计 25</text>
+<text x="790" y="631" font-size="22" font-weight="700" fill="#182f3a" text-anchor="start">形与其余三项</text>
+<text x="790" y="668" font-size="20" font-weight="400" fill="#182f3a" text-anchor="start">15 ＋ 35</text>
+<text x="790" y="699" font-size="19" font-weight="400" fill="#9a422c" text-anchor="start">25 ＋ 25</text>
+<path d="M48 748 L1012 748" stroke="#527469"/>
+<text x="49" y="791" font-size="19" font-weight="400" fill="#182f3a" text-anchor="start">内外沿用物272的分组。第五条的 35 是三项之和，第六条的 25 是抵折后的合值。</text>
+<text x="49" y="826" font-size="18" font-weight="400" fill="#49645e" text-anchor="start">只比较原书列项，不补入未写明的调整，也不用于个人判分。</text>
+</g>
+</svg>

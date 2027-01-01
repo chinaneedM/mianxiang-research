@@ -32,3 +32,5 @@
 “用尤多”也可说优先参考哪些项目、使用频次、遇事取舍，未必给每一项增加分值。另一解释是 283 给常法，303–304 给分时调整，但后段未列五套加减数。已有两法不能据此自动指定为某两种时代专用。将来若见明确“某时于某项加减几分”、分时实例或异本文句，再查两段的换算关系。
 
 [五条录文表](GONGDU-TIANDAO-PRIORITIES-R1.csv)保留骨质及眉目限制。运行 `python -B research/verify_tiandao_priorities.py` 复算。只检验文内分类与分数，没有给人物计分，也不能由五条相符比例估计预测准确率。
+
+> 2027-01-01　[713 两推与内外两组增减](RESEARCH-NOTE-713-GCA-341-TWO-READINGS-AND-INNER-OUTER-PAIRINGS.md)、[714 三组同和对读图](RESEARCH-NOTE-714-GCA-342-THREE-EQUAL-SUMS-AND-UNEQUAL-PARTS.md)。第三条只加三项两推均不到七十。第四条内外增减可对卷九十四与十七。相邻六条各取共同和，图核九十、七十、五十所保留的条件。

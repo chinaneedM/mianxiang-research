@@ -39,3 +39,5 @@
 在仓库根目录运行 `python3 research/verify_gongdu_factor_pairs.py` 可核原序、方向、跨页、情神、卷十二两条配对数与合值，以及图表是否和索引一致。加 `--render` 从核过的表重绘。脚本不读私人底本。检查所用的独立录入只保障表、图与本次校记一致，不能裁定版本先后或学说效验。
 
 > 2027-01-01 续[524](RESEARCH-NOTE-524-GCA-164-BROKEN-BOAT-WEAK-AND-ORDINARY.md)。141与522为同一批18条，按原序和页界复验通过。物63、201、218的同一比拟有不同前件，物218三项明写平常。
+
+> 2027-01-01　[713 两推与内外两组增减](RESEARCH-NOTE-713-GCA-341-TWO-READINGS-AND-INNER-OUTER-PAIRINGS.md)、[714 三组同和对读图](RESEARCH-NOTE-714-GCA-342-THREE-EQUAL-SUMS-AND-UNEQUAL-PARTS.md)。第三条只加三项两推均不到七十。第四条内外增减可对卷九十四与十七。相邻六条各取共同和，图核九十、七十、五十所保留的条件。
