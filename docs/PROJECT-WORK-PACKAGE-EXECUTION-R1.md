@@ -1045,3 +1045,11 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [798](../research/RESEARCH-NOTE-798-GCA-422-CROSS-VOLUME-RELATION-DIRECTION-SCHEMA.md)、[GONGDU-CROSS-VOLUME-RELATION-DIRECTION-SCHEMA-R1.csv](../research/GONGDU-CROSS-VOLUME-RELATION-DIRECTION-SCHEMA-R1.csv) 与 [verify_gongdu_cross_volume_relation_schema.py](../research/verify_gongdu_cross_volume_relation_schema.py)。统一卷八、九、十、十二、十三的变量符号F/B/C/T/E/V/S，区分关系层、参照对象I、施事者Agent、受事者Patient、方向状态、输出类型和证据限制。
 - 规范特别保留：卷八H1/H2未决；卷九合度非单一五行边；卷十C分别对B/T且色态Q另列；卷十二E-F方向及正／不正V条件；卷十三第一步I=F、第二步I=T。
 - 下一动作：用该规范回查既有关系表，补齐可明确的方向字段，缺失主语／施受关系保留未定，不为了表格完整补造变量；随后形成WP-002P跨卷规则第二轮综合报告。
+
+
+### GCA-423｜既有39行跨卷语义矩阵字段升级
+
+- 新增 [799](../research/RESEARCH-NOTE-799-GCA-423-CROSS-VOLUME-SEMANTIC-MATRIX-SCHEMA-UPDATE.md) 与 [verify_gongdu_cross_volume_semantic_matrix.py](../research/verify_gongdu_cross_volume_semantic_matrix.py)。升级 [GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv](../research/GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv)，增加参照对象I、Agent、Patient、方向状态字段。
+- 修正卷八前五形条：关系推算方向与原文输出分开，输出改回“最忌令／次忌令”，不再误用卷十三“囚／死”；因原文省略主语，Agent/Patient继续标未明写。
+- 卷十“相同相生”范围仍未穷举；卷十二同气关系不虚填单向施受；卷十三第一步I=F、第二步I=T。远端复核39条分组与关键边界通过。
+- 下一动作：将卷九非单一五行的多变量组合关系纳入同一矩阵，标记为复合条件而非有向五行边；并检查卷十18项B-C-T表与矩阵字段一致。
