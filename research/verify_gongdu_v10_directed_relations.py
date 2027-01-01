@@ -38,6 +38,18 @@ def verify() -> None:
         ct = relation(r["气色五行"], r["时令五行"], "C", "T")
         assert cb == r["C相对B有向关系"], (r["条目"], cb, r["C相对B有向关系"])
         assert ct == r["C相对T有向关系"], (r["条目"], ct, r["C相对T有向关系"])
+        if cb == "同":
+            assert r["C-B施事者"] == r["C-B受事者"] == "不适用（同气）"
+        elif cb.startswith("C"):
+            assert r["C-B施事者"] == "C" and r["C-B受事者"] == "B"
+        else:
+            assert r["C-B施事者"] == "B" and r["C-B受事者"] == "C"
+        if ct == "同":
+            assert r["C-T施事者"] == r["C-T受事者"] == "不适用（同气）"
+        elif ct.startswith("C"):
+            assert r["C-T施事者"] == "C" and r["C-T受事者"] == "T"
+        else:
+            assert r["C-T施事者"] == "T" and r["C-T受事者"] == "C"
         assert r["解析行范围"]
 
     black = {r["时令"]: r for r in rows if r["条目"].startswith("D9") and r["气色C"] == "黑惨"}
