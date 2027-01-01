@@ -26,6 +26,7 @@ def verify() -> None:
     assert Counter(r["输出词"] for r in v8_form) == {"最忌令": 5, "次忌令": 5}
     assert all(r["施事者Agent"] == "未明写" and r["受事者Patient"] == "未明写" for r in v8_form)
     assert all(r["参照对象I"].startswith("F") for r in v8_form)
+    assert all("解析行冲突" in r["解析行"] for r in v8_form)
     assert [r["有向关系／原词"] for r in v8_form] == [
         "T克F（五行推算）", "T生F（五行推算）",
         "T克F（五行推算）", "T生F（五行推算）",
