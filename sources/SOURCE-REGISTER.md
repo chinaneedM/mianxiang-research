@@ -6420,3 +6420,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 44行跨卷矩阵原文输出层复核通过：卷八最忌／次忌、不忌／忌；卷九合度；卷十最凶／次凶／又次凶／皆无害；卷十二得／减；卷十三死／废／囚／旺／吐／相分别保存。推算边不冒充原文输出。
 - 新增verify_gongdu_cross_volume_output_layers.py；详见[804](../research/RESEARCH-NOTE-804-GCA-427-CROSS-VOLUME-OUTPUT-LAYER-AUDIT.md)。
+
+
+### 2027-01-01 续核｜GCA-428卷八解析行锚冲突
+
+- 卷八第五章S-194物理页190–191一致，解析行号存在早期4485–4508与GCA-413所记4662–4685两套冲突。未取得两套解析版本的原始输出，故不裁定谁错；矩阵及五形两读表已显式标记，物理页为主锚。
+- 见[805](../research/RESEARCH-NOTE-805-GCA-428-VOLUME8-LINE-ANCHOR-CONFLICT.md)。
