@@ -91,7 +91,7 @@ S-194物理页240、解析行5695–5705的总则仍明确列出：
 
 ## 六、有向关系字段图例
 
-新增 [GONGDU-V10-RELATION-DIRECTION-LEGEND-R1.csv](GONGDU-V10-RELATION-DIRECTION-LEGEND-R1.csv)，明确“色对部／色对令”中的克、受克、生、受生、同分别对应哪一条有向关系。后续不得把“生”与“受生”合并，也不得把“克”与“受克”合并。
+新增 [GONGDU-V10-RELATION-DIRECTION-LEGEND-R1.csv](GONGDU-V10-RELATION-DIRECTION-LEGEND-R1.csv)，明确“色对部／色对令”中的克、受克、生、受生、同分别对应哪一条有向关系；新增 verify_gongdu_v10_relation_directions.py，逐行复核16项D8/D9/C22的C—B与C—T方向。后续不得把“生”与“受生”合并，也不得把“克”与“受克”合并。
 
 ## 七、数据与后续
 
