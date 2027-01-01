@@ -309,3 +309,5 @@
 > 2027-01-01　[584 示谕、署处和两图](RESEARCH-NOTE-584-GCA-016-TANG-NOTICE-AND-PAIRED-PLATES.md)、[585 方上、方舟与两孔旁](RESEARCH-NOTE-585-GCA-227-FANGSHANG-BOATS-AND-NOSTRILS.md)。方上注的两孔和两孔旁须分开，口说仍属涂氏疑问。
 
 > 2027-01-01　[586 胃居外及两处中央](RESEARCH-NOTE-586-GCA-227-LEIJING-WAI-AND-TWO-CENTRES.md)、[587 胃从两侧移到人中的理由](RESEARCH-NOTE-587-GCA-227-GONGDU-STOMACH-AND-RENZHONG.md)。胃居外、胃居人中须按说话者分开。第二十另驳法令属胃络，不能用法令大肠一条抵充。
+
+> 2027-01-01　[588 图翼三图与四家胃位](RESEARCH-NOTE-588-GCA-227-TUYI-THREE-DIAGRAMS-AND-FOUR-READINGS.md)、[589 周学海九行与方下](RESEARCH-NOTE-589-GCA-227-ZHOU-NINE-COLUMNS-AND-FANGXIA.md)。同看图翼三图、周氏前后两图和[四栏对照](../assets/research/fangshang-wei-four-positions-r1.svg)。

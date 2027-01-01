@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="672" viewBox="0 0 1220 672" role="img" aria-labelledby="title desc">
+<title id="title">四种面图怎样安放胃字</title><desc id="desc">以脾签为参照。张介宾、唐宗海把胃签分列两旁，周学海置胃于脾上，陈公笃置胃于脾下。鼻唇线条仅供辨别上下与中侧，符号不划定任何观察区。</desc>
+<defs>
+<g id="guide" fill="none" stroke="#81796b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 4V276" stroke-dasharray="4 8" stroke-width="1.2" opacity=".55"/>
+<path d="M-30 15 Q-27 55 -42 93 M30 15 Q27 55 42 93 M-56 89 C-83 94 -89 146 -55 150 Q-41 151 -29 145 M56 89 C83 94 89 146 55 150 Q41 151 29 145"/>
+<path d="M-43 119 Q-39 142 -25 144 Q0 160 25 144 Q39 142 43 119 M-64 144 Q-51 134 -34 146 M64 144 Q51 134 34 146 M-11 161L-18 204 M11 161L18 204 M-84 228 C-46 222 -30 204 -15 209 L0 214 L15 209 C30 204 46 222 84 228 Q51 255 0 255 Q-51 255 -84 228Z M-84 228 Q-46 232 -19 227 Q0 232 19 227 Q46 232 84 228" />
+</g>
+<g id="stomach"><circle r="20" fill="#a73f2d" stroke="#fffaf0" stroke-width="3"/><text y="7" fill="#fff" font-size="21" font-weight="700" text-anchor="middle">胃</text></g>
+<g id="spleen"><circle r="20" fill="#245e64" stroke="#fffaf0" stroke-width="3"/><text y="7" fill="#fff" font-size="21" font-weight="700" text-anchor="middle">脾</text></g>
+</defs>
+<rect width="1220" height="672" fill="#fcfaf4"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#1e3440">
+<text x="45" y="61" font-size="35" font-weight="700">四种面图怎样安放“胃”字</text>
+<text x="1175" y="58" font-size="19" text-anchor="end">卷十　／　方上与人中　　·　　图签对读</text>
+<path d="M45 86H1175 M45 560H1175" stroke="#244451" stroke-width="1.6"/>
+<path d="M321 116V530M610 116V530M899 116V530" stroke="#d5cdbd"/>
+<g transform="translate(177 0)" text-anchor="middle">
+<text y="131" font-size="26" font-weight="700">张介宾</text><text y="162" font-size="17">《类经图翼》卷四</text>
+<g transform="translate(0 174) scale(.92)"><use href="#guide"/><use href="#spleen" y="121"/><use href="#stomach" x="62" y="121"/><use href="#stomach" x="-62" y="121"/></g>
+<text y="459" font-size="24" font-weight="700" fill="#9b3725">准头两旁</text>
+<text y="492" font-size="19">迎香之上</text><text y="527" font-size="16" fill="#5b655f">S-811b　物 61</text>
+</g>
+<g transform="translate(466 0)" text-anchor="middle">
+<text y="131" font-size="26" font-weight="700">唐宗海</text><text y="162" font-size="17">《医经精义》下卷</text>
+<g transform="translate(0 174) scale(.92)"><use href="#guide"/><use href="#spleen" y="121"/><use href="#stomach" x="62" y="121"/><use href="#stomach" x="-62" y="121"/></g>
+<text y="459" font-size="24" font-weight="700" fill="#9b3725">两孔旁</text>
+<text y="492" font-size="19">另以两孔释方上</text><text y="527" font-size="16" fill="#5b655f">S-808b　物 49、51</text>
+</g>
+<g transform="translate(755 0)" text-anchor="middle">
+<text y="131" font-size="26" font-weight="700">周学海</text><text y="162" font-size="17">《形色外诊简摩》卷下</text>
+<g transform="translate(0 174) scale(.92)"><use href="#guide"/><use href="#spleen" y="121"/><use href="#stomach" x="0" y="56"/></g>
+<text y="459" font-size="24" font-weight="700" fill="#9b3725">脾上</text>
+<text y="492" font-size="19">鼻柱与准相接</text><text y="527" font-size="16" fill="#5b655f">S-816　物 8–11</text>
+</g>
+<g transform="translate(1044 0)" text-anchor="middle">
+<text y="131" font-size="26" font-weight="700">陈公笃</text><text y="162" font-size="17">《公笃相法》卷十</text>
+<g transform="translate(0 174) scale(.92)"><use href="#guide"/><use href="#spleen" y="121"/><use href="#stomach" x="0" y="182"/></g>
+<text y="459" font-size="24" font-weight="700" fill="#9b3725">脾下</text>
+<text y="492" font-size="19">人中，胃腑正系</text><text y="527" font-size="16" fill="#5b655f">S-194　物 223、225、236</text>
+</g>
+<text x="46" y="603" font-size="20" font-weight="600">读图时以脾签为参照，只比较中侧和上下。前两栏同为侧置，所用的参照物不同。</text>
+<text x="46" y="639" font-size="18" fill="#53615e">鼻唇轮廓为统一示意，圆标代表文字。字签不表示区域边界，不能据此定位穴位或判断健康。</text>
+</g></svg>

@@ -5554,6 +5554,18 @@ Harvard drs 430542578 v.3 [物96](<https://commons.wikimedia.org/w/index.php?pag
 
 [数字录文](<https://zh.wikisource.org/wiki/馮氏錦囊秘錄/16>) 两鼻孔旁及近法令，配脾。作为阴性对照，不能替代法令属胃络的直接证据。587。
 
+## S-811b｜《类经图翼》四卷
+
+Harvard drs 430542904 v.19 [物60](<https://commons.wikimedia.org/w/index.php?page=60&title=File:Harvard_drs_430542904_類經_v.19.pdf>)、[物61](<https://commons.wikimedia.org/w/index.php?page=61&title=File:Harvard_drs_430542904_類經_v.19.pdf>)、[物62](<https://commons.wikimedia.org/w/index.php?page=62&title=File:Harvard_drs_430542904_類經_v.19.pdf>)，参 S-811 [物90](<https://commons.wikimedia.org/w/index.php?page=90&title=File:Harvard_drs_430542578_類經_v.3.pdf>)、[物92](<https://commons.wikimedia.org/w/index.php?page=92&title=File:Harvard_drs_430542578_類經_v.3.pdf>)、[物97](<https://commons.wikimedia.org/w/index.php?page=97&title=File:Harvard_drs_430542578_類經_v.3.pdf>)。注意图旁三十一与正文三十二的区别。见588。
+
+## S-816、816b｜周学海《形色外诊简摩》下卷
+
+SSID-12151393 [物8](<https://commons.wikimedia.org/w/index.php?page=8&title=File:SSID-12151393_形色外診簡摩_卷下.pdf>)、[物9](<https://commons.wikimedia.org/w/index.php?page=9&title=File:SSID-12151393_形色外診簡摩_卷下.pdf>)、[物10](<https://commons.wikimedia.org/w/index.php?page=10&title=File:SSID-12151393_形色外診簡摩_卷下.pdf>)、[物11](<https://commons.wikimedia.org/w/index.php?page=11&title=File:SSID-12151393_形色外診簡摩_卷下.pdf>)、[物12](<https://commons.wikimedia.org/w/index.php?page=12&title=File:SSID-12151393_形色外診簡摩_卷下.pdf>)、[物13](<https://commons.wikimedia.org/w/index.php?page=13&title=File:SSID-12151393_形色外診簡摩_卷下.pdf>)、[物14](<https://commons.wikimedia.org/w/index.php?page=14&title=File:SSID-12151393_形色外診簡摩_卷下.pdf>)，SSID-12498934 [物8](<https://commons.wikimedia.org/w/index.php?page=8&title=File:SSID-12498934_形色外診簡摩_下.pdf>)、[物9](<https://commons.wikimedia.org/w/index.php?page=9&title=File:SSID-12498934_形色外診簡摩_下.pdf>)、[物10](<https://commons.wikimedia.org/w/index.php?page=10&title=File:SSID-12498934_形色外診簡摩_下.pdf>)、[物11](<https://commons.wikimedia.org/w/index.php?page=11&title=File:SSID-12498934_形色外診簡摩_下.pdf>)。[中医笈成](<https://jicheng.tw/tcm/book/形色外診簡摩/index.html>) 九行图说。接 S-655。见588–589。
+
+## S-817｜本输大陵条
+
+[四库本灵枢经卷一](<https://zh.wikisource.org/zh-hant/靈樞經_(四庫全書本)/卷01>)、[灵枢集注本输](<https://www.shidianguji.com/zh/mid-page/7662122951287275571>) 电子对校。仅证方下有文。589。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
