@@ -84,3 +84,5 @@
 若将来统计，先列全部合资格记录，再分别记录已判与难断、可核与未核，并标出重复项。已判可核者中的相合比例，须与全部合资格记录中有多少得到明确判断同时报告。未核不能作相合，难断不能事后剔除来维持「十分」。本轮可核的是书中举证和处理例外的方式，不能给出历史命中率，也未生成任何个人判断。
 
 2026-12-29 续校　[太清与大清两题](RESEARCH-NOTE-139-DA-QING-TAI-QING-TITLES-AND-THE-XIAN-MANUSCRIPT.md)，[损失额和比例](RESEARCH-NOTE-142-RELATIVE-LOSS-EXAMPLES-AND-CONDITIONAL-DIRECTION.md)。数字设例不能当作实际观测。
+
+> 2027-01-01　[745 无比色的四个否定句](RESEARCH-NOTE-745-GCA-373-BI-CI-AND-FOUR-NEGATIVES.md)、[746 十五色名与三处缺项](RESEARCH-NOTE-746-GCA-374-FIFTEEN-RED-TERMS-AND-THREE-GAPS.md)。物180、181、301四处无比色，S-187作无此色。订正182引文、原序表及图。卷八绛沉与浮露并存，S-187两卷均少紫沉。

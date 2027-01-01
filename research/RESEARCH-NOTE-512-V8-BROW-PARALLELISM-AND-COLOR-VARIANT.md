@@ -17,3 +17,5 @@
 下一步以图签集合核算两篇重合和差集。对两眉至少保留未配、试指上勾陈两条路径，另查有版心的卷末连续书影。未见作者说明前，不给现代照片指定任何一处边界。
 
 > 2027-01-01 续核　[667 第五份转录](RESEARCH-NOTE-667-GCA-295-FIFTH-WITNESS-AT-FIXED-SITES.md)用旧表51处复查，国印三处谋中间缺一处。另见[668 奸门重文](RESEARCH-NOTE-668-GCA-296-JIANMEN-REPEATED-CLAUSES.md)，位次偏移33字，原表仍按原四份计。
+
+> 2027-01-01　[745 无比色的四个否定句](RESEARCH-NOTE-745-GCA-373-BI-CI-AND-FOUR-NEGATIVES.md)、[746 十五色名与三处缺项](RESEARCH-NOTE-746-GCA-374-FIFTEEN-RED-TERMS-AND-THREE-GAPS.md)。物180、181、301四处无比色，S-187作无此色。订正182引文、原序表及图。卷八绛沉与浮露并存，S-187两卷均少紫沉。

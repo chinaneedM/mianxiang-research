@@ -14,7 +14,7 @@ FIG = HERE.parent / 'assets' / 'research' / 'qi-or-color-at-two-distances-r1.svg
 
 
 def check_rows(rows):
-    """只给陈氏明确以「此色」为对象的引文核对远近结果。"""
+    """末列依页录字。前列按「比疑此」核对所看对象与远近结果。"""
     assert [(r['出处'], r['物理幅'], r['所看对象']) for r in rows] == [
         ('S-137', '40', '气'), ('S-001', '180', '此色'),
         ('S-001', '180–181', '此色'), ('S-001', '181', '此色')]
@@ -23,10 +23,12 @@ def check_rows(rows):
     assert (qi['本段用字'], qi['所配气色']) == ('旺气', '未另配')
     assert [r['本段用字'] for r in colors] == ['浮', '沉', '定']
     assert [r['所配气色'] for r in colors] == ['有色无气', '有气无色', '有气有色']
-    for r in colors:
+    printed = ['其远看有此色近看无比色', '远看无比色近看有此色', '其远看有此色近看有此色']
+    for r, raw in zip(colors, printed):
         far, near = r['远'], r['近']
-        prefix = '其' if r['本段用字'] == '定' else ''
-        assert r['按原文次序'] == f'{prefix}远看{far}此色近看{near}此色'
+        assert r['按原文次序'] == raw
+        reading = raw.removeprefix('其').replace('无比色', '无此色')
+        assert reading == f'远看{far}此色近看{near}此色'
         assert classify(far, near, '可比') == (r['本段用字'], ())
     assert (qi['远'], qi['近']) == (colors[0]['远'], colors[0]['近'])
     assert qi['本段用字'] != colors[0]['本段用字']

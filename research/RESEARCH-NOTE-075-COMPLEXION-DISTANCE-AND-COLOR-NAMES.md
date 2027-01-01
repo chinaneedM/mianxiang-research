@@ -54,3 +54,5 @@
 2026-12-29 续核 [124 成绩、分母与反例](RESEARCH-NOTE-124-GONGDU-CLAIMS-OF-SUCCESS-DENOMINATORS-AND-EXCEPTIONS.md)。301 两次「十分成绩」均附条件。卷八、十三两组色名逐项合并，按原写法计 25，先归并惨与枯得 24，再试合燥与躁得 23。后两数均需说明归并条件。
 
 2026-12-29 续校　[远近所看对象及两个「有色」之间的八字](RESEARCH-NOTE-182-THE-OBJECT-OF-DISTANT-VIEWING-AND-EIGHT-CHARS-IN-TIEGUANDAO.md)。秦本说气，陈氏第三章问此色，两种观察不合并。
+
+> 2027-01-01　[745 无比色的四个否定句](RESEARCH-NOTE-745-GCA-373-BI-CI-AND-FOUR-NEGATIVES.md)、[746 十五色名与三处缺项](RESEARCH-NOTE-746-GCA-374-FIFTEEN-RED-TERMS-AND-THREE-GAPS.md)。物180、181、301四处无比色，S-187作无此色。订正182引文、原序表及图。卷八绛沉与浮露并存，S-187两卷均少紫沉。
