@@ -1447,3 +1447,7 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 [487](RESEARCH-NOTE-487-EAR-17-LABELS-AND-THREE-PERCENT.md)分17条与计量口径。[488](RESEARCH-NOTE-488-GCA-193-LIU-BEI-EARS-AND-LIUZHUANG-COLORS.md)、[489](RESEARCH-NOTE-489-GCA-194-GAN-LUO-GAN-MAO-AND-QI.md)为主案。T 物134–136与秦校柳庄72实图。H S-597、627、720–725，史传、笔记与小说分存，未定实际所据及对齐初刊。L 反对由单项解释人物与分条保留红白分开。C 史实、传说均非容貌实测。E 无。
 
 > 2027-01-01 [490](RESEARCH-NOTE-490-VOLUME-SIX-INDEX-RECONCILIATION.md)复核卷六141项、9跨页，旧页次129相合。[491](RESEARCH-NOTE-491-MOUTH-19-AND-EAR-WEIGHT-JOINT-TEST.md)卷七口相19条及耳口分母联合测试。精确值与上限分别处理。未立改古新号。E 无。
+
+## 一百九十七、案例 GCA-195｜相邻两页的方口与四字口
+
+[492 方口与四字口](RESEARCH-NOTE-492-GCA-195-SQUARE-AND-FOUR-CHARACTER-MOUTH.md)。T 陈氏137–138，秦校86、87、89实图。H S-343、726、727为数字层。L 同句与同义分开，图题并列不等于条件互斥。C 分动作、静形及未展示状态。E 无。
