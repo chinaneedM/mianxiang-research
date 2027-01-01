@@ -5270,6 +5270,36 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 2027-01-01 续核S-194物211–218图及提取行4978–5162，S-744劝学6及法海42。S-623[史记卷43](<https://zh.wikisource.org/wiki/史記/卷043>)225、S-264[八十三回](<https://zh.wikisource.org/wiki/東周列國志/第083回>)156、S-373[非相](<https://zh.wikisource.org/wiki/荀子/非相篇>)113含夹注。见533–535。
 
+## S-749｜系辞上下取象及河图洛书
+
+[上](<https://zh.wikisource.org/wiki/周易/繫辭上>)216、[下](<https://zh.wikisource.org/wiki/周易/繫辭下>)141行，数字本。复核 S-359 [卷十一](<https://zh.wikisource.org/wiki/周易正義_(四庫全書本)/卷11>)825–826疏两说。未取作史前观察记录。
+
+## S-750｜汉书五行志上引刘歆说
+
+[卷27上](<https://zh.wikisource.org/wiki/漢書/卷027上>)148行。虙羲与禹分受图书。数字本。
+
+## S-751｜尚书正义洪范、顾命的图书解释
+
+[卷十二](<https://zh.wikisource.org/wiki/尚書正義/卷十二>)131–132行经传疏。[卷十八](<https://zh.wikisource.org/wiki/尚書正義/卷十八>)193行东序所陈及传文。数字本，传的作者归属未据以断代。
+
+## S-752｜五帝本纪举风后
+
+[史记卷一](<https://zh.wikisource.org/wiki/史記/卷001>)147行，黄帝段。数字本。
+
+## S-753｜类书两组授图授符叙事
+
+[太平御览卷79](<https://zh.wikisource.org/wiki/太平御覽/0079>)150行引河图挺佐辅，[艺文类聚卷99](<https://zh.wikisource.org/wiki/藝文類聚/卷099>)503行引黄帝出军决。数字引文，未证风鉴得名。
+
+## S-754｜王导传用风鉴
+
+[晋书卷65](<https://zh.wikisource.org/wiki/晉書/卷065>)141行王导及张公。复核 S-321 [玉管照神局](<https://zh.wikisource.org/wiki/玉管照神局_(四庫全書本)/全覽>)338、1403行引题，数字本。
+
+## S-755｜包拯上三疏旧文的龟鉴异读
+
+[四库本宋史卷316](<https://zh.wikisource.org/wiki/宋史_(四庫全書本)/卷316>)144–145，[识典SK0729](https://www.shidianguji.com/zh/book/SK0729/chapter/1l9zd60qrz9ym)12，[教育部龜鑑](https://dict.revised.moe.edu.tw/dictView.jsp?ID=73000&q=1&word=龜)32。对S-607点校网页143。本次数字文，不给各网页计独立刊本票。
+
+2027-01-01 续核S-194物54、211–212、295图，物5、8、177、298提取层。S-744劝学5、7、8及法海41、43、44的监鉴五位。见536–537。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
