@@ -851,3 +851,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 复查S-194解析行5633–5640：C22为卷十前段24部位考正中的“两口角／食禄二仓”，正文跨物理页236–237；春夏秋三时与冬令的黄气浮枯条件在同一条中。此前索引所留5650–5660行锚不正确，现统一校为5633–5640，物理页及解析页均标236–237。
 - [GONGDU-V10-SEASON-PAIR-R1.csv](../research/GONGDU-V10-SEASON-PAIR-R1.csv)及[关系范围索引](../research/GONGDU-FIVE-ELEMENT-RELATION-SCOPE-INDEX-R1.csv)已更正；[verify_gongdu_v10_season_coverage.py](../research/verify_gongdu_v10_season_coverage.py)增加C22跨页锚检查。
 - 此校正不改变C22不属于疾厄27条、须单列为卷十前段另一季节例的结论。
+
+
+### GCA-399｜跨卷证据表总量与分组检查
+
+- 新增 [777](../research/RESEARCH-NOTE-777-GCA-399-CROSS-VOLUME-INVENTORY-CHECK.md) 与 [verify_gongdu_cross_volume_inventory.py](../research/verify_gongdu_cross_volume_inventory.py)。校验卷八5条、卷十27条及季节关系16条、卷十二50段、卷十三125段、跨卷矩阵39条；各分组数量与远端数据相符。
+- 检查边界：脚本只验证行数、分组、部分锚点和索引一致性，不验证原文意义或现实效验。卷十C22行锚已校正为解析行5633–5640、物理页236–237。
+- 下一动作：进入第二轮逐条来源补强，先为卷八五形、卷十D8/D9/C22、卷十二50段、卷十三125段建立可追溯原文短句、页位、条件范围和版本状态；不因表格完整性要求补造缺失变量。
