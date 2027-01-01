@@ -5710,6 +5710,16 @@ S-194 125、229、231、245、247–248、257–259，S-824 PDF L1732–1735、1
 
 [识典 BWSID13367178](<https://www.shidianguji.com/zh/book/BWSID13367178/chapter/1mo0uj2dhy7mj>) L574–576及[同站摘录](<https://www.shidianguji.com/zh/mid-page/7722240435951026186>) L22–24为同一入口组。核火轮、黑珠下二名和末列水轮。另对S-788 [《医宗金鉴》](<https://www.shidianguji.com/zh/book/SK1502/chapter/1laqnufhnpxd4>) L13–27，前者尚待原叶校字。
 
+S-194 31、196、209、248、255、264和S-824 PDF L2266–2275续核639–640。S-791《难经集注》[幅149](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/149>)、[幅150](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/150>)已核图，经文、杨注分说。
+
+## S-840｜遯的构字
+
+[教育部《异体字字典》B05097](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=72970&powerMode=2>) L29–30。大徐本与段注都涉及豚，非两字通用证。
+
+## S-841｜奔豚与贲豚的平行材料
+
+[《金匮要略》第八](<https://www.shidianguji.com/zh/book/SBCK075/chapter/1j71cpkuqb514_11>) L6、10，[《图注八十一难经》五十六难](<https://www.shidianguji.com/book/SDZJ0096/chapter/1k2krnppjv7ru>) L6有缺字，[《难经本义》物22](<https://upload.wikimedia.org/wikipedia/commons/d/d6/NAJDA-300-0172_難経本義2.pdf#page=22>) L8353只得检索文字，不作原叶。与S-791杨注合读。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
