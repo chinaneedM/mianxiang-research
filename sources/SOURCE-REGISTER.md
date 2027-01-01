@@ -5650,6 +5650,22 @@ S-553 补核（618）　国图 NCL-09240-0010《金丹大成集》[物1](<https:
 
 S-194、S-824 续核（618–620）　S-194 物理页[224](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=224>)、[227](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=227>)、[228](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=228>)、[242](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=242>)、[243](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=243>)、[244](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=244>)、[254](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=254>)、[263](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=263>)及[S-824](<https://www.scribd.com/document/935621865/公笃相法>) L1697–1698、2105–2106、2116–2126、2136、2144–2152、2691。三处署引的字面与试读分存。
 
+S-194、824 续核（621–623）　S-194 物理页[243](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=243>)、[254](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=254>)、[255](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=255>)、[262](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=262>)、[263](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=263>)、[264](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=264>)。[S-824](<https://www.scribd.com/document/935621865/公笃相法>) L2127–2147、2662–2675、2729–2734。暗黯、虽无病句读和两胁两肋分存。
+
+S-208 续核（622–623）　S-208 商务缩印本物[33](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_靈樞經.pdf#page=33>)、[36](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_靈樞經.pdf#page=36>)、[37](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_靈樞經.pdf#page=37>)、[61](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_靈樞經.pdf#page=61>)、[114](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_靈樞經.pdf#page=114>)，印三〇、三三、三四、五八、一一一。经脉、厥病、邪客书影。[《灵枢经》四库数字文](<https://zh.wikisource.org/zh-hant/靈樞經_(四庫全書本)/全覽>) L856–860、924–930、959–963、1308–1310、1549–1556、2983–2989。蹻脉一例本次只查数字文。
+
+## S-829｜《医碥》卷三杂症
+
+[心痛](<https://zh.wikisource.org/zh-hant/醫碥/卷之三·杂症>) L701–709，另见745胁肋。辨名与世俗合称之别。数字文，未证前卫说所据。622。
+
+## S-830｜乳部与两经配属
+
+[《格致余论》四库本乳硬论](<https://zh.wikisource.org/wiki/格致餘論_(四庫全書本)>) L705–708，[《集成》册456幅36](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_456_(1700-1725).djvu/36>)上栏实图引丹溪。按部位分说，不重复算作独立起源。623。
+
+## S-831｜《外科正宗》乳痈段两种篇次
+
+[维基文库](<https://zh.wikisource.org/zh/外科正宗>) L1834–1837第二十六，[识典卷三](<https://www.shidianguji.com/zh/book/NCM011X411999022004/chapter/1kyh7lxmdnevj>) L42–45第三十三。按开头、后段连定位，乳節／乳癤及篇次异，未核两本印页。623。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
