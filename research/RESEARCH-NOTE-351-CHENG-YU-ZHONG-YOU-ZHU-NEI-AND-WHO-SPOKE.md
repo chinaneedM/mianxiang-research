@@ -25,3 +25,5 @@
 S-649 顾炎武[《日知录》四库本卷一“凡易之情”](<https://zh.wikisource.org/zh-hant/日知錄_%28四庫全書本%29/卷01>)检视 557–564。先谈由其辞知之，继以听言、观眸子等语，再说“夫誠於中必形於外”，连到君子知人。与陈氏前两处短句同形，也更接近识人问题。这使“必字由陈氏第一次添加”的解释失效，仍不能据同句认定他直接用了《日知录》。
 
 由内而有外在表现、观察者能从外在表现辨认内情、能进一步判定特定结果，是三种主张。第一项即使成立，仍需排除多种原因造成相同表现及观察者本身的误读。[《医暇卮言》跨页句](RESEARCH-NOTE-350-NEIXIANG-DEBATES-HIDDEN-SITES-MORAL-CONDUCT-AND-OBSERVER.md)正好指出后一种疑难。
+
+> 2027-01-01　[721 大学传文与双行小注](RESEARCH-NOTE-721-GCA-349-DAXUE-MAIN-TEXT-AND-DOUBLE-COLUMN-COMMENT.md)、[722 百部之全与百部之圭](RESEARCH-NOTE-722-GCA-350-HEAD-FACE-AND-TWO-BAIBU-PHRASES.md)。《大学章句》同页两处形于外分属传文与小注。物81面为百部之全，物287而为百部之圭优先承头，六肺、六俯分别留字。
