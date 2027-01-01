@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+2027-01-01：[477 浊迟与浊杂](../research/RESEARCH-NOTE-477-VOICE-GENERALITIES-AND-CONDITIONAL-READINGS.md)。
+
 2027-01-01：[475 陈平与汉三杰](../research/RESEARCH-NOTE-475-GCA-188-CHEN-PING-GUANYU-AND-HAN-THREE.md) · [476 露神和神露的回指](../research/RESEARCH-NOTE-476-EYE-LIGHT-FOUR-EXPOSURES-AND-INTERNAL-REFERENCES.md)。
 
 2027-01-01：[473 两目四十分与后表](../research/RESEARCH-NOTE-473-GCA-020-EYE-WEIGHTS-HEAD-AND-FACE-DENOMINATORS.md) · [474 八名六项的两套次序](../research/RESEARCH-NOTE-474-EYE-CLAUSE-REFERENTS-AND-TWO-ORDERS.md)。
@@ -168,9 +170,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-475–476。GCA-188。S-194物117–120、122实图；仰目排本十三而S-518重十二。S-717–719冠玉非眼形直证，陈平不入所核汉三杰名单。卷六18组对读，四方见白与四露分层，神露明指露光露煞。接#592成功。
+477。GCA-084续证。实核S-194物37、120–121、280–281。三类倒序，古说14项对卷十二十总题仅韵长同名，破锣另有明举别名。固定宫土，沉迟与浊杂仍分得多、得少。接#593成功。
 
-WP-002P继续：卷六声音说物120–121，先读162/164/165/175/400/404去重，核三类发声、五形五音正与不正及卷十二同名分歧；继相神条解34项，留意122第十已核。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。
+WP-002P继续：卷六相神条解物121–124逐项对读，核条数、重出、时序、互见及S-518，留意第十已核。继眉相和性情篇题。声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 

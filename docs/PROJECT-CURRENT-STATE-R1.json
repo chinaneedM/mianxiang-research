@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "475–476。GCA-188。S-194物117–120、122实图；仰目排本十三而S-518重十二。S-717–719冠玉非眼形直证，陈平不入所核汉三杰名单。卷六18组对读，四方见白与四露分层，神露明指露光露煞。接#592成功。",
-    "next_work_package": "WP-002P继续：卷六声音说物120–121，先读162/164/165/175/400/404去重，核三类发声、五形五音正与不正及卷十二同名分歧；继相神条解34项，留意122第十已核。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
+    "summary": "477。GCA-084续证。实核S-194物37、120–121、280–281。三类倒序，古说14项对卷十二十总题仅韵长同名，破锣另有明举别名。固定宫土，沉迟与浊杂仍分得多、得少。接#593成功。",
+    "next_work_package": "WP-002P继续：卷六相神条解物121–124逐项对读，核条数、重出、时序、互见及S-518，留意第十已核。继眉相和性情篇题。声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "475–476。GCA-188。S-194物117–120、122实图；仰目排本十三而S-518重十二。S-717–719冠玉非眼形直证，陈平不入所核汉三杰名单。卷六18组对读，四方见白与四露分层，神露明指露光露煞。接#592成功。",
+  "last_completed_work_unit": "477。GCA-084续证。实核S-194物37、120–121、280–281。三类倒序，古说14项对卷十二十总题仅韵长同名，破锣另有明举别名。固定宫土，沉迟与浊杂仍分得多、得少。接#593成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -987,7 +987,8 @@
     "research/RESEARCH-NOTE-473-GCA-020-EYE-WEIGHTS-HEAD-AND-FACE-DENOMINATORS.md",
     "research/RESEARCH-NOTE-474-EYE-CLAUSE-REFERENTS-AND-TWO-ORDERS.md",
     "research/RESEARCH-NOTE-475-GCA-188-CHEN-PING-GUANYU-AND-HAN-THREE.md",
-    "research/RESEARCH-NOTE-476-EYE-LIGHT-FOUR-EXPOSURES-AND-INTERNAL-REFERENCES.md"
+    "research/RESEARCH-NOTE-476-EYE-LIGHT-FOUR-EXPOSURES-AND-INTERNAL-REFERENCES.md",
+    "research/RESEARCH-NOTE-477-VOICE-GENERALITIES-AND-CONDITIONAL-READINGS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -1015,7 +1016,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "475–476 目相条解与四露、陈平证据审计，GCA-188；继声音说。",
+    "WP-002P": "477 声音说三类、十四项及宫土同形对照。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",

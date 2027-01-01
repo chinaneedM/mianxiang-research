@@ -1423,3 +1423,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 一百九十二、案例 GCA-188｜仰目陈平例的史传措辞与人物归组
 
 [475](RESEARCH-NOTE-475-GCA-188-CHEN-PING-GUANYU-AND-HAN-THREE.md)及[476](RESEARCH-NOTE-476-EYE-LIGHT-FOUR-EXPOSURES-AND-INTERNAL-REFERENCES.md)。T 物117–120、122与S-518，排本十三、网页重十二。H S-717–719冠玉语境与汉三杰名录，眼形中介与原刊未见。L 分开人物、词义和名单，目光四露与白的方位另计。C 不能用史传比拟复原眼形。E 无。
+
+> 2027-01-01 GCA-084续[477](RESEARCH-NOTE-477-VOICE-GENERALITIES-AND-CONDITIONAL-READINGS.md)。T 补120实图，37、121、280–281重核。H 古说14项未系特定底本。L 韵长同名与破锣别名分证，宫土同形仍异结。C 不据单字归音。E 无。
