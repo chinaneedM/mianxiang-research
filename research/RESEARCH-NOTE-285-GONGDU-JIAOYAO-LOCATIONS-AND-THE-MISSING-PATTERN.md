@@ -41,3 +41,5 @@ S-194 [305](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%
 核 [劝学网卷十三中](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html)检视 24–26、35 和 [繁体录文](https://nangwol.com/post/2894)180–181、190，两处题文有相同的平衡、印上仰、末覩等字串。本次未取得能回到该图的链接。这一组同文可能共源。S-187 可检文字的交天、交叉等候读无图像支持，不拿来改名。
 
 **下一件能改变结论的证据**是有连续页的同题本，图与题文须在前后条界内一同可核。先查图在题上、前叶、卷首图目或另附插页，再点线端、相交处、上下方向和相对眼角的位置。若图不见，这几项留缺。不得按「爻」的字形重绘两枚斜叉。
+
+> 2027-01-01　[751 分用五法与六等](RESEARCH-NOTE-751-GCA-379-SEPARATE-AND-COMBINED-APPRAISAL.md)、[752 图式版面与询后总评](RESEARCH-NOTE-752-GCA-380-ABOVE-FIGURE-AND-REPORT-OF-INQUIRY.md)。第一篇先分后合，未示五法换算六等。第三篇异录平冲，询后只见总评。物177正对照与305–307版面复核未见近页独立鱼尾图。

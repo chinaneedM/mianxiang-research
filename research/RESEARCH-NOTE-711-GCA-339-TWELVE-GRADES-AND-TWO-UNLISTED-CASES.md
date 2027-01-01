@@ -28,3 +28,5 @@ T 四等十二处明标品名，另两处叫不列品。H 不例、不列、不�
 > 2027-01-01　[715 配对择一与第四项](RESEARCH-NOTE-715-GCA-343-ALTERNATIVE-PAIRS-AND-FOURTH-TERM.md)、[716 刺吏、剌史及无当](RESEARCH-NOTE-716-GCA-344-CISHI-AND-PARTIAL-OFFICE-VARIANTS.md)。物285七八五种配对各少一项明值。八处职名用字分录。二、三两篇三份电子文本2740字相同，不据网页数改无当。
 
 > 2027-01-01 · [十二品与十二条同文图及差值检验](GONGDU-V12-GRADE-PHRASES-R1.md)。分开同分、同文与同条，丰衣足食一处接两条。
+
+> 2027-01-01　[751 分用五法与六等](RESEARCH-NOTE-751-GCA-379-SEPARATE-AND-COMBINED-APPRAISAL.md)、[752 图式版面与询后总评](RESEARCH-NOTE-752-GCA-380-ABOVE-FIGURE-AND-REPORT-OF-INQUIRY.md)。第一篇先分后合，未示五法换算六等。第三篇异录平冲，询后只见总评。物177正对照与305–307版面复核未见近页独立鱼尾图。

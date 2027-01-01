@@ -31,3 +31,5 @@
 - **实际如何分辨仍待检验。** [259 危险事实详解前](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=259>)称气色“其质显然”、眼神“其质隐藏”。质隐藏和无质不是同一个字面命题。这种分法在作者书中也没有直接给出足供多人复核的辨识标准。
 
 > 2027-01-01 续核[461](RESEARCH-NOTE-461-GCA-181-NEIXIANG-WEIGHT-AND-LIUZHUANG-HAIR-COUNTEREXAMPLE.md)：S-194物81、82本轮未重取原图，文字层与既有286形质表分母对读；身体3/10、两手3/100、子表3/30各有所指，不把借用俗说的内相附属品等同作者另定的精神、声音。既有GCA-049不重复立案。
+
+> 2027-01-01　[751 分用五法与六等](RESEARCH-NOTE-751-GCA-379-SEPARATE-AND-COMBINED-APPRAISAL.md)、[752 图式版面与询后总评](RESEARCH-NOTE-752-GCA-380-ABOVE-FIGURE-AND-REPORT-OF-INQUIRY.md)。第一篇先分后合，未示五法换算六等。第三篇异录平冲，询后只见总评。物177正对照与305–307版面复核未见近页独立鱼尾图。
