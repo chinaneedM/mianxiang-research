@@ -31,3 +31,5 @@
 T 两页七个收语与六个反例。H 预算表第一待明文。L 眼目只占开篇一项。C 平常与遇事、未见与未发生分别记录。E 无。
 
 > 2027-01-01　[683 睢水与追车](RESEARCH-NOTE-683-GCA-311-SUI-RIVER-AND-PURSUIT.md)、[684 濮阳与黄马](RESEARCH-NOTE-684-GCA-312-PUYANG-HORSE-AND-FIRE.md)。危中与脱险后分列，平时神色不得从结局逆推。
+
+> 2027-01-01　[685 檀溪及孙盛异议](RESEARCH-NOTE-685-GCA-313-TANXI-AND-SUN-SHENG.md)、[686 遇虎与四例合查](RESEARCH-NOTE-686-GCA-314-TIGER-TEMPLE-AND-AWARENESS.md)。察觉、临场行动、神色对比和结果分开。

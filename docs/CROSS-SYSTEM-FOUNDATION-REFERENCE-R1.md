@@ -24,3 +24,5 @@
 [670 舞台用红与印堂](../research/RESEARCH-NOTE-670-GCA-298-STAGE-RED-AND-NANYUE.md)可供「象」的共同研究对读。记录谁主动加色、先有情节还是先观察、观众看见什么、相书另作何解。已知情节后选取的标志不能直接用来证明从外观预知情节。
 
 [677 马周句读](../research/RESEARCH-NOTE-677-GCA-305-MA-ZHOU-SPEED-AND-PUNCTUATION.md)与[678 初遇和迁官](../research/RESEARCH-NOTE-678-GCA-306-FIRE-TWO-LIVES-AND-THREE-OUTCOMES.md)供古汉语与取象研究查用。同一肩色故事的速字在不同文本中可接腾上或死。先核字串，再审点读和叙者收束，最后核事件的起算点。不能混合不同作品的前句和应验叙事。
+
+[686 年谱明夷条的先后](../research/RESEARCH-NOTE-686-GCA-314-TIGER-TEMPLE-AND-AWARENESS.md)。年谱把得明夷放在虎事之后、道士说及家人之忧与决定返程之间。可回查占问与叙事的时间关系。未载方法，不以卦名反推起卦，也不列为占虎实案。

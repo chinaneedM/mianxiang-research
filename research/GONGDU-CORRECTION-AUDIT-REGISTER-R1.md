@@ -1663,3 +1663,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [681 精神七则与六个反例](RESEARCH-NOTE-681-GCA-309-SPIRIT-SEVEN-AND-SIX-REVERSALS.md)、[682 如入与记忆的校法](RESEARCH-NOTE-682-GCA-310-ENTERING-AND-REMEMBERING.md)。GCA-309 四柱、预算次序与讲解先后不混，七则不均分。GCA-310 如入合校，记忆有同书邻页。补核截至 c52615d 另九个旧校验，七个原脚本，术语与 SHISHIFU 索引两项文件存在性改取该提交递归树核对，未改仓内脚本。E 无。
 
 > 2027-01-01 [683 睢水脱围与途中遇追](RESEARCH-NOTE-683-GCA-311-SUI-RIVER-AND-PURSUIT.md)、[684 濮阳军乱与指黄马](RESEARCH-NOTE-684-GCA-312-PUYANG-HORSE-AND-FIRE.md)。GCA-311 睢水与追车分时，急怒不得移时。GCA-312 濮阳合史名，正文、注与小说问者及主将神色另列。E 无。
+
+> 2027-01-01 [685 檀溪与孙盛异议](RESEARCH-NOTE-685-GCA-313-TANXI-AND-SUN-SHENG.md)、[686 虎事与知情条件](RESEARCH-NOTE-686-GCA-314-TIGER-TEMPLE-AND-AWARENESS.md)。GCA-313 檀溪有地名与异文，不能消去孙盛质疑。GCA-314 夜半虎事未证当事人知情，决策得明夷在其后。E 无。
