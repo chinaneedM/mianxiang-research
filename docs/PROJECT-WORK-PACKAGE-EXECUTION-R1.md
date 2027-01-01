@@ -881,3 +881,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [780](../research/RESEARCH-NOTE-780-GCA-402-VOLUME12-VOICE-50-LINE-ANCHORS.md)、[GONGDU-V12-VOICE-LINE-ANCHORS-R1.csv](../research/GONGDU-V12-VOICE-LINE-ANCHORS-R1.csv) 与 [verify_gongdu_v12_voice_line_anchors.py](../research/verify_gongdu_v12_voice_line_anchors.py)。为清秀、明了、刚燥／刚澡、韵长、沉迟、撕破／嘶破、带煞、不聚、浊杂、气短十类声音各建一条五形段落连续行锚，覆盖S-194解析行6574–6673。
 - 远端结构复核：10条锚点；原表50段，每类恰5段；十个行范围连续无缺口、无重叠；总列、小题、承句与原表字段对应。
 - 下一动作：将卷十二50段中“形克音随声音类别翻转”的相关段落逐项标出关系方向和得减结语，再与卷十三两步关系并列；保持五音、五形、正声／不正声类别和输出词分层。
+
+
+### GCA-403｜卷十二形克音十段得减翻转
+
+- 新增 [781](../research/RESEARCH-NOTE-781-GCA-403-VOLUME12-FORM-CONTROLS-TONE-FLIP.md)、[GONGDU-V12-FORM-CONTROLS-TONE-EXCEPTIONS-R1.csv](../research/GONGDU-V12-FORM-CONTROLS-TONE-EXCEPTIONS-R1.csv) 与 [verify_gongdu_v12_form_controls_tone.py](../research/verify_gongdu_v12_form_controls_tone.py)。十类声音各抽出一条F克E关系：前五类声音结语均为得分数之少／最少，后五类均为减少分数之最少。
+- 远端结构复核：10条均与50段原表结语一致，均落在相应声音类别行锚范围内；前五得、后五减分组通过。
+- 下一动作：继续检查卷十二“正声／不正声”分组是否由120–121《声音说》的原文明确支持，并核其与卷六“声寒”条目的交叉关系；不能仅凭后五类题名推断其全属不正声。
