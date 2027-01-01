@@ -30,11 +30,11 @@
 
 ## 三、跨卷矩阵更新
 
-将卷九以一条“多变量组合摘要”纳入 [GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv](GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv)：
-- 总行数由39增至40；
-- 卷八20、卷九1、卷十4、卷十二5、卷十三10；
-- 卷九摘要明确标记“非单一五行有向边”，Agent与Patient为“不适用”；
-- 原文范围记S-001物理页200–205、217–218；
+将卷九以五条独立的“两项合度”记录纳入 [GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv](GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv)：
+- 矩阵现为44行；
+- 卷八20、卷九5、卷十4、卷十二5、卷十三10；
+- 卷九五组分别为形色、声神、神色、神形、声形合度；每条均标记“非五行有向边”，Agent与Patient不适用；
+- 五组合度的原文位置分别在S-001物理页217–218；有余／不足的12＋6种组合仍由原序表单独管理；
 - 不改变卷九18条有余／不足原序表和五组合度原文表。
 
 更新后的 verify_gongdu_cross_volume_semantic_matrix.py 同时检查卷九行数和非有向边标记，避免后续把它误当作普通关系边。
