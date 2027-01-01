@@ -41,7 +41,10 @@ def verify() -> None:
     assert {r["条号"] for r in pairs} == {"D8", "D9", "C22"}
     assert sum(r["条号"] == "D8" for r in pairs) == 4
     assert sum(r["条号"] == "D9" for r in pairs) == 8
+    assert {r["物理页"] for r in pairs if r["条号"] == "D8"} == {"245"}
+    assert {r["物理页"] for r in pairs if r["条号"] == "D9"} == {"245"}
     assert sum(r["条号"] == "C22" for r in pairs) == 4
+    assert {r["物理页"] for r in pairs if r["条号"] == "C22"} == {"236–237"}
 
     print("PASS: 27 entries; D8/D9 are the only explicit seasonal rules;")
     print("      L4 autumn-water is a simile; D6/D7 jue terms are not seasons.")
