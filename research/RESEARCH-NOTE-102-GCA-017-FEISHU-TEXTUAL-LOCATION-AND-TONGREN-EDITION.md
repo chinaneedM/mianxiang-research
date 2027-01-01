@@ -33,3 +33,5 @@ S-228[卷六总段](<https://ctext.org/wiki.pl?chapter=576040&if=gb&remap=gb>)�
 T：陈氏数字见证作两肘之扇骨中；古医籍肺俞传统定位在背部。H：陈氏原页、特殊词义及图版来源未核。L：背部穴位与两眉的观察区分开，不跨区域转用坐标。C：即使背俞定位正确，不能逻辑推出眉为肺专属表征；须独立验证而非以古书名称作为证明。E：无诊断或人生效验。状态OPEN（文本疑误有对照证据，原页及确切图源待核）。
 
 2026-12-29 续校 [126 原字](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md) · [127 图签](RESEARCH-NOTE-127-GONGDU-THREE-CHARTS-LABEL-CENTERS-AND-MISSING-KEYS.md)。224–225 扇骨当中和 229 扇骨中各见一次，均有两肘。图中文字中心仅供检索，不标人体边界。
+
+> 2027-01-01 续核　[国图实图与对乳、搭手](RESEARCH-NOTE-562-GCA-017-FEISHU-PLATE-AND-CROSS-HAND-TEXT.md)。

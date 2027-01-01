@@ -5414,6 +5414,18 @@ NLC892-411999030508-161329 [物46](<https://commons.wikimedia.org/w/index.php?pa
 
 NLC011-411999031716-812 [物23](<https://commons.wikimedia.org/w/index.php?page=23&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物51](<https://commons.wikimedia.org/w/index.php?page=51&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物55](<https://commons.wikimedia.org/w/index.php?page=55&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物61](<https://commons.wikimedia.org/w/index.php?page=61&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)实图。[集成录文](<https://jicheng.tw/tcm/book/針灸大成/index.html>)4639、5243行参校。560；肺俞、颧髎另核。
 
+## S-782｜《针灸资生经》肺俞条两种位置参照
+
+[维基文库](<https://zh.wikisource.org/zh-hant/針灸資生經>)673行，搭手与对乳引绳的归引层次。仅取文字史。562。
+
+## S-783｜《伤科汇纂》卷六骨名对照
+
+[识典 CADAL02093561](<https://www.shidianguji.com/zh/book/CADAL02093561/chapter/1lb3sl3krqd66>)134行，肋扇骨的限制词不能删。562。
+
+### 补 S-765｜肺俞与颧髎、听宫实图
+
+[物4](<https://commons.wikimedia.org/w/index.php?page=4&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物5](<https://commons.wikimedia.org/w/index.php?page=5&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物50](<https://commons.wikimedia.org/w/index.php?page=50&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物51](<https://commons.wikimedia.org/w/index.php?page=51&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物55](<https://commons.wikimedia.org/w/index.php?page=55&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物56](<https://commons.wikimedia.org/w/index.php?page=56&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物61](<https://commons.wikimedia.org/w/index.php?page=61&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)。图签、歌、考正穴法分录。562、563。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
