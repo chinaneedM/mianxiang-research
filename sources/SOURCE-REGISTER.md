@@ -5992,6 +5992,12 @@ S-001物272–273，S-194、234、824、865。另核四库本《王文成全书�
 
 续 S-146 第一册 NLC416-12jh002690-44091 [物128](<https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=128>)、[物129](<https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=129>)，检索后核零起127、128两图。印二八、二九，择交至求全。提取3869–3870两字据图读壽、士。S-099 [物35](<https://upload.wikimedia.org/wikipedia/commons/2/22/NLC416-13jh001662-59167_神相全編.pdf#page=35>) 行805与 S-397 [物5](<https://upload.wikimedia.org/wikipedia/commons/1/10/NLC892-GBZX0301013580-270406_述古叢鈔三十六種_一百五十卷_第38冊.pdf#page=5>) 行137仅提取层，未据为影校。
 
+2027-01-01 续709–710。S-001 物56、272、282–284。S-234 下行5–10、20，S-865 行120–125。S-146 第一册物127、128两图重见，印二七、二八，分句6、12。
+
+## S-888｜全身与头面分数短句的三组网络录文
+
+[三清《銀匙歌》](<https://sanqing.com.tw/en/銀匙歌/>) 行127–137，第二法末毛，第三面七身三，第四眼五额三余二。仅作现行录文，未知所据年代。[紫玄坊（五）](<https://liushachan.pixnet.net/blog/posts/9220330364>) 行115–117，[（十七）](<https://liushachan.pixnet.net/blog/posts/9220330436>) 行106，八字对七字。[Libo](<https://libokang.com/classics/mianxiang/gongdu-s-methods-of-physiognomy/>) 汉文行866、872按原分组核8、22，未用英译。不能据网页数量推定版本数。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
