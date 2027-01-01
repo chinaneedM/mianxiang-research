@@ -5690,6 +5690,16 @@ S-194 245–246、257–262图文及S-824 L2191–2197、2580–2648续核629–
 
 S-194 230–231、242–251、261 及 S-824 中的 Scribd L2196–2215 续核631–632。另核[繁体](<https://nangwol.com/post/2891>)131、174行，[诚易堂](<https://blog.sina.com.cn/s/blog_5bc171940101enmg.html>)120、155行，[法海](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)49、85行，[001](<https://www.001h.cn/dianji/公笃相法/第2段-2/>)29、72行。只作录文比较。
 
+续核 S-194 33、231、233–234、246–250，S-824 PDF L2211–2235。633–635。
+
+## S-836｜回禄的注疏与后义
+
+[《春秋左传注疏》卷四十八](<https://zh.wikisource.org/zh-hant/春秋左傳注疏_(阮元校刻本)/卷四十八>) L416–418，[教育部辞典](<https://dict.revised.moe.edu.tw/dictView.jsp?ID=85012&la=0&powerMode=0>) L32。神名与火灾义分层，未证陈氏直引。
+
+## S-837｜年寿与一岁平安的联文
+
+复用S-150 [幅52](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/52)下栏实图及未校录文180–192，S-146 [卷四印二九](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=30>)实图及S-591单题本。[HY1392](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90wbsiyucr>)、[SDZJ0174](<https://www.shidianguji.com/zh/book/SDZJ0174/chapter/1kve6e1nshov6>) 卷五L198。[另题全篇卷二](<https://dao.time.actor/shenxiang-quanpian/juan-er>) L794、802只核部分词组。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
