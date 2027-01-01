@@ -1733,3 +1733,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [735 印堂代缺与两处重漏](RESEARCH-NOTE-735-GCA-363-YINTANG-AND-TWO-LOCAL-GAPS.md)、[736 西北东南与周维百岁](RESEARCH-NOTE-736-GCA-364-NORTHWEST-AND-A-HUNDRED-YEARS.md)。GCA-363 印堂同列28，S-001耳重二缺三，S-187归来重七十二缺七十一，代缺语两见。GCA-364 物64犹字是类比。物44黑字百岁、浅批印堂28分读，无据新增一格。E 无。
 
 > 2027-01-01 [737 眉段衰世与提前异读](RESEARCH-NOTE-737-GCA-365-BROW-TRANSITION-AND-RECOURSE.md)、[738 八段四十八条条件对照图](RESEARCH-NOTE-738-GCA-366-EIGHT-SECTIONS-AND-48-PHRASES.md)。GCA-365 眉段衰性、提刚有衰世、提前异读。南岳故不合与眉段设有不合分列。GCA-366 八段48条中三组形容全同五行、部分同四行、各异七行，地支未强补。E 无。
+
+> 2027-01-01 [739 晋阳两次察变与相书注](RESEARCH-NOTE-739-GCA-367-JINYANG-IN-REN-LUN-AND-SHUO-YUAN.md)、[740 察盗两问与周谚的位置](RESEARCH-NOTE-740-GCA-368-THE-PROVERB-BEFORE-AND-AFTER-THE-DEATH.md)。GCA-367 晋阳相书注两问，疵逃、使齐、奔秦分存，两周持得时字旁证。GCA-368 《治要》卷三十四印584周谚在遇害后，《御览》374在前，499未引，果如子言与果为盗所指不同。E 无。

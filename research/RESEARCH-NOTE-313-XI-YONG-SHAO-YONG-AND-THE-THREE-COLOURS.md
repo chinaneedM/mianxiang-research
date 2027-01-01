@@ -30,3 +30,5 @@
 ## 三、卷首另一项校勘的限度
 
 武陵 15 可见“吹簫”以及唐举荐伍员、师孙武的并列，故[310](RESEARCH-NOTE-310-TANG-JU-WU-ZIXU-SUN-WU-AND-THE-VERB-SHI.md)所核的两种动词与人物错位并非仅见于公开简排。集文这一张图止于首段末“各有”附近，尚未到该故事。不能写成三本均见吴王四子。是否更早的排本也把郤换成邵，仍需另版本同页。
+
+> 2027-01-01　[739 晋阳两次察变与相书注](RESEARCH-NOTE-739-GCA-367-JINYANG-IN-REN-LUN-AND-SHUO-YUAN.md)、[740 察盗两问与周谚的位置](RESEARCH-NOTE-740-GCA-368-THE-PROVERB-BEFORE-AND-AFTER-THE-DEATH.md)。《人伦大统赋》注兼收忧色和视端趋疾，陈氏只取前者。《御览》睫条把周谚列在事前，《治要》所见在事后。
