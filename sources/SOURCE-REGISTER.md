@@ -6408,3 +6408,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 44行跨卷矩阵、17行方向规范表、卷十18条BCT细表、卷十二／十三输出对照5行、卷十三两步术语表5行，远端读取复核通过；卷八推算边、卷九非有向合度、卷十未穷举无害范围、卷十二V条件、卷十三I=F/T均保留。
 - 详见[803](../research/RESEARCH-NOTE-803-GCA-426-CROSS-VOLUME-MATRIX-CONSISTENCY-REVIEW.md)。
+
+
+### 2027-01-01 续研｜GCA-426卷十总则与实例交叉分类
+
+- 18个B-C-T实例按双克2、单克部位10、单克时令1、候选相同相生2、未归入相同相生3分类；D9春黑C生T与秋黑T生C方向不同，结论也不同。双克D9冬黄与C22冬黄同类，实例结论仍有“可至死／必死亡”差异。
+- 新增GONGDU-V10-GENERAL-RULE-CASE-CROSSWALK-R1.csv与verify_gongdu_v10_general_rule_case_crosswalk.py；见[802](../research/RESEARCH-NOTE-802-GCA-426-VOLUME10-GENERAL-RULE-CASE-CROSSWALK.md)。
