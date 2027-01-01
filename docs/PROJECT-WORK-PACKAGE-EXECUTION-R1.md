@@ -1004,3 +1004,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 
 - Files.list可列出Library记录《公笃相法》.pdf（102386595字节，路径/面相/《公笃相法》.pdf），但用其file_id执行files.materialize时，工具明确返回“此Project文件没有授权的原始字节物化路径”。因此当前无法把S-001原始PDF复制到工作容器，不能执行本地PDF指纹、逐页渲染或独立OCR。当前178页/412行检索投影不等于原始338页文件；详见[779](../research/RESEARCH-NOTE-779-GCA-401-VOLUME13-EXCEPTION-LINE-ANCHORS.md)。
 - 下一动作：冻结卷十当前三变量季节案例覆盖；转查其他未决项目。S-001若要恢复影像级校勘，需等待原始文件重新附加或获得可授权原始字节入口，不再重复同一物化尝试。
+
+
+### GCA-413续｜D8宝仓夏秋青气分支补入有向关系表
+
+- 按D8原文解析行5788、5789–5790，新增夏令青气与秋令青气两条：夏令木气生火，记C生T，原文“木气受泄，主不大害”；秋令金克木，记T克C，原文“木气受克，虽有疾厄而不至危险”。不得把夏令“受泄”误写成“受克”。
+- [GONGDU-V10-THREE-NODE-DIRECTED-RELATIONS-R1.csv](../research/GONGDU-V10-THREE-NODE-DIRECTED-RELATIONS-R1.csv)与[verify_gongdu_v10_directed_relations.py](../research/verify_gongdu_v10_directed_relations.py)已更新；卷十有向关系总量由16项改为18项：D8 6、D9 8、C22 4。
+- 独立结构复核：18项均按木火土金水循环重算，C—B、C—T方向标签无误；D9黑惨四季组与D8夏秋新增分支均通过。
