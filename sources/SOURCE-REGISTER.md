@@ -6233,3 +6233,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - S-194卷十三五行生化诀25条，逐条覆盖五个时令段，建立解析行范围7766–8033；25条连续无缺口、无重叠，逐条色题和段页对回125段原表。
 - 新增GONGDU-FIVE-ELEMENT-SEASONAL-LINE-ANCHORS-R1.csv与verify_gongdu_v13_line_anchors.py；详见[778](../research/RESEARCH-NOTE-778-GCA-400-VOLUME13-125-CLAUSE-LINE-ANCHORS.md)。只定位S-194解析文本，不代替S-001影像校勘。
+
+
+### 2027-01-01 续核｜GCA-400／401卷十三逐条行锚
+
+- 卷十三25条连续锚范围7766–8033；关键异常表12条：配对反序4条登记（涉及3组）、白莹第二步例外4条、句法不整齐／版本异文4条。全部落在25条锚点内。
+- 新增GONGDU-V13-EXCEPTION-ANCHORS-R1.csv与verify_gongdu_v13_exception_anchors.py；详见[779](../research/RESEARCH-NOTE-779-GCA-401-VOLUME13-EXCEPTION-LINE-ANCHORS.md)。
