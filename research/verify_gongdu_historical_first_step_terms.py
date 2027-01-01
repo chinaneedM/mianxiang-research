@@ -22,7 +22,7 @@ TERMS = {
 
 def relation(form: str, season: str) -> str:
     d = (CYCLE.index(season) - CYCLE.index(form)) % 5
-    return ["同", "生我", "克我", "我克", "我生"][d]
+    return ["同", "我生", "我克", "克我", "生我"][d]
 
 
 def verify() -> None:
