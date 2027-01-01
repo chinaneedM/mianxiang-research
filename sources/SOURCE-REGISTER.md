@@ -6202,3 +6202,10 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 - 新增 [四卷关系语义矩阵R1](../research/GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv)，39条记录、12字段，覆盖卷八、卷十、卷十二、卷十三；按施事者／承受者保存实际有向关系。
 - 卷十三两步10条关系已校正施受方向；S-001未定位文字片段与S-194可定位行锚分开；矩阵结构检查通过，未把结构检查当作原意或效验验证。
 - 详见 [771 矩阵说明](../research/RESEARCH-NOTE-771-GCA-393-CROSS-VOLUME-SEMANTIC-MATRIX-R1.md)。
+
+
+### 2027-01-01 续核｜GCA-394、GCA-395
+
+- S-194卷八物理页190–191（解析行4486–4508）五形条逐条校读；第五章后两句主语未明，第六、七条以时令为明确话题。见[772](../research/RESEARCH-NOTE-772-GCA-394-VOLUME8-FIVE-FORMS-SUBJECT-AMBIGUITY.md)及两读表。
+- 柳庄《论行说》《五行象说》《四时气色》、衡真《青色出没神断》及水镜／太乙四时气色段落比较显示：五形生克、季节色法、形时色合看均有前书先例，但无与卷八五条同构的直接平行本。见[773](../research/RESEARCH-NOTE-773-GCA-395-EARLIER-TEXTS-FORM-COLOR-SEASON-SYNTAX.md)。
+- 网页转录仅作检索辅助；《相理衡真》检索文本和柳庄网页文本不等于原页独立版本见证。
