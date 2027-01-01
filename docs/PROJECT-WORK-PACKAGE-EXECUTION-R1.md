@@ -950,3 +950,11 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [790](../research/RESEARCH-NOTE-790-WP002P-SECOND-ROUND-STAGE-REPORT.md)，汇总GCA-390–411：卷八至卷十三关系结构、声音分类、得减与合值分层、卷十三旺／吐术语层、卷十27条季节覆盖、卷十二50段与卷十三125段行锚、S-001／S-194及早本检索限制。
 - 阶段报告明确已确认、未决、来源阻塞、停止条件与重启条件；不把文本结构审计等同现实预测效验，也不把阶段报告当作整个《面相》项目终点。
 - 下一动作：按报告未决表逐项推进；优先解决S-001可读原件入口、卷八主语直接证据、卷十无害范围反例；同时完善卷十三关系术语表与跨卷校验。
+
+
+### GCA-412｜卷十“相同相生”方向性复核与旧假说修订
+
+- 新增 [791](../research/RESEARCH-NOTE-791-GCA-412-VOLUME10-DIRECTIONAL-RELATIONS-REASSESSMENT.md) 与 [GONGDU-V10-RELATION-DIRECTION-LEGEND-R1.csv](../research/GONGDU-V10-RELATION-DIRECTION-LEGEND-R1.csv)。D9黑惨春令为C生T仍危亡；D9黑惨夏令为C克T亦危亡；秋令T生C、冬令同类则可救。D8冬青T生C且C克B仍主死。说明双边“只要不出现C克即无害”的宽泛假说不成立，现已撤回。
+- 当前只确认双克是明确高危组合；“相同相生者皆无害”的精确方向和适用范围未定。必须保留C—B、C—T有向关系及颜色修饰，不能压成两个布尔字段。
+- [763](../research/RESEARCH-NOTE-763-GCA-390-BOTH-RELATIONS-REQUIRED-FOR-NO-HARM.md)、[762](../research/RESEARCH-NOTE-762-GCA-390-SHENG-WO-AND-XIANGSHENG-RULES.md)、[774](../research/RESEARCH-NOTE-774-GCA-396-CROSS-VOLUME-RULE-AUDIT-R1.md)、[790](../research/RESEARCH-NOTE-790-WP002P-SECOND-ROUND-STAGE-REPORT.md)已补入修订说明。
+- 下一动作：按有向图例复核卷十16个季节例的全部关系方向和结果词，寻找其他方向组合的反例；不强行建立唯一公式。
