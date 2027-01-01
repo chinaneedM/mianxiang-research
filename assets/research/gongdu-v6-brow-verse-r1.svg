@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="652" viewBox="0 0 1140 652" role="img" aria-labelledby="title desc">
+<title id="title">曲眉句的七个字位</title>
+<desc id="desc">三行自上而下为眉要曲兮不要直、眉要由兮最忌直、眉爱曲兮最忌直。二、三、五、六位有异。颜色标出各列少数读法，不代表校改优先。</desc>
+<style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#16343b}.label{font-size:24px;font-weight:700}.sub{font-size:17px;fill:#4d6266}.char{font-family:'Noto Serif CJK SC','SimSun',serif;font-size:42px;font-weight:700}.alt{fill:#973d20} .head{font-size:36px;font-weight:700}</style>
+<rect width="1140" height="652" fill="#faf8f2"/>
+<path d="M50 44h38" stroke="#a0472b" stroke-width="6"/>
+<text x="103" y="50" class="sub">《公笃相法》 校读图　/　卷二与卷六</text>
+<text x="48" y="110" class="head">同一句“曲眉”，七个字位怎样变动？</text>
+<text x="50" y="150" class="sub">逐列读三份文字。浅赭底标出该列唯一不同的字，不表示该字有误。卷六句末“也”另记。</text>
+<text x="363" y="206" text-anchor="middle" class="sub">01</text>
+<text x="473" y="206" text-anchor="middle" class="sub">02</text>
+<text x="583" y="206" text-anchor="middle" class="sub">03</text>
+<text x="693" y="206" text-anchor="middle" class="sub">04</text>
+<text x="803" y="206" text-anchor="middle" class="sub">05</text>
+<text x="913" y="206" text-anchor="middle" class="sub">06</text>
+<text x="1023" y="206" text-anchor="middle" class="sub">07</text>
+<text x="50" y="260" class="label">旧赋录文</text><text x="50" y="291" class="sub">《集成》473 册 · 幅 61</text>
+<rect x="315" y="226" width="96" height="82" rx="7" fill="#e9efeb"/><text x="363" y="283" class="char" text-anchor="middle">眉</text>
+<rect x="425" y="226" width="96" height="82" rx="7" fill="#e9efeb"/><text x="473" y="283" class="char" text-anchor="middle">要</text>
+<rect x="535" y="226" width="96" height="82" rx="7" fill="#e9efeb"/><text x="583" y="283" class="char" text-anchor="middle">曲</text>
+<rect x="645" y="226" width="96" height="82" rx="7" fill="#e9efeb"/><text x="693" y="283" class="char" text-anchor="middle">兮</text>
+<rect x="755" y="226" width="96" height="82" rx="7" fill="#f7dfcd"/><text x="803" y="283" class="char alt" text-anchor="middle">不</text>
+<rect x="865" y="226" width="96" height="82" rx="7" fill="#f7dfcd"/><text x="913" y="283" class="char alt" text-anchor="middle">要</text>
+<rect x="975" y="226" width="96" height="82" rx="7" fill="#e9efeb"/><text x="1023" y="283" class="char" text-anchor="middle">直</text>
+<text x="50" y="356" class="label">卷二红文</text><text x="50" y="387" class="sub">物 48 ·《金锁赋》</text>
+<rect x="315" y="322" width="96" height="82" rx="7" fill="#e9efeb"/><text x="363" y="379" class="char" text-anchor="middle">眉</text>
+<rect x="425" y="322" width="96" height="82" rx="7" fill="#e9efeb"/><text x="473" y="379" class="char" text-anchor="middle">要</text>
+<rect x="535" y="322" width="96" height="82" rx="7" fill="#f7dfcd"/><text x="583" y="379" class="char alt" text-anchor="middle">由</text>
+<rect x="645" y="322" width="96" height="82" rx="7" fill="#e9efeb"/><text x="693" y="379" class="char" text-anchor="middle">兮</text>
+<rect x="755" y="322" width="96" height="82" rx="7" fill="#e9efeb"/><text x="803" y="379" class="char" text-anchor="middle">最</text>
+<rect x="865" y="322" width="96" height="82" rx="7" fill="#e9efeb"/><text x="913" y="379" class="char" text-anchor="middle">忌</text>
+<rect x="975" y="322" width="96" height="82" rx="7" fill="#e9efeb"/><text x="1023" y="379" class="char" text-anchor="middle">直</text>
+<text x="50" y="452" class="label">卷六引文</text><text x="50" y="483" class="sub">物 126 · 曲眉条</text>
+<rect x="315" y="418" width="96" height="82" rx="7" fill="#e9efeb"/><text x="363" y="475" class="char" text-anchor="middle">眉</text>
+<rect x="425" y="418" width="96" height="82" rx="7" fill="#f7dfcd"/><text x="473" y="475" class="char alt" text-anchor="middle">爱</text>
+<rect x="535" y="418" width="96" height="82" rx="7" fill="#e9efeb"/><text x="583" y="475" class="char" text-anchor="middle">曲</text>
+<rect x="645" y="418" width="96" height="82" rx="7" fill="#e9efeb"/><text x="693" y="475" class="char" text-anchor="middle">兮</text>
+<rect x="755" y="418" width="96" height="82" rx="7" fill="#e9efeb"/><text x="803" y="475" class="char" text-anchor="middle">最</text>
+<rect x="865" y="418" width="96" height="82" rx="7" fill="#e9efeb"/><text x="913" y="475" class="char" text-anchor="middle">忌</text>
+<rect x="975" y="418" width="96" height="82" rx="7" fill="#e9efeb"/><text x="1023" y="475" class="char" text-anchor="middle">直</text>
+<path d="M50 530H1084" stroke="#b4c4c2"/><text x="50" y="575" class="label">第 3 位</text><text x="185" y="575" font-size="21">卷二批语反复写曲，卷六题作曲眉，支持把“由”标为疑字。</text><text x="50" y="618" class="label">第 5、6 位</text><text x="185" y="618" font-size="21">两卷同用“最忌”，旧赋作“不要”。卷六只引首句，不能凭此改后句的“男”。</text></svg>

@@ -1433,3 +1433,7 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 一百九十四、案例 GCA-190、191｜眼光如水与邻位眉、冠形
 
 [480](RESEARCH-NOTE-480-GCA-190-WATER-IMAGES-IN-GLOSSES-AND-SHEN.md)分开旧注与卷二、卷六三处释水。[481](RESEARCH-NOTE-481-GCA-191-BROW-VARIANTS-AND-CHEN-PING-CROWN.md)核眉卓与眉草、眉角和兵死不验，兼补GCA-188。T S-150幅50及S-194物29、119、123、124实图。H 秦校、3184相应页仅文字，未判改字者。L 旧注冠形与陈批上仰各存。C 两卷同一人例不作独立史证。E 无。
+
+## 一百九十五、案例 GCA-192｜曲眉引麻衣法的七个字位
+
+[482](RESEARCH-NOTE-482-BROW-LOCATION-AND-FORM-INDEX.md)与[483](RESEARCH-NOTE-483-GCA-192-CURVED-BROW-VERSE-SEVEN-SLOTS.md)。T S-194物48–49、125–128实图，兼补GCA-143计数原页。H S-150幅61与HY1392录文，本轮旧刻图沿281。L 卷六爱曲、卷二要由和旧要曲分层，后句不能据此定男或学。C 不合并眉棱与眉尾之骨。E 无。

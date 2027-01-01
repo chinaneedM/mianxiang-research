@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+2027-01-01：[482 眉的七部位与二十四式](../research/RESEARCH-NOTE-482-BROW-LOCATION-AND-FORM-INDEX.md) · [483 曲眉句三读](../research/RESEARCH-NOTE-483-GCA-192-CURVED-BROW-VERSE-SEVEN-SLOTS.md)。
+
 2027-01-01：[480 眼光与神光如水](../research/RESEARCH-NOTE-480-GCA-190-WATER-IMAGES-IN-GLOSSES-AND-SHEN.md) · [481 眉卓及陈平如冠](../research/RESEARCH-NOTE-481-GCA-191-BROW-VARIANTS-AND-CHEN-PING-CROWN.md)。
 
 2027-01-01：[478 相神34条](../research/RESEARCH-NOTE-478-SHEN-34-TIMING-OBSERVER-AND-ERA.md) · [479 盛乱条件与目神五分](../research/RESEARCH-NOTE-479-GCA-189-ERA-QUALIFIERS-AND-EYE-WEIGHT.md)。
@@ -174,9 +176,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-480–481。GCA-190、191兼补188。S-150幅50、S-194物29及卷六。旧注泪湿、陈批过清、寒灼和淡水分存。旧赋冠形已有同位句，陈平上仰见卷二批与卷六，名单仍无独立支持。接#595成功。
+482–483。GCA-192兼补143。卷六眉相31行，前后七部位与24形式分组，改初读摘要秀眉、性情条解。卷二物48与126引句七字图，物49篇末52句364字首次补436图。接#596成功。
 
-WP-002P继续：卷六眉相条解物125–128，先读212、281、308、377、398、481，核棱角、三角、福堂外财库及题序，继性情篇题。眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。
+WP-002P继续：物128–131性情条解，核黑文蓝解数量、跨页和篇题，留意卷六下与鼻相起界，先查212及同位旧案。物128金眉王享、早期多男本、眉卓/草与二三角待清本。古法时代具体所指、声音14项同序早本与破锣出处待证。陈平仰目早本及独立中介、卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
