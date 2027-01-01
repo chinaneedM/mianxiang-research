@@ -21,9 +21,19 @@ def verify() -> None:
     anchors = load("GONGDU-FIVE-ELEMENT-SEASONAL-LINE-ANCHORS-R1.csv")
     exceptions = load("GONGDU-V13-EXCEPTION-ANCHORS-R1.csv")
 
-    assert len(unified) == len(first) == len(second) == len(layers) == 5
+    assert len(unified) == len(layers) == 5
+    assert len(first) == len(second) == 25
     assert len(anchors) == 25 and len(exceptions) == 12
     assert {r["五关系"] for r in unified} == {"同我", "我生", "我克", "克我", "生我"}
+
+    direction1 = {
+        "生我": "T生F", "我克": "F克T", "克我": "T克F",
+        "我生": "F生T", "同我": "F与T同",
+    }
+    direction2 = {
+        "生我": "C生T", "我克": "T克C", "克我": "C克T",
+        "我生": "T生C", "同我": "T与C同",
+    }
 
     for row in unified:
         key = row["五关系"]
@@ -33,8 +43,10 @@ def verify() -> None:
 
         assert row["第一步参照对象"] == "形质F"
         assert row["第二步参照对象"] == "时令T"
-        assert row["第一步F—T有向关系"] == f["有向关系（以F为我）"]
-        assert row["第二步T—C有向关系"] == t["有向关系（以T为我）"]
+        assert row["第一步F—T有向关系"] == direction1[key]
+        assert row["第二步T—C有向关系"] == direction2[key]
+        assert f["有向关系（以F为我）"] == key
+        assert t["有向关系（以T为我）"] == key
         assert row["第一步原句短语"] == layer["第一步F—T原句"]
         assert row["第一步总说结果"] == layer["第一步总说结果"]
         assert row["第二步原句短语"] == layer["第二步T—C原句"]
@@ -50,7 +62,7 @@ def verify() -> None:
     assert i_grow["125段形质分释常用词"] == "旺"
     assert i_grow["338卷末类名"] == "吐气"
 
-    print("PASS: 5 unified relation classes; F and T reference objects remain distinct.")
+    print("PASS: 5 unified relation classes; first-step I=F, second-step I=T.")
     print("      first-step 我生=大吉; second-step 我生=大旺; term layers preserved.")
     print("      25 clause anchors and 12 exception anchors remain separately indexed.")
 
