@@ -1030,3 +1030,11 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [797](../research/RESEARCH-NOTE-797-GCA-420-FIRST-STEP-FORM-SEASON-TERM-CROSSWALK.md)、[GONGDU-HUAINANZI-WUXINGDAYI-FIRST-STEP-TERM-CROSSWALK-R1.csv](../research/GONGDU-HUAINANZI-WUXINGDAYI-FIRST-STEP-TERM-CROSSWALK-R1.csv) 与 [verify_gongdu_historical_first_step_terms.py](../research/verify_gongdu_historical_first_step_terms.py)。以形质F为第一步“我”，将25个F—T关系方向重新定向；五关系各5格，脚本复核通过。
 - 新增 [GONGDU-V13-TWO-STEP-REFERENCE-AND-OUTPUT-R1.csv](../research/GONGDU-V13-TWO-STEP-REFERENCE-AND-OUTPUT-R1.csv) 与 [verify_gongdu_v13_two_step_reference_outputs.py](../research/verify_gongdu_v13_two_step_reference_outputs.py)，并列第一步F—T、第二步T—C的“我”参照对象、原句关系、总说结果、分例词与卷末类名。两步“我”分别为F与T；“我生”第一步总说“大吉”，第二步“大旺”，不得合并。
 - 下一动作：将第一步与第二步两张25格表、卷十三125段分释、338页卷末类名整合为统一术语总表；对照S-194可定位行锚及S-001既有原页记录，保留S-001当前无法重新取原始字节的限制。
+
+
+### GCA-421｜卷十三两步统一关系术语总表
+
+- 新增 [GONGDU-V13-TWO-STEP-UNIFIED-TERM-AUDIT-R1.csv](../research/GONGDU-V13-TWO-STEP-UNIFIED-TERM-AUDIT-R1.csv) 与 [verify_gongdu_v13_two_step_unified_terms.py](../research/verify_gongdu_v13_two_step_unified_terms.py)。将第一步F—T、第二步T—C的参照对象、方向、原句、总说结果、125段分例词、338页卷末类名、频数和异常范围汇总为五行。
+- 两步统一使用五关系类目“同我、我生、我克、克我、生我”；新建第一步／第二步对照表中“同”已规范为“同我”，旧的早期文本索引保留原字段。
+- 远端结构复核通过：第一步25格、第二步25格、层表5类；五类关系方向与原句、总说结果一致。特别保留“我生”第一步大吉、第二步大旺的差异。
+- 下一动作：形成卷十三两步术语专题综合札记，说明同一类名跨步骤使用时的参照对象变化；随后检查卷八、卷十是否存在同类“我”指代切换，建立统一术数术语库的关系方向字段规范。
