@@ -22,3 +22,5 @@
 T 三篇平行及本书重出。H 无直接引本证。L 两个题签与两次合说可定位。C 二者取近指，四种内配未决。E 无。
 
 > 2027-01-01 补校　[秦校本相口至相唇七页与十六图唇色复核](MAYI-GONGDU-RED-LIPS-R1.md)。
+
+> 2027-01-01 续见 [671 涂唇两读](RESEARCH-NOTE-671-GCA-299-TWO-ROUGE-READINGS.md)、[672 成张与膏状](RESEARCH-NOTE-672-GCA-300-SHEET-PASTE-AND-COLOR.md)。唇色比喻、明说用胭脂与舞台造型分别记录。

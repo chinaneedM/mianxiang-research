@@ -26,3 +26,5 @@ S-001 [物19](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%A
 **异读尚待页图。** [S-099《神相全编》](<https://upload.wikimedia.org/wikipedia/commons/2/22/NLC416-13jh001662-59167_%E7%A5%9E%E7%9B%B8%E5%85%A8%E7%B7%A8.pdf#page=167>)本次提取 L3331 同见齿白在前，附近「鬢」读字可疑，未取得该处清晰原页。[古今文学网《麻衣相法》](https://www.gjwx.cc/yijing/502/59944.html)检索摘要却见「面白」和「如抹丹」，正文未打开。面和齿会改变白色所指，这条只登记作查页线索，不能据摘要改秦本，亦不据同句断定陈氏直接取自秦本。
 
 [校验](verify_mayi_gongdu_red_lips.py)复查图序、物色分布和陈氏三题。字形由人读，数字核对限表内。教学时把口形、唇色、牙齿、开合动作分栏，原文缺项留空，不填入对真人品行、健康或命运的推测。
+
+> 2027-01-01 续见 [671 涂唇两读](RESEARCH-NOTE-671-GCA-299-TWO-ROUGE-READINGS.md)、[672 成张与膏状](RESEARCH-NOTE-672-GCA-300-SHEET-PASTE-AND-COLOR.md)。唇色比喻、明说用胭脂与舞台造型分别记录。

@@ -229,3 +229,5 @@
 > 2027-01-01　[669 两份卷十一的四十五段](RESEARCH-NOTE-669-GCA-297-TWO-SCRIPTS-FORTY-FIVE-UNITS.md)、[670 优伶涂红与南岳所指](RESEARCH-NOTE-670-GCA-298-STAGE-RED-AND-NANYUE.md)。末十二条不因繁体转载而增票。优伶一例只作人工加色与语义考据。
 
 > 2027-01-01 附校　[卷八59处定位](GONGDU-V8-59-SITES-R1.md)与[三卷筋字八句图](GONGDU-JIN-EIGHT-PHRASES-R1.md)。与667重合39处，增加《轻重诀》20处。物187第40条保留色。仅卷十一两句同见露与斜插。待《秘诀》连续书影及筋痕范围明文。
+
+> 2027-01-01　[671 每月、短片与每用](RESEARCH-NOTE-671-GCA-299-TWO-ROUGE-READINGS.md)、[672 成张与膏状的证据](RESEARCH-NOTE-672-GCA-300-SHEET-PASTE-AND-COLOR.md)。从卷十一舞台用红回看卷十两处涂唇。保留底本，不以施妆解释未涂饰的颜色。
