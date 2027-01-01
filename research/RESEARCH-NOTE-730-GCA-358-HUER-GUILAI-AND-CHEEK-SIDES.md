@@ -32,3 +32,5 @@
 运行 `python3 research/verify_gongdu_lower_labels.py` 查窗口、名目、相对位置及图文一致性。试改58侧、59蓝字左界、69名、54名均被拒。此校验不能替代第二人独立读图。
 
 T 两处文字和八对字签分录。H 在疑左，68仅推方向。L 书内排字与方位。C 待独立早刊与未重排的原图。E 无。
+
+> 2027-01-01　[731 地阁颂阁与后七年余位](RESEARCH-NOTE-731-GCA-359-CHIN-SEVEN-PLACES-AND-TWO-READINGS.md)、[732 两卷地支原字和拟读](RESEARCH-NOTE-732-GCA-360-BRANCH-GLYPHS-AND-CONDITIONAL-RESTORATION.md)。卷十二地阁71明列，颂阁70须借外围五格推得。物298原排辰戍丑末，物291辰已、末申，两末同指方能按缺支合校。

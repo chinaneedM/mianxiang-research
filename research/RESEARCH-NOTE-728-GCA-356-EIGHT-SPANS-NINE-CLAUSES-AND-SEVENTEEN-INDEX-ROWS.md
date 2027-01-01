@@ -29,3 +29,5 @@
 T 各层依次覆盖1至99，段数来源不同。H 第三条段末由后项回推，地支合列。L 不作实龄、方向与人生事件推算。C 待明列第三条段尾、末段各自主受范围的异本。E 无。
 
 > 2027-01-01　[729 两目倍发与中岳遥应](RESEARCH-NOTE-729-GCA-357-EYE-LINKS-AND-NOSE-DELAY.md)、[730 虎耳归来的左右图证](RESEARCH-NOTE-730-GCA-358-HUER-GUILAI-AND-CHEEK-SIDES.md)。主位与显现处分读。物6八对字签以46、47定方向，58在疑左另有同条复述，68不补字。
+
+> 2027-01-01　[731 地阁颂阁与后七年余位](RESEARCH-NOTE-731-GCA-359-CHIN-SEVEN-PLACES-AND-TWO-READINGS.md)、[732 两卷地支原字和拟读](RESEARCH-NOTE-732-GCA-360-BRANCH-GLYPHS-AND-CONDITIONAL-RESTORATION.md)。卷十二地阁71明列，颂阁70须借外围五格推得。物298原排辰戍丑末，物291辰已、末申，两末同指方能按缺支合校。

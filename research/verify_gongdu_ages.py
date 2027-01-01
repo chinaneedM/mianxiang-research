@@ -3,6 +3,7 @@ import argparse
 import csv
 import io
 from collections import defaultdict
+from itertools import permutations
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -30,6 +31,7 @@ GROUPS = [
     (69, 75, '归来', '298',
      '地阁70 颂阁71', '归来69 奴仆72 腮颐74', '奴仆73 腮颐75'),
 ]
+# 这是拟读。底本两处的可见字形和有条件的推导见札记732。
 BRANCH_GROUPS = ('子午卯酉', '辰戌丑未', '寅申巳亥')
 BRANCHES = '子丑寅卯辰巳午未申酉戌亥'
 
@@ -45,6 +47,41 @@ LEADS = [
     (61, 68, '290', '陂池', (64,)), (69, 75, '290', '地阁', (71,)),
     (76, 99, '291', '子卯午酉', (76, 77, 82, 83, 88, 89, 94, 95)),
 ]
+
+
+def branch_options(raw):
+    """只设十二支各一次，已能识别的支名不动。"""
+    unknown = [c for c in raw if c not in BRANCHES]
+    missing = sorted(set(BRANCHES) - set(raw))
+    assert len(raw) == len(BRANCHES) and len(set(raw)) == len(raw)
+    return [dict(zip(unknown, p)) for p in permutations(missing)]
+
+
+def check_branch_readings():
+    # 物291取四正列岁次序及其后八支，物298取三组，均不录标点和虚词。
+    a, b = '子卯午酉丑寅辰已末申戌亥', '子午卯酉辰戍丑末寅申巳亥'
+    x, y = branch_options(a), branch_options(b)
+    assert len(x) == len(y) == 2
+    assert set(x[0]) & set(y[0]) == {'末'}
+    joint = [(i, j) for i in x for j in y if i['末'] == j['末']]
+    assert joint == [({'已':'巳','末':'未'}, {'戍':'戌','末':'未'})]
+    i, j = joint[0]
+    assert a.translate(str.maketrans(i)) == BRANCHES[::3] + ''.join(
+        c for n, c in enumerate(BRANCHES) if n % 3)
+    assert b.translate(str.maketrans(j)) == ''.join(BRANCH_GROUPS)
+
+
+def check_chin(groups, leads):
+    # 札记731。暂借五个外围岁次。两项同组，即使交换，组号也不变。
+    outer = {69:'归来', 72:'奴仆', 73:'奴仆', 74:'腮颐', 75:'腮颐'}
+    assert all(groups[a][0][1] == s for a, s in outer.items())
+    remaining = sorted(set(range(69, 76)) - set(outer))
+    assert remaining == [70, 71]
+    assert [groups[a] for a in remaining] == [[(1,'地阁')], [(1,'颂阁')]]
+    named = {a:leads[a][1] for a in range(69, 76) if leads[a][2]=='列岁'}
+    assert named == {71:'地阁'}
+    possible = [dict(zip(remaining, order)) for order in permutations(('地阁','颂阁'))]
+    assert [d for d in possible if named.items() <= d.items()] == [{70:'颂阁',71:'地阁'}]
 
 
 def assemble():
@@ -92,6 +129,8 @@ def assemble():
     assert [groups[i][0][0] for i in (29, 30)] == [1, 3]
     assert [i for i in range(4, 76) if leads[i][2] == '列岁' and groups[i][0][0] != 1] == [36, 58, 64]
     assert [i for i in range(4, 76) if leads[i][2] == '列岁' and groups[i][0][1] != leads[i][1]] == [71]
+    check_chin(groups, leads)
+    check_branch_readings()
     return groups, segments, leads, chart
 
 
