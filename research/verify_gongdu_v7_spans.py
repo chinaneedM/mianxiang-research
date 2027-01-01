@@ -29,3 +29,5 @@ if __name__ == '__main__':
     source = read('VOLUME-7-NUMBERED-CLAUSE-SPANS')
     verify(read('V7-HAIR-16'), source, [f'F{i:02d}' for i in range(1, 17)],
            '长发 短发 柔细 润泽 粗发 枯发 黑发 黄发 稀少 白发 浓发 落发 碎断 低下 杂花 发高', ['F11'])
+    verify(read('V7-RENZHONG-16'), source, [f'P{i:02d}' for i in range(1, 17)],
+           '深洫 平满 长洫 短洫 宽洫 窄洫 唇掀 人中痣 直纹 横纹 十字纹 偏左 偏右 上宽下窄 上窄下宽 双人中', [])
