@@ -6360,3 +6360,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 新增GONGDU-HUAINANZI-WUXINGDAYI-FIRST-STEP-TERM-CROSSWALK-R1.csv，固定第一步“我”为形质F，按F—T方向重新排列淮南子、五行大义、公笃第一步五关系术语；25格五方向各5格，校验通过。
 - 新增GONGDU-V13-TWO-STEP-REFERENCE-AND-OUTPUT-R1.csv，明确第一步“我”=F、第二步“我”=T；五关系类名同一，但“我生”第一步总说“大吉”、第二步“大旺”，分例词旺、卷末类名吐气分层保存。详见[797](../research/RESEARCH-NOTE-797-GCA-420-FIRST-STEP-FORM-SEASON-TERM-CROSSWALK.md)。
+
+
+### 2027-01-01 续研｜GCA-421卷十三两步统一术语表
+
+- 新增GONGDU-V13-TWO-STEP-UNIFIED-TERM-AUDIT-R1.csv与verify_gongdu_v13_two_step_unified_terms.py。统一第一步F—T、第二步T—C五关系类目，字段包括参照对象、有向关系、原句、总说结果、125段分例词、338页卷末类名及频数；与两张25格表和五关系层表一致。
+- “我生”第一步总说大吉、第二步大旺的差异保留；两步“我”分别为形质F与时令T。详见[797](../research/RESEARCH-NOTE-797-GCA-420-FIRST-STEP-FORM-SEASON-TERM-CROSSWALK.md)。
