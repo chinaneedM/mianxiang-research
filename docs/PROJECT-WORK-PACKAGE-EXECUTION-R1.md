@@ -1098,3 +1098,11 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [803](../research/RESEARCH-NOTE-803-GCA-426-CROSS-VOLUME-MATRIX-CONSISTENCY-REVIEW.md) 与 [verify_gongdu_cross_volume_relation_consistency.py](../research/verify_gongdu_cross_volume_relation_consistency.py)。远端逐表检查：跨卷矩阵44行（卷八20、卷九5、卷十4、卷十二5、卷十三10）；方向规范表17行（卷八3、卷九5、卷十2、卷十二5、卷十三2）；卷十B—C—T细表18条；卷十二／十三输出对照5行；卷十三两步统一术语表5行。
 - 关键边界复核：卷八推算关系与最忌／次忌输出分列；卷九五组合度为非五行有向边；卷十无害范围未穷举且Q色态保留；卷十二得减受V条件影响；卷十三第一步I=F、第二步I=T。
 - 下一动作：执行原文输出字段与推算关系分列的逐项审计，随后形成WP-002P第二轮综合报告最终验收清单；未决项不因结构校验通过而结案。
+
+
+### GCA-426｜卷十总则与18个B-C-T实例交叉分类
+
+- 新增 [802](../research/RESEARCH-NOTE-802-GCA-426-VOLUME10-GENERAL-RULE-CASE-CROSSWALK.md)、[GONGDU-V10-GENERAL-RULE-CASE-CROSSWALK-R1.csv](../research/GONGDU-V10-GENERAL-RULE-CASE-CROSSWALK-R1.csv) 与 [verify_gongdu_v10_general_rule_case_crosswalk.py](../research/verify_gongdu_v10_general_rule_case_crosswalk.py)。18例按双克2、单克部位10、单克时令1、候选相同相生2、未归入相同相生3分类。
+- 关键发现：D9秋黑（T生C）与冬黑（同）是当前候选无害方向；D9春黑（C生T）虽同部位却可危亡不治；D8冬黑／春黑因B克C也不能自动归为无害。双克同类的D9冬黄与C22冬黄，实例结论仍分别为“可至死”“必死亡”。
+- 远端复核18例两条关系边与原方向表一致；总则类别与实例输出分开保存。
+- 下一动作：将同类审计方法用于卷八“最忌／次忌”与卷十三125段分释，检查总则排序、分例状态与异常项是否被误作同一输出尺度。
