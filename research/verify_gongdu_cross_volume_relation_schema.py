@@ -12,7 +12,7 @@ DATA = BASE / "GONGDU-CROSS-VOLUME-RELATION-DIRECTION-SCHEMA-R1.csv"
 def verify() -> None:
     with DATA.open(encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
-    assert len(rows) == 13
+    assert len(rows) == 17
 
     modules = {r["卷次模块"] for r in rows}
     assert modules == {"卷八", "卷九", "卷十", "卷十二", "卷十三"}
@@ -24,8 +24,9 @@ def verify() -> None:
     assert v8[1]["参照对象I"] == "T"
     assert v8[2]["参照对象I"] == "T"
 
-    v9 = next(r for r in rows if r["卷次模块"] == "卷九")
-    assert "非单一五行有向边" in v9["方向状态"]
+    v9 = [r for r in rows if r["卷次模块"] == "卷九"]
+    assert len(v9) == 5
+    assert all("非五行有向边" in r["方向状态"] for r in v9)
 
     v10 = [r for r in rows if r["卷次模块"] == "卷十"]
     assert len(v10) == 2
@@ -44,7 +45,7 @@ def verify() -> None:
     assert v13[1]["参照对象I"] == "T"
     assert "第一步大吉、第二步大旺" in v13[1]["不可省略的限制"]
 
-    print("PASS: 13 cross-volume relation entries across volumes 8, 9, 10, 12, 13.")
+    print("PASS: 17 cross-volume relation entries across volumes 8, 9, 10, 12, 13.")
     print("      omitted subjects, explicit agents, and changing 'I' references are preserved.")
 
 
