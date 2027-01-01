@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="580" viewBox="0 0 1280 580" role="img" aria-labelledby="t d">
+<title id="t">鼻准两旁与人中附近的十四处图签</title>
+<desc id="d">223页脾下题胃。239和241页宝阙两侧各题宝屏，下题宝仓。253页保留宝阙与宝仓，未单列宝屏。仅供定位图签。</desc>
+<rect width="1280" height="580" fill="#faf9f5"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<text x="42" y="45" text-anchor="start" font-size="17" font-weight="600" fill="#06665f">公笃相法    /    卷十至十一     ·     图签对读    01</text>
+<text x="42" y="98" text-anchor="start" font-size="37" font-weight="700" fill="#183144">宝屏在两旁，宝仓在中线</text>
+<text x="42" y="134" text-anchor="start" font-size="19" font-weight="400" fill="#435d6b">四图按脾或宝阙的字心对齐。圆点代表字心，字签移到点旁，左右依读者所见。</text>
+<rect x="40" y="166" width="286" height="292" rx="10" fill="#ffffff" stroke="#c8d4d3"/>
+<text x="183" y="201" text-anchor="middle" font-size="20" font-weight="600" fill="#183144">223   考正部位第一图</text>
+<path d="M 183 222 V 437" stroke="#b9c8c7" stroke-dasharray="4 5"/>
+<circle id="p223-P13L" cx="89.625" cy="305" r="5" fill="#974421"/>
+<text x="89.625" y="290" text-anchor="middle" font-size="23" font-weight="600" fill="#974421">膜?</text>
+<text x="89.625" y="331" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">P13L</text>
+<circle id="p223-M07" cx="183" cy="305" r="5" fill="#183144"/>
+<text x="183" y="290" text-anchor="middle" font-size="23" font-weight="600" fill="#183144">脾</text>
+<text x="183" y="331" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">M07</text>
+<circle id="p223-P13R" cx="273" cy="303.875" r="5" fill="#974421"/>
+<text x="273" y="288.875" text-anchor="middle" font-size="23" font-weight="600" fill="#974421">肠?</text>
+<text x="273" y="329.875" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">P13R</text>
+<circle id="p223-M08" cx="189.75" cy="395" r="5" fill="#183144"/>
+<text x="189.75" y="380" text-anchor="middle" font-size="23" font-weight="600" fill="#183144">胃</text>
+<text x="189.75" y="421" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">M08</text>
+<rect x="344" y="166" width="286" height="292" rx="10" fill="#ffffff" stroke="#c8d4d3"/>
+<text x="487" y="201" text-anchor="middle" font-size="20" font-weight="600" fill="#183144">239   考正部位第二图</text>
+<path d="M 487 222 V 437" stroke="#b9c8c7" stroke-dasharray="4 5"/>
+<circle id="p239-P12L" cx="408.25" cy="292.625" r="5" fill="#06665f"/>
+<text x="408.25" y="277.625" text-anchor="middle" font-size="23" font-weight="600" fill="#06665f">宝屏</text>
+<text x="408.25" y="318.625" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">P12L</text>
+<circle id="p239-M07" cx="487" cy="305" r="5" fill="#183144"/>
+<text x="487" y="290" text-anchor="middle" font-size="23" font-weight="600" fill="#183144">宝阙</text>
+<text x="487" y="331" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">M07</text>
+<circle id="p239-P12R" cx="572.5" cy="294.875" r="5" fill="#06665f"/>
+<text x="572.5" y="279.875" text-anchor="middle" font-size="23" font-weight="600" fill="#06665f">宝屏</text>
+<text x="572.5" y="320.875" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">P12R</text>
+<circle id="p239-M08" cx="488.125" cy="402.875" r="5" fill="#183144"/>
+<text x="488.125" y="387.875" text-anchor="middle" font-size="23" font-weight="600" fill="#183144">宝仓</text>
+<text x="488.125" y="428.875" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">M08</text>
+<rect x="648" y="166" width="286" height="292" rx="10" fill="#ffffff" stroke="#c8d4d3"/>
+<text x="791" y="201" text-anchor="middle" font-size="20" font-weight="600" fill="#183144">241   疾厄第三总图</text>
+<path d="M 791 222 V 437" stroke="#b9c8c7" stroke-dasharray="4 5"/>
+<circle id="p241-P09L" cx="710" cy="305" r="5" fill="#06665f"/>
+<text x="710" y="290" text-anchor="middle" font-size="23" font-weight="600" fill="#06665f">宝屏</text>
+<text x="710" y="331" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">P09L</text>
+<circle id="p241-M06" cx="791" cy="305" r="5" fill="#974421"/>
+<text x="791" y="290" text-anchor="middle" font-size="23" font-weight="600" fill="#974421">宝阙?</text>
+<text x="791" y="331" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">M06</text>
+<circle id="p241-P09R" cx="872" cy="305" r="5" fill="#06665f"/>
+<text x="872" y="290" text-anchor="middle" font-size="23" font-weight="600" fill="#06665f">宝屏</text>
+<text x="872" y="331" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">P09R</text>
+<circle id="p241-M07" cx="791" cy="404" r="5" fill="#183144"/>
+<text x="791" y="389" text-anchor="middle" font-size="23" font-weight="600" fill="#183144">宝仓</text>
+<text x="791" y="430" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">M07</text>
+<rect x="952" y="166" width="286" height="292" rx="10" fill="#ffffff" stroke="#c8d4d3"/>
+<text x="1095" y="201" text-anchor="middle" font-size="20" font-weight="600" fill="#183144">253   危险总图</text>
+<path d="M 1095 222 V 437" stroke="#b9c8c7" stroke-dasharray="4 5"/>
+<circle id="p253-M04" cx="1095" cy="305" r="5" fill="#183144"/>
+<text x="1095" y="290" text-anchor="middle" font-size="23" font-weight="600" fill="#183144">宝阙</text>
+<text x="1095" y="331" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">M04</text>
+<circle id="p253-M05" cx="1095" cy="425.375" r="5" fill="#183144"/>
+<text x="1095" y="410.375" text-anchor="middle" font-size="23" font-weight="600" fill="#183144">宝仓</text>
+<text x="1095" y="451.375" text-anchor="middle" font-size="15" font-weight="400" fill="#435d6b">M05</text>
+<text x="42" y="509" text-anchor="start" font-size="18" font-weight="400" fill="#974421">问号沿用原页索引的疑读。第 253 页未单列宝屏。各页的部位范围不能由字心距离推算。</text>
+<text x="42" y="545" text-anchor="start" font-size="17" font-weight="400" fill="#435d6b">依据 S-001 四张图签索引重排，图内统一放大 4.5 倍。仅供版本查字，不表示人体结构或诊断关系。</text>
+</g></svg>
