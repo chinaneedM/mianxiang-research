@@ -33,3 +33,5 @@
 [272](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=272>)说精神外依于目、内藏于行，还论动静言词和气息喜怒；[274](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=274>)清品直接以目神和声音列作内相。这支持在讲清品时用目神指称精神的一种表现。[301](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=301>)又有形质之目神，[302](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=302>)第五条分外形内神，第八条另说精神。将四页中的两个词全部等同会丢掉原书自己列出的区别。若坚持二者同义，也须另解 77 后天之代表与 272 先天之内相的差别。
 
 复核见[脚本](verify_tiandao_priorities.py)开头四行输出，续见[354](RESEARCH-NOTE-354-TIANDAO-FIVE-PERIODS-AND-TWO-WEIGHT-SCHEMES.md)。日数及先后天归属只记录原说，不作生理机制或效验解释。
+
+> 2027-01-01　[707 五句与十五项](RESEARCH-NOTE-707-GCA-335-MAYI-FIVE-CLAUSES-AND-GONGDU-FIFTEEN.md)、[708 五例回查](RESEARCH-NOTE-708-GCA-336-FIVE-CONTROLLING-TONES-AND-TEN-CLOSINGS.md)。物302音克形五例，按相同音行及形对回十段皆减，按题名只有三例同名。声音合用与形音相合分读。

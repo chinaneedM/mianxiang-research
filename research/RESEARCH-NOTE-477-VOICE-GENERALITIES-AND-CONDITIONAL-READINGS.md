@@ -45,3 +45,5 @@ S-194 公共排本[物37](https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5
 120末「不可执一」接121首「重加减之法」才完篇，随后换红题。开头对古法的概括、五形的容许条件、作者用「余以为」引出的分类、末尾加减提示须分栏。不能据「千古不易」四字单独判定陈氏全盘照抄古法，也不能把近接的五形段都判成新创。与[175](RESEARCH-NOTE-175-ZHAODAN-TWENTY-FIVE-VOICE-FORM-PAIRS-AND-GONGDU.md)的旧书形音内外互参。要继续追源，优先找十四项同序及「破锣」明指底本的见证。
 
 > 2027-01-01　[699 两组寒与土冲](RESEARCH-NOTE-699-GCA-327-HAN-ORDER-AND-BROW-CHONG.md)、[700 浊与破锣](RESEARCH-NOTE-700-GCA-328-ZHUO-VOICE-AND-LU-OVERLAP.md)。本次实看 S-001 物47、52、275–276，保存[三组各十一项](GONGDU-HAN-ZHUO-ELEVEN-R1.csv)。按收语与按例词所得交集不同。
+
+> 2027-01-01　[707 五句与十五项](RESEARCH-NOTE-707-GCA-335-MAYI-FIVE-CLAUSES-AND-GONGDU-FIFTEEN.md)、[708 五例回查](RESEARCH-NOTE-708-GCA-336-FIVE-CONTROLLING-TONES-AND-TEN-CLOSINGS.md)。物302音克形五例，按相同音行及形对回十段皆减，按题名只有三例同名。声音合用与形音相合分读。
