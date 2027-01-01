@@ -1437,3 +1437,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 一百九十五、案例 GCA-192｜曲眉引麻衣法的七个字位
 
 [482](RESEARCH-NOTE-482-BROW-LOCATION-AND-FORM-INDEX.md)与[483](RESEARCH-NOTE-483-GCA-192-CURVED-BROW-VERSE-SEVEN-SLOTS.md)。T S-194物48–49、125–128实图，兼补GCA-143计数原页。H S-150幅61与HY1392录文，本轮旧刻图沿281。L 卷六爱曲、卷二要由和旧要曲分层，后句不能据此定男或学。C 不合并眉棱与眉尾之骨。E 无。
+
+> 2027-01-01 [484](RESEARCH-NOTE-484-XINGQING-22-PAIRS-AND-READING-DIRECTION.md)。物128–131与S-518两种录文。22对正文和解释另有收束。第11组解释方向逆转，18组补GCA-189时代条件的同书参照，未另立改古编号。E 无。
