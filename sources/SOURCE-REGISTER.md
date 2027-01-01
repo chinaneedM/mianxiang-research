@@ -5332,6 +5332,16 @@ NLC511-023031404016588-25587，[136](<https://upload.wikimedia.org/wikipedia/com
 
 [CiNii BB1917593X](https://ci.nii.ac.jp/ncid/BB1917593X)127–129、165–175，[台湾数位典藏编号1665889](https://catalog.digitalarchives.tw/item/00/19/6b/61.html)44–69。[识典NA08203序](https://www.shidianguji.com/zh/book/NA08203/chapter/1kyecqk5ux9h2)及[下一页](https://www.shidianguji.com/zh/book/NA08203/chapter/1kyecrem4qcy3)。目录与数字文，未据跨站同题认定同一册。
 
+## S-763｜太素脉的批评与保留
+
+[脉诀刊误附论](https://www.shidianguji.com/zh/book/SK1477/chapter/1l9410n6sma07)5–18、[景岳全书卷八](https://www.shidianguji.com/zh/book/YCM294300283/chapter/1l0k485qq9dti)1186–1210、[医宗金鉴卷三](https://zh.wikisource.org/wiki/醫宗金鑒/卷三)9219–9222。数字文。前两出处有平行段，附文作者、异字仍待原叶。见544。
+
+## S-764｜左右与生藏的经、注、后说
+
+[《黄帝内经素问补注释文》刺禁论篇](https://www.shidianguji.com/zh/book/DZ1018/chapter/1k85j50hg973m)7–15、[本草思辨录](https://www.shidianguji.com/zh/book/BWSID12499588/chapter/1mo0imehj4m56)58、[难经正义卷三](<https://zh.wikisource.org/wiki/難經正義/卷三_論臟腑>)315–316、324–326。数字文。仅核书内说法。
+
+续 S-214、761｜[八十一难经](https://zh.wikisource.org/zh-hant/八十一難經)387、393、616、647–649、804、810，[难经](https://zh.wikisource.org/wiki/難經)369、721。哈佛本[10册27](<https://commons.wikimedia.org/w/index.php?page=27&title=File:Harvard_drs_54026460_鐵王氏秘傳圖註八十一難經評林捷徑統宗_v.10.pdf>)、[10册28](<https://commons.wikimedia.org/w/index.php?page=28&title=File:Harvard_drs_54026460_鐵王氏秘傳圖註八十一難經評林捷徑統宗_v.10.pdf>)、[10册29](<https://commons.wikimedia.org/w/index.php?page=29&title=File:Harvard_drs_54026460_鐵王氏秘傳圖註八十一難經評林捷徑統宗_v.10.pdf>)图文已看，28用1280像素，27、29用960像素。见545。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
