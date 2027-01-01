@@ -6330,3 +6330,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 卷十D8宝仓同段夏令青木“木气受泄”（C生T）、秋令青木“木气受克”（T克C）两条补入关系表，解析行5788、5789–5790。季节关系例由16项更新为18项，D8/D9/C22=6/8/4。
 - 两个独立结构校验脚本已同步更新；详见[792](../research/RESEARCH-NOTE-792-GCA-413-D8-SUMMER-AUTUMN-SEASONAL-BRANCHES.md)。
+
+
+### 2027-01-01 续核｜GCA-417及S-001原始字节入口
+
+- S-194物理页242–251图像覆盖全部疾厄27条，明确季节—部位—气色分支仍仅D8、D9；与页234–241复核合并，具体B-C-T季节例为C22、D8、D9。详见[795](../research/RESEARCH-NOTE-795-GCA-417-VOLUME10-PAGES242-251-IMAGE-COVERAGE.md)。
+- S-001 Files.list记录文件102386595字节，但files.materialize明确返回Project文件无授权原始字节物化路径。当前178页／412行检索投影不能代替原始338页影像；本轮不再重复物化尝试。详见[779](../research/RESEARCH-NOTE-779-GCA-401-VOLUME13-EXCEPTION-LINE-ANCHORS.md)。
