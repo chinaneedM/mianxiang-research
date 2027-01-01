@@ -1667,3 +1667,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [685 檀溪与孙盛异议](RESEARCH-NOTE-685-GCA-313-TANXI-AND-SUN-SHENG.md)、[686 虎事与知情条件](RESEARCH-NOTE-686-GCA-314-TIGER-TEMPLE-AND-AWARENESS.md)。GCA-313 檀溪有地名与异文，不能消去孙盛质疑。GCA-314 夜半虎事未证当事人知情，决策得明夷在其后。E 无。
 
 > 2027-01-01 附校　[临危四例及三组对照](GONGDU-V12-CRISIS-EVIDENCE-R1.md)与[分人分时图](../assets/research/gongdu-v12-crisis-evidence-r1.svg)。验《泛海》28字。《蓬窗日录》惊慌在漂流时，墓志如常所指为王华。
+
+> 2027-01-01 [687 两处九州岛](RESEARCH-NOTE-687-GCA-315-JIUZHOU-TWO-SETTINGS.md)、[688 六曜图的七签与六名](RESEARCH-NOTE-688-GCA-316-SIX-LUMINARIES-SEVEN-LABELS.md)。GCA-315 两处九州岛分读，暂以九州为先。GCA-316 图有七签，命门重见，六种写法不等于六个无争议部位。E 无。

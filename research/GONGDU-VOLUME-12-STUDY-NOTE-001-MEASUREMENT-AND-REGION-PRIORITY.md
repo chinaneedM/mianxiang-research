@@ -292,3 +292,5 @@
 > 2027-01-01　[685 檀溪与孙盛异议](RESEARCH-NOTE-685-GCA-313-TANXI-AND-SUN-SHENG.md)、[686 虎事与知情条件](RESEARCH-NOTE-686-GCA-314-TIGER-TEMPLE-AND-AWARENESS.md)。四例汇表见686。先分是否知险，再问当时有无可比的动作、神色记录。
 
 > 2027-01-01 附校　[临危四例及三组对照](GONGDU-V12-CRISIS-EVIDENCE-R1.md)与[分人分时图](../assets/research/gongdu-v12-crisis-evidence-r1.svg)。验《泛海》28字。《蓬窗日录》惊慌在漂流时，墓志如常所指为王华。
+
+> 2027-01-01　[687 两处九州岛](RESEARCH-NOTE-687-GCA-315-JIUZHOU-TWO-SETTINGS.md)、[688 六曜图的七签与六名](RESEARCH-NOTE-688-GCA-316-SIX-LUMINARIES-SEVEN-LABELS.md)。前语九州、六曜分别对勘。见[六曜图签比较](../assets/research/gongdu-six-luminaries-r1.svg)。
