@@ -26,7 +26,7 @@ def endpoints(relation: str, left: str, right: str) -> tuple[str, str, str]:
     }
     assert relation in mapping, relation
     agent, patient = mapping[relation]
-    return agent, patient, "有向施受关系"
+    return agent, patient, "原文／五行关系可定向"
 
 
 def verify() -> None:
