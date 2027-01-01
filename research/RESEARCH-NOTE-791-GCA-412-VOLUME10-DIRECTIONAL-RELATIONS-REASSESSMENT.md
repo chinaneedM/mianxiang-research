@@ -89,7 +89,11 @@ S-194物理页240、解析行5695–5705的总则仍明确列出：
 
 故此前“无害需要两边都不构成克制”的工作假说过宽，现予撤回。修订后的结论是：**双克可作为明文标出的高危组合；但“相同相生无害”须按具体关系方向、颜色修饰和条文条件解释，不能简化成两个布尔型‘不克’。** 当前尚未得到一个能覆盖D8、D9、C22全部例项的唯一组合公式。
 
-## 六、数据与后续
+## 六、有向关系字段图例
+
+新增 [GONGDU-V10-RELATION-DIRECTION-LEGEND-R1.csv](GONGDU-V10-RELATION-DIRECTION-LEGEND-R1.csv)，明确“色对部／色对令”中的克、受克、生、受生、同分别对应哪一条有向关系。后续不得把“生”与“受生”合并，也不得把“克”与“受克”合并。
+
+## 七、数据与后续
 
 - [GONGDU-V10-SEASON-PAIR-R1.csv](GONGDU-V10-SEASON-PAIR-R1.csv)：D8、D9、C22的16项分支；
 - [GONGDU-FIVE-ELEMENT-RELATION-SCOPE-INDEX-R1.csv](GONGDU-FIVE-ELEMENT-RELATION-SCOPE-INDEX-R1.csv)：B、C、T关系范围索引；
