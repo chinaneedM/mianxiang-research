@@ -1113,3 +1113,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [804](../research/RESEARCH-NOTE-804-GCA-427-CROSS-VOLUME-OUTPUT-LAYER-AUDIT.md) 与 [verify_gongdu_cross_volume_output_layers.py](../research/verify_gongdu_cross_volume_output_layers.py)。逐卷检查44行矩阵的输出词集合，确认卷八最忌／次忌与不忌／忌、卷九合度、卷十四级总则、卷十二得／减、卷十三死废囚旺／吐相分别保存。
 - 复核边界：卷八T克F／T生F只作推算边；卷十皆无害范围未穷举；卷十二得减受V正／不正条件影响；卷十三第一步I=F、第二步I=T，旺与吐气继续分层。
 - 下一动作：完成各表版本状态与物理页／解析行锚的一致性复核；未取得S-001原始扫描字节的条目继续标明影像阻塞。随后形成WP-002P第二轮综合报告最终验收清单。
+
+
+### GCA-427｜卷八最忌／次忌与卷十三第一步总则排序对照
+
+- 新增 [803](../research/RESEARCH-NOTE-803-GCA-427-VOLUME8-VOLUME13-FIRST-STEP-RANK-REVERSAL.md)、[GONGDU-V8-V13-SEASONAL-RANK-CROSSWALK-R1.csv](../research/GONGDU-V8-V13-SEASONAL-RANK-CROSSWALK-R1.csv) 与 [verify_gongdu_v8_v13_seasonal_rank_crosswalk.py](../research/verify_gongdu_v8_v13_seasonal_rank_crosswalk.py)。H1形质F为连续话题时，卷八五形最忌均为T克F（克我），次忌均为T生F（生我）；卷十三第一步则T克F为囚气／又次之，T生F为死气／不吉，五形全部反序。
+- 反序事实可确认；成因未定。卷八H1较强但H2形—前色合看仍保留，若H2成立则不是单一F—T边，不能据反序直接判矛盾或年代修订。
+- 下一动作：继续检查卷十三125段分例与总说排序是否有同类偏差，并检查卷十总则等级与具体条目输出的尺度差异；保持H1/H2双模型。
