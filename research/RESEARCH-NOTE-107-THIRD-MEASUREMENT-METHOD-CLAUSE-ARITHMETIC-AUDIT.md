@@ -40,3 +40,5 @@
 新增CI仅核查12个条号、文本状态标签、固定数值集合与明确声明的假设算术。没有真人输入，也不输出个体评分或推断。书影与作者选择规则未获，不能宣称已恢复第三法完整算法。另见108关于运算词及操作性定义的分层审计。
 
 2026-12-29 续校见 [120 原件复算](RESEARCH-NOTE-120-GONGDU-WEIGHTS-AND-PARTIAL-SUMS-IN-THE-338-PAGE-COPY.md)。S-001 物理 283–287 已实见，两颧、发鬓及第八条十五或十可定于此本。无区间的条目现把超界次数留空。
+
+> 2027-01-01　[711 四等十二品与两处不列](RESEARCH-NOTE-711-GCA-339-TWELVE-GRADES-AND-TWO-UNLISTED-CASES.md)、[712 前两条四项同值](RESEARCH-NOTE-712-GCA-340-SAME-FOUR-VALUES-DIFFERENT-CLAUSES.md)。物283末下接284等之上中品，欠十已有品名。详解第三前两条四项同为30、25、15、20亦不能唯一认条。
