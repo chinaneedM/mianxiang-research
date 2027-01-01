@@ -62,7 +62,13 @@
 
 只能确认：二者使用相同的五行关系几何，但对关系方向赋予了不同的术语标签和判断输出。
 
-## 五、证据与复核
+## 五、两步总表：同类关系词相同，但“我”与总说结果不同
+
+新增 [GONGDU-V13-TWO-STEP-REFERENCE-AND-OUTPUT-R1.csv](GONGDU-V13-TWO-STEP-REFERENCE-AND-OUTPUT-R1.csv) 与 [verify_gongdu_v13_two_step_reference_outputs.py](verify_gongdu_v13_two_step_reference_outputs.py)，将五关系的第一步F—T、第二步T—C有向边、原句短语、参照对象、总说结果、125段分例词及338页卷末类名并列。
+
+该表确认两步关系类名保持同一套词，但“我”参照对象不同。尤其“我生”一项：第一步F生T的总说为“大吉”，第二步T生C的总说为“大旺”；分例常用词为“旺”，卷末类名为“吐气”。因此不能只因同属“我生”就把两个步骤的结果词合并。
+
+## 六、证据与复核
 
 新增脚本 [verify_gongdu_historical_first_step_terms.py](verify_gongdu_historical_first_step_terms.py)，检查：
 - 25个F—T组合齐全；
