@@ -29,3 +29,5 @@
 S-522 [劝学 185–205](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf15.html>)与 S-561 [法海 53–73](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/10/>)所取男一至七，去检视行号和行间换行，保留标点、段内空格。各 2459 个字符，仅末段其他、其它有别。男一士金、男六重木、三处成和水土局加字后的空格都相同。高度相似提示可能共用转录，不能判断转载方向，也不能据网站数加权。
 
 S-488 [原文与白话](<https://libokang.com/zh-hans/classics/mianxiang/gongdu-s-methods-of-physiognomy/>)检视 2251–2252 在转述时明作水，且说明从木校水。属现代判断。此处拟水有其余十三条、同条后四位及[卷十三 292](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=292>)的平行证据。仍待早印书影。以上检验仅论原文内部的数值关系。
+
+> 2027-01-01　[733 二十三条的两处收句](RESEARCH-NOTE-733-GCA-361-TWO-CLOSINGS-IN-23-CLAUSES.md)、[734 反加重厄与干乾三异](RESEARCH-NOTE-734-GCA-362-REVERSE-WORDING-AND-THREE-VARIANTS.md)。两端之后22正受、1五受，23条末均应受。男五至十一反加后见重厄，女四起改反用。2695字位三异。
