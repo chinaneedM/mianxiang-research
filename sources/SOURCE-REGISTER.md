@@ -5238,6 +5238,24 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 2027-01-01 续核 S-102 大达本[物44](<https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC416-07jh011590-5259_校正柳莊相法全編.pdf#page=44>)印三二实图，S-189 秦校本[物79](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=79>)检索文字1250行及[物80](<https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC416-13jh001257-42702_柳莊相法.pdf#page=80>)实图印六三（后问），S-295 卷上775–784行数字录文。S-194 物13、125、139–140、192、205–207页图。详529–530。
 
+## S-742｜许劭及曹操求评的两种叙述
+
+[后汉书卷68](<https://zh.wikisource.org/wiki/後漢書/卷68>)221、227行，名与字、曹操求评。[三国志卷一](<https://zh.wikisource.org/wiki/三國志/卷01>)124行正文、注中《世语》、孙盛《异同杂语》。数字点校本，未据网页标点划定传本先后。
+
+## S-743｜《史记》卷49薄姬条
+
+[外戚世家](<https://zh.wikisource.org/wiki/史記/卷049>)149行，魏豹与楚汉语境。并复核S-668卷57行153许负与周亚夫。数字文。
+
+## S-744｜《公笃相法》卷十数字转录并读
+
+[劝学卷十上](https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf20.html)7行、[法海卷十](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/20/)43行，接S-194物211–212实图。两站一致不增独立见证。
+
+## S-745｜《三国志》卷四嘉平元年正月记事
+
+[卷四](<https://zh.wikisource.org/wiki/三國志/卷04>)156–157行，九年转嘉平元年，何晏与邓颺。数字文。
+
+续S-466 文渊阁第254册[522](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0254冊.djvu/522>)、[523](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0254冊.djvu/523>)点开图像22实见，书脚254–517、518，配页116–136与105–110，另核魏书二十九数字本212行。见532。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
