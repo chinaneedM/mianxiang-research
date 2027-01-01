@@ -1038,3 +1038,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 两步统一使用五关系类目“同我、我生、我克、克我、生我”；新建第一步／第二步对照表中“同”已规范为“同我”，旧的早期文本索引保留原字段。
 - 远端结构复核通过：第一步25格、第二步25格、层表5类；五类关系方向与原句、总说结果一致。特别保留“我生”第一步大吉、第二步大旺的差异。
 - 下一动作：形成卷十三两步术语专题综合札记，说明同一类名跨步骤使用时的参照对象变化；随后检查卷八、卷十是否存在同类“我”指代切换，建立统一术数术语库的关系方向字段规范。
+
+
+### GCA-422｜跨卷关系方向字段规范R1
+
+- 新增 [798](../research/RESEARCH-NOTE-798-GCA-422-CROSS-VOLUME-RELATION-DIRECTION-SCHEMA.md)、[GONGDU-CROSS-VOLUME-RELATION-DIRECTION-SCHEMA-R1.csv](../research/GONGDU-CROSS-VOLUME-RELATION-DIRECTION-SCHEMA-R1.csv) 与 [verify_gongdu_cross_volume_relation_schema.py](../research/verify_gongdu_cross_volume_relation_schema.py)。统一卷八、九、十、十二、十三的变量符号F/B/C/T/E/V/S，区分关系层、参照对象I、施事者Agent、受事者Patient、方向状态、输出类型和证据限制。
+- 规范特别保留：卷八H1/H2未决；卷九合度非单一五行边；卷十C分别对B/T且色态Q另列；卷十二E-F方向及正／不正V条件；卷十三第一步I=F、第二步I=T。
+- 下一动作：用该规范回查既有关系表，补齐可明确的方向字段，缺失主语／施受关系保留未定，不为了表格完整补造变量；随后形成WP-002P跨卷规则第二轮综合报告。
