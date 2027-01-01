@@ -960,3 +960,15 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 下一动作：按有向图例复核卷十16个季节例的全部关系方向和结果词，寻找其他方向组合的反例；不强行建立唯一公式。
 
 - 新增 [verify_gongdu_v10_relation_directions.py](../research/verify_gongdu_v10_relation_directions.py)，按木火土金水循环计算C—B与C—T五种有向关系，复核D8/D9/C22共16项；“生／受生”“克／受克”分别校验。
+
+
+### GCA-413｜卷八第五章主语两读重新评估
+
+- 新增 [791](../research/RESEARCH-NOTE-791-GCA-413-VOLUME8-SUBJECT-CONTEXT-REASSESSMENT.md)。本轮直接检查S-194卷八物理页190–191扫描页与解析行4662–4685。前五条五形均以形质起句；第六项明确另起“各形于时令”，第七项另起“春令忌白惨色”，章内层次使H1“形质为连续话题”较H2“形—前色合看”更强，但后两句仍省略主语，保留H2可能，不作语法明文定案。
+
+### GCA-414｜卷十“相同相生”方向性与16例有向关系表
+
+- 新增 [792](../research/RESEARCH-NOTE-792-GCA-414-VOLUME10-NO-HARM-DIRECTIONAL-READING.md)、[GONGDU-V10-THREE-NODE-DIRECTED-RELATIONS-R1.csv](../research/GONGDU-V10-THREE-NODE-DIRECTED-RELATIONS-R1.csv) 与 [verify_gongdu_v10_directed_relations.py](../research/verify_gongdu_v10_directed_relations.py)。对D8、D9、C22共16个季节组合，显式记录部位B、气色C、时令T及C—B、C—T有向关系。
+- 远端复核16条均通过：D8 4、D9 8、C22 4。D9黑惨春夏组为C生T／C克T，原文均判可危亡不治；秋冬组为T生C／同，原文均判可救但病灾延长。由此排除“相生不分方向”或“任一边同气即无害”的宽泛读法。
+- 当前只确认方向必须保留；“相同相生者皆无害”要求的全部安全组合仍未穷举。C22春夏秋合说“虽病不危”，表中逐时拆分只作关系分析，不当作三个独立判语。
+- 下一动作：继续查卷十27条以外的部位考正例与其他条目，检验是否有单边生、受生、受克组合的明确无害／有害例；不建立唯一公式，除非原文有明确组合条件。
