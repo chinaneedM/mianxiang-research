@@ -11,7 +11,7 @@ PAIRS = list(zip(['起例', '反例', '补说一', '补说二', '结词', '自�
 
 
 def check(rows, paragraphs=None):
-    assert [int(r['条']) for r in rows] == list(range(1, 15))
+    assert [int(r['条']) for r in rows] == list(range(1, 21))
     if paragraphs is not None:
         assert len(paragraphs) == len(rows)
     for i, r in enumerate(rows):
@@ -56,7 +56,62 @@ def check(rows, paragraphs=None):
     assert eight['补说二'] == '观隆大而下坠' and eight['结词'] == '二流技艺'
     assert nine['结词'] == '恶不掩美'
 
+    check_closings(rows, paragraphs)
+    check_age_offsets()
     check_orders(rows[9:14], paragraphs[9:14] if paragraphs else None)
+
+def check_closings(rows, paragraphs):
+    keys = '验者颇多 然有 然而有 然于 余考 似为不合法 不刑夫何也 似为不验 易位'.split()
+    with TABLE.with_name('GONGDU-V13-CLAUSE-MARKERS-R1.csv').open(encoding='utf-8') as stream:
+        source = csv.DictReader(stream)
+        assert source.fieldnames == ['条'] + keys
+        marks = list(source)
+    assert len(marks) == len(rows) == 20
+    assert sum(int(r['字位']) for r in rows) == 4858
+    total = dict.fromkeys(keys, 0)
+    for i, (row, m) in enumerate(zip(rows, marks)):
+        assert m['条'] == row['条']
+        expected = {}
+        for k in keys:
+            hits = [] if m[k] == '0' else list(map(int, m[k].split('|')))
+            assert hits == sorted(set(hits))
+            assert all(0 < x <= int(row['字位'])-len(k)+1 for x in hits)
+            if paragraphs is not None:
+                assert [v.start()+1 for v in re.finditer(k, paragraphs[i])] == hits
+            if k in MARKS:
+                assert (hits or [0])[0] == int(row[k])
+            total[k] += len(hits)
+            expected[k] = hits
+        assert len(expected['余考']) == 1
+        turn = sorted(expected['然有']+expected['然而有']+expected['然于'])
+        assert [v+5 for v in expected['验者颇多']] == turn
+        assert len(turn) == (0 if i == 19 else 2 if i in (9,10,11,12,13,18) else 1)
+    assert list(total.values()) == [25, 23, 1, 1, 20, 23, 6, 1, 4]
+    assert marks[8]['然而有'] == '71' and marks[15]['然于'] == '41'
+    assert marks[18]['验者颇多'] == '39|102'
+    assert marks[19]['不刑夫何也'] == '19|37|56|73|94|111'
+    assert [r['补说一'] for r in rows[14:]] == [
+        '木火形','后六年之目运','发达了发达','前十年之眉目运中','而反克妻二三','中岳必高隆有染']
+    assert rows[15]['补说二'] == '后十年之中岳运'
+    assert rows[16]['反例'] == '至印掌运'
+    assert rows[19]['补说二'] == '其两颧必平厚'
+
+
+def check_age_offsets():
+    with TABLE.with_name('GONGDU-AGE-INDEX-R1.csv').open(encoding='utf-8') as stream:
+        ages = {int(r['岁次']): r for r in csv.DictReader(stream) if 29 <= int(r['岁次']) <= 50}
+    brow, eye, center = [{a for a, r in ages.items() if r['卷十三段'] == name}
+                         for name in ('两眉', '两目', '中岳')]
+    assert [sorted(x) for x in (brow, eye, center)] == [
+        list(range(29, 35)), list(range(35, 41)), list(range(41, 51))]
+    assert {a+6 for a in brow} == eye
+    assert {a for a in brow if a+10 in center} == {31, 32, 33, 34}
+    assert {a+6+10 for a in brow} == set(range(45, 51)) <= center
+    assert {a-10 for a in center} == set(range(31, 41)) <= brow | eye
+    same = lambda a, b: ages[a]['组与名'][0] == ages[b]['组与名'][0]
+    assert {a for a in brow if same(a, a+6)} == {30}
+    assert {a for a in brow if a+10 in center and same(a, a+10)} == {34}
+    assert {a for a in brow if same(a, a+16)} == {29, 31, 34}
 
 
 def check_orders(items, extracts):

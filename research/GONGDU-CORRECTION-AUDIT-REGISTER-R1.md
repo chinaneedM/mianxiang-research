@@ -1761,3 +1761,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [757 每令两次转折与秋黯滞](RESEARCH-NOTE-757-GCA-385-TWO-COLOR-CLAUSES-FOR-EACH-SEASON.md)、[758 五令四形与卷末分释](RESEARCH-NOTE-758-GCA-386-FIVE-ORDERS-AND-TWENTY-FORMS.md)。GCA-385 五条各两转折一余考，秋黯滞不补色，夏儿拟夏见。GCA-386 形令第一分释首二位旺相，春夏各异，物332本件相差而提取相羞。E 无。
 
 > 2027-01-01 附校　GCA-386 [758 五令省项与换序](RESEARCH-NOTE-758-GCA-386-FIVE-ORDERS-AND-TWENTY-FORMS.md)。物309–311对物326及卷末125段。令各略一项仍无共同次序，六种后项排列与120种全排列分开复核。只排除固定顺序省项，不以之改原文。E 无。
+
+> 2027-01-01 [759 眉目运与两个十年](RESEARCH-NOTE-759-GCA-387-SIX-AND-TEN-YEAR-OFFSETS.md)、[760 六问及二十条总核](RESEARCH-NOTE-760-GCA-388-SIX-QUESTIONS-AND-TWENTY-CLOSINGS.md)。GCA-387 六与十并列，前十落眉目，不能无条件逆用。GCA-388 末条五次局部答后接神音总答，有染疑梁。二十条余考各一。E 无。

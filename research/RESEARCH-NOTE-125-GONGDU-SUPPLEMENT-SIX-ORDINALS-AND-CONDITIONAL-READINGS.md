@@ -34,3 +34,5 @@
 [复算程序](verify_gongdu_measurement_records.py)保留原序、原疑字标记、两种方向及不合排列的反例。这个结果可以指导寻找异本，不能证明作者采用了某一数学设计，也不能用所谓整齐性消去反例。
 
 > 2026-12-30 续核　公开排本另读释句及方向见[276](RESEARCH-NOTE-276-GONGDU-SUPPLEMENT-SIX-MOVEMENT-AND-NAMES.md)。第四条名目仍疑，提后数可核。第九一处两向、第十两处各一向，按分句和按选项计数不同。
+
+> 2027-01-01　[759 眉目运与两个十年](RESEARCH-NOTE-759-GCA-387-SIX-AND-TEN-YEAR-OFFSETS.md)、[760 六问及二十条总核](RESEARCH-NOTE-760-GCA-388-SIX-QUESTIONS-AND-TWENTY-CLOSINGS.md)。眉岁后六都到两目，后十仅31–34入中岳。二十条4858字位，25处称验后接三种转折。末条六问，染异作梁。

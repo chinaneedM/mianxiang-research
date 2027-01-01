@@ -40,3 +40,5 @@ T 图式指语可读，近页未检出独立图。H “平冲”“即”列异�
 > 2027-01-01　[753 先后与见孝服](RESEARCH-NOTE-753-GCA-381-PARENT-ORDER-AND-LATE-MOURNING.md)、[754 棱泪断句与泪堂异读](RESEARCH-NOTE-754-GCA-382-BROW-END-OR-TEAR-HALL.md)。补遗第四前五条例分核。第三条异录在棱后断、下读泪堂，物41、196、199分证，小露与不露待决。第四自叙无之四，第五另录重六。
 
 > 2027-01-01 附校　[鱼尾条与小露的字形复核](GONGDU-FISHTAIL-TYPE-R1.md) · [末未、印即测值图](GONGDU-FISHTAIL-TYPE-R1.svg)。只核本件排字。异读、断句和图义仍须分别举证。
+
+> 2027-01-01　[759 眉目运与两个十年](RESEARCH-NOTE-759-GCA-387-SIX-AND-TEN-YEAR-OFFSETS.md)、[760 六问及二十条总核](RESEARCH-NOTE-760-GCA-388-SIX-QUESTIONS-AND-TWENTY-CLOSINGS.md)。眉岁后六都到两目，后十仅31–34入中岳。二十条4858字位，25处称验后接三种转折。末条六问，染异作梁。
