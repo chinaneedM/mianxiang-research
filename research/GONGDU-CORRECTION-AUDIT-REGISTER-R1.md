@@ -1665,3 +1665,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [683 睢水脱围与途中遇追](RESEARCH-NOTE-683-GCA-311-SUI-RIVER-AND-PURSUIT.md)、[684 濮阳军乱与指黄马](RESEARCH-NOTE-684-GCA-312-PUYANG-HORSE-AND-FIRE.md)。GCA-311 睢水与追车分时，急怒不得移时。GCA-312 濮阳合史名，正文、注与小说问者及主将神色另列。E 无。
 
 > 2027-01-01 [685 檀溪与孙盛异议](RESEARCH-NOTE-685-GCA-313-TANXI-AND-SUN-SHENG.md)、[686 虎事与知情条件](RESEARCH-NOTE-686-GCA-314-TIGER-TEMPLE-AND-AWARENESS.md)。GCA-313 檀溪有地名与异文，不能消去孙盛质疑。GCA-314 夜半虎事未证当事人知情，决策得明夷在其后。E 无。
+
+> 2027-01-01 附校　[临危四例及三组对照](GONGDU-V12-CRISIS-EVIDENCE-R1.md)与[分人分时图](../assets/research/gongdu-v12-crisis-evidence-r1.svg)。验《泛海》28字。《蓬窗日录》惊慌在漂流时，墓志如常所指为王华。
