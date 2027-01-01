@@ -1465,3 +1465,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 一百九十九、案例 GCA-197｜不过沟、不过唇与上下有无
 
 [499 髭相19条与部位分称](RESEARCH-NOTE-499-BEARD-19-AND-FOUR-LOCATION-NAMES.md)、[500 不过沟与有官无禄](RESEARCH-NOTE-500-GCA-197-GROOVE-LIP-AND-OFFICE.md)。T 物145–147实图补396。H S-150幅39及同源卷634，S-174卷一数字。L 分开有无、越唇、越沟。C 地库弱的批评与上下并蓄例外分层。E 无。
+
+> 2027-01-01 [501 足相15条及三种龟喻](RESEARCH-NOTE-501-FOOT-15-AND-TORTOISE-METAPHORS.md)、[502 洗足故事与李姓异字](RESEARCH-NOTE-502-AN-LUSHAN-TWO-ZHANG-NAMES-AND-LI-VARIANTS.md)。续GCA-082。T 陈本147–149，集成473册54、386册89图。H 张韩公与韩公张仁愿、张守珪分证。L 数足与数痣不同。C 容量、纹、痣分开。E 无。

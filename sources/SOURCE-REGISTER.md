@@ -5170,6 +5170,16 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 2027-01-01 续核499–500。S-194物145–147实图，S-522卷七中3–40。S-150 [幅39](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/39>)原图上栏右段及未校配页123–127，S-726行574–578同源。S-174 [卷一](<https://www.shidianguji.com/zh/book/NA09068/chapter/1m69uydj8233i>)524行按上唇有、髭不过唇定位，未据原刻定句读。S-189物45依396旧图证，S-728同495数字本。
 
+2027-01-01 续核501–502。S-194物147–149，S-522卷七中41–71。[S-150幅54](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/54>)、[S-691配页386册幅89](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_386_(1700-1725).djvu/89>)本轮实图，S-147物63提取，S-689旧135、新138行。
+
+## S-733｜足心与涌泉两个名物段
+
+[灵枢第一卷](<https://zh.wikisource.org/wiki/黃帝內經/靈樞第一卷>)本输161行与[针灸甲乙经卷三](<https://zh.wikisource.org/zh-hant/针灸甲乙经/卷03>)659行数字正文。前者接S-232，后者另有姿势词。仅参照名物范围。
+
+## S-734｜《太平广记》安禄山条
+
+[识典 SK2125](<https://www.shidianguji.com/zh/book/SK2125/chapter/1kf3rlv51mss3>)第8行后半。韩公张仁愿、两足、义儿。与S-688、691所录故事关系未定，不另计目击。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
