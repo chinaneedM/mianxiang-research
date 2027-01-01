@@ -6281,3 +6281,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 卷十三第326页总说“我生之时令大吉”“时令所生之气色大旺”；125段分例常用“旺者形质也／旺者时令也”；第338页卷末五关系称“我生者为吐气”。“旺”与“吐气”处于同一关系位置，但分别为分例状态词与卷末类名，暂不判同义。
 - 新增GONGDU-V13-RELATION-TERM-LAYERS-R1.csv；见[785](../research/RESEARCH-NOTE-785-GCA-407-WANG-AND-TUQI-TERM-LAYERS.md)。
+
+
+### 2027-01-01 续核｜GCA-407／408卷十三关系术语
+
+- 125段形质项、时令项五关系字各25次；第二项原文常以“又X时令也”表达，“又”为连接词。卷末五类中四类与分例保持同字根，只有“我生”分例“旺”对应总结类名“吐气”。
+- GONGDU-V13-RELATION-TERM-LAYERS-R1.csv已补频数；详见[786](../research/RESEARCH-NOTE-786-GCA-408-VOLUME13-TERM-FREQUENCY-AND-WANG-TU-SHIFT.md)。
