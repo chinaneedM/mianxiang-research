@@ -40,6 +40,23 @@ def verify(rows):
         n = int(r["web_line"])
         assert int(r["page"]) == (249 if n < 5910 or r["key"] == "L9e" else 250)
         assert int(r["s001_row"]) == n - (5884 if r["page"] == "249" else 5909)
+    assert keys[32:51] == ["T1"+k for k in "abcdefgh"] + ["T2"+k for k in ("a","b","c","d","e","f","g","g2","h","i","j")]
+    assert pairs["T1a"] == ("两耳正系", "两耳系") and pairs["T1b"] == ("瞳人图",)*2
+    assert pairs["T1e"] == ("小谋不遂", "心谋不遂")
+    assert pairs["T2e"] == ("赤筋斜露", "赤筋斜霹")
+    assert [pairs["T2"+k][0] for k in "dfghi"] == [
+        "青筋斜露", "高露而长", "平沉", "青暗不露而尘点", "赤暗不露而气滞"]
+    assert pairs["T2g2"] == ("而短者",)*2
+    for r in rows[32:]:
+        n = int(r["web_line"])
+        assert int(r["page"]) == (250 if n < 5935 else 251)
+        assert int(r["s001_row"]) == n - (5909 if n < 5935 else 5934)
+    with (HERE / "GONGDU-242-251-ENTRIES-R1.csv").open(encoding="utf-8-sig") as f:
+        entries = list(csv.DictReader(f))
+    assert len(entries) == 27
+    assert [(r["entry"], r["list242"], r["article"]) for r in entries[-4:]] == [
+        ("T1", "上勾陈", "上勾陈"), ("T2", "玄武", "元武"),
+        ("T3", "宝屏", "宝屏"), ("T4", "生化关", "生化关")]
 
 
 def collate(rows, stream):
