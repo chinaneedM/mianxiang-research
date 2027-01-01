@@ -5676,6 +5676,12 @@ SSID-12688294 [物1](<https://commons.wikimedia.org/wiki/File:SSID-12688294_活�
 
 S-194、824 续核（624–626）　S-194 物理页[235](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=235>)、[236](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=236>)、[244](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=244>)、[264](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=264>)。[S-824](<https://www.scribd.com/document/935621865/公笃相法>) L1766、1932–1941、2153–2173、2676–2683、2715–2716。补两亦及其肉见证，回校591。
 
+## S-834｜先天与后天的两个主语
+
+[《集成》册433幅12](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_433_(1700-1725).djvu/12>)，艺术典卷124中栏，李中梓《医宗必读》节文书影。[《脉诀汇辨》卷一](<https://zh.wikisource.org/zh-hant/脈訣匯辨>)数字文 L160–161，同段有胃、脾、脾胃三说，题字有缺。未作独立源流。另参[《灵枢》五味](<https://zh.wikisource.org/zh-hant/黃帝內經/靈樞第八卷>) L330及[《素问》灵兰秘典论](<https://zh.wikisource.org/wiki/黃帝內經/素問第三卷>) L133–139。627。
+
+S-202、S-824 续核　[卷十一上](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf23.html>) L23、77及[S-824](<https://www.scribd.com/document/935621865/公笃相法>) L2438–2442、2723–2728，分别对S-194物255、264，交叉核同段胃肺及槽柏。627。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

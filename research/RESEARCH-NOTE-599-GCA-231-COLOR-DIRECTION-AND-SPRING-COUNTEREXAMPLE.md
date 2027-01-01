@@ -30,3 +30,5 @@
 - 运行 `python3 -B research/verify_gongdu_v10_mouth.py`。另以关元换作丹田、二时抹成三时、可改必、删去黑惨春令四种改表测试，均能检出。程序未给未列组合补结果。
 
 T 同卷两处解释与一处总则。H 相生方向、正色前提未定。L 口角属水限作者论述。C 关系穷举及反例。E 无。
+
+> 2027-01-01 续校　[628 两项生克关系的反例](RESEARCH-NOTE-628-GCA-256-TWO-DIRECTED-RELATIONS-COUNTEREXAMPLE.md)。宝仓冬青和口角夏黄共同反驳只留两项有向关系的唯一断法。
