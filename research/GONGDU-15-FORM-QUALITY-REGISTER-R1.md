@@ -32,3 +32,5 @@
 > 2026-12-31 续核 [369](RESEARCH-NOTE-369-MEASUREMENT-DENOMINATORS-AND-FIFTEEN-QUALITY-ORDERS.md)：S-194物273–276实见正文条次与本表相合；273总述的前八项另有次序，集合相同但7处位置变化。新增[两序表](GONGDU-FIFTEEN-QUALITY-ORDER-CROSSWALK-R1.csv)，不赋数字等级。非S-001原文件复得。
 
 > 2027-01-01 续校　[693 收束句及旧表订正](RESEARCH-NOTE-693-GCA-321-FIFTEEN-QUALITY-ENDINGS.md)、[694 十句接字](RESEARCH-NOTE-694-GCA-322-BUZU-TEN-LINKS-HAN-HE.md)。秀的耳齿改发齿，五官匀配从匀归正，详记道德判语及寒、浊各十一项。见[十五条收束](GONGDU-QUALITY-ENDINGS-R1.csv)和[不足十句图](../assets/research/gongdu-buzu-links-r1.svg)。
+
+2027-01-01 · [清品四格与十五品复算](GONGDU-V12-QUALITY-SUPPLEMENT-R1.md) · [奇品与蒙书七词同序](GONGDU-V12-QI-YOUXUE-PARALLEL-R1.md)。奇品龙颜至隆准四词可试分两组，保留原句。

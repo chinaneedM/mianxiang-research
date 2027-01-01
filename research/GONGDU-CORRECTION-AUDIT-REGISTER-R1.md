@@ -1677,3 +1677,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [693 八得七减与清品两句](RESEARCH-NOTE-693-GCA-321-FIFTEEN-QUALITY-ENDINGS.md)、[694 不足十句与含合异文](RESEARCH-NOTE-694-GCA-322-BUZU-TEN-LINKS-HAN-HE.md)。GCA-321 清品分句共八得七减，订正发齿与五官匀配。GCA-322 肉含骨与肉合骨同能接读。E 无。
 
 > 2027-01-01 [695 奇品和旧说的次序](RESEARCH-NOTE-695-GCA-323-QI-FOUR-PORTENTS-AND-LUNHENG.md)、[696 古品买光与入踵](RESEARCH-NOTE-696-GCA-324-GU-MAI-ZHEN-AND-HEEL.md)。GCA-323 重撞存字候瞳，再肘与四肘不径合。GCA-324 两处买光分校，入踵与庄子平行。E 无。
+
+> 2027-01-01 · [清品四格与十五品复算](GONGDU-V12-QUALITY-SUPPLEMENT-R1.md) · [奇品与蒙书七词同序](GONGDU-V12-QI-YOUXUE-PARALLEL-R1.md)。附核 GCA-070 篇、力及 GCA-321、322 三路录文。未定蒙书引本。E 无。

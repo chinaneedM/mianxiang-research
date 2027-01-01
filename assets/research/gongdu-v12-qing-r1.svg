@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="746" viewBox="0 0 1180 746" role="img" aria-labelledby="title desc">
+<title id="title">清品四种内外组合与五形声音对读</title>
+<desc id="desc">左图内清两格为贵、尤贵，内浊两格为夭、贱。右图按金木土水火对齐两段声音用语，土水的得减方向相反。历史文本比较，不用于个人评分。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#193940}.title{font-family:"Noto Serif CJK SC","Songti SC",serif;font-weight:700}.dim{fill:#4b6469}.red{fill:#953d26}.teal{fill:#11655b}.paper{fill:#fcfaf4}</style>
+<rect x="0" y="0" width="1180" height="746" rx="0" fill="#f6f3eb"/>
+<rect x="44" y="37" width="5" height="75" rx="0" fill="#a04b31"/>
+<text x="68" y="55" text-anchor="start" class="red" font-size="18">公笃相法　/　卷十二　　　　十五品附图</text>
+<text x="66" y="107" text-anchor="start" class="title" font-size="38">「清品」的内外四格与五形声音</text>
+<rect x="42" y="144" width="472" height="470" rx="15" fill="#fffefa"/>
+<rect x="534" y="144" width="604" height="470" rx="15" fill="#fffefa"/>
+<text x="68" y="194" text-anchor="start" class="title" font-size="24">物理页 274　内外如何配合</text>
+<text x="562" y="194" text-anchor="start" class="title" font-size="24">物理页 274 与 278　按形名对读</text>
+<text x="225" y="255" text-anchor="middle" class="dim" font-size="21">外清</text>
+<text x="400" y="255" text-anchor="middle" class="dim" font-size="21">外浊</text>
+<text x="70" y="341" text-anchor="start" class="dim" font-size="21">内清</text>
+<text x="70" y="451" text-anchor="start" class="dim" font-size="21">内浊</text>
+<rect x="143" y="280" width="164" height="100" rx="7" fill="#e7f0ed"/>
+<text id="cell-cc" x="225" y="343" text-anchor="middle" class="title teal" font-size="36">贵</text>
+<rect x="318" y="280" width="164" height="100" rx="7" fill="#e7f0ed"/>
+<text id="cell-cz" x="400" y="343" text-anchor="middle" class="title teal" font-size="36">尤贵</text>
+<rect x="143" y="390" width="164" height="100" rx="7" fill="#f9e8dc"/>
+<text id="cell-zc" x="225" y="453" text-anchor="middle" class="title red" font-size="36">夭</text>
+<rect x="318" y="390" width="164" height="100" rx="7" fill="#e7f0ed"/>
+<text id="cell-zz" x="400" y="453" text-anchor="middle" class="title teal" font-size="36">贱</text>
+<text x="69" y="546" text-anchor="start" class="dim" font-size="19">按行看内相，按列看外相。</text>
+<text x="69" y="578" text-anchor="start" class="red" font-size="19">「夭」说寿夭，其余三格说贵贱。</text>
+<text x="594" y="255" text-anchor="middle" class="dim" font-size="19">形</text>
+<text x="736" y="255" text-anchor="middle" class="dim" font-size="19">274 声喻</text>
+<text x="899" y="255" text-anchor="middle" class="dim" font-size="19">274 合收</text>
+<text x="1043" y="255" text-anchor="middle" class="dim" font-size="19">278 清秀音</text>
+<g id="voice-3">
+<rect x="561" y="272" width="550" height="48" rx="5" fill="#edf4f1"/>
+<text x="594" y="304" text-anchor="middle" class="" font-size="21">金</text>
+<text x="736" y="304" text-anchor="middle" class="" font-size="21">刚亮铿锵</text>
+<text x="899" y="304" text-anchor="middle" class="teal" font-size="21">得多</text>
+<text x="1043" y="304" text-anchor="middle" class="teal" font-size="21">得最少</text>
+</g>
+<g id="voice-1">
+<rect x="561" y="325" width="550" height="48" rx="5" fill="#edf4f1"/>
+<text x="594" y="357" text-anchor="middle" class="" font-size="21">木</text>
+<text x="736" y="357" text-anchor="middle" class="" font-size="21">凤鸣逸秀</text>
+<text x="899" y="357" text-anchor="middle" class="teal" font-size="21">得多</text>
+<text x="1043" y="357" text-anchor="middle" class="teal" font-size="21">得多</text>
+</g>
+<g id="voice-5">
+<rect x="561" y="378" width="550" height="48" rx="5" fill="#f9e8dc"/>
+<text x="594" y="410" text-anchor="middle" class="" font-size="21">土</text>
+<text x="736" y="410" text-anchor="middle" class="" font-size="21">牛鸣深迟</text>
+<text x="899" y="410" text-anchor="middle" class="teal" font-size="21">得多</text>
+<text x="1043" y="410" text-anchor="middle" class="red" font-size="21">减最少</text>
+</g>
+<g id="voice-4">
+<rect x="561" y="431" width="550" height="48" rx="5" fill="#f9e8dc"/>
+<text x="594" y="463" text-anchor="middle" class="" font-size="21">水</text>
+<text x="736" y="463" text-anchor="middle" class="" font-size="21">蝉鸣韵长</text>
+<text x="899" y="463" text-anchor="middle" class="teal" font-size="21">得多</text>
+<text x="1043" y="463" text-anchor="middle" class="red" font-size="21">减多</text>
+</g>
+<g id="voice-2">
+<rect x="561" y="484" width="550" height="48" rx="5" fill="#edf4f1"/>
+<text x="594" y="516" text-anchor="middle" class="" font-size="21">火</text>
+<text x="736" y="516" text-anchor="middle" class="" font-size="21">霹雳急躁</text>
+<text x="899" y="516" text-anchor="middle" class="teal" font-size="21">得多</text>
+<text x="1043" y="516" text-anchor="middle" class="teal" font-size="21">得尤多</text>
+</g>
+<text x="564" y="578" text-anchor="start" class="dim" font-size="18">水、土两行方向相反。两段所指的声音条件不同。</text>
+<rect x="42" y="648" width="1096" height="1" rx="0" fill="#c3ccc6"/>
+<text x="46" y="685" text-anchor="start" class="" font-size="19">读图提示　左图重排原书四句，右图保留第 274 页形名次序。「得多」是合收语，五行共用一次。</text>
+<text x="46" y="721" text-anchor="start" class="dim" font-size="17">S-001　/　按上传本物理页定位　　　历史术语教学图，未给个人评分或效验结论。</text>
+</svg>
