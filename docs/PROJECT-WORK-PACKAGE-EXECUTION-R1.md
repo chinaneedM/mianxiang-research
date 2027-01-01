@@ -844,3 +844,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 下一动作：检查卷十其他可疑季节词是否存在词面命中误分类；完成后冻结27条季节覆盖表，转入跨卷规则证据审计第二轮的逐条来源补强。
 
 - 新增独立复核脚本 [verify_gongdu_v10_season_coverage.py](../research/verify_gongdu_v10_season_coverage.py)，检查27条分组数、仅D8/D9为season_rule=1、L4“秋水（譬喻）”、D6/D7“绝”词及D8/D9/C22分支行数。已用远端数据结构复核：27条、11/12/4分组正确，季节规则命中仅D8/D9，L4 season_rule=0，D8/D9/C22分别4/8/4行；CSV列数无异常。
+
+
+### GCA-398｜C22跨页锚点复核
+
+- 复查S-194解析行5633–5640：C22为卷十前段24部位考正中的“两口角／食禄二仓”，正文跨物理页236–237；春夏秋三时与冬令的黄气浮枯条件在同一条中。此前索引所留5650–5660行锚不正确，现统一校为5633–5640，物理页及解析页均标236–237。
+- [GONGDU-V10-SEASON-PAIR-R1.csv](../research/GONGDU-V10-SEASON-PAIR-R1.csv)及[关系范围索引](../research/GONGDU-FIVE-ELEMENT-RELATION-SCOPE-INDEX-R1.csv)已更正；[verify_gongdu_v10_season_coverage.py](../research/verify_gongdu_v10_season_coverage.py)增加C22跨页锚检查。
+- 此校正不改变C22不属于疾厄27条、须单列为卷十前段另一季节例的结论。
