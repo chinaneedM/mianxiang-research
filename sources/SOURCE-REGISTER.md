@@ -5480,6 +5480,12 @@ NLC011-411999031716-812 [物23](<https://commons.wikimedia.org/w/index.php?page=
 
 续S-146，秦校二册[物43](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=43>)、[物46](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=46>)、[物89](<https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_麻衣相法_第2卷.pdf#page=89>)，实见卷四印四二、四五与卷五印三三。相同书目不另计版本。
 
+## S-797｜山根、人中两行与三十五至四十岁段的版面校验
+
+S-150 第473册[幅10](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/10>)、[幅11](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/11>)配页与整幅书影。第六歌跨幅，第十位于幅11顶栏。[识典HY1392山根](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mb90vxgnjmkm>)第8行与[玄解](<https://www.shidianguji.com/zh/book/HY1392/chapter/1mi8iycb84gen>)125、256行属数字层。
+
+续S-146 第一册44091 [物15](<https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=15>)、[物16](<https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=16>)、[物17](<https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=17>)、[物18](<https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=18>)卷一印一至四，实图连核标题、六与十、换歌及35–40六称。接S-194物6、10、118、125、289–290、296–297。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
