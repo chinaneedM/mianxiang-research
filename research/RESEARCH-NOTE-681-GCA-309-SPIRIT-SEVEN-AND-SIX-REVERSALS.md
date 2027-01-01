@@ -37,3 +37,5 @@ T 两页七个收语与六个反例。H 预算表第一待明文。L 眼目只�
 > 2027-01-01 附校　[临危四例及三组对照](GONGDU-V12-CRISIS-EVIDENCE-R1.md)与[分人分时图](../assets/research/gongdu-v12-crisis-evidence-r1.svg)。验《泛海》28字。《蓬窗日录》惊慌在漂流时，墓志如常所指为王华。
 
 > 2027-01-01　[689 两种内外](RESEARCH-NOTE-689-GCA-317-INNER-OUTER-TWO-REFERENTS.md)、[690 清与秀](RESEARCH-NOTE-690-GCA-318-QING-XIU-REPEATED-HEADS.md)。清品得分句和全局四句分录。外清与秀的例目仅眉鼻口三项同名。
+
+> 2027-01-01　[723 详愣第六与神彩三词](RESEARCH-NOTE-723-GCA-351-SIXTH-HEADING-AND-THREE-SHEN-TERMS.md)、[724 四段十对及第五段合论](RESEARCH-NOTE-724-GCA-352-TEN-PAIRS-AND-FIFTH-PARAGRAPH.md)。物287题印详愣，288气色之爱未强改。五项十对在前四段列全，第五段合论。总说和收尾三项异辞，见十对图表。
