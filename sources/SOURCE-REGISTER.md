@@ -5446,6 +5446,10 @@ NLC011-411999031716-812 [物23](<https://commons.wikimedia.org/w/index.php?page=
 
 [识典 SK1502](<https://www.shidianguji.com/zh/book/SK1502/chapter/1laqnufhnpxd4>)第7–33行及21行后《五轮之图》图链实见，按篇题引用。无固定效期的图片链接仅保留章节入口。[眼科心法另一录文](<https://theqi.com/cmed/oldbook/eye.html>)辅助查八廓。565。
 
+## S-789｜《御纂医宗金鉴》四库本眼科及刺灸名物数字文
+
+[卷七十七](<https://zh.wikisource.org/zh-hant/御纂醫宗金鑑_(四庫全書本)/卷77>)193行“按”，[卷八十](<https://zh.wikisource.org/zh-hant/御纂醫宗金鑑_(四庫全書本)/卷80>)179–184行内外眦。参[刺灸心法要诀](<https://jicheng.tw/tcm/book/醫宗金鑑_條列版/刺灸心法要訣/index.html>)。承 S-788 第48行后《八廓之图》实图与52–66行歌注。按语校数字文，未将搜索所示卷号当作原页题名。566–567。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
