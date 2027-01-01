@@ -5602,6 +5602,10 @@ WUL-ya09 00491 早稻田 [物22](<https://commons.wikimedia.org/w/index.php?page
 
 S-099 续看 [物32](<https://commons.wikimedia.org/w/index.php?page=32&title=File:NLC416-13jh001662-59167_神相全編.pdf>)、[物33](<https://commons.wikimedia.org/w/index.php?page=33&title=File:NLC416-13jh001662-59167_神相全編.pdf>)、[物34](<https://commons.wikimedia.org/w/index.php?page=34&title=File:NLC416-13jh001662-59167_神相全編.pdf>)，对照 [论声音电子录文](<https://www.arteducation.com.tw/guwen/bookv_46653FD803893E4FA7086FB6634935C8.html>)。597。 S-160 续核第一册 [物37](<https://commons.wikimedia.org/w/index.php?page=37&title=File:Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf>)、[物38](<https://commons.wikimedia.org/w/index.php?page=38&title=File:Harvard_drs_53262204_神相全編_v.1序、目錄、卷之一.pdf>)，明刊小注位置一致，字迹详597。
 
+## S-824｜命符条二、三时两读
+
+[001](<https://www.001h.cn/dianji/公笃相法/第2段-2/>)、[在线研习](<https://www.keepds.com/book/read?bo=gongduxiangfa>) 作二，[PDF 网页文字层](<https://www.scribd.com/document/935621865/公笃相法>) 作三并见二今。均未作独立早刊。原图以 S-194 245 为准。598–599。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
