@@ -5216,6 +5216,24 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 2027-01-01 续核 S-194物63提取1396–1399、201与218图，S-527卷九155及劝学网卷十上破船句，与448、141回接。见524。
 
+## S-738｜《论语》乡党与述而两章的寝、梦、枕
+
+[乡党](<https://zh.wikisource.org/wiki/論語/鄉黨第十>)、[陕师大《论语注疏》卷十](https://ssjdd.snnu.edu.cn/sbw/info/1051/2351.htm)321–324行（疏有乱码，取可辨处），[述而](<https://zh.wikisource.org/wiki/論語/述而第七>)146、185行，续S-695异段。网页录文。
+
+## S-739｜《太平御览》卷393鄉黨引句及夹注
+
+[卷393](<https://zh.wikisource.org/wiki/太平御覽/0393>)行229。数字文，释尸不作独立相法。
+
+## S-740｜礼记曲礼与所集旧注
+
+[曲礼上](<https://zh.wikisource.org/wiki/禮記/曲禮上>)121行及[乡党图考卷九](https://www.shidianguji.com/zh/book/NGJ892412000002639151438/chapter/1lvw6r6uhroy2)25行。依寝毋伏定位。数字文。
+
+## S-741｜孙真人千金方衍义卷二十七
+
+[识典 NA08784](https://www.shidianguji.com/zh/book/NA08784/chapter/1l0gfkdn5bo6q)51行，卧法相邻诸句及按语，层次待原印。只用于文字传播比较。
+
+2027-01-01 续核 S-150 第473册[幅41](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/41>)159–168未校文字及图像31整幅缩显图、S-194物203–205图文、S-527与[S-186第19页](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/19/)。见525–526。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
