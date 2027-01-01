@@ -69,8 +69,16 @@ def verify_sources(paths, labels):
         require(re.findall(r"[一二三四五]为(....)之眼神", tail) ==
                 "充足有余 浮淡不足 藏真似俗 浮假似真 易位兼并".split(), "五大种")
     simple = str.maketrans("靜發動潤靄憤剛視脫變麗盤黃懼揚", "静发动润霭愤刚视脱变丽盘黄惧扬")
-    names = re.findall(r"[一二三四五六七八九十廿卅]+．(..)：", c.translate(simple))
-    require(names == labels, "繁体卷六题序")
+    # S-518 繁体卷六作二十、三十，复合数用廿、卅。保留原编号，防止重号漏检。
+    serials = (
+        "一 二 三 四 五 六 七 八 九 十 "
+        "十一 十二 十三 十四 十五 十六 十七 十八 十九 二十 "
+        "廿一 廿二 廿三 廿四 廿五 廿六 廿七 廿八 廿九 三十 "
+        "卅一 卅二 卅三 卅四"
+    ).split()
+    headings = re.findall(r"([一二三四五六七八九十廿卅]+)．(..)：", c.translate(simple))
+    require([number for number, _ in headings] == serials, "繁体卷六原题号")
+    require([name for _, name in headings] == labels, "繁体卷六题序")
     print("490 positions, 3 variants. Ten observations, four attributions, 34 headings.")
 
 
