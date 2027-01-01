@@ -1649,3 +1649,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 附校　[卷八59处定位](GONGDU-V8-59-SITES-R1.md)与[三卷筋字八句图](GONGDU-JIN-EIGHT-PHRASES-R1.md)。与667重合39处，增加《轻重诀》20处。物187第40条保留色。仅卷十一两句同见露与斜插。待《秘诀》连续书影及筋痕范围明文。
 
 > 2027-01-01 [671 每月、短片与每用](RESEARCH-NOTE-671-GCA-299-TWO-ROUGE-READINGS.md)、[672 成张与膏状的证据](RESEARCH-NOTE-672-GCA-300-SHEET-PASTE-AND-COLOR.md)。GCA-299 上传本每月、短片对另一录文两处每用，甲乙不一律改。GCA-300 染绵、成张各有所据，未见陈氏短片实指。施妆动作不逆推原色。E 无。
+
+> 2027-01-01 [673 五形两组题与百分数](RESEARCH-NOTE-673-GCA-301-FIVE-FORM-HEADS-AND-SHARES.md)、[674 微金与微土](RESEARCH-NOTE-674-GCA-302-WOOD-METAL-FIRE-EARTH.md)。GCA-301 木杉并校，者试读考，百分数不作兼形分量。初札十五品归卷十二。GCA-302 木金权轻与无权分列，微土不能当充分保证。E 无。
