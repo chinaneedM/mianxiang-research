@@ -1183,3 +1183,5 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - GCA-435追加来源拆分：候选见证台账新增S-406-TX（识典文字页CADAL02119798），与S-406影像号CADAL02119800分开管理；S-160候选更新为与S-319《太清神鉴》共享近同五音开篇及“与形相养相生／相克相犯”关系句的文本共享候选，依存方向未定。S-319四库数字录文与S-320四库扫描属同一版本系统，不重复计数；S-158秦校本物理页71待核原图。
 
 - 新增 [GONGDU-VOICE-PREDECESSOR-TEXTUAL-CLUSTERS-R1.csv](../research/GONGDU-VOICE-PREDECESSOR-TEXTUAL-CLUSTERS-R1.csv)，将S-160、S-319、S-158、S-406-TX四种文本／版本见证分开记录。S-160数字转录只列木火金水四音；S-319太清四库本列五音，现代录文注“底本脱土音”仅作校勘线索，未在S-160原页影像复核，不定为原刻脱文。
+
+- 新增独立校验脚本 [verify_gongdu_voice_predecessor_crosswalk.py](../research/verify_gongdu_voice_predecessor_crosswalk.py)。远端数据结构复核：五音逐音表6行（5个音类＋1条声形关系总则）、文本簇4行、候选见证台账14行；列数11／12／12正确，S-406影像与S-406-TX文字层分离，S-319与S-158分别保留。
