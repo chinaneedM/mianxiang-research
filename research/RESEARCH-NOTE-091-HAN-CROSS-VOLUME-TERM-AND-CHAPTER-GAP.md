@@ -44,3 +44,5 @@ S-190等数字转录有相应独立篇章；维持“目录与正文接续有缺
 2026-12-29 续校　[130 亲情、寒与陈氏拟改](RESEARCH-NOTE-130-COLD-TERMS-QINQING-AND-EDITORIAL-CONJECTURES.md)。卷十二第九寒品两种动物的譬喻在 S-001 275，276 续收尾。不愁似愁在 47 属气寒，在 275 属神带寒。
 
 2026-12-29 续校　[131 《相理衡真》问答和赋文](RESEARCH-NOTE-131-XIANG-LI-HENG-ZHEN-TWO-PASSAGES-AND-SHI.md)。秦校首册 133 两处实为屍，检索字作虎。S-196 的 64、83 只作问答与赋文检索入口。
+
+> 2027-01-01　[699 两组寒与土冲](RESEARCH-NOTE-699-GCA-327-HAN-ORDER-AND-BROW-CHONG.md)、[700 浊与破锣](RESEARCH-NOTE-700-GCA-328-ZHUO-VOICE-AND-LU-OVERLAP.md)。本次实看 S-001 物47、52、275–276，保存[三组各十一项](GONGDU-HAN-ZHUO-ELEVEN-R1.csv)。按收语与按例词所得交集不同。
