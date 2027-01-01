@@ -5454,6 +5454,26 @@ NLC011-411999031716-812 [物23](<https://commons.wikimedia.org/w/index.php?page=
 
 [劝学卷十中](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf21.html>)37、52、59行及[法海卷十续](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)51行，接 S-226、744。对读S-194物225、231–232、235，数字文不计独立刊本。
 
+## S-791｜四部丛刊本《难经集注》卷五
+
+[卷五](<https://zh.wikisource.org/zh-hant/難經集註_(四部叢刊本)/卷第五>)571–600行。Sibu Congkan0367 第二册[幅198](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/198>)六十八难虞注、[幅200](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/200>)、[幅201](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/201>)六十九难经文及丁、杨注实图。幅码与古书刻叶分开。
+
+## S-792｜《难经本义》六十九难数字文
+
+[识典](<https://www.shidianguji.com/zh/book/NA07823/chapter/1l3xazawf7n7j>)第10行，见滑寿题署，留毋字，未核本条原印。接S-214。
+
+## S-793｜《玉机微义》卷二十九眼目门
+
+[四库卷二十九](<https://zh.wikisource.org/wiki/玉機微義_(四庫全書本)/卷29>)118、378行等。[第762册幅382](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0762冊.djvu/382>)实图核底标762–377，版心卷二十九，理血之剂下谨按。
+
+## S-794｜《古今图书集成》所录《万氏育婴家秘》
+
+[艺术典卷四二六](<https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第426卷>)222–237行，书名、五脏证治总论与肝肾对举。数字文，未作万氏原刊。
+
+## S-795｜《质疑录》论肝无补法
+
+[维基文库](<https://zh.wikisource.org/zh-hant/質疑錄>)197–205行数字文，气与血分说及水木母子。未定底本。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
