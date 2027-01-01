@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Validate directed five-element edges in the V10 B-C-T evidence table."""
+from __future__ import annotations
+
+import csv
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+DATA = BASE / "GONGDU-V10-THREE-NODE-DIRECTED-RELATIONS-R1.csv"
+CYCLE = "木火土金水"
+
+
+def relation(source: str, target: str) -> str:
+    delta = (CYCLE.index(target) - CYCLE.index(source)) % 5
+    if delta == 0:
+        return "同"
+    if delta == 1:
+        return f"{source}生{target}"
+    if delta == 2:
+        return f"{target}克{source}"
+    if delta == 3:
+        return f"{source}克{target}"
+    if delta == 4:
+        return f"{target}生{source}"
+    raise AssertionError(delta)
+
+
+def verify() -> None:
+    with DATA.open(encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.DictReader(f))
+    assert len(rows) == 16
+    assert sum(r["条目"].startswith("D8") for r in rows) == 4
+    assert sum(r["条目"].startswith("D9") for r in rows) == 8
+    assert sum(r["条目"].startswith("C22") for r in rows) == 4
+
+    for r in rows:
+        cb = relation(r["气色五行"], r["部位五行"])
+        ct = relation(r["气色五行"], r["时令五行"])
+        assert cb == r["C相对B有向关系"], (r["条目"], cb, r["C相对B有向关系"])
+        assert ct == r["C相对T有向关系"], (r["条目"], ct, r["C相对T有向关系"])
+        assert r["解析行范围"]
+
+    black = {r["时令"]: r for r in rows if r["条目"].startswith("D9") and r["气色"] == "黑惨"}
+    assert black["春令"]["C相对T有向关系"] == "C生T"
+    assert black["夏令"]["C相对T有向关系"] == "C克T"
+    assert black["秋令"]["C相对T有向关系"] == "T生C"
+    assert black["冬令"]["C相对T有向关系"] == "同"
+    assert black["春令"]["条内结论"] == black["夏令"]["条内结论"]
+    assert black["秋令"]["条内结论"] == black["冬令"]["条内结论"]
+
+    print("PASS: 16 directed B-C-T cases; D8=4, D9=8, C22=4.")
+    print("      D9 black spring/summer vs autumn/winter directions preserved.")
+
+
+if __name__ == "__main__":
+    verify()
