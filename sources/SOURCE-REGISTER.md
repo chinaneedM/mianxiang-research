@@ -5486,6 +5486,22 @@ S-150 第473册[幅10](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,
 
 续S-146 第一册44091 [物15](<https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=15>)、[物16](<https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=16>)、[物17](<https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=17>)、[物18](<https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_麻衣相法_第1卷.pdf#page=18>)卷一印一至四，实图连核标题、六与十、换歌及35–40六称。接S-194物6、10、118、125、289–290、296–297。
 
+## S-798｜《难经正义》卷一十六难升降注文
+
+[卷一论脉](<https://zh.wikisource.org/zh-hant/難經正義/卷一_論脈>)456–484行，468与484分别解释脐左、脐右。数字文，接S-214、764。
+
+## S-799｜《四圣心源》天人解
+
+[脏腑生成](<https://zh.wikisource.org/zh-hant/四聖心源>)416–422行。数字文，取左右升降及句中主语。
+
+## S-800｜《时病论》清宣金脏法条下
+
+[拟用诸法](<https://theqi.com/cmed/oldbook/book291/b291_06.html>)106–110行，另读[13383446物55](<https://upload.wikimedia.org/wikipedia/commons/4/48/SSID-13383446_時病論_卷3-4.pdf#page=55>)915行及[13383450物9](<https://upload.wikimedia.org/wikipedia/commons/4/45/SSID-13383450_時病論_卷4-8.pdf#page=9>)148行提取层。两文件目标页整图均未取得，不据字形分版本。
+
+## S-801｜三阳三阴开阖枢
+
+[《素问》第二卷](<https://zh.wikisource.org/wiki/黃帝內經/素問第二卷>)77、84行数字文。另核《集成》第428册[幅27](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_428_(1700-1725).djvu/27>)133–142行、[幅28](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_428_(1700-1725).djvu/28>)105–107行及两幅缩显实图，载《黄帝灵枢经》根结篇第五及注。书影仅核版面与主要词组，未逐字校注。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
