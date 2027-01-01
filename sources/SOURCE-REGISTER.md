@@ -5354,6 +5354,14 @@ NLC511-023031404016588-25587，[136](<https://upload.wikimedia.org/wikipedia/com
 
 [医学衷中参西录](<https://zh.wikisource.org/zh-hant/醫學衷中參西錄>)9128行，删文为书中判断。[曹仁伯医案论](<https://jicheng.tw/tcm/book/曹仁伯醫案論/index.html>)92行及[过庭录存](<https://jicheng.tw/tcm/book/過庭錄存/index.html>)33行近乎同文，不叠加。三者只核数字文，未定版次与承袭关系。见547。
 
+## S-768｜唐氏的三焦图、脏腑释文与《血证论》
+
+补 S-206、233。实核上卷物[45](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=45>)、[49](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=49>)、[50](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=50>)印三六、四〇、四一及下卷物[120](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=120>)印三九。[血证论卷一](<https://zh.wikisource.org/zh-hant/血證論/卷01>)数字文157、159行。另参S-767《医学衷中参西录》5956行，少阳讨论不能代三焦考。见554–555。
+
+## S-769｜皮国立论唐宗海三焦说
+
+皮国立，[《图像、形质与脏腑知识——唐宗海三焦论的启示》](<https://www11.ihp.sinica.edu.tw/storage/w2_file/4732LImQcTd.pdf>)，《古今论衡》第15期，2006年10月。核电子提取8–22、210–227行及注1、68。用于发现张氏短称和水道原句。引文仍须各自回查，论文不能确认陈氏用本。见554。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
