@@ -25,3 +25,5 @@ S-194 物理页[118](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%
 从仓库根运行 `python3 research/verify_gongdu_eye_age_placement.py`。以六条转录比秦校歌名、既有[岁次索引](GONGDU-AGE-INDEX-R1.csv)及示意图下排文字横序。试改首行纸侧、顺序、图名、数字、歌名、统率、组号，七次均被拒。校验只查人工录入后的相互一致性，无法代替识字。纸左、纸右均指读者所见。
 
 T 新核图歌与两种分组，H 不能由同数同名推定翻刻，L 图签顺序可定，C 名次、组别、统率分存，E 无。岁次限作原书索引。
+
+> 2027-01-01　[727 人中运与水星运的断句](RESEARCH-NOTE-727-GCA-355-RENZHONG-SHUIXING-AND-TWO-STOPS.md)、[728 八段九条十七区间对照图](RESEARCH-NOTE-728-GCA-356-EIGHT-SPANS-NINE-CLAUSES-AND-SEVENTEEN-INDEX-ROWS.md)。卷一人中、水星两处重断。卷一八段、卷十二九条与十七个索引区间对齐，卷十二单指水星为六十，不能由段长推移单岁。
