@@ -6215,3 +6215,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 依据S-194物理页244–251、解析行5783–5960，确认疾厄27条中D8、D9有明确季节分支；L4“秋水”见“眼神清如秋水”，属譬喻；D6“肾绝”、D7“两绝”不是时令。C22属于卷十前段，另列。
 - `GONGDU-V10-SIX-FU-SEASON-R1.csv`已将L4标为“秋水（譬喻）”，season_rule=0。见[775](../research/RESEARCH-NOTE-775-GCA-397-VOLUME10-27-ENTRY-SEASON-COVERAGE.md)。
+
+
+### 2027-01-01 续核｜GCA-398 C22跨页定位
+
+- S-194解析行5633–5640为卷十前段24部位考正的C22“两口角／食禄二仓”季节例，跨物理页236–237。旧索引5650–5660行锚已更正。
+- `GONGDU-V10-SEASON-PAIR-R1.csv`、`GONGDU-FIVE-ELEMENT-RELATION-SCOPE-INDEX-R1.csv`与`verify_gongdu_v10_season_coverage.py`同步更新；详见GCA-398执行记录。
