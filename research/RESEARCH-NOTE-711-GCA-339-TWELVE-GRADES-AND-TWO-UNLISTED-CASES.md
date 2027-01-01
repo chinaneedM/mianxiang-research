@@ -24,3 +24,5 @@
 [S-234 下](<https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf26.html>) 行10–17、34–39及 [S-865](<https://nangwol.com/post/2893>) 行125–132、149可参。[S-187](<https://www.scribd.com/document/935621865/公笃相法>) 行3308同作有贵无富，3316、3318作不例品，与物284两处不列品有别。[S-235](<https://nangwol.com/post/2894>) 行174同见不局等。物22本身已有列、例两读，仅据提取差异不能断定传抄方向。
 
 T 四等十二处明标品名，另两处叫不列品。H 不例、不列、不局是否有共用底文未定。L 表内是原书举值，未据此插值或对人分类。C 见同段明列常等和欠分界数的书影再修。E 无。
+
+> 2027-01-01　[715 配对择一与第四项](RESEARCH-NOTE-715-GCA-343-ALTERNATIVE-PAIRS-AND-FOURTH-TERM.md)、[716 刺吏、剌史及无当](RESEARCH-NOTE-716-GCA-344-CISHI-AND-PARTIAL-OFFICE-VARIANTS.md)。物285七八五种配对各少一项明值。八处职名用字分录。二、三两篇三份电子文本2740字相同，不据网页数改无当。
