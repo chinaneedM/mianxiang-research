@@ -5616,6 +5616,10 @@ S-099 续看 [物32](<https://commons.wikimedia.org/w/index.php?page=32&title=Fi
 
 S-824 续用 [陈书录文](<https://www.keepds.com/book/read?bo=gongduxiangfa>)，另比 [法海卷十续](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)、[易德轩卷十续](<https://xm.yi958.com/gsqm/9315>)。仅作电子读法对照。600–601。
 
+## S-824、S-818 续｜考正二十四部后叙
+
+[法海65行](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)、[繁体147行](<https://nangwol.com/post/2891>) 对 [另一文字层2028–2036行](<https://www.scribd.com/document/935621865/公笃相法>)。书、昼，知、如，俯、腑分记。603。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
