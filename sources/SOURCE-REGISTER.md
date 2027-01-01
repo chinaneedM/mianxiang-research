@@ -6336,3 +6336,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - S-194物理页242–251图像覆盖全部疾厄27条，明确季节—部位—气色分支仍仅D8、D9；与页234–241复核合并，具体B-C-T季节例为C22、D8、D9。详见[795](../research/RESEARCH-NOTE-795-GCA-417-VOLUME10-PAGES242-251-IMAGE-COVERAGE.md)。
 - S-001 Files.list记录文件102386595字节，但files.materialize明确返回Project文件无授权原始字节物化路径。当前178页／412行检索投影不能代替原始338页影像；本轮不再重复物化尝试。详见[779](../research/RESEARCH-NOTE-779-GCA-401-VOLUME13-EXCEPTION-LINE-ANCHORS.md)。
+
+
+### 2027-01-01 续核｜GCA-413 D8夏秋青气分支补录
+
+- D8宝仓原文解析行5788、5789–5790新增夏令与秋令青气两项：夏令木生火，C生T，木气受泄、主不大害；秋令金克木，T克C，木气受克、虽有疾厄而不至危险。
+- 卷十有向关系表由16项修正为18项：D8 6、D9 8、C22 4；verify_gongdu_v10_directed_relations.py已更新，18项C—B、C—T方向重算通过。
