@@ -27,3 +27,5 @@ S-194 物理页[118](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%
 T 新核图歌与两种分组，H 不能由同数同名推定翻刻，L 图签顺序可定，C 名次、组别、统率分存，E 无。岁次限作原书索引。
 
 > 2027-01-01　[727 人中运与水星运的断句](RESEARCH-NOTE-727-GCA-355-RENZHONG-SHUIXING-AND-TWO-STOPS.md)、[728 八段九条十七区间对照图](RESEARCH-NOTE-728-GCA-356-EIGHT-SPANS-NINE-CLAUSES-AND-SEVENTEEN-INDEX-ROWS.md)。卷一人中、水星两处重断。卷一八段、卷十二九条与十七个索引区间对齐，卷十二单指水星为六十，不能由段长推移单岁。
+
+> 2027-01-01　[729 两目倍发与中岳遥应](RESEARCH-NOTE-729-GCA-357-EYE-LINKS-AND-NOSE-DELAY.md)、[730 虎耳归来的左右图证](RESEARCH-NOTE-730-GCA-358-HUER-GUILAI-AND-CHEEK-SIDES.md)。主位与显现处分读。物6八对字签以46、47定方向，58在疑左另有同条复述，68不补字。

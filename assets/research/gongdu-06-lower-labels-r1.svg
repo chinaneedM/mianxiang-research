@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="t d">
+<title id="t">卷一物6下半部八对字签</title>
+<desc id="d">纸面左侧为四十七岁右颧、五十九虎耳、六十九归来、六十七金缕等。纸面右侧为四十六岁左颧、五十八虎耳、六十八归来、六十六金缕等。</desc>
+<rect width="1200" height="820" fill="#f8f6ef"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="48" y="47" fill="#116860" font-size="18" font-weight="600" text-anchor="start">公笃相法   /   卷一流年部位图      •      物理页 6</text>
+<text x="48" y="101" fill="#193743" font-size="36" font-weight="700" text-anchor="start">从左右颧核对虎耳与归来</text>
+<text x="48" y="143" fill="#516673" font-size="20" font-weight="400" text-anchor="start">横向按读者所见分左右。下列岁次抄自蓝字，名称取检索简名。</text>
+<path d="M48 167H1152 M48 712H1152 M600 184V691" fill="none" stroke="#c5d2d2" stroke-width="2"/>
+<text x="312" y="205" fill="#99492b" font-size="20" font-weight="600" text-anchor="middle">纸面左侧   /   卷十三称四十七为右颧</text>
+<text x="888" y="205" fill="#116860" font-size="20" font-weight="600" text-anchor="middle">纸面右侧   /   卷十三称四十六为左颧</text>
+<polyline points="1095.0,314.05 988.12,401.0 957.75,494.43" stroke="#92a7a9" stroke-width="3" fill="none"/>
+<polyline points="103.88,314.05 201.75,403.77 226.5,494.43" stroke="#92a7a9" stroke-width="3" fill="none"/>
+<rect x="863.75" y="231.93" width="116" height="44" rx="9" stroke="#116860" fill="#116860"/>
+<text x="921.75" y="260.93" fill="white" font-size="20" font-weight="600" text-anchor="middle">颧  46</text>
+<rect x="219.12" y="231.93" width="116" height="44" rx="9" stroke="#99492b" fill="#99492b"/>
+<text x="277.12" y="260.93" fill="white" font-size="20" font-weight="600" text-anchor="middle">颧  47</text>
+<rect x="647.75" y="456.7" width="116" height="44" rx="9" stroke="#116860" fill="white"/>
+<text x="705.75" y="485.7" fill="#193743" font-size="20" font-weight="600" text-anchor="middle">仙库  52</text>
+<rect x="422.75" y="456.7" width="116" height="44" rx="9" stroke="#99492b" fill="white"/>
+<text x="480.75" y="485.7" fill="#193743" font-size="20" font-weight="600" text-anchor="middle">仙库  53</text>
+<rect x="733.25" y="508.5" width="116" height="44" rx="9" stroke="#116860" fill="white"/>
+<text x="791.25" y="537.5" fill="#193743" font-size="20" font-weight="600" text-anchor="middle">食仓  54</text>
+<rect x="341.75" y="508.5" width="116" height="44" rx="9" stroke="#99492b" fill="white"/>
+<text x="399.75" y="537.5" fill="#193743" font-size="20" font-weight="600" text-anchor="middle">禄仓  55</text>
+<rect x="787.25" y="366.98" width="116" height="44" rx="9" stroke="#116860" fill="white"/>
+<text x="845.25" y="395.98" fill="#193743" font-size="20" font-weight="600" text-anchor="middle">法令  56</text>
+<rect x="299.0" y="364.2" width="116" height="44" rx="9" stroke="#99492b" fill="white"/>
+<text x="357.0" y="393.2" fill="#193743" font-size="20" font-weight="600" text-anchor="middle">法令  57</text>
+<rect x="1037.0" y="292.05" width="116" height="44" rx="9" stroke="#116860" fill="#116860"/>
+<text x="1095.0" y="321.05" fill="white" font-size="20" font-weight="600" text-anchor="middle">虎耳  58</text>
+<rect x="45.879999999999995" y="292.05" width="116" height="44" rx="9" stroke="#99492b" fill="#99492b"/>
+<text x="103.88" y="321.05" fill="white" font-size="20" font-weight="600" text-anchor="middle">虎耳  59</text>
+<rect x="673.62" y="645.4" width="116" height="44" rx="9" stroke="#116860" fill="white"/>
+<text x="731.62" y="674.4" fill="#193743" font-size="20" font-weight="600" text-anchor="middle">地库  62</text>
+<rect x="410.38" y="645.4" width="116" height="44" rx="9" stroke="#99492b" fill="white"/>
+<text x="468.38" y="674.4" fill="#193743" font-size="20" font-weight="600" text-anchor="middle">地库  63</text>
+<rect x="899.75" y="472.43" width="116" height="44" rx="9" stroke="#116860" fill="#116860"/>
+<text x="957.75" y="501.43" fill="white" font-size="20" font-weight="600" text-anchor="middle">金缕  66</text>
+<rect x="168.5" y="472.43" width="116" height="44" rx="9" stroke="#99492b" fill="#99492b"/>
+<text x="226.5" y="501.43" fill="white" font-size="20" font-weight="600" text-anchor="middle">金缕  67</text>
+<rect x="930.12" y="379.0" width="116" height="44" rx="9" stroke="#116860" fill="#116860"/>
+<text x="988.12" y="408.0" fill="white" font-size="20" font-weight="600" text-anchor="middle">归来  68</text>
+<rect x="143.75" y="381.77" width="116" height="44" rx="9" stroke="#99492b" fill="#99492b"/>
+<text x="201.75" y="410.77" fill="white" font-size="20" font-weight="600" text-anchor="middle">归来  69</text>
+<text x="48" y="754" fill="#193743" font-size="20" font-weight="600" text-anchor="start">物 10 记归来在虎耳与金缕之间。两侧字签都按这个先后自上而下排列。</text>
+<text x="48" y="791" fill="#516673" font-size="17" font-weight="400" text-anchor="start">图中只保留黑字窗口中心的相对位置，横纵缩放比例不同。连线辅助查字，不能据以定位人体。</text>
+</g>
+</svg>
