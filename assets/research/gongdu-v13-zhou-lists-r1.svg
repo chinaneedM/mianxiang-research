@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 640" width="1040" height="640" role="img" aria-labelledby="title desc">
+<title id="title">两周条中的五种专门相法与五句用神</title>
+<desc id="desc">只连同词。精神由一到二，灵根由四到一，举止动静由五到三。其余四个词无同名连线。</desc>
+<rect width="1040" height="640" fill="#fbfaf5"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<text x="50" y="44" font-size="16" fill="#54687a" font-weight="400" >公笃相法   /   卷十三   ·   古今用神要诀                                  物理页 299   /   教学对读图</text>
+<text x="50" y="100" font-size="36" fill="#1c3447" font-weight="700" >两列各五项，同词的三项都换了位置</text>
+<text x="50" y="142" font-size="20" fill="#1c3447" font-weight="400" >两列各按原书次序排。左边去掉“相法”后，与右边同字的才连线。</text>
+<text x="52" y="203" font-size="18" fill="#526679" font-weight="600" >专门之法</text>
+<text x="555" y="203" font-size="18" fill="#526679" font-weight="600" >用神所问</text>
+<text x="816" y="203" font-size="18" fill="#526679" font-weight="600" >原文所称“知”</text>
+<path d="M310 250 C405 250 458 317 552 317" stroke="#fbfaf5" stroke-width="10" fill="none"/>
+<path d="M310 250 C405 250 458 317 552 317" data-match="1-2" stroke="#186f66" stroke-width="3" fill="none"/>
+<path d="M310 451 C405 451 458 250 552 250" stroke="#fbfaf5" stroke-width="10" fill="none"/>
+<path d="M310 451 C405 451 458 250 552 250" data-match="4-1" stroke="#a05327" stroke-width="3" fill="none"/>
+<path d="M310 518 C405 518 458 384 552 384" stroke="#fbfaf5" stroke-width="10" fill="none"/>
+<path d="M310 518 C405 518 458 384 552 384" data-match="5-3" stroke="#40569a" stroke-width="3" fill="none"/>
+<rect x="50" y="224" width="260" height="52" rx="6" fill="#deeeeb"/>
+<text x="66" y="257" font-size="16" fill="#186f66" font-weight="400" >01</text>
+<text x="112" y="258" font-size="21" fill="#186f66" font-weight="600" id="term0">精神相法</text>
+<rect x="50" y="291" width="260" height="52" rx="6" fill="#efeee7"/>
+<text x="66" y="324" font-size="16" fill="#425161" font-weight="400" >02</text>
+<text x="112" y="325" font-size="21" fill="#425161" font-weight="600" id="term1">气魄相法</text>
+<rect x="50" y="358" width="260" height="52" rx="6" fill="#efeee7"/>
+<text x="66" y="391" font-size="16" fill="#425161" font-weight="400" >03</text>
+<text x="112" y="392" font-size="21" fill="#425161" font-weight="600" id="term2">骨质相法</text>
+<rect x="50" y="425" width="260" height="52" rx="6" fill="#f7e7db"/>
+<text x="66" y="458" font-size="16" fill="#a05327" font-weight="400" >04</text>
+<text x="112" y="459" font-size="21" fill="#a05327" font-weight="600" id="term3">灵根相法</text>
+<rect x="50" y="492" width="260" height="52" rx="6" fill="#e4e9f5"/>
+<text x="66" y="525" font-size="16" fill="#40569a" font-weight="400" >05</text>
+<text x="112" y="526" font-size="21" fill="#40569a" font-weight="600" id="term4">举止动静相法</text>
+<rect x="552" y="224" width="218" height="52" rx="6" fill="#f7e7db"/>
+<text x="568" y="257" font-size="16" fill="#a05327" font-weight="400" >01</text>
+<text x="614" y="258" font-size="21" fill="#a05327" font-weight="600" id="term5">灵根</text>
+<text x="815" y="257" font-size="20" fill="#1c3447" font-weight="400" id="end0">才智</text>
+<rect x="552" y="291" width="218" height="52" rx="6" fill="#deeeeb"/>
+<text x="568" y="324" font-size="16" fill="#186f66" font-weight="400" >02</text>
+<text x="614" y="325" font-size="21" fill="#186f66" font-weight="600" id="term6">精神</text>
+<text x="815" y="324" font-size="20" fill="#1c3447" font-weight="400" id="end1">贵贱</text>
+<rect x="552" y="358" width="218" height="52" rx="6" fill="#e4e9f5"/>
+<text x="568" y="391" font-size="16" fill="#40569a" font-weight="400" >03</text>
+<text x="614" y="392" font-size="21" fill="#40569a" font-weight="600" id="term7">举止动静</text>
+<text x="815" y="391" font-size="20" fill="#1c3447" font-weight="400" id="end2">容量</text>
+<rect x="552" y="425" width="218" height="52" rx="6" fill="#efeee7"/>
+<text x="568" y="458" font-size="16" fill="#425161" font-weight="400" >04</text>
+<text x="614" y="459" font-size="21" fill="#425161" font-weight="600" id="term8">言词</text>
+<text x="815" y="458" font-size="20" fill="#1c3447" font-weight="400" id="end3">行为</text>
+<rect x="552" y="492" width="218" height="52" rx="6" fill="#efeee7"/>
+<text x="568" y="525" font-size="16" fill="#425161" font-weight="400" >05</text>
+<text x="614" y="526" font-size="21" fill="#425161" font-weight="600" id="term9">神气</text>
+<text x="815" y="525" font-size="20" fill="#1c3447" font-weight="400" id="end4">心理及吉凶</text>
+<path d="M50 570H984" stroke="#a9b8ba"/>
+<text x="50" y="610" font-size="17" fill="#526679" font-weight="400" >灰底只表示对列无同名项。右栏保留作者说法，不能据此判断现实个人的才智、品行或遭遇。</text>
+</g></svg>

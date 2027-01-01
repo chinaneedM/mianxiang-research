@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+2027-01-01 附校　[晋阳人名、音注与两问](../research/GONGDU-V13-JINYANG-NAME-LAYERS-R1.md) · [两周条两列五项](../research/GONGDU-V13-ZHOU-LISTS-R1.md) · [移位对读图](../assets/research/gongdu-v13-zhou-lists-r1.svg)。
+
 2027-01-01：[739 晋阳两次察变与相书注](../research/RESEARCH-NOTE-739-GCA-367-JINYANG-IN-REN-LUN-AND-SHUO-YUAN.md) · [740 察盗两问与周谚的位置](../research/RESEARCH-NOTE-740-GCA-368-THE-PROVERB-BEFORE-AND-AFTER-THE-DEATH.md)。
 
 2027-01-01：[737 眉段衰世与提前异读](../research/RESEARCH-NOTE-737-GCA-365-BROW-TRANSITION-AND-RECOURSE.md) · [738 八段四十八条条件对照图](../research/RESEARCH-NOTE-738-GCA-366-EIGHT-SECTIONS-AND-48-PHRASES.md)。

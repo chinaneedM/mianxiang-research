@@ -1735,3 +1735,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [737 眉段衰世与提前异读](RESEARCH-NOTE-737-GCA-365-BROW-TRANSITION-AND-RECOURSE.md)、[738 八段四十八条条件对照图](RESEARCH-NOTE-738-GCA-366-EIGHT-SECTIONS-AND-48-PHRASES.md)。GCA-365 眉段衰性、提刚有衰世、提前异读。南岳故不合与眉段设有不合分列。GCA-366 八段48条中三组形容全同五行、部分同四行、各异七行，地支未强补。E 无。
 
 > 2027-01-01 [739 晋阳两次察变与相书注](RESEARCH-NOTE-739-GCA-367-JINYANG-IN-REN-LUN-AND-SHUO-YUAN.md)、[740 察盗两问与周谚的位置](RESEARCH-NOTE-740-GCA-368-THE-PROVERB-BEFORE-AND-AFTER-THE-DEATH.md)。GCA-367 晋阳相书注两问，疵逃、使齐、奔秦分存，两周持得时字旁证。GCA-368 《治要》卷三十四印584周谚在遇害后，《御览》374在前，499未引，果如子言与果为盗所指不同。E 无。
+
+> 2027-01-01 附校　GCA-367 [晋阳人名、音注与两问](GONGDU-V13-JINYANG-NAME-LAYERS-R1.md) · [两周条两列五项](GONGDU-V13-ZHOU-LISTS-R1.md)。正文、音注和校语分存。四份两周条录文，去条号标点各188字，持时与鉴监分见。E 无。

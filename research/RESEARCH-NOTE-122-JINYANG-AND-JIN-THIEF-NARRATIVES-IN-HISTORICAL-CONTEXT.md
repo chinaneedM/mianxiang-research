@@ -58,3 +58,5 @@
 > 2026-12-30 续核　已取 S-265 第十三册物理 32 原图，[核清市井三色](RESEARCH-NOTE-313-XI-YONG-SHAO-YONG-AND-THE-THREE-COLOURS.md)。另补同书卷首集文、武陵与简排的人名异读。上文“只有书目和扫描提取文字”是前次核验范围。
 
 > 2027-01-01　[739 晋阳两次察变与相书注](RESEARCH-NOTE-739-GCA-367-JINYANG-IN-REN-LUN-AND-SHUO-YUAN.md)、[740 察盗两问与周谚的位置](RESEARCH-NOTE-740-GCA-368-THE-PROVERB-BEFORE-AND-AFTER-THE-DEATH.md)。《人伦大统赋》注兼收忧色和视端趋疾，陈氏只取前者。《御览》睫条把周谚列在事前，《治要》所见在事后。
+
+> 2027-01-01 附校　[晋阳人名、音注与两问](GONGDU-V13-JINYANG-NAME-LAYERS-R1.md) · [两周条两列五项](GONGDU-V13-ZHOU-LISTS-R1.md)。物299两周以前、两周时分读。专门名和用神问句逐位无一同名。
