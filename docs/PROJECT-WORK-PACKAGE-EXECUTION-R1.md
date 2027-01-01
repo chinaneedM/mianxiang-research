@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+2027-01-01 附校　[两份各二十二处，逐条重合二十一处](../research/GONGDU-V13-SHOU-ENDINGS-R1.md)。[卷十三四十六处收语图](../assets/research/gongdu-v13-shou-endings-r1.svg)。
+
 2027-01-01：[733 二十三条的两处收句](../research/RESEARCH-NOTE-733-GCA-361-TWO-CLOSINGS-IN-23-CLAUSES.md) · [734 反加重厄与干乾三异](../research/RESEARCH-NOTE-734-GCA-362-REVERSE-WORDING-AND-THREE-VARIANTS.md)。
 
 2027-01-01：[731 地阁颂阁与后七年余位](../research/RESEARCH-NOTE-731-GCA-359-CHIN-SEVEN-PLACES-AND-TWO-READINGS.md) · [732 两卷地支原字和拟读](../research/RESEARCH-NOTE-732-GCA-360-BRANCH-GLYPHS-AND-CONDITIONAL-RESTORATION.md)。

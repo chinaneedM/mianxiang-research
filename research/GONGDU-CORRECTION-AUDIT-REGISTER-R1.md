@@ -1727,3 +1727,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 附校　GCA-351、352 [第六法两份转录五处异读](GONGDU-V12-SIXTH-VARIANTS-R1.md)。爱另有变读，三项之忧另作变。GCA-286 [“上篇已详论矣”的三个候选](GONGDU-SHANGPIAN-THREE-REFERENTS-R1.md)。卷七优先，保留卷十二近指。E 无。
 
 > 2027-01-01 [733 二十三条的两处收句](RESEARCH-NOTE-733-GCA-361-TWO-CLOSINGS-IN-23-CLAUSES.md)、[734 反加重厄与干乾三异](RESEARCH-NOTE-734-GCA-362-REVERSE-WORDING-AND-THREE-VARIANTS.md)。GCA-361 23条、46个应厄端点，结尾均称应受，五受拟正受。GCA-362 顶加拟顺加，重厄七处不等于相邻端点重合，三处干乾分录。E 无。
+
+> 2027-01-01 附校　GCA-361、362 [两份各二十二处，逐条重合二十一处](GONGDU-V13-SHOU-ENDINGS-R1.md)。S-187 四十六处收语对照，四处异文、一处未见，第三条另见正受。E 无。
