@@ -5620,6 +5620,12 @@ S-824 续用 [陈书录文](<https://www.keepds.com/book/read?bo=gongduxiangfa>)
 
 [法海65行](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)、[繁体147行](<https://nangwol.com/post/2891>) 对 [另一文字层2028–2036行](<https://www.scribd.com/document/935621865/公笃相法>)。书、昼，知、如，俯、腑分记。603。
 
+## S-826｜《素问》三篇与《素問攷注》五藏生成条
+
+[阴阳应象大论](<https://zh.wikisource.org/zh-hant/黃帝內經/素問第二卷>)（续 S-677，东方至北方）、[宣明五气](<https://zh.wikisource.org/zh-hant/黃帝內經/素問第七卷>)（五入、五劳所伤）、[四库本卷三](<https://zh.wikisource.org/wiki/黃帝內經素問_(四庫全書本)/卷03>)（五藏生成，心欲苦至黑当骨，王注与新校正分读）。[日本内经医学会《素問攷注》](<https://daikei.org/publications/classical-texts/su-wen-kao-zhu.html>)，第十篇二ウ至三ウ，搜「草茲」「蟹腹」。均为数字文，后者所引各家仅计转引。605–606。
+
+S-811 续。Harvard drs 430542578 v.3 [物108](<https://commons.wikimedia.org/w/index.php?page=108&title=File:Harvard_drs_430542578_類經_v.3.pdf>)、[物109](<https://commons.wikimedia.org/w/index.php?page=109&title=File:Harvard_drs_430542578_類經_v.3.pdf>)，《类经》卷六末三十七，连读正文、双行注及卷终。[四库本录文](<https://zh.wikisource.org/zh-hant/類經_(四庫全書本)/卷06>)辅助定位。S-818、824 续。[繁体154行](<https://nangwol.com/post/2891>)、[法海69行](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)、[001录文53行](<https://www.001h.cn/dianji/公笃相法/第2段-2/>)、[诚易堂139行](<https://blog.sina.com.cn/s/blog_5bc171940101enmg.html>)、[另一文字层2041–2068行](<https://www.scribd.com/document/935621865/公笃相法>)，行号仅为本次检索定位。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
