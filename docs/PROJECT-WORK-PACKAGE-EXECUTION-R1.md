@@ -842,3 +842,5 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - C22黄气浮枯有季节对照，但属于卷十前段考正部位／气色合解，不属于疾厄27条，故另列。
 - [GONGDU-V10-SIX-FU-SEASON-R1.csv](../research/GONGDU-V10-SIX-FU-SEASON-R1.csv)已把L4的season_word标成“秋水（譬喻）”，season_rule保持0。
 - 下一动作：检查卷十其他可疑季节词是否存在词面命中误分类；完成后冻结27条季节覆盖表，转入跨卷规则证据审计第二轮的逐条来源补强。
+
+- 新增独立复核脚本 [verify_gongdu_v10_season_coverage.py](../research/verify_gongdu_v10_season_coverage.py)，检查27条分组数、仅D8/D9为season_rule=1、L4“秋水（譬喻）”、D6/D7“绝”词及D8/D9/C22分支行数。已用远端数据结构复核：27条、11/12/4分组正确，季节规则命中仅D8/D9，L4 season_rule=0，D8/D9/C22分别4/8/4行；CSV列数无异常。
