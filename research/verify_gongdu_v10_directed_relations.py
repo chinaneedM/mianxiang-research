@@ -10,18 +10,18 @@ DATA = BASE / "GONGDU-V10-THREE-NODE-DIRECTED-RELATIONS-R1.csv"
 CYCLE = "木火土金水"
 
 
-def relation(source: str, target: str) -> str:
+def relation(source: str, target: str, source_label: str, target_label: str) -> str:
     delta = (CYCLE.index(target) - CYCLE.index(source)) % 5
     if delta == 0:
         return "同"
     if delta == 1:
-        return f"{source}生{target}"
+        return f"{source_label}生{target_label}"
     if delta == 2:
-        return f"{source}克{target}"
+        return f"{source_label}克{target_label}"
     if delta == 3:
-        return f"{target}克{source}"
+        return f"{target_label}克{source_label}"
     if delta == 4:
-        return f"{target}生{source}"
+        return f"{target_label}生{source_label}"
     raise AssertionError(delta)
 
 
@@ -34,8 +34,8 @@ def verify() -> None:
     assert sum(r["条目"].startswith("C22") for r in rows) == 4
 
     for r in rows:
-        cb = relation(r["气色五行"], r["部位五行"])
-        ct = relation(r["气色五行"], r["时令五行"])
+        cb = relation(r["气色五行"], r["部位五行"], "C", "B")
+        ct = relation(r["气色五行"], r["时令五行"], "C", "T")
         assert cb == r["C相对B有向关系"], (r["条目"], cb, r["C相对B有向关系"])
         assert ct == r["C相对T有向关系"], (r["条目"], ct, r["C相对T有向关系"])
         assert r["解析行范围"]
