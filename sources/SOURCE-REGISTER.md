@@ -5256,6 +5256,20 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 续S-466 文渊阁第254册[522](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0254冊.djvu/522>)、[523](<https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0254冊.djvu/523>)点开图像22实见，书脚254–517、518，配页116–136与105–110，另核魏书二十九数字本212行。见532。
 
+## S-746｜《左传》宣公四年若敖氏故事
+
+[宣公](<https://zh.wikisource.org/wiki/春秋左氏傳/宣公>)点校本277–278行，郑事之后、楚司马子良以下，子文告族、蒍贾、皋浒、克黄归命及改命。未证蒍氏改姓。
+
+## S-747｜《国语》卷十五智果别族
+
+[晋语](<https://zh.wikisource.org/wiki/國語/卷15>)数字本234行，智宣子议立后、智果与辅氏。正文与小注分开。同查S-263卷一173及S-264[八十四回](<https://zh.wikisource.org/wiki/東周列國志/第084回>)113与128。叙事并行。
+
+## S-748｜范蠡离越、致书与易姓
+
+[史记卷41](<https://zh.wikisource.org/wiki/史記/卷041>)155、[卷129](<https://zh.wikisource.org/wiki/史記/卷129>)166、[国语卷21](<https://zh.wikisource.org/wiki/國語/卷21>)175。数字本。
+
+2027-01-01 续核S-194物211–218图及提取行4978–5162，S-744劝学6及法海42。S-623[史记卷43](<https://zh.wikisource.org/wiki/史記/卷043>)225、S-264[八十三回](<https://zh.wikisource.org/wiki/東周列國志/第083回>)156、S-373[非相](<https://zh.wikisource.org/wiki/荀子/非相篇>)113含夹注。见533–535。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
