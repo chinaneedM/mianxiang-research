@@ -330,3 +330,5 @@
 > 2027-01-01　[749 次乱捷径与异录年数](RESEARCH-NOTE-749-GCA-377-JIEJING-AND-FIVE-PERIOD-READINGS.md)、[750 三项与三度的先后](RESEARCH-NOTE-750-GCA-378-THREE-SHIFTS-AND-FIVE-FORMS.md)。次乱快捷方式另见捷径，疑词汇转换。天道五时与生机三段按前后方向均无整组全同，五项格局未定。
 
 > 2027-01-01　[751 分用五法与六等](RESEARCH-NOTE-751-GCA-379-SEPARATE-AND-COMBINED-APPRAISAL.md)、[752 图式版面与询后总评](RESEARCH-NOTE-752-GCA-380-ABOVE-FIGURE-AND-REPORT-OF-INQUIRY.md)。第一篇先分后合，未示五法换算六等。第三篇异录平冲，询后只见总评。物177正对照与305–307版面复核未见近页独立鱼尾图。
+
+> 2027-01-01　[753 先后与见孝服](RESEARCH-NOTE-753-GCA-381-PARENT-ORDER-AND-LATE-MOURNING.md)、[754 棱泪断句与泪堂异读](RESEARCH-NOTE-754-GCA-382-BROW-END-OR-TEAR-HALL.md)。补遗第四前五条例分核。第三条异录在棱后断、下读泪堂，物41、196、199分证，小露与不露待决。第四自叙无之四，第五另录重六。

@@ -90,3 +90,5 @@
 > 2027-01-01　[747 十一则的条件与结语](RESEARCH-NOTE-747-GCA-375-ELEVEN-CLOSINGS-AND-SIX-REVERSALS.md)、[748 九条部位与十五问](RESEARCH-NOTE-748-GCA-376-NINE-CLAUSES-AND-FIFTEEN-QUESTIONS.md)。十一则中七处认定确实，第十则认定在结论处。第四则与补遗一逐字倒排，部位和事项全同者只人中与子女。
 
 > 2027-01-01　[749 次乱捷径与异录年数](RESEARCH-NOTE-749-GCA-377-JIEJING-AND-FIVE-PERIOD-READINGS.md)、[750 三项与三度的先后](RESEARCH-NOTE-750-GCA-378-THREE-SHIFTS-AND-FIVE-FORMS.md)。次乱快捷方式另见捷径，疑词汇转换。天道五时与生机三段按前后方向均无整组全同，五项格局未定。
+
+> 2027-01-01　[753 先后与见孝服](RESEARCH-NOTE-753-GCA-381-PARENT-ORDER-AND-LATE-MOURNING.md)、[754 棱泪断句与泪堂异读](RESEARCH-NOTE-754-GCA-382-BROW-END-OR-TEAR-HALL.md)。补遗第四前五条例分核。第三条异录在棱后断、下读泪堂，物41、196、199分证，小露与不露待决。第四自叙无之四，第五另录重六。

@@ -1751,3 +1751,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [749 次乱捷径与异录年数](RESEARCH-NOTE-749-GCA-377-JIEJING-AND-FIVE-PERIOD-READINGS.md)、[750 三项与三度的先后](RESEARCH-NOTE-750-GCA-378-THREE-SHIFTS-AND-FIVE-FORMS.md)。GCA-377 早退另作早迟、进韵另作逸韵，捷径与快捷方式同位。GCA-378 三层时间与四对词分记，和露相兼照录，员疑真、如疑知。三度非三项复述。E 无。
 
 > 2027-01-01 [751 分用五法与六等](RESEARCH-NOTE-751-GCA-379-SEPARATE-AND-COMBINED-APPRAISAL.md)、[752 图式版面与询后总评](RESEARCH-NOTE-752-GCA-380-ABOVE-FIGURE-AND-REPORT-OF-INQUIRY.md)。GCA-379 辨认之法、所辨之质与分等有别，另录亦作不局等。GCA-380 近页未见独立图。平衡另作平冲，询后无逐项答语。E 无。
+
+> 2027-01-01 [753 先后与见孝服](RESEARCH-NOTE-753-GCA-381-PARENT-ORDER-AND-LATE-MOURNING.md)、[754 棱泪断句与泪堂异读](RESEARCH-NOTE-754-GCA-382-BROW-END-OR-TEAR-HALL.md)。GCA-381 反先与迟应分记，第二条孝服未指一亲。GCA-382 拟在棱后断，泪堂有平行文，露前字保留两读，另录五六同号。E 无。
