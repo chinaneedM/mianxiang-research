@@ -5720,6 +5720,8 @@ S-194 31、196、209、248、255、264和S-824 PDF L2266–2275续核639–640�
 
 [《金匮要略》第八](<https://www.shidianguji.com/zh/book/SBCK075/chapter/1j71cpkuqb514_11>) L6、10，[《图注八十一难经》五十六难](<https://www.shidianguji.com/book/SDZJ0096/chapter/1k2krnppjv7ru>) L6有缺字，[《难经本义》物22](<https://upload.wikimedia.org/wikipedia/commons/d/d6/NAJDA-300-0172_難経本義2.pdf#page=22>) L8353只得检索文字，不作原叶。与S-791杨注合读。
 
+S-194 248–250图文、S-001图241签心表、S-824 PDF L2276–2293及2333行续核641–642。[繁体](<https://nangwol.com/post/2891>)184、[诚易堂](<https://blog.sina.com.cn/s/blog_5bc171940101enmg.html>)165同作饮料不查，只核数字层。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
