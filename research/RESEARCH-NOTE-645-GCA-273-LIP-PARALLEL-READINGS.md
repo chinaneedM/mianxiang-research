@@ -23,4 +23,4 @@ T 同句、同书平行与跨页核读。H 早刊、转录方向待查。L 依�
 
 > 2027-01-01　[647](RESEARCH-NOTE-647-GCA-275-PINGFAN-AND-TWO-SHAPE-NAMES.md) 补 S-001 页内行位，十四处复核。
 
-> 2027-01-01 补校　[S-824 四十处重定位与相邻行核对](GONGDU-S824-LOCATIONS-R1.md)。
+> 2027-01-01 补校　[S-824 两份提取分核与旧行号更正](GONGDU-S824-LOCATIONS-R1.md)。
