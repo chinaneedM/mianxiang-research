@@ -27,3 +27,5 @@
 T 十条首尾与总说。H 劳与权待原刊。L 第31条及物325末须分段。C 两形等分与秩序比喻分层。E 无。
 
 > 2027-01-01 附校　[五形各半的缺项与原序](GONGDU-EQUAL-RECOVERY-R1.md)。第27、30条只有水字时可互换。另见[四个候选位置与两解图](../assets/research/gongdu-equal-recovery-r1.svg)。
+
+> 2027-01-01　[679 寿夭劳逸](RESEARCH-NOTE-679-GCA-307-HEAVEN-OR-EARLY-DEATH-ADVANCE-OR-REST.md)、[680 二客与局数](RESEARCH-NOTE-680-GCA-308-TWO-GUESTS-AND-TWO-OR-THREE.md)。十二例指排印本，另录金组中段有损，末作三局。二客与各半只比较书写次序。
