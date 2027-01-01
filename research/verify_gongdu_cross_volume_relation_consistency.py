@@ -28,7 +28,7 @@ def verify() -> None:
     assert Counter(r["卷次"] for r in matrix) == {
         "卷八": 20, "卷九": 5, "卷十": 4, "卷十二": 5, "卷十三": 10
     }
-    assert len(schema) == 13
+    assert len(schema) == 17
     assert len(v10) == 18
     assert len(v12) == 5
     assert len(v13) == 5
@@ -49,6 +49,17 @@ def verify() -> None:
     assert {r["条目"] for r in v9} == {"形色合度", "声神合度", "神色合度", "神形合度", "声形合度"}
     assert all("非五行有向边" in r["方向状态"] for r in v9)
     assert all(r["施事者Agent"].startswith("不适用") and r["受事者Patient"].startswith("不适用") for r in v9)
+
+    # The five volume-9 schema rows must correspond to the five matrix harmony pairs.
+    v9s = [r for r in schema if r["卷次模块"] == "卷九"]
+    assert len(v9s) == 5
+    assert {frozenset((r["变量A"], r["变量B"])) for r in v9s} == {
+        frozenset(("F形质", "C气色")),
+        frozenset(("V声音", "S精神")),
+        frozenset(("S精神", "C气色")),
+        frozenset(("S精神", "F形质")),
+        frozenset(("V声音", "F形质")),
+    }
 
     # Volume 10: 18 detailed examples preserve both edges and no-harm remains unresolved.
     v10m = [r for r in matrix if r["卷次"] == "卷十"]
@@ -76,7 +87,7 @@ def verify() -> None:
     assert next(r for r in v13 if r["五关系"] == "我生")["第一步总说结果"] == "大吉"
     assert next(r for r in v13 if r["五关系"] == "我生")["第二步总说结果"] == "大旺"
 
-    print("PASS: 44-row matrix aligned with 13-row schema, 18 V10 cases,")
+    print("PASS: 44-row matrix aligned with 17-row schema, 18 V10 cases,")
     print("      five V12 relations, and five V13 two-step term groups.")
     print("      Volume 8 inferred edges, Volume 9 non-directed pairs,")
     print("      Volume 10 unresolved scope, and Volume 13 I=F/T are preserved.")
