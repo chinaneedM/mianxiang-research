@@ -45,3 +45,5 @@
 本表专选耳部和中线相关岁次，共 29 项。图的候选名与卷十三原列简名有 10 项整串不同，其中 2 岁有双列，3 岁未列。按这个字面标准复验的用途是找出应校之处，不是图文错误率，也不为现实个人生成岁次判断。优先寻找带刊记的另一印本耳部蓝字所据底图、南岳句和归来段的同页实物。
 
 > 2026-12-30 续核　集文 425 另有[六部耳图](RESEARCH-NOTE-294-EAR-PLATE-SIX-LABELS-AND-MARGINAL-MARKS.md)。其号与六则对应，不能补流年图岁数边界。
+
+> 2027-01-01　[725 旧歌左右与两耳反推](RESEARCH-NOTE-725-GCA-353-EAR-DIRECTION-AND-WHAT-THE-OLDER-SONG-SAYS.md)、[726 五段额运及减半的范围](RESEARCH-NOTE-726-GCA-354-THREE-FOREHEAD-CLAUSES-AND-THE-SCOPE-OF-HALF.md)。天城三四、人轮十十一已见秦校歌。耳言减等，额言减半。五段额运只有第一段统率不在段首，物289士五另校。

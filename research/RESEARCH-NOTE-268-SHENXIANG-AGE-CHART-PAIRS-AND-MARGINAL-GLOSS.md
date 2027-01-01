@@ -34,3 +34,5 @@ S-099 的歌先分男女左右。S-146 印三在上栏之外另有小字，解�
 [跨表复验](GONGDU-AGE-CHART-AND-TEXT-EXCEPTIONS-R1.csv)只选两耳和额鼻口颏中轴相关的 29 个岁次。表列 59167 是歌词检索名，数字提取另存于本札。选择为查错服务，不能由相合数估计整书的一致率。
 
 > 2026-12-30 续核　S-099 物 63 与 S-146 一册 4 的三处额侧签已直接[按图取点](RESEARCH-NOTE-316-SHANLIN-AGE-CHART-LABEL-COMPARISON.md)，不借 HY1392 回填。
+
+> 2027-01-01　[725 旧歌左右与两耳反推](RESEARCH-NOTE-725-GCA-353-EAR-DIRECTION-AND-WHAT-THE-OLDER-SONG-SAYS.md)、[726 五段额运及减半的范围](RESEARCH-NOTE-726-GCA-354-THREE-FOREHEAD-CLAUSES-AND-THE-SCOPE-OF-HALF.md)。天城三四、人轮十十一已见秦校歌。耳言减等，额言减半。五段额运只有第一段统率不在段首，物289士五另校。

@@ -70,3 +70,5 @@
 [109 九段盛衰语句索引](RESEARCH-NOTE-109-ERA-GROUP-TRANSFORMATION-SCOPE-AUDIT.md)补充逐段明示置换、泛述反用和援引前法；不改变072初列组、既有重漏记录和统率反例。
 
 > 2026-12-30 续核　公开排本和网页流年图另核两耳及中线 29 项，重二缺三、额部次序及七十与七十一分层对读，见[269](RESEARCH-NOTE-269-GONGDU-AGE-EAR-FOREHEAD-CHIN-CHART-VERSUS-THREE-LISTS.md)。不改本札旧表。
+
+> 2027-01-01　[725 旧歌左右与两耳反推](RESEARCH-NOTE-725-GCA-353-EAR-DIRECTION-AND-WHAT-THE-OLDER-SONG-SAYS.md)、[726 五段额运及减半的范围](RESEARCH-NOTE-726-GCA-354-THREE-FOREHEAD-CLAUSES-AND-THE-SCOPE-OF-HALF.md)。天城三四、人轮十十一已见秦校歌。耳言减等，额言减半。五段额运只有第一段统率不在段首，物289士五另校。
