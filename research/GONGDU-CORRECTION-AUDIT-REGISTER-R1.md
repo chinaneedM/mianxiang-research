@@ -1687,3 +1687,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [701 口与纹及睡时开合](RESEARCH-NOTE-701-GCA-329-CHUIHUO-FUZHOU-AND-SLEEP.md)、[702 分犀与分尸、井灶例外](RESEARCH-NOTE-702-GCA-330-FENXI-FENSHI-AND-JINGZAO.md)。GCA-329 覆舟三用及估眼不改。GCA-330 分犀纹与分尸纹同页并存，井灶有不忌例。E 无。
 
 > 2027-01-01 附校 [破锣、漫散及声六八九对读图](GONGDU-V12-VOICE-SCOPE-R1.md) · [柳庄坐卧、摇足与开口](GONGDU-V12-SLEEP-AND-MOTION-R1.md)。GCA-328 核古喻与声类差异，GCA-329 补秦校卧论启口与眼口两说。E 无。
+
+> 2027-01-01 [703 形质收尾与船喻第四例](RESEARCH-NOTE-703-GCA-331-FORM-CLOSURE-AND-FOUR-BOAT-CONTEXTS.md)、[704 一日气色的成对句](RESEARCH-NOTE-704-GCA-332-ONE-DAY-COLOR-MAYI-PRINT.md)。GCA-331 形质跨页，船喻第四例方亦有别。GCA-332 一分与一日联语实见物79，福禄福气分录。E 无。

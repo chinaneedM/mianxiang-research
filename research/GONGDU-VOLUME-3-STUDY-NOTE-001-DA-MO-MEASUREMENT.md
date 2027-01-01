@@ -269,3 +269,5 @@
 2026-12-29 续校　[130 亲情、寒与陈氏拟改](RESEARCH-NOTE-130-COLD-TERMS-QINQING-AND-EDITORIAL-CONJECTURES.md)。S-001 338 页原件第 52 页实核亲情、相、推。亲情在古文中有指亲属义，和亲戚未必语义相斥。鸡可据外本及陈本互证，未决动词及讹误层次。
 
 > 2027-01-01　[696 买光与真光](RESEARCH-NOTE-696-GCA-324-GU-MAI-ZHEN-AND-HEEL.md)。物71与274两见买光，物119和123另有真光明训，分处处理。
+
+> 2027-01-01　[703 船喻第四例](RESEARCH-NOTE-703-GCA-331-FORM-CLOSURE-AND-FOUR-BOAT-CONTEXTS.md)、[704 一日气色书影](RESEARCH-NOTE-704-GCA-332-ONE-DAY-COLOR-MAYI-PRINT.md)。物277明写形、神均弱，声音未列。物60成对句另有《麻衣相法》第二册物79的福禄近文。
