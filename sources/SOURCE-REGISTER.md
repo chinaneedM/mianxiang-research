@@ -5398,6 +5398,22 @@ NLC416-01jh006295-78935 [灵枢物14](<https://upload.wikimedia.org/wikipedia/co
 
 [维基文库](<https://zh.wikisource.org/zh-hant/類經/卷一>)、[中医书和古籍](<https://www.cntcm.org/shu/481-8-3.html>)。两个数字入口计同一注文，少阳解三焦的限定。559。
 
+## S-779｜《铜人腧穴针灸图经》三卷附穴腧都数一卷第三册
+
+ZJLib-62836c20d8147868cc532687-3 [物48](<https://commons.wikimedia.org/w/index.php?page=48&title=File:ZJLib-62836c20d8147868cc532687-3_銅人腧穴鍼灸圖經三卷附穴腧都數一卷_第3冊.pdf>)、[物49](<https://commons.wikimedia.org/w/index.php?page=49&title=File:ZJLib-62836c20d8147868cc532687-3_銅人腧穴鍼灸圖經三卷附穴腧都數一卷_第3冊.pdf>)实图。物49命门、阳关连续。561。
+
+## S-780｜《针灸大成》第四册卷七督脉
+
+NLC892-411999030508-161329 [物46](<https://commons.wikimedia.org/w/index.php?page=46&title=File:NLC892-411999030508-161329_針灸大成_第4冊.pdf>)、[物47](<https://commons.wikimedia.org/w/index.php?page=47&title=File:NLC892-411999030508-161329_針灸大成_第4冊.pdf>)、[物48](<https://commons.wikimedia.org/w/index.php?page=48&title=File:NLC892-411999030508-161329_針灸大成_第4冊.pdf>)实图，物47版心七之四十五。与S-765不同文件，暂不判版本独立性。561。
+
+## S-781｜《政和圣济总录》卷一九二大椎与命门、阳关
+
+[维基文库](<https://zh.wikisource.org/zh-hant/政和聖濟總錄/192>)161行。仅为起点和排列的数字见证。561。
+
+### 补 S-765｜第六册颊车、听宫和肺俞
+
+NLC011-411999031716-812 [物23](<https://commons.wikimedia.org/w/index.php?page=23&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物51](<https://commons.wikimedia.org/w/index.php?page=51&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物55](<https://commons.wikimedia.org/w/index.php?page=55&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)、[物61](<https://commons.wikimedia.org/w/index.php?page=61&title=File:NLC011-411999031716-812_針灸大成_第6冊.pdf>)实图。[集成录文](<https://jicheng.tw/tcm/book/針灸大成/index.html>)4639、5243行参校。560；肺俞、颧髎另核。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。

@@ -58,3 +58,5 @@
 屏藩：旧台账两颊为早期整理，公共PDF第250页提取为两颧；与第254页及考正第17条一致。原页字形待核，不把这一文字层复核称为新原图证据。
 
 2026-12-29 续校 [126 原字](RESEARCH-NOTE-126-GONGDU-CORRECTION-AND-RELATION-WORDS-ORIGINAL-PAGE-AUDIT.md) · [127 图签](RESEARCH-NOTE-127-GONGDU-THREE-CHARTS-LABEL-CENTERS-AND-MISSING-KEYS.md)。250 原件为两颧之正部。图中文字中心仅供检索，不标人体边界。
+
+> 2027-01-01　[560 第六条定位复核](RESEARCH-NOTE-560-GCA-217-MINGMEN-JIACHE-AND-TINGGONG.md)。S-194物244“听官之耳突”下接“颊车之后”，原页作大肾之正系。上表“肾系正部”为摘要，勿作原句。
