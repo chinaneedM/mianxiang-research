@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "GCA-412复核卷十D8/D9/C22后，撤回早先“两个关系边只要不出现气色克制即无害”的宽泛假说。D9黑惨春令C生T仍危亡、夏令C克T亦危亡；秋令T生C、冬令同类可救；D8冬青T生C且C克B仍主死。已建立C—B、C—T有向关系图例。",
-    "next_work_package": "按GONGDU-V10-RELATION-DIRECTION-LEGEND-R1.csv复核卷十16个季节例的全部有向关系和结果词，寻找其他方向组合的反例；不强行建立唯一公式。完成后回到WP-002P第二轮阶段报告的未决项，优先S-001可读原件入口和卷八主语直接证据。",
+    "summary": "GCA-412已撤回卷十双边不克即无害的宽泛假说，建立C—B、C—T有向关系图例。D8/D9/C22 16项关系须区分生／受生、克／受克；已新增独立五行方向校验脚本。",
+    "next_work_package": "执行并核验verify_gongdu_v10_relation_directions.py对D8/D9/C22共16项的方向复算；根据结果修正索引中任何关系方向错误。随后按GCA-412阶段报告未决表继续S-001原件入口与卷八主语直接证据。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
