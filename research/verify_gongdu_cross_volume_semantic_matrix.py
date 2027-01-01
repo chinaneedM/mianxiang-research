@@ -17,9 +17,9 @@ def load() -> list[dict[str, str]]:
 
 def verify() -> None:
     rows = load()
-    assert len(rows) == 40
+    assert len(rows) == 44
     counts = Counter(r["卷次"] for r in rows)
-    assert counts == {"卷八": 20, "卷九": 1, "卷十": 4, "卷十二": 5, "卷十三": 10}
+    assert counts == {"卷八": 20, "卷九": 5, "卷十": 4, "卷十二": 5, "卷十三": 10}
 
     v8_form = [r for r in rows if r["卷次"] == "卷八" and r["模型"] == "V8-F?T"]
     assert len(v8_form) == 10
@@ -38,11 +38,6 @@ def verify() -> None:
     assert len(v8_tc) == 10
     assert sum(r["有向关系／原词"] == "T与C同" for r in v8_tc) == 5
     assert sum(r["有向关系／原词"] == "C克T" for r in v8_tc) == 5
-
-    v9 = [r for r in rows if r["卷次"] == "卷九"]
-    assert len(v9) == 1
-    assert "非单一五行有向边" in v9[0]["方向状态"]
-    assert v9[0]["施事者Agent"] == "不适用" and v9[0]["受事者Patient"] == "不适用"
 
     v9 = [r for r in rows if r["卷次"] == "卷九"]
     assert len(v9) == 5
@@ -67,7 +62,7 @@ def verify() -> None:
     assert all(r["参照对象I"] == "F" for r in first)
     assert all(r["参照对象I"] == "T" for r in second)
 
-    print("PASS: 40 relation rows; volume 8/9/10/12/13 counts=20/1/4/5/10.")
+    print("PASS: 44 relation rows; volume 8/9/10/12/13 counts=20/5/4/5/10.")
     print("      omitted subjects, unresolved no-harm scope, and F/T referent shift preserved.")
 
 
