@@ -5666,6 +5666,16 @@ S-208 续核（622–623）　S-208 商务缩印本物[33](<https://upload.wikim
 
 [维基文库](<https://zh.wikisource.org/zh/外科正宗>) L1834–1837第二十六，[识典卷三](<https://www.shidianguji.com/zh/book/NCM011X411999022004/chapter/1kyh7lxmdnevj>) L42–45第三十三。按开头、后段连定位，乳節／乳癤及篇次异，未核两本印页。623。
 
+## S-832｜《活人慈航》十六幼科審治
+
+SSID-12151898 [物1](<https://commons.wikimedia.org/wiki/File:SSID-12151898_活人慈航_16.pdf>)、[物2](<https://commons.wikimedia.org/w/index.php?page=2&title=File:SSID-12151898_活人慈航_16.pdf>)、[物3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:SSID-12151898_活人慈航_16.pdf>)、[物8](<https://commons.wikimedia.org/w/index.php?page=8&title=File:SSID-12151898_活人慈航_16.pdf>)、[物14](<https://commons.wikimedia.org/w/index.php?page=14&title=File:SSID-12151898_活人慈航_16.pdf>)、[物15](<https://commons.wikimedia.org/w/index.php?page=15&title=File:SSID-12151898_活人慈航_16.pdf>)、SSID-12688280 [物8](<https://commons.wikimedia.org/w/index.php?page=8&title=File:SSID-12688280_活人慈航_16.pdf>)、[物14](<https://commons.wikimedia.org/w/index.php?page=14&title=File:SSID-12688280_活人慈航_16.pdf>)、[物15](<https://commons.wikimedia.org/w/index.php?page=15&title=File:SSID-12688280_活人慈航_16.pdf>)。实见智集上题署、耳前与眉字跨行、太阳及「俱出相法」小字。目录作者字段不一，优先按内题署名。两数字件不计两传。625。
+
+## S-833｜《活人慈航》三十内题四診脈訣
+
+SSID-12688294 [物1](<https://commons.wikimedia.org/wiki/File:SSID-12688294_活人慈航_30.pdf>)、[物6](<https://commons.wikimedia.org/w/index.php?page=6&title=File:SSID-12688294_活人慈航_30.pdf>)、[物88](<https://commons.wikimedia.org/w/index.php?page=88&title=File:SSID-12688294_活人慈航_30.pdf>)。实见太阳、目胞三阳小字及华盖位置注。另件 SSID-12151912 [物88文字层](<https://upload.wikimedia.org/wikipedia/commons/6/65/SSID-12151912_四診脈訣.pdf#page=88>)只作对读。626。
+
+S-194、824 续核（624–626）　S-194 物理页[235](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=235>)、[236](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=236>)、[244](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=244>)、[264](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=264>)。[S-824](<https://www.scribd.com/document/935621865/公笃相法>) L1766、1932–1941、2153–2173、2676–2683、2715–2716。补两亦及其肉见证，回校591。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
