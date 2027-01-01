@@ -37,7 +37,7 @@ def verify() -> None:
     assert {r["形"] for r in v8} == set("木火金水土")
 
     v8_subjects = check("GONGDU-V8-FIVE-FORMS-SUBJECT-ALTERNATIVES-R1.csv", 5)
-    assert {r["形质"] for r in v8_subjects} == set("木火金水土")
+    assert {r["形质"] for r in v8_subjects} == {"木形", "火形", "金形", "水形", "土形"}
 
     v10 = check("GONGDU-V10-SIX-FU-SEASON-R1.csv", 27)
     assert Counter(r["entry"][0] for r in v10) == {"D": 11, "L": 12, "T": 4}
