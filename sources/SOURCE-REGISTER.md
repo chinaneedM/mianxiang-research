@@ -4372,7 +4372,7 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 ## S-553｜《金丹大成集》金丹问答的十二楼与天关、天真
 
-[识典金丹问答](https://www.shidianguji.com/zh/book/JYH210/chapter/1mkrpx41sxpmy)十二重楼，[Ctext修真十书金丹大成集卷十](https://ctext.org/wiki.pl?chapter=684801&if=en)第8、14、26条天真、天关、十二楼；[台北国图NCL-09240-0010扫描物理22](<https://upload.wikimedia.org/wikipedia/commons/a/a7/NCL-09240-0010_金丹大成集.pdf#page=22>)搜索提取见十二楼问答，零起21截图失败。数字文与提取层，不核该件刊记及原图；不以丹道术语作为现代生理或相术等价证据。见244。
+[识典金丹问答](https://www.shidianguji.com/zh/book/JYH210/chapter/1mkrpx41sxpmy)十二重楼，[Ctext修真十书金丹大成集卷十](https://ctext.org/wiki.pl?chapter=684801&if=en)第8、14、26条天真、天关、十二楼；[台北国图NCL-09240-0010扫描物理22](<https://upload.wikimedia.org/wikipedia/commons/a/a7/NCL-09240-0010_金丹大成集.pdf#page=22>)搜索提取见十二楼问答，零起21截图失败。数字文与提取层，当时未核该件刊记及原图。618已补见物1、2、22书影，刊记仍待核。不以丹道术语作为现代生理或相术等价证据。见244、618。
 
 ## S-554｜天文钩陈、辅弼及华盖的历史名称语境
 
@@ -5645,6 +5645,10 @@ S-194、818、824 续。物177与253复核三阴及命门，241全图对242总�
 S-791 续，四部丛刊本《难经集注》后册[幅165](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/165>)、[幅166](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/166>)、[幅167](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/167>)、[幅168](<https://zh.wikisource.org/wiki/Page:Sibu_Congkan0367-王九思-難經集註-2-2.djvu/168>)图，核神圣工巧第十一之六十一难，分经文、杨注、丁注。S-214 [数字文](<https://zh.wikisource.org/zh-hant/八十一難經>)对读。617。
 
 S-194、818、824 续。物243如儿对[繁体165行](<https://nangwol.com/post/2891>)、[法海76行](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)、[001录文63行](<https://www.001h.cn/dianji/公笃相法/第2段-2/>)、[诚易堂146行](<https://blog.sina.com.cn/s/blog_5bc171940101enmg.html>)及[另一文字层2130行](<https://www.scribd.com/document/935621865/公笃相法>)如见。物249宝阙及250血海、屏藩重验。物252望闻对[繁体200行](<https://nangwol.com/post/2891>)、[诚易堂181行](<https://blog.sina.com.cn/s/blog_5bc171940101enmg.html>)及另一层2384里闻。615–617。
+
+S-553 补核（618）　国图 NCL-09240-0010《金丹大成集》[物1](<https://commons.wikimedia.org/wiki/File:NCL-09240-0010_金丹大成集.pdf>)、[物2](<https://commons.wikimedia.org/w/index.php?page=2&title=File:NCL-09240-0010_金丹大成集.pdf>)、[物22](<https://commons.wikimedia.org/w/index.php?page=22&title=File:NCL-09240-0010_金丹大成集.pdf>)直接预览题名、目录和问答，见十二樓。补244旧记录未见目标页的缺口。未核刊记，不增算独立传本。
+
+S-194、S-824 续核（618–620）　S-194 物理页[224](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=224>)、[227](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=227>)、[228](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=228>)、[242](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=242>)、[243](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=243>)、[244](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=244>)、[254](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=254>)、[263](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=263>)及[S-824](<https://www.scribd.com/document/935621865/公笃相法>) L1697–1698、2105–2106、2116–2126、2136、2144–2152、2691。三处署引的字面与试读分存。
 
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
