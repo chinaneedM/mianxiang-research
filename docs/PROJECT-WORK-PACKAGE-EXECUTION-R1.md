@@ -888,3 +888,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [781](../research/RESEARCH-NOTE-781-GCA-403-VOLUME12-FORM-CONTROLS-TONE-FLIP.md)、[GONGDU-V12-FORM-CONTROLS-TONE-EXCEPTIONS-R1.csv](../research/GONGDU-V12-FORM-CONTROLS-TONE-EXCEPTIONS-R1.csv) 与 [verify_gongdu_v12_form_controls_tone.py](../research/verify_gongdu_v12_form_controls_tone.py)。十类声音各抽出一条F克E关系：前五类声音结语均为得分数之少／最少，后五类均为减少分数之最少。
 - 远端结构复核：10条均与50段原表结语一致，均落在相应声音类别行锚范围内；前五得、后五减分组通过。
 - 下一动作：继续检查卷十二“正声／不正声”分组是否由120–121《声音说》的原文明确支持，并核其与卷六“声寒”条目的交叉关系；不能仅凭后五类题名推断其全属不正声。
+
+
+### GCA-404｜卷六正／不正五音与卷十二十类声音交叉表
+
+- 新增 [782](../research/RESEARCH-NOTE-782-GCA-404-VOLUME6-VOLUME12-POSITIVE-NEGATIVE-VOICE-CROSSWALK.md) 与 [GONGDU-V6-V12-VOICE-POSITIVE-NEGATIVE-CROSSWALK-R1.csv](../research/GONGDU-V6-V12-VOICE-POSITIVE-NEGATIVE-CROSSWALK-R1.csv)。S-194卷六物理页119、解析行2784–2789，直接列角、商、征、羽、宫五音各自正／不正描述；可逐音对回卷十二前五正声、后五不正声类。
+- 重要顺序差异：卷十二后五类按角、商、羽、宫、征排列，不是卷六角、商、征、羽、宫原序。保留“代煞／带煞”“阖燥／气短”等异名，不静默统一。
+- 下一动作：比较卷六三种发声部位（丹田、亶中、咽喉）与五音、正／不正及卷十二十类声音的关系，判断它们是不同分类维度还是存在明确一一映射；无明文时保留多对多／未定。
