@@ -5362,6 +5362,22 @@ NLC511-023031404016588-25587，[136](<https://upload.wikimedia.org/wikipedia/com
 
 皮国立，[《图像、形质与脏腑知识——唐宗海三焦论的启示》](<https://www11.ihp.sinica.edu.tw/storage/w2_file/4732LImQcTd.pdf>)，《古今论衡》第15期，2006年10月。核电子提取8–22、210–227行及注1、68。用于发现张氏短称和水道原句。引文仍须各自回查，论文不能确认陈氏用本。见554。
 
+## S-770｜周学海《脉简补义》卷上《命门三焦说》
+
+SSID-13363914 [物19](<https://commons.wikimedia.org/w/index.php?page=19&title=File:SSID-13363914_脈簡補義_卷上.pdf>)、[物20](<https://commons.wikimedia.org/w/index.php?page=20&title=File:SSID-13363914_脈簡補義_卷上.pdf>)、[物21](<https://commons.wikimedia.org/w/index.php?page=21&title=File:SSID-13363914_脈簡補義_卷上.pdf>)、[物22](<https://commons.wikimedia.org/w/index.php?page=22&title=File:SSID-13363914_脈簡補義_卷上.pdf>)、[物23](<https://commons.wikimedia.org/w/index.php?page=23&title=File:SSID-13363914_脈簡補義_卷上.pdf>)逐幅看预览。[集成数字本](<https://jicheng.tw/tcm/book/脈簡補義/index.html>)校引文界限，网页年代不代此印本刊年。556。
+
+## S-771｜《脉经》卷一两手六脉所主五脏六腑阴阳逆顺第七
+
+[维基文库](<https://zh.wikisource.org/zh-hant/脈經/0107>)第114、124行与[《中国医药汇海》第8卷物156](<https://upload.wikimedia.org/wikipedia/commons/9/95/NLC511-004031011021815-6094_中國醫藥匯海_第8卷.pdf#page=156>)提取3301行。右尺段引文回查，未作版本源流鉴定。556。
+
+## S-772｜徐大椿《难经经释》三十八难
+
+[上海本物43](<https://upload.wikimedia.org/wikipedia/commons/7/76/Shanghai_難經經釋二卷.pdf#page=43>)、[重排物57印56](<https://hantang.health/wp/wp-content/uploads/2022/10/難經經釋_1.1_B5.pdf#page=57>)实图，[识典卷下](<https://www.shidianguji.com/zh/book/YCM294300191/chapter/1lji20ko111qy>)对照。取大字经文和按语的分界。557。
+
+## S-773｜陈修园《医学实在易》卷一
+
+[识典《陈修园医书》卷二十四](<https://www.shidianguji.com/zh/book/YCM294300274/chapter/1l0k2ua1e20b3>)、[卷一电子本](<https://www.theqi.com/cmed/oldbook/book264/b264_01.html>)、[二十八种本提取层](<https://upload.wikimedia.org/wikipedia/commons/3/36/SSID-12635407_陳修園醫書二十八種_醫學實在易_卷1-4.pdf#page=16>)。三焦说、命门说与附录分读。557，异字待影。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
