@@ -5234,6 +5234,8 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 2027-01-01 续核 S-150 第473册[幅41](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_473_(1700-1725).djvu/41>)159–168未校文字及图像31整幅缩显图、S-194物203–205图文、S-527与[S-186第19页](https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/19/)。见525–526。
 
+2027-01-01 续核 S-194 物205–210页图和文字层，S-527 卷九216–247行、S-186 第19页252–283行。详527–528，三份电子文本未证独立。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
