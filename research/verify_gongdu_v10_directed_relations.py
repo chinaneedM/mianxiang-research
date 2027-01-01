@@ -28,8 +28,8 @@ def relation(source: str, target: str, source_label: str, target_label: str) -> 
 def verify() -> None:
     with DATA.open(encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
-    assert len(rows) == 16
-    assert sum(r["条目"].startswith("D8") for r in rows) == 4
+    assert len(rows) == 18
+    assert sum(r["条目"].startswith("D8") for r in rows) == 6
     assert sum(r["条目"].startswith("D9") for r in rows) == 8
     assert sum(r["条目"].startswith("C22") for r in rows) == 4
 
@@ -48,8 +48,15 @@ def verify() -> None:
     assert black["春令"]["条内结论"] == black["夏令"]["条内结论"]
     assert black["秋令"]["条内结论"] == black["冬令"]["条内结论"]
 
-    print("PASS: 16 directed B-C-T cases; D8=4, D9=8, C22=4.")
-    print("      D9 black spring/summer vs autumn/winter directions preserved.")
+    d8_summer = next(r for r in rows if r["条目"] == "D8夏青")
+    d8_autumn = next(r for r in rows if r["条目"] == "D8秋青")
+    assert d8_summer["C相对T有向关系"] == "C生T"
+    assert d8_summer["条内结论"] == "木气受泄，主不大害"
+    assert d8_autumn["C相对T有向关系"] == "T克C"
+    assert d8_autumn["条内结论"] == "木气受克，虽有疾厄而不至危险"
+
+    print("PASS: 18 directed B-C-T cases; D8=6, D9=8, C22=4.")
+    print("      D8 summer release/autumn control and D9 black seasonal groups verified.")
 
 
 if __name__ == "__main__":
