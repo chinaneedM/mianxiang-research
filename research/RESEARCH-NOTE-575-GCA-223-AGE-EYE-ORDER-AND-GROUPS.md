@@ -29,3 +29,5 @@ T 新核图歌与两种分组，H 不能由同数同名推定翻刻，L 图签�
 > 2027-01-01　[727 人中运与水星运的断句](RESEARCH-NOTE-727-GCA-355-RENZHONG-SHUIXING-AND-TWO-STOPS.md)、[728 八段九条十七区间对照图](RESEARCH-NOTE-728-GCA-356-EIGHT-SPANS-NINE-CLAUSES-AND-SEVENTEEN-INDEX-ROWS.md)。卷一人中、水星两处重断。卷一八段、卷十二九条与十七个索引区间对齐，卷十二单指水星为六十，不能由段长推移单岁。
 
 > 2027-01-01　[729 两目倍发与中岳遥应](RESEARCH-NOTE-729-GCA-357-EYE-LINKS-AND-NOSE-DELAY.md)、[730 虎耳归来的左右图证](RESEARCH-NOTE-730-GCA-358-HUER-GUILAI-AND-CHEEK-SIDES.md)。主位与显现处分读。物6八对字签以46、47定方向，58在疑左另有同条复述，68不补字。
+
+> 2027-01-01　[737 眉段衰世与提前异读](RESEARCH-NOTE-737-GCA-365-BROW-TRANSITION-AND-RECOURSE.md)、[738 八段四十八条条件对照图](RESEARCH-NOTE-738-GCA-366-EIGHT-SECTIONS-AND-48-PHRASES.md)。S-187另作如在、衰世、提前。八段十六行中五行三组同词。两目与归来好评语同序，承浆与归来同词异评。

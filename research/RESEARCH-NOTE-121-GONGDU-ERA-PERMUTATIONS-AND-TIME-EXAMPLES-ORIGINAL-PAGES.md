@@ -44,3 +44,5 @@
 2026-12-29 续校　[128 人名、内题和断代](RESEARCH-NOTE-128-SHUIJING-NAMES-LAYERS-AND-DATING.md)。陈本 212–213、300 同参。卷三十名唐宋人物中九名可定位，郭子仪故事前的马进宝条已涉清初。蒋序录文另举成和子五来，与卷中达摩篇题分记。1929 所售《水镜相法》四本仅证题名和装数。
 
 2026-12-29 续校　[一行题名和白鹤掌相](RESEARCH-NOTE-138-YIXING-TEXTS-LI-CHUNFENG-AND-THE-WHITE-CRANE-PALM.md)。李淳风和一行的名下均能查到相法类书目，未据此认定正文真伪。
+
+> 2027-01-01　[737 眉段衰世与提前异读](RESEARCH-NOTE-737-GCA-365-BROW-TRANSITION-AND-RECOURSE.md)、[738 八段四十八条条件对照图](RESEARCH-NOTE-738-GCA-366-EIGHT-SECTIONS-AND-48-PHRASES.md)。S-187另作如在、衰世、提前。八段十六行中五行三组同词。两目与归来好评语同序，承浆与归来同词异评。
