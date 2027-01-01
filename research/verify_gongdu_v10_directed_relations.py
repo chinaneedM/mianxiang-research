@@ -40,7 +40,7 @@ def verify() -> None:
         assert ct == r["C相对T有向关系"], (r["条目"], ct, r["C相对T有向关系"])
         assert r["解析行范围"]
 
-    black = {r["时令"]: r for r in rows if r["条目"].startswith("D9") and r["气色"] == "黑惨"}
+    black = {r["时令"]: r for r in rows if r["条目"].startswith("D9") and r["气色C"] == "黑惨"}
     assert black["春令"]["C相对T有向关系"] == "C生T"
     assert black["夏令"]["C相对T有向关系"] == "C克T"
     assert black["秋令"]["C相对T有向关系"] == "T生C"
