@@ -39,7 +39,15 @@ def verify() -> None:
         t = SEASONS[row["季名"]]
         assert relation(c, b) == row["色对部"], (row, relation(c, b))
         assert relation(c, t) == row["色对令"], (row, relation(c, t))
-    print("PASS: all 16 V10 seasonal pairs retain directed C-B and C-T relations.")
+    # Explicitly guard the two GCA-413 additions: summer wood is drained by
+    # producing fire (C生T), while autumn metal overcomes wood (T克C).
+    summer = next(r for r in rows if r["条号"] == "D8" and r["季名"] == "夏" and r["颜色行"] == "木")
+    autumn = next(r for r in rows if r["条号"] == "D8" and r["季名"] == "秋" and r["颜色行"] == "木")
+    assert summer["色对令"] == "生"
+    assert autumn["色对令"] == "受克"
+
+    print("PASS: all 18 V10 seasonal pairs retain directed C-B and C-T relations.")
+    print("      D8 summer C生T (木气受泄); D8 autumn T克C (木气受克).")
 
 
 if __name__ == "__main__":
