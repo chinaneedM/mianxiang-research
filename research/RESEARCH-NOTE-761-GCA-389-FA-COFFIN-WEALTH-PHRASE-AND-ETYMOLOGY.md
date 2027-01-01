@@ -21,7 +21,8 @@
 
 ## 三、异字不能凭语义顺手改
 
-公开数字转录中，相关句常作“发棺材运”。“棺财”即使出现在其他转录或口述中，也可能是谐音写法、输入法替换或编辑性改写。应按证据等级处理：
+S-194公开PDF的数字文本在卷十第十五条明确作“棺财运”（PDF物理页233，行5554–5557），并紧接“火为土之母”“生我者死”的解释；同段末作“火烧中堂，家破人亡”。因此本札前述“公开数字转录中常作棺材运”须更正：**当前可核的S-194见证是“棺财运”，不是“棺材运”。** 这可能是作者有意用“财”强化双关，也可能是排印／转录异文；在未见S-001原扫描前不能定为作者原字。
+应按证据等级处理：
 - 原刻／原扫描可辨为“材”：底本录“材”，另注可能的双关解释。
 - 原刻可辨为“财”：底本录“财”，并核同版同词的用字习惯。
 - 原页模糊：保留“材／财”异读，不以语义或现代习俗代替字形证据。
@@ -46,6 +47,7 @@
 - 珠海市斗门区人民政府，《礼仪习俗》，记空棺“接财”及材／财谐音：https://www.doumen.gov.cn/zhsdmqrmzfmhwz/zjdm/dmgs/fsmq/content/post_2714337.html
 - Lord Wilson Heritage Trust 项目报告，关于“铺棺”及材／财谐音：https://www.lordwilson-heritagetrust.org.hk/filemanager/archive/project_doc/27-9-84/5.pdf
 - “The Cult of the Underworld in Singapore: Mythology and Materiality,” *Religions* 11(7), 363 (2020), DOI: https://doi.org/10.3390/rel11070363
-- 《公笃相法》卷十三数字见证（只作检索入口）：https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html
+- 《公笃相法》卷十中数字见证（S-194，PDF物理页233，行5554–5557）：https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=234
+- 《公笃相法》卷十三数字见证（只作补遗语境检索入口）：https://www.quanxue.cn/qt_mingxiang/gongduxf/gongduxf28.html
 
-T 句内义已定为“暂发而后祸”的修辞语境。H 材／财原刻字形待 S-001 扫描核验；完整短语词源未证。L 不将现代谐音民俗等同古代面相效验。C 需取得原页字形及早于陈氏的完整短语用例。E 若无早期完整用例即停止词源追索。
+T 句内义已定为“暂发而后祸”的修辞语境；S-194现可核读“棺财运”。H S-001原刻字形与S-194差异关系待扫描核验；完整短语词源未证。L 不将现代谐音民俗等同古代面相效验。C 需取得原页字形及早于陈氏的完整短语用例。E 若无早期完整用例即停止词源追索。
