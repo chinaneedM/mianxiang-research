@@ -858,3 +858,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [777](../research/RESEARCH-NOTE-777-GCA-399-CROSS-VOLUME-INVENTORY-CHECK.md) 与 [verify_gongdu_cross_volume_inventory.py](../research/verify_gongdu_cross_volume_inventory.py)。校验卷八5条、卷十27条及季节关系16条、卷十二50段、卷十三125段、跨卷矩阵39条；各分组数量与远端数据相符。
 - 检查边界：脚本只验证行数、分组、部分锚点和索引一致性，不验证原文意义或现实效验。卷十C22行锚已校正为解析行5633–5640、物理页236–237。
 - 下一动作：进入第二轮逐条来源补强，先为卷八五形、卷十D8/D9/C22、卷十二50段、卷十三125段建立可追溯原文短句、页位、条件范围和版本状态；不因表格完整性要求补造缺失变量。
+
+
+### GCA-400｜卷十三25条125段连续行锚
+
+- 新增 [778](../research/RESEARCH-NOTE-778-GCA-400-VOLUME13-125-CLAUSE-LINE-ANCHORS.md)、[GONGDU-FIVE-ELEMENT-SEASONAL-LINE-ANCHORS-R1.csv](../research/GONGDU-FIVE-ELEMENT-SEASONAL-LINE-ANCHORS-R1.csv) 与 [verify_gongdu_v13_line_anchors.py](../research/verify_gongdu_v13_line_anchors.py)。为卷十三25条各五令的125段建立S-194解析行连续范围：7766–8033，25条无缺口、无重叠。
+- 已按远端表结构复核：25条、125段；每条色题与页范围对应；行锚从7766连续到8033。此为S-194解析文字定位，不是S-001扫描图像校勘。
+- 下一动作：以25条行锚优先复核四处白莹第二步异例、三处配对反序、四处分释句法不整齐项；保持原文原字与分释角色，不以规则推演改写。
