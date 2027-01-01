@@ -5520,6 +5520,16 @@ S-150 第473册[幅10](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,
 
 S-282 续核（580）：[物5](<https://commons.wikimedia.org/w/index.php?page=5&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物28](<https://commons.wikimedia.org/w/index.php?page=28&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物29](<https://commons.wikimedia.org/w/index.php?page=29&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物80](<https://commons.wikimedia.org/w/index.php?page=80&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物81](<https://commons.wikimedia.org/w/index.php?page=81&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物82](<https://commons.wikimedia.org/w/index.php?page=82&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)、[物83](<https://commons.wikimedia.org/w/index.php?page=83&title=File:SSID-13376407_中西匯通醫經精義_卷上下.pdf>)。两面重出，胆字据影订提取。卷上十一在相邻位置未见。
 
+## S-806｜张锡纯《医学衷中参西录》诊余随笔，胆汁段
+
+[医砭](<https://yibian.hopto.org/en/shu/?js=0&sid=9420>)与[维基文库](<https://zh.wikisource.org/zh-hant/醫學衷中參西錄>)同段。保留转引吴鞠通层次，尚无吴书原页。见583。
+
+## S-807｜《古今图书集成》方舆汇编坤舆典十一，石胆
+
+[第51册影页114](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_051_(1700-1725).djvu/114>)见上栏石胆及所引《玉洞要诀》。[《本草纲目》金石之四](<https://zh.wikisource.org/zh-hant/本草綱目/金石之四>)作平行查词。仅排除异物同词。见583。
+
+S-206、206b 续核582：[物1](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=1>)、[物3](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=3>)、[物7](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=7>)、[物48](<https://upload.wikimedia.org/wikipedia/commons/2/20/NLC511-034031612010066-54218_醫經精義.pdf#page=48>)，另件[物1](<https://commons.wikimedia.org/wiki/File:SSID-12987483_醫經精義_上、下.pdf>)、[物3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物4](<https://commons.wikimedia.org/w/index.php?page=4&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物5](<https://commons.wikimedia.org/w/index.php?page=5&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物7](<https://commons.wikimedia.org/w/index.php?page=7&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物48](<https://commons.wikimedia.org/w/index.php?page=48&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物117](<https://commons.wikimedia.org/w/index.php?page=117&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物118](<https://commons.wikimedia.org/w/index.php?page=118&title=File:SSID-12987483_醫經精義_上、下.pdf>)、[物120](<https://commons.wikimedia.org/w/index.php?page=120&title=File:SSID-12987483_醫經精義_上、下.pdf>)。两件题秦伯未、大達。署序年月分开登记。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
