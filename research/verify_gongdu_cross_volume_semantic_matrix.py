@@ -44,6 +44,11 @@ def verify() -> None:
     assert "非单一五行有向边" in v9[0]["方向状态"]
     assert v9[0]["施事者Agent"] == "不适用" and v9[0]["受事者Patient"] == "不适用"
 
+    v9 = [r for r in rows if r["卷次"] == "卷九"]
+    assert len(v9) == 5
+    assert all(r["模型"] == "V9-COMPOSITE" and "非五行有向边" in r["方向状态"] for r in v9)
+    assert {r["条目"] for r in v9} == {"形色合度", "声神合度", "神色合度", "神形合度", "声形合度"}
+
     v10 = [r for r in rows if r["卷次"] == "卷十"]
     assert len(v10) == 4
     unresolved = next(r for r in v10 if "相同相生" in r["有向关系／原词"])
