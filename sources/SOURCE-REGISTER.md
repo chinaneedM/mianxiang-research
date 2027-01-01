@@ -6497,3 +6497,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 ## S-528-TX｜《太清神鉴》卷四两处形声规则识典数字文本
 
 [识典古籍《太清神鉴卷四》CMHJH080](https://www.shidianguji.com/book/CMHJH080/chapter/1kxqh6v9edooi)数字文本中，同卷《论形》有“五形欲得相生无克”并举木形木声的例子；《论五音》又有“与形相养相生者吉，与形相克相犯者凶”总则。两处规则见[818](../research/RESEARCH-NOTE-818-GCA-437-TAIQING-VOLUME4-TWO-SHAPE-VOICE-RULES.md)。此为数字文本层，具体底本和现存文本年代未核；不得将作品传统题署五代直接等同当前页面所据实物年代。S-319四库本另作数字录文，S-158秦校本物理页71为待核实体见证。
+
+
+### 2027-01-01 续研｜GCA-438太清卷四三层规则
+
+- S-528-TX卷四《五形》《论声》《论五音》可区分三层形声规则；《论声》新增“相克则为声者分三主”，并列初、中、后声。其指发声过程还是人生三阶段未定。
+- 见[819](../research/RESEARCH-NOTE-819-GCA-438-TAIQING-VOLUME4-THREE-SHAPE-VOICE-RULE-LAYERS.md)及GONGDU-TAIQING-VOLUME4-THREE-SHAPE-VOICE-RULE-LAYERS-R1.csv。S-160是否只保留第三层，待明刊幅32–33核图；S-158秦校本页71待核。
