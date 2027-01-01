@@ -30,3 +30,5 @@ S-824最后又有「其轻者」，本件作「某经者」。对照本条较凶
 运行 python -B research/verify_gongdu_v11_color_clauses.py 核图表。若有当次两份编号文字，依次追加 S-194、S-824 文件路径，可从原行重新抽取。每行可用行号、制表符、正文，保留5964–6266及2387–2760，勿混用[不同总行数](GONGDU-S824-LOCATIONS-R1.md)。网页改变行界须先重定位。完整书页、转录与私人文件不随表入仓。
 
 > 2027-01-01 [663 五处右评](RESEARCH-NOTE-663-GCA-291-FIVE-YOUPING-ENDINGS.md)。前面的总评仍在转录原位，生化关后另见短评。评者与原版栏次待证。
+
+> 2027-01-01　[665 生化关的转折](RESEARCH-NOTE-665-GCA-293-SHENGHUAGUAN-QIQINGZHE.md) · [666 玄武的句读和末句](RESEARCH-NOTE-666-GCA-294-XUANWU-BEIXIONG-AND-EXCEPTIONS.md)。全十二条三份转录共56组[文字差异](GONGDU-V11-THREE-READINGS-R1.csv)。标点另核，第十一条第三组的斜插条件在首个句点之后。
