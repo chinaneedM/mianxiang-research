@@ -5302,6 +5302,16 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 续 S-195、197｜[识典卷二](https://www.shidianguji.com/zh/book/BWSID13650242/chapter/1mo1s4t9co20j)1479–1517、1620附图、1645行与[辨讹短页](https://www.shidianguji.com/zh/mid-page/7722240558073380891)，天津本[二册](<https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301011729-283727_相理衡真_十卷_第2冊.pdf>)25–28、30–31、33–34和三册3原图，见539。
 
+## S-756｜《宋濂溪周元公先生集》第二册太极图注
+
+[文件著录](<https://commons.wikimedia.org/wiki/File:NLC892-411999008081-111518_宋濂溪周元公先生集_第2冊.pdf>)周与爵明万历四十二年（1614），国图 NLC892-411999008081-111518。[物理8](<https://upload.wikimedia.org/wikipedia/commons/5/58/NLC892-411999008081-111518_宋濂溪周元公先生集_第2冊.pdf#page=8>)图与圈字核[1280像素影像](<https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/NLC892-411999008081-111518_宋濂溪周元公先生集_第2冊.pdf/page8-1280px-NLC892-411999008081-111518_宋濂溪周元公先生集_第2冊.pdf.jpg>)。网页提取116、118行有误，归属以本页“朱子曰”为限。见540。
+
+## S-757｜朱子图解平行数字文
+
+[《性理群书句解》太极图](https://www.shidianguji.com/zh/mid-page/7371189862877167626)14，[四库本《性理大全书》卷一](<https://zh.wikisource.org/wiki/性理大全書_(四庫全書本)/卷01>)130–139。数字呈现方式有异，不推为陈钊亲用本。
+
+续 S-195｜[绘图校正相理衡真](https://www.shidianguji.com/zh/book/BWSID13650242/chapter/1mo1s4t9co20j)二、三卷交界。实看1519、1620、1745附近内嵌图，按图名检索。1724、1726分列方位和另套图名。见541。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
