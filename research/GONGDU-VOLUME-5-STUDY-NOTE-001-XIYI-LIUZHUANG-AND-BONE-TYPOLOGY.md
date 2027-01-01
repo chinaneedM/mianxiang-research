@@ -198,3 +198,7 @@ PDF第105页第七式原文可辨为：“按第七图式。名为辅角插天�
 ### 2027-01-01 续校　[468 心相24组和注文异读](RESEARCH-NOTE-468-GCA-185-XIYI-CLAUSE-ALIGNMENT-AND-GLOSS-DEPENDENCE.md) · [469 全录与适用条件](RESEARCH-NOTE-469-GCA-186-XIYI-HISTORICAL-SCOPE-AND-QUOTATIONS.md)
 
 首轮92–96指红字，署名总评跨至97页顶。行为核查属研究设计，勿归作篇文本身。物94年龄在随解，物95明经句异文影响评语。物96–97论世风与劝善，未证传统判断。
+
+### 2027-01-01 续校　[470 柳庄批语地域和设问](RESEARCH-NOTE-470-GCA-187-LIUZHUANG-QUESTION-SCOPE-AND-REGIONAL-CLAIMS.md)
+
+3.1相关史事须参135、161；籍贯、活动和见闻范围分开。旧表L14的“限北方”是设问，L40为北力疑方。不能据首轮概括断言地域效应。

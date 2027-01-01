@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "468–469。GCA-185/186。S-194物92–97实图，卷五《希夷心相篇》24组红文、23组随解及署名总评。S-713逐组定位，18问两种分界，S-714已有明经句校语；第13组年龄在注。S-715/716区分管子义近与史记游侠短式。接#587成功。",
-    "next_work_package": "WP-002P继续：卷五柳庄诀物97–102，先查156/157/159及45组表，补未核的批评条件、地域与篇末史事。后入骨相图说，去重既有图序与路径。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
+    "summary": "470。GCA-187。S-194物97–102逐页实图，旧表45组接批语词表。北方4组及北力1组，耶乎12组与或14组交10组。三种否定10处9组，不能当总否定数。离线连核心相及柳庄两表与七项反例通过。接#588成功。",
+    "next_work_package": "WP-002P继续：卷五骨相图说物103–114，接210/254/312/320/324及34式旧表，查同名异部、路径与参照、图文和例外，未见原图不补古图。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "468–469。GCA-185/186。S-194物92–97实图，卷五《希夷心相篇》24组红文、23组随解及署名总评。S-713逐组定位，18问两种分界，S-714已有明经句校语；第13组年龄在注。S-715/716区分管子义近与史记游侠短式。接#587成功。",
+  "last_completed_work_unit": "470。GCA-187。S-194物97–102逐页实图，旧表45组接批语词表。北方4组及北力1组，耶乎12组与或14组交10组。三种否定10处9组，不能当总否定数。离线连核心相及柳庄两表与七项反例通过。接#588成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -980,7 +980,8 @@
     "research/RESEARCH-NOTE-466-GCA-184-THREE-CALENDAR-STARTS-AND-AGE-OFFSET-SEMANTICS.md",
     "research/RESEARCH-NOTE-467-VOLUME4-FIVE-FORM-BLACK-BLUE-CLAUSE-AND-DOMAIN-AUDIT.md",
     "research/RESEARCH-NOTE-468-GCA-185-XIYI-CLAUSE-ALIGNMENT-AND-GLOSS-DEPENDENCE.md",
-    "research/RESEARCH-NOTE-469-GCA-186-XIYI-HISTORICAL-SCOPE-AND-QUOTATIONS.md"
+    "research/RESEARCH-NOTE-469-GCA-186-XIYI-HISTORICAL-SCOPE-AND-QUOTATIONS.md",
+    "research/RESEARCH-NOTE-470-GCA-187-LIUZHUANG-QUESTION-SCOPE-AND-REGIONAL-CLAIMS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -1008,7 +1009,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "468–469 卷五心相篇24组、18问、引古和适用条件；GCA-185/186，下一篇柳庄诀。",
+    "WP-002P": "470 卷五柳庄地域与设问范围复核，GCA-187；下接骨相图说。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
