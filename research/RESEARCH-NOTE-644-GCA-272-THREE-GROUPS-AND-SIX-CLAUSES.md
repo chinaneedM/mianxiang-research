@@ -18,3 +18,5 @@ S-194 物理页[311](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%
 - 第五条图作夙恕，L4192作夙怨。S-194 物理页[269](<https://www.vr-d.com/pdf-file/%E7%9B%B8%E6%9C%AF%2F%E5%85%AC%E7%AC%83%E7%9B%B8%E6%B3%95.pdf#page=269>)金形段另有夙怨暗害，和此处只隔一个之字即可平行。该处说的是另一段金形兼体，不能把形质条件一起搬来。就读词而言，怨比恕有更强的同书依据，底录仍存恕。
 
 [校验程序](verify_gongdu_baoque_pages.py)核八处、存档表与四种排列。用 `--stdin` 输入[对勘表](GONGDU-BAOQUE-PAGE-COLLATION-R1.csv)所列两层共十六行，每行以制表符分隔来源号194或824、行码、文字。已验证全部原行，另将材换财、而换两、恕换怨，均检出。T 页图落实，H 仍待原刊，L 准头与两窍分存，C 不作三十格推断，E 无。
+
+> 2027-01-01 补校　[S-001 八处原件行位与六条收尾](GONGDU-BAOQUE-ORIGINAL-R1.md)。
