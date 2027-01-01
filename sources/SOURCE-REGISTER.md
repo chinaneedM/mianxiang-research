@@ -5312,6 +5312,26 @@ NDL [同题检索](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%
 
 续 S-195｜[绘图校正相理衡真](https://www.shidianguji.com/zh/book/BWSID13650242/chapter/1mo1s4t9co20j)二、三卷交界。实看1519、1620、1745附近内嵌图，按图名检索。1724、1726分列方位和另套图名。见541。
 
+## S-758｜太素题名在两唐志与宋志
+
+[旧唐书47](<https://zh.wikisource.org/wiki/舊唐書/卷47>)904、[新唐书59](<https://zh.wikisource.org/wiki/新唐書/卷059>)3088–3090、[宋史207](<https://zh.wikisource.org/wiki/宋史_(維基文庫點校本)/卷207>)644。数字录文，保留题名及卷数差别。
+
+## S-759｜《宋以前医籍考》第二辑太素三目
+
+NLC511-023031404016588-25587，[136](<https://upload.wikimedia.org/wikipedia/commons/c/cb/NLC511-023031404016588-25587_宋以前醫籍考._第二輯.pdf#page=136>)、[137](<https://upload.wikimedia.org/wikipedia/commons/c/cb/NLC511-023031404016588-25587_宋以前醫籍考._第二輯.pdf#page=137>)六八至七〇原图。所引宋志与S-758对照，余引书未逐本核。不可当作脉诀正文。
+
+## S-760｜《太素脉法》提要与两条旧事
+
+[四库总目浙本111](<https://zh.wikisource.org/zh-hant/四庫全書總目提要/卷111>)694–697，[宋史462](<https://zh.wikisource.org/wiki/宋史_(維基文庫點校本)/卷462>)215–219，[左传昭公](<https://zh.wikisource.org/wiki/春秋左氏傳/昭公>)元年252。数字文。见542及后续。
+
+## S-761｜哈佛燕京藏安正堂《合併脉訣難經太素評林》
+
+[Harvard drs 54026460 十件入口](<https://commons.wikimedia.org/wiki/Category:鐵王氏秘傳圖註八十一難經評林捷徑統宗>)。以文件号v.1–10作册序，文件名统一挂八十一难经。各册物理2及一、五、九册物理3–4经书影核对，详见542–543。[1册3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:Harvard_drs_54026460_鐵王氏秘傳圖註八十一難經評林捷徑統宗_v.1.pdf>)见总题，[5册2](<https://commons.wikimedia.org/w/index.php?page=2&title=File:Harvard_drs_54026460_鐵王氏秘傳圖註八十一難經評林捷徑統宗_v.5.pdf>)太素序，[9册3](<https://commons.wikimedia.org/w/index.php?page=3&title=File:Harvard_drs_54026460_鐵王氏秘傳圖註八十一難經評林捷徑統宗_v.9.pdf>)难经序末。全书刊年据馆目并参序年，未据书名确定陈公笃用本。
+
+## S-762｜七卷本太素脉诀题名、责任及数字切分
+
+[CiNii BB1917593X](https://ci.nii.ac.jp/ncid/BB1917593X)127–129、165–175，[台湾数位典藏编号1665889](https://catalog.digitalarchives.tw/item/00/19/6b/61.html)44–69。[识典NA08203序](https://www.shidianguji.com/zh/book/NA08203/chapter/1kyecqk5ux9h2)及[下一页](https://www.shidianguji.com/zh/book/NA08203/chapter/1kyecrem4qcy3)。目录与数字文，未据跨站同题认定同一册。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
