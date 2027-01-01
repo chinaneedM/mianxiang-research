@@ -151,7 +151,7 @@
 
 作者将五形与本质色及季节相配：
 - 木形—青润；
-- 火形—红润；
+- 火形—红活（物190）。
 - 金形—白莹；
 - 水形—黑润；
 - 土形—黄润。
@@ -225,3 +225,5 @@
 > 2027-01-01　[513 四十五与图签并集](RESEARCH-NOTE-513-V8-LABEL-UNION-AND-FORTY-FIVE.md)。图签并集检验见新表，保持原图50签。
 
 > 2027-01-01　[514 轻重诀三组七题](RESEARCH-NOTE-514-V8-QINGZHONG-SEVEN-TOPICS-IN-THREE-SERIES.md)、[515 另一段的二十个缺位](RESEARCH-NOTE-515-V8-SECOND-PASSAGE-MOU-AND-ZEI.md)。物183另题《气色关系轻重诀》，三组各22条。
+
+> 2027-01-01　[516 五十格色词图](RESEARCH-NOTE-516-V8-V13-FIFTY-COLOR-TERM-COMPARISONS.md)、[517 红活、红躁与黑润](RESEARCH-NOTE-517-SUMMER-RED-AND-WINTER-BLACK-MODIFIERS.md)。§七原简写红润据190修作红活。
