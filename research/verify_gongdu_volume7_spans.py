@@ -12,7 +12,11 @@ def verify():
     assert all(int(r["起页"])<=int(r["止页或候选"]) for r in sections)
     assert sections[0]["起页"]=="137" and sections[-1]["止页或候选"]=="176"
     assert all(r["证据层"]=="本轮S-001-view178图像" for r in sections[:-1])
-    assert "176未返回" in sections[-1]["证据层"]
+    # Keep the missing page in the earlier viewing session separate from the public edition.
+    assert sections[-1]["证据层"].split("；")==[
+        "S-001-view178见169–175，176未返回",
+        "S-194物175–177另见图接卷见509",
+    ]
     assert all(r["记录范围"]=="隐私身体篇仅目录" for r in sections if r["编号"] in {"V7-13","V7-15","V7-16","V7-17"})
     spans=read("GONGDU-VOLUME-7-NUMBERED-CLAUSE-SPANS-R1.csv")
     counts={"K":5,"M":14,"F":16,"P":16,"T":17,"H":19,"Z":15,"N":8}
@@ -39,4 +43,4 @@ def verify():
     return len(sections),len(spans),len(n)
 if __name__=="__main__":
     a,b,c=verify()
-    print(f"PASS: {a} historical section anchors, {b} numbered spans, {c} contextual names; page 176 remains unverified.")
+    print(f"PASS: {a} historical section anchors, {b} numbered spans, {c} contextual names; page 176 absent in S-001-view178, seen in S-194.")
