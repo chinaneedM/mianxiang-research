@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="840" viewBox="0 0 1160 840" role="img" aria-labelledby="title desc">
+<title id="title">五形各半的缺项与原序</title>
+<desc id="desc">左侧显示水土的四个可插位置。右侧两种补法都能凑齐十对，只有一种符合第30条的金水相争。下方列出遮字试验的全部结果。</desc>
+<rect x="0" y="0" width="1160" height="840" fill="#f9f7f0"/>
+<rect x="48" y="42" width="6" height="68" fill="#08675f"/>
+<text x="72" y="58" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#08675f">公笃相法   /   五形各半   ·   文本校勘</text>
+<text x="70" y="108" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#152f38">能补出哪个词，能否确定它在哪里？</text>
+<rect x="48" y="135" width="1064" height="2" fill="#cbd4d0"/>
+<rect x="577" y="166" width="1" height="386" fill="#cbd4d0"/>
+<text x="48" y="184" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#152f38">卷十一    水形段缺一项</text>
+<text x="48" y="226" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#455b62">另一录文只见水木、水火、水金。</text>
+<text x="48" y="260" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#455b62">保留三项的先后，水土仍有四处可放。</text>
+<rect x="48" y="287" width="92" height="44" fill="#efdfd3"/>
+<text id="w00" x="94" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#924122">水土</text>
+<rect x="148" y="287" width="92" height="44" fill="#e5ebe7"/>
+<text id="w01" x="194" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水木</text>
+<rect x="248" y="287" width="92" height="44" fill="#e5ebe7"/>
+<text id="w02" x="294" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水火</text>
+<rect x="348" y="287" width="92" height="44" fill="#e5ebe7"/>
+<text id="w03" x="394" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水金</text>
+<text x="459" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#455b62">假设</text>
+<rect x="48" y="341" width="92" height="44" fill="#e5ebe7"/>
+<text id="w10" x="94" y="371" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水木</text>
+<rect x="148" y="341" width="92" height="44" fill="#efdfd3"/>
+<text id="w11" x="194" y="371" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#924122">水土</text>
+<rect x="248" y="341" width="92" height="44" fill="#e5ebe7"/>
+<text id="w12" x="294" y="371" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水火</text>
+<rect x="348" y="341" width="92" height="44" fill="#e5ebe7"/>
+<text id="w13" x="394" y="371" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水金</text>
+<text x="459" y="371" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#455b62">假设</text>
+<rect x="48" y="395" width="92" height="44" fill="#e5ebe7"/>
+<text id="w20" x="94" y="425" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水木</text>
+<rect x="148" y="395" width="92" height="44" fill="#e5ebe7"/>
+<text id="w21" x="194" y="425" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水火</text>
+<rect x="248" y="395" width="92" height="44" fill="#efdfd3"/>
+<text id="w22" x="294" y="425" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#924122">水土</text>
+<rect x="348" y="395" width="92" height="44" fill="#e5ebe7"/>
+<text id="w23" x="394" y="425" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水金</text>
+<text x="459" y="425" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#455b62">假设</text>
+<rect x="48" y="449" width="92" height="44" fill="#e5ebe7"/>
+<text id="w30" x="94" y="479" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水木</text>
+<rect x="148" y="449" width="92" height="44" fill="#e5ebe7"/>
+<text id="w31" x="194" y="479" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水火</text>
+<rect x="248" y="449" width="92" height="44" fill="#e5ebe7"/>
+<text id="w32" x="294" y="479" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#152f38">水金</text>
+<rect x="348" y="449" width="92" height="44" fill="#08675f"/>
+<text id="w33" x="394" y="479" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="white">水土</text>
+<text x="459" y="479" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#08675f">底本所见</text>
+<text x="48" y="539" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#08675f">用户本第268页把水土列在末位。</text>
+<text x="612" y="184" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#152f38">卷十三    两个条首只剩水字可用</text>
+<text x="612" y="226" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#455b62">第27条作本水，第30条只见水。</text>
+<text x="612" y="260" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#455b62">两种分配都能凑齐十对。</text>
+<text x="671" y="314" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#455b62">试排</text>
+<text x="790" y="314" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#455b62">第27条</text>
+<text x="901" y="314" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#455b62">第30条</text>
+<text x="1041" y="314" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#455b62">正文检验</text>
+<rect x="611" y="336" width="501" height="62" fill="#efdfd3"/>
+<text id="r00" x="671" y="376" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#152f38">甲</text>
+<text id="r01" x="790" y="376" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#152f38">金水</text>
+<text id="r02" x="901" y="376" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#152f38">木水</text>
+<text id="r03" x="1041" y="376" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#924122">不符</text>
+<rect x="611" y="410" width="501" height="62" fill="#d8eae5"/>
+<text id="r10" x="671" y="450" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#152f38">乙</text>
+<text id="r11" x="790" y="450" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#152f38">木水</text>
+<text id="r12" x="901" y="450" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#152f38">金水</text>
+<text id="r13" x="1041" y="450" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#08675f">相符</text>
+<text x="612" y="510" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#08675f">第30条下文两见“金水相争”，</text>
+<text x="612" y="541" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#08675f">可排除甲。题末的“用”仍须另校。</text>
+<rect x="48" y="583" width="1064" height="2" fill="#cbd4d0"/>
+<text x="48" y="631" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#152f38">遮字复算</text>
+<text x="187" y="631" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#455b62">十条任选两条，各遮一个形名，共180种。</text>
+<rect x="48" y="659" width="886.67" height="57" fill="#08675f"/>
+<rect x="934.67" y="659" width="177.33" height="57" fill="#924122"/>
+<text x="70" y="696" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="white">150 种可唯一配回</text>
+<text x="1023" y="696" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="white">30 种有两解</text>
+<text x="48" y="757" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#152f38">两处留下同一个形名时，交换两条仍能配齐。试验只检验配对，不还原字形和词序。</text>
+<text x="48" y="805" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#455b62">据用户本物理页268、324与另一录文总5958行本。  /  假设行仅为反例，不代表另有版本。</text>
+</svg>

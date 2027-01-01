@@ -33,3 +33,5 @@
 [核验脚本](verify_gongdu_form_combination_structure.py)复核35条连续编号、页面边界、五种纯形、二十个方向、十个无序对及三形例的有限覆盖。只验证研究者的目录抄录和组合数，不检验历史断语或正确性。下一步逐项分清生、克、制、化和用字层级，比较两卷同名配对有无解释冲突；追索第一生数、纯形分类的旧文证据。
 
 > 2027-01-01　[675 二十处各半](RESEARCH-NOTE-675-GCA-303-HALF-OR-OX.md)、[676 十条主客](RESEARCH-NOTE-676-GCA-304-NO-HOST-AND-GUEST.md)。二十处含火金各牛一处校读，补遗第31条末客主另释。
+
+> 2027-01-01 附校　[五形各半的缺项与原序](GONGDU-EQUAL-RECOVERY-R1.md)。第27、30条只有水字时可互换。另见[四个候选位置与两解图](../assets/research/gongdu-equal-recovery-r1.svg)。

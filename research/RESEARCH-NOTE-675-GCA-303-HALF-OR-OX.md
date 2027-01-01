@@ -21,3 +21,5 @@
 [位置表](GONGDU-V11-HALVES-R1.csv)的序号是各形段内部的顺序。两行连写用短横缩写行号。未见一栏标紧邻的后文所在行。[补遗表](GONGDU-V13-HALVES-R1.csv)另存条首原词，见 [676](RESEARCH-NOTE-676-GCA-304-NO-HOST-AND-GUEST.md)。[复核脚本](verify_gongdu_equal_pairs.py)以旧35条目录核条号和页码，检查两两倒序、两录差异与图中50个文字标签。只核抄录结构，不能代替版面见证。
 
 T 十九加一与另一录文十九处。H 同序异字有据，未明传承方向。L 火段第三处在物270。C 两形等分不先立主。E 无。
+
+> 2027-01-01 附校　[五形各半的缺项与原序](GONGDU-EQUAL-RECOVERY-R1.md)。第27、30条只有水字时可互换。另见[四个候选位置与两解图](../assets/research/gongdu-equal-recovery-r1.svg)。
