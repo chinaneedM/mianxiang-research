@@ -1717,3 +1717,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [723 详愣第六与神彩三词](RESEARCH-NOTE-723-GCA-351-SIXTH-HEADING-AND-THREE-SHEN-TERMS.md)、[724 四段十对及第五段合论](RESEARCH-NOTE-724-GCA-352-TEN-PAIRS-AND-FIFTH-PARAGRAPH.md)。GCA-351 第六题愣与目录解分存，神彩、神采、神色分语境。GCA-352 前四段十对，第五段合论，首尾三项语气不同。E 无。
 
 > 2027-01-01 [725 旧歌左右与两耳反推](RESEARCH-NOTE-725-GCA-353-EAR-DIRECTION-AND-WHAT-THE-OLDER-SONG-SAYS.md)、[726 五段额运及减半的范围](RESEARCH-NOTE-726-GCA-354-THREE-FOREHEAD-CLAUSES-AND-THE-SCOPE-OF-HALF.md)。GCA-353 天城与人轮岁次已有旧歌，统率管辖另核，士五保留。GCA-354 额十六年分五段，首段第二处统率，耳减等不强作减半。E 无。
+
+> 2027-01-01 附校　GCA-351、352 [第六法两份转录五处异读](GONGDU-V12-SIXTH-VARIANTS-R1.md)。爱另有变读，三项之忧另作变。GCA-286 [“上篇已详论矣”的三个候选](GONGDU-SHANGPIAN-THREE-REFERENTS-R1.md)。卷七优先，保留卷十二近指。E 无。
