@@ -5626,6 +5626,12 @@ S-824 续用 [陈书录文](<https://www.keepds.com/book/read?bo=gongduxiangfa>)
 
 S-811 续。Harvard drs 430542578 v.3 [物108](<https://commons.wikimedia.org/w/index.php?page=108&title=File:Harvard_drs_430542578_類經_v.3.pdf>)、[物109](<https://commons.wikimedia.org/w/index.php?page=109&title=File:Harvard_drs_430542578_類經_v.3.pdf>)，《类经》卷六末三十七，连读正文、双行注及卷终。[四库本录文](<https://zh.wikisource.org/zh-hant/類經_(四庫全書本)/卷06>)辅助定位。S-818、824 续。[繁体154行](<https://nangwol.com/post/2891>)、[法海69行](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)、[001录文53行](<https://www.001h.cn/dianji/公笃相法/第2段-2/>)、[诚易堂139行](<https://blog.sina.com.cn/s/blog_5bc171940101enmg.html>)、[另一文字层2041–2068行](<https://www.scribd.com/document/935621865/公笃相法>)，行号仅为本次检索定位。
 
+S-204、208 续核《灵枢·五色》。商务缩印本[物89](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=89>)、[物90](<https://upload.wikimedia.org/wikipedia/commons/2/2d/NLC416-01jh006295-78935_%E9%9D%88%E6%A8%9E%E7%B6%93.pdf#page=90>)上下栏连续书影对[卷八数字文](<https://zh.wikisource.org/zh/黃帝內經/靈樞第八卷>)篇末。607–608。
+
+## S-827｜五脏六腑气绝证候与下一节名表
+
+[《脉经》四之三](<https://zh.wikisource.org/zh/脈經/卷04>)、[《备急千金要方》二十八之十一](<https://zh.wikisource.org/zh/備急千金要方/第二十八>)数字文。《集成》432册[42下栏](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_432_(1700-1725).djvu/42>)接[43上栏](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_432_(1700-1725).djvu/43>)，已对读两幅图，分清所收《千金方》的气绝段与下一节。另查[艺术典111卷](<https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第111卷>)目录张三锡项与《死证》数字文，未用该条回改《千金方》。608。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
