@@ -194,3 +194,7 @@ PDF第105页第七式原文可辨为：“按第七图式。名为辅角插天�
 ## 十、卷五第十一式金城骨
 
 [横向与上插](RESEARCH-NOTE-320-JINCHENG-HORIZONTAL-BONE-AND-BIANCHENG-UPWARD.md)核明物 107 及卷二、七、九。第七式经边城，第十一式说印堂。卷七物 175 同段列出两种形态。[五种说法](RESEARCH-NOTE-321-JINCHENG-AND-JIANGJUN-NAMES-IN-TWO-SECTIONS.md)按书、篇、正文或夹注分别引用。原字“印骨堂”待异本。未将文字转写成面部测量线。
+
+### 2027-01-01 续校　[468 心相24组和注文异读](RESEARCH-NOTE-468-GCA-185-XIYI-CLAUSE-ALIGNMENT-AND-GLOSS-DEPENDENCE.md) · [469 全录与适用条件](RESEARCH-NOTE-469-GCA-186-XIYI-HISTORICAL-SCOPE-AND-QUOTATIONS.md)
+
+首轮92–96指红字，署名总评跨至97页顶。行为核查属研究设计，勿归作篇文本身。物94年龄在随解，物95明经句异文影响评语。物96–97论世风与劝善，未证传统判断。

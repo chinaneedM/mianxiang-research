@@ -1401,3 +1401,11 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 [466](RESEARCH-NOTE-466-GCA-184-THREE-CALENDAR-STARTS-AND-AGE-OFFSET-SEMANTICS.md)。T S-194物84–85实际图，金三、木马局疑读；S-710/711经注与解释史、S-712现代节气坐标。H 具体古历、三正月界及原本未定。L 角距45/15可复算，月段、太阳节气、闰余、年龄数、兼体分别存证。C 不以历法类比证明个体起运，不改既有表。E 无。
 
 > 2027-01-01 [467](RESEARCH-NOTE-467-VOLUME4-FIVE-FORM-BLACK-BLUE-CLAUSE-AND-DOMAIN-AUDIT.md)：S-194物85–92实图；补24组黑句蓝注及适用域，连接367–369/165，非独立前代修订案，不增GCA。注释归属、旧读和量纲待证，GCA-182–184保持开放。E 无。
+
+## 一百八十九、案例 GCA-185｜心相篇异文进入注文
+
+[468](RESEARCH-NOTE-468-GCA-185-XIYI-CLAUSE-ALIGNMENT-AND-GLOSS-DEPENDENCE.md)。T 物92–97图，24组与问词边界；H S-713/714数字读法及既有校语，原印未证。L 正注同读不能确定改字者。C 不作年龄、职衔或人格判据。E 无。
+
+## 一百九十、案例 GCA-186｜心相篇的收录目的和适用限制
+
+[469](RESEARCH-NOTE-469-GCA-186-XIYI-HISTORICAL-SCOPE-AND-QUOTATIONS.md)。T 物93–97随解、篇末与署名总评；H S-374、715–716，引文分属义引、近文、短式。L 规范目的与适用条件分层。C 无可独立验证的社会样本。E 无。

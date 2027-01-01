@@ -36,6 +36,8 @@
 
 ### 2026-12-31 恢复入口 · WP-002P
 
+2027-01-01：[468 心相24组和注文异读](../research/RESEARCH-NOTE-468-GCA-185-XIYI-CLAUSE-ALIGNMENT-AND-GLOSS-DEPENDENCE.md) · [469 全录与适用条件](../research/RESEARCH-NOTE-469-GCA-186-XIYI-HISTORICAL-SCOPE-AND-QUOTATIONS.md)。
+
 2027-01-01：[467 五形变通24组黑句蓝注与适用域](../research/RESEARCH-NOTE-467-VOLUME4-FIVE-FORM-BLACK-BLUE-CLAUSE-AND-DOMAIN-AUDIT.md)。
 
 2027-01-01：[465 财富来源13/12与卷九11](../research/RESEARCH-NOTE-465-GCA-183-WEALTH-SOURCE-CLASSIFICATION-AND-CROSS-VOLUME-SCOPE.md) · [466 三正、四时与定根语义](../research/RESEARCH-NOTE-466-GCA-184-THREE-CALENDAR-STARTS-AND-AGE-OFFSET-SEMANTICS.md)。
@@ -156,9 +158,9 @@
 
 [355 文兴堂本三题](../research/RESEARCH-NOTE-355-WENXINGTANG-1882-THREE-TITLES-AND-CATALOGUE-DISTINCTIONS.md) · [356 两图及六图复算](../research/RESEARCH-NOTE-356-WENXINGTANG-PAGE-TWO-TWO-CHARTS-AND-THE-AGE-LABELS.md) · [357 红紫与超迁](../research/RESEARCH-NOTE-357-RED-OR-PURPLE-AND-THE-MISSING-CONDITION-IN-THE-OLD-MAYI-TEXT.md) · [358 妻夺夫权及眉肩](../research/RESEARCH-NOTE-358-LEFT-JIAN-RIGHT-BROW-SHOULDER-AND-FU-SHI-THREE-DIFFERENCES.md) · [359 垂睡和下脱](../research/RESEARCH-NOTE-359-LIUZHUANG-CHUI-SHUI-AND-XIATUO-WHERE-THE-VARIANT-OCCURS.md)。
 
-467。S-194物85–92实际图，核五形取义85–87、五形变通87–91及卷五92篇界；承367–369/165，新增24组黑句蓝注定位（起页1/7/6/7/3，跨页8/21），纯一、兼体、局部、气、色、声、主客等适用域分开。未证注色作者归属、交垢/乙木旧读或统一量纲；GCA-182–184开放。卷四末段结构核毕，不增GCA、不改权重。接#586成功。
+468–469。GCA-185/186。S-194物92–97实图，卷五《希夷心相篇》24组红文、23组随解及署名总评。S-713逐组定位，18问两种分界，S-714已有明经句校语；第13组年龄在注。S-715/716区分管子义近与史记游侠短式。接#587成功。
 
-WP-002P继续：卷五希夷心相篇（S-194物92起，先核红题和注释层、篇界；检索旧有心相篇、形神及伦理考据，去重后审旧本与陈氏改释），继续柳庄诀、骨相图说时以各篇原页为准。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。
+WP-002P继续：卷五柳庄诀物97–102，先查156/157/159及45组表，补未核的批评条件、地域与篇末史事。后入骨相图说，去重既有图序与路径。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。
 
 用户要求阶段验收后自动转入下一阶段，直至手动停止。第四节第一项仅作阶段保存点；每阶段核对来源、变更文件及远端 HEAD、tree、Actions。最新状态以本节和状态 JSON 为准。
 
