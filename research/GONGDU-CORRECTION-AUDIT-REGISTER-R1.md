@@ -1635,3 +1635,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [659 五项十七处鸟乌](RESEARCH-NOTE-659-GCA-287-SEVENTEEN-ZHU-READINGS.md)、[660 贯瞳的末未和横直](RESEARCH-NOTE-660-GCA-288-GUANTONG-ENTRY-AND-PASSAGE.md)。GCA-287 十七处底字按邻词复核，联检不统改。GCA-288 四个动词用入，末穿拟未，留总句与分支分歧。E 无。
 
 > 2027-01-01 卷十一附校　[眼神五条收尾及两处异读](GONGDU-V11-EYE-ENDINGS-R1.md)、[十二条色词对照图与34组短句](GONGDU-V11-COLOR-CLAUSES-R1.md)。两份转录各34句，31对同文，天门、交关、生化关三对有异。
+
+> 2027-01-01 [661 眼中十二相的题注与起点](RESEARCH-NOTE-661-GCA-289-TWELVE-EYE-CAPTIONS-AND-GLOSSES.md)、[662 赤脉贯瞳三类语境及心镜歌补核](RESEARCH-NOTE-662-GCA-290-RED-LINES-IN-SONGS-AND-BIANXIANG.md)。GCA-289 图题贯与注文至分开，目头所配坎震并存。GCA-290 下贯有上生两文，变相论不移作恒断。GCA-170补核物110。E 无。
