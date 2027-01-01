@@ -20,3 +20,5 @@
 [536 河图洛书与经传分层](../research/RESEARCH-NOTE-536-GCA-207-RIVER-MAP-AND-TORTOISE-LAYERS.md)区分经文取象、龙马与神龟传说、方位图及陈氏得名解释。[537 风后与风鉴](../research/RESEARCH-NOTE-537-GCA-208-FENGHOU-AND-TWO-JIAN-READINGS.md)比较类书、相书用名和两种部位图。可供各术数核对词义和引用层次，不作为历史天象、史前年代或预测效验的证据。中央索引及其他仓的状态未在此改动。
 
 [661 眼中十二相的题与注](../research/RESEARCH-NOTE-661-GCA-289-TWELVE-EYE-CAPTIONS-AND-GLOSSES.md)保留同一篇目頭分别与坎、震相连的例子。核方位词时先看它在题、注或图中，是线的起处还是部位的名称。不能凭卦序替异文作决定。
+
+[670 舞台用红与印堂](../research/RESEARCH-NOTE-670-GCA-298-STAGE-RED-AND-NANYUE.md)可供「象」的共同研究对读。记录谁主动加色、先有情节还是先观察、观众看见什么、相书另作何解。已知情节后选取的标志不能直接用来证明从外观预知情节。

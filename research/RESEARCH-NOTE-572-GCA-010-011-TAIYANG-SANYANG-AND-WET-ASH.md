@@ -22,3 +22,5 @@ S-146 秦校《麻衣相法》二册[物43](<https://upload.wikimedia.org/wikipe
 T 补齐此轮四处“卢医”语境，H 未知“三”字来自哪一层，L 分称与总名见[573](RESEARCH-NOTE-573-GCA-223-SANYANG-AXES-AND-JIAOMU.md)，C 比喻与引用分栏，E 无。仅供文献研究。
 
 > 2027-01-01 续校　[626 太阳大字和三阳小注](RESEARCH-NOTE-626-GCA-254-YANG-GLOSS-AND-HUAGAI.md)。补见《活人慈航》三十册的大字太阳与三阳小注，尚不属于三阳赋句直接见证。
+
+> 2027-01-01 续核　[669 繁体平行录文](RESEARCH-NOTE-669-GCA-297-TWO-SCRIPTS-FORTY-FIVE-UNITS.md)。与劝学网同卷45段逐段比字，不据新增网页提高独立证据权重。
