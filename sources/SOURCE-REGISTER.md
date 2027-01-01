@@ -6311,3 +6311,10 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 新增[790](../research/RESEARCH-NOTE-790-WP002P-SECOND-ROUND-STAGE-REPORT.md)，汇总GCA-390–411成果、未决问题、来源限制及停止／重启条件。此为WP-002P第二轮阶段报告，不是整个面相项目终点。
 - 后续按报告未决项继续：S-001可读原件入口、卷八主语直接证据、卷十无害范围反例、卷十三术语表与跨卷校验。
+
+
+### 2027-01-01 续核｜GCA-413/414
+
+- S-194卷八物理页190–191扫描页（PDF解析行4662–4685）完整显示五形条及第六、七项；第六项“各形于时令”支持H1形质—时令读法较强，但前五条后两句仍省略主语，H2保留为可能。见[791](../research/RESEARCH-NOTE-791-GCA-413-VOLUME8-SUBJECT-CONTEXT-REASSESSMENT.md)。
+- S-194卷十总则物理页240–241扫描页与命符页245对读；D8/D9/C22共16个季节组合已按B部位、C气色、T时令记录有向关系。独立复核脚本通过；D9黑惨春夏与秋冬两组显示C生T、C克T与T生C、同的结果不同。见[792](../research/RESEARCH-NOTE-792-GCA-414-VOLUME10-NO-HARM-DIRECTIONAL-READING.md)。
+- 新增GONGDU-V10-THREE-NODE-DIRECTED-RELATIONS-R1.csv与verify_gongdu_v10_directed_relations.py；C22跨页锚5633–5640保持不变。表中C22春夏秋拆分仅为关系结构分析，原文仍是合说“虽病不危”。
