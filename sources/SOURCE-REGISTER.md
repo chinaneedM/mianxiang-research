@@ -6378,3 +6378,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv已升级为14字段：新增参照对象I、施事者Agent、受事者Patient、方向状态。卷八前五形条原文输出修正为最忌令／次忌令，推算关系不冒充原句；卷十无害范围未定、卷十二同气无单向施受、卷十三I=F/T保留。
 - 39行结构及分组复核通过；详见[799](../research/RESEARCH-NOTE-799-GCA-423-CROSS-VOLUME-SEMANTIC-MATRIX-SCHEMA-UPDATE.md)。
+
+
+### 2027-01-01 续核｜GCA-423卷十方向字段规范化
+
+- D8六条、D9八条、C22四条共18项，新增C—B与C—T两边的Agent、Patient、方向状态字段；36条边与原始表一致。同气不虚填施受者。
+- 修正旧验证器相克方向delta和D9黑惨字段名；新增卷十规范表与独立校验脚本。详见[800](../research/RESEARCH-NOTE-800-GCA-423-VOLUME10-AGENT-PATIENT-DIRECTION-SCHEMA.md)。
