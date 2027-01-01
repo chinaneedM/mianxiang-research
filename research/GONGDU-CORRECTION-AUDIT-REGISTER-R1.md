@@ -1669,3 +1669,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 附校　[临危四例及三组对照](GONGDU-V12-CRISIS-EVIDENCE-R1.md)与[分人分时图](../assets/research/gongdu-v12-crisis-evidence-r1.svg)。验《泛海》28字。《蓬窗日录》惊慌在漂流时，墓志如常所指为王华。
 
 > 2027-01-01 [687 两处九州岛](RESEARCH-NOTE-687-GCA-315-JIUZHOU-TWO-SETTINGS.md)、[688 六曜图的七签与六名](RESEARCH-NOTE-688-GCA-316-SIX-LUMINARIES-SEVEN-LABELS.md)。GCA-315 两处九州岛分读，暂以九州为先。GCA-316 图有七签，命门重见，六种写法不等于六个无争议部位。E 无。
+
+> 2027-01-01 [689 两种内外](RESEARCH-NOTE-689-GCA-317-INNER-OUTER-TWO-REFERENTS.md)、[690 清与秀的例目](RESEARCH-NOTE-690-GCA-318-QING-XIU-REPEATED-HEADS.md)。GCA-317 内清所据有别，尤贱异文。GCA-318 外清与秀同名三项，声汗异文。E 无。

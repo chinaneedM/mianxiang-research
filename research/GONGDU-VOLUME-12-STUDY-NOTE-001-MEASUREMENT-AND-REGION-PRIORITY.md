@@ -294,3 +294,5 @@
 > 2027-01-01 附校　[临危四例及三组对照](GONGDU-V12-CRISIS-EVIDENCE-R1.md)与[分人分时图](../assets/research/gongdu-v12-crisis-evidence-r1.svg)。验《泛海》28字。《蓬窗日录》惊慌在漂流时，墓志如常所指为王华。
 
 > 2027-01-01　[687 两处九州岛](RESEARCH-NOTE-687-GCA-315-JIUZHOU-TWO-SETTINGS.md)、[688 六曜图的七签与六名](RESEARCH-NOTE-688-GCA-316-SIX-LUMINARIES-SEVEN-LABELS.md)。前语九州、六曜分别对勘。见[六曜图签比较](../assets/research/gongdu-six-luminaries-r1.svg)。
+
+> 2027-01-01　[689 两种内外](RESEARCH-NOTE-689-GCA-317-INNER-OUTER-TWO-REFERENTS.md)、[690 清与秀的例目](RESEARCH-NOTE-690-GCA-318-QING-XIU-REPEATED-HEADS.md)。身面色的内外与四柱分义，另列[清秀对象](GONGDU-QING-XIU-HEADS-R1.csv)。

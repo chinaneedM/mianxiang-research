@@ -35,3 +35,5 @@ T 两页七个收语与六个反例。H 预算表第一待明文。L 眼目只�
 > 2027-01-01　[685 檀溪及孙盛异议](RESEARCH-NOTE-685-GCA-313-TANXI-AND-SUN-SHENG.md)、[686 遇虎与四例合查](RESEARCH-NOTE-686-GCA-314-TIGER-TEMPLE-AND-AWARENESS.md)。察觉、临场行动、神色对比和结果分开。
 
 > 2027-01-01 附校　[临危四例及三组对照](GONGDU-V12-CRISIS-EVIDENCE-R1.md)与[分人分时图](../assets/research/gongdu-v12-crisis-evidence-r1.svg)。验《泛海》28字。《蓬窗日录》惊慌在漂流时，墓志如常所指为王华。
+
+> 2027-01-01　[689 两种内外](RESEARCH-NOTE-689-GCA-317-INNER-OUTER-TWO-REFERENTS.md)、[690 清与秀](RESEARCH-NOTE-690-GCA-318-QING-XIU-REPEATED-HEADS.md)。清品得分句和全局四句分录。外清与秀的例目仅眉鼻口三项同名。
