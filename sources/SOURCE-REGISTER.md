@@ -6269,3 +6269,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 卷六解析行2784–2789明确列五音正／不正，卷十二前五／后五十类可按五音逐项对应；卷六解析行2769–2774另列丹田、亶中、咽喉三种发声路径。卷十二行6570–6673又列十类声音。三者是不同分类轴，未发现发声路径与十类声音的一一映射明文。
 - 见[782](../research/RESEARCH-NOTE-782-GCA-404-VOLUME6-VOLUME12-POSITIVE-NEGATIVE-VOICE-CROSSWALK.md)、[783](../research/RESEARCH-NOTE-783-GCA-405-THREE-VOICE-ORIGINS-FIVE-TONES-TEN-CATEGORIES.md)。
+
+
+### 2027-01-01 续核｜GCA-406卷十二／卷十三输出语义
+
+- 卷十二“得分数／减少分数”与卷十三“死、废、囚、旺／吐、相”逐关系对照；输出词、对象和条件不可互换。详见[784](../research/RESEARCH-NOTE-784-GCA-406-VOLUME12-VOLUME13-OUTPUT-SEMANTICS.md)与对应CSV。
+- 下一专题：核卷十三分例“旺”与338总结“吐气”的关系位置和语义层级。
