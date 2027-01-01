@@ -1587,3 +1587,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [605 辣、减与五伤](RESEARCH-NOTE-605-GCA-235-HEART-AND-KIDNEY-TASTE-READINGS.md)、[606 十喻与蟹腹异解](RESEARCH-NOTE-606-GCA-235-TEN-COLOR-SIMILES-AND-CRAB.md)。GCA-235。心辣肾减存字，咸列异读。十喻分表，正色分时令与同色内部两层。E 无。
 
 > 2027-01-01 [607 两串同序与内根据](RESEARCH-NOTE-607-GCA-236-LINGSHU-ORDER-AND-COLOR-ORIGIN.md)、[608 旧书言腑绝的范围](RESEARCH-NOTE-608-GCA-236-SIX-FU-AND-QIJUE-SCOPE.md)。GCA-236。只认240两串同序，未定直接引书。旧书未言六腑的宽读有反例。面部分区、脉候条及六腑名表不能拼为同一套规则。E 无。
+
+> 2027-01-01 [609 六腑与时令逐条复核](RESEARCH-NOTE-609-GCA-237-SIX-FU-AND-SEASONS-IN-27-ENTRIES.md)、[610 宝仓三色与命符二时](RESEARCH-NOTE-610-GCA-238-BAOCANG-MINGFU-TWO-AND-THREE.md)。GCA-237 绝字五处有否定、邻句与异指，仅D9合说大小肠已绝且明列时令气色。GCA-238 青黑二色、春夏秋三时有完整异读，春木是合校。E 无。

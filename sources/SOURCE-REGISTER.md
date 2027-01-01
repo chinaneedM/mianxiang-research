@@ -5632,6 +5632,8 @@ S-204、208 续核《灵枢·五色》。商务缩印本[物89](<https://upload.
 
 [《脉经》四之三](<https://zh.wikisource.org/zh/脈經/卷04>)、[《备急千金要方》二十八之十一](<https://zh.wikisource.org/zh/備急千金要方/第二十八>)数字文。《集成》432册[42下栏](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_432_(1700-1725).djvu/42>)接[43上栏](<https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_432_(1700-1725).djvu/43>)，已对读两幅图，分清所收《千金方》的气绝段与下一节。另查[艺术典111卷](<https://zh.wikisource.org/zh/欽定古今圖書集成/博物彙編/藝術典/第111卷>)目录张三锡项与《死证》数字文，未用该条回改《千金方》。608。
 
+S-818、824 续核。[繁体171–172行](<https://nangwol.com/post/2891>)、[法海82–83行](<https://www.qiwentop.com/yizang/shu-shu/gong-du-xiang-fa/21/>)、[001录文69–70行](<https://www.001h.cn/dianji/公笃相法/第2段-2/>)、[诚易堂152–153行](<https://blog.sina.com.cn/s/blog_5bc171940101enmg.html>)与[另一文字层2174–2190、2216行](<https://www.scribd.com/document/935621865/公笃相法>)。奉木、豆火、三色、二时成组对校，区分春水异文与春木合校。609–610。
+
 ## 本轮使用的扫描文件指纹（2026-12-28）
 
 SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目、扫描和文本转录分别注明，复刻、重扫、转码都可能改变文件指纹。
