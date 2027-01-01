@@ -1053,3 +1053,11 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 修正卷八前五形条：关系推算方向与原文输出分开，输出改回“最忌令／次忌令”，不再误用卷十三“囚／死”；因原文省略主语，Agent/Patient继续标未明写。
 - 卷十“相同相生”范围仍未穷举；卷十二同气关系不虚填单向施受；卷十三第一步I=F、第二步I=T。远端复核39条分组与关键边界通过。
 - 下一动作：将卷九非单一五行的多变量组合关系纳入同一矩阵，标记为复合条件而非有向五行边；并检查卷十18项B-C-T表与矩阵字段一致。
+
+
+### GCA-423补充｜卷十18条B—C—T施受字段规范化
+
+- 新增 [800](../research/RESEARCH-NOTE-800-GCA-423-VOLUME10-AGENT-PATIENT-DIRECTION-SCHEMA.md)、[GONGDU-V10-THREE-NODE-RELATION-SCHEMA-R1.csv](../research/GONGDU-V10-THREE-NODE-RELATION-SCHEMA-R1.csv) 与 [verify_gongdu_v10_relation_schema.py](../research/verify_gongdu_v10_relation_schema.py)。D8六条、D9八条、C22四条分别保存C—B、C—T两条边的Agent、Patient、方向状态；同气关系不虚填施受者，I不适用不虚构。
+- 复核旧 verify_gongdu_v10_directed_relations.py，修正五行循环中相克delta=2／3施受方向颠倒及D9黑惨筛选字段错误（气色C）。18条原始表与规范化表顺序、解析行完全对齐，36条施受字段一致；D9黑惨四季方向为C生T、C克T、T生C、同。
+- 限制：方向字段不是充分结果公式；Q色态、部位语境和原文合并分支仍须独立保留。D8黑色春令结论仍待复核。
+- 下一动作：按GCA-422规范回查卷八、卷十二、卷十三旧矩阵，重点修正原文输出词与五行推算关系混栏；卷八主语未定、卷十二得减条件、卷十三两步I=F/T分别保留。
