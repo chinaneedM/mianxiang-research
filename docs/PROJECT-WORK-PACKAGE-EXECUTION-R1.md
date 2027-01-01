@@ -1185,3 +1185,9 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [GONGDU-VOICE-PREDECESSOR-TEXTUAL-CLUSTERS-R1.csv](../research/GONGDU-VOICE-PREDECESSOR-TEXTUAL-CLUSTERS-R1.csv)，将S-160、S-319、S-158、S-406-TX四种文本／版本见证分开记录。S-160数字转录只列木火金水四音；S-319太清四库本列五音，现代录文注“底本脱土音”仅作校勘线索，未在S-160原页影像复核，不定为原刻脱文。
 
 - 新增独立校验脚本 [verify_gongdu_voice_predecessor_crosswalk.py](../research/verify_gongdu_voice_predecessor_crosswalk.py)。远端数据结构复核：五音逐音表6行（5个音类＋1条声形关系总则）、文本簇4行、候选见证台账14行；列数11／12／12正确，S-406影像与S-406-TX文字层分离，S-319与S-158分别保留。
+
+
+### GCA-436｜新增国家图书馆明末《神相全编》目录候选
+
+- 新增 [817](../research/RESEARCH-NOTE-817-GCA-436-NCL-MING-EDITION-CANDIDATE.md) 与候选见证S-527。国家图书馆联合目录519510／书号06582著录明末叶坊刊本《神相全编》，1567–1644、六册、原件。目标卷二《论五音》原页尚未取得，目录附图不是目标页。
+- S-527与S-160哈佛明刊是否同版系统未定；册数不同不足以判为独立版刻。待取得卷端、版框、行款与卷二目标页后再比较，不提前计入独立版本数。
