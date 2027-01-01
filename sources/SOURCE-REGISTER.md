@@ -6384,3 +6384,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - D8六条、D9八条、C22四条共18项，新增C—B与C—T两边的Agent、Patient、方向状态字段；36条边与原始表一致。同气不虚填施受者。
 - 修正旧验证器相克方向delta和D9黑惨字段名；新增卷十规范表与独立校验脚本。详见[800](../research/RESEARCH-NOTE-800-GCA-423-VOLUME10-AGENT-PATIENT-DIRECTION-SCHEMA.md)。
+
+
+### 2027-01-01 续核｜GCA-424卷九四变量组合
+
+- 卷九形质F、精神S、气色C、声音V的有余／不足／合度是多变量组合，不是单一五行有向边。跨卷矩阵新增一条摘要，I无固定“我”，Agent／Patient不适用。
+- 跨卷矩阵更新为40行：卷八20、卷九1、卷十4、卷十二5、卷十三10；校验器同步更新。见[801](../research/RESEARCH-NOTE-801-GCA-424-VOLUME9-MULTIVARIABLE-RELATIONS-IN-CROSS-VOLUME-MATRIX.md)。
