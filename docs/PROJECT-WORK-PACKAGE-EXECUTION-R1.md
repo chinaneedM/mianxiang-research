@@ -872,3 +872,5 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [779](../research/RESEARCH-NOTE-779-GCA-401-VOLUME13-EXCEPTION-LINE-ANCHORS.md)、[GONGDU-V13-EXCEPTION-ANCHORS-R1.csv](../research/GONGDU-V13-EXCEPTION-ANCHORS-R1.csv) 与 [verify_gongdu_v13_exception_anchors.py](../research/verify_gongdu_v13_exception_anchors.py)。对3组配对反序、4处白莹第二步异例、4处分释句法不整齐／版本异文共12条登记解析行范围。
 - 远端结构复核：12条异常均落在25条连续行锚范围内；白莹例外准确为第三条春夏、 第七条春夏。异常锚只定位S-194解析文本，不替代S-001影像核字。
 - 下一动作：回查S-001可检索文字层中四处白莹与第十四条夏令异文；若仍不能取得扫描页，保留S-194行锚与S-001文字层分离。随后继续卷十二50段原文锚与卷十D8/D9/C22逐条短句补强。
+
+- GCA-401补充：本轮Files按页检索S-001时，当前检索投影仅返回178页／412行，326–337页未执行行检索，四处白莹与“相差／相羞”精确词未命中。项目来源台账记录的原始S-001为338页／102386595字节；当前178页视图只作旧／不完整检索投影，不能据此判断原件页数、版本或原文不存在。见[779](../research/RESEARCH-NOTE-779-GCA-401-VOLUME13-EXCEPTION-LINE-ANCHORS.md)。
