@@ -17,9 +17,9 @@ def relation(source: str, target: str) -> str:
     if delta == 1:
         return f"{source}生{target}"
     if delta == 2:
-        return f"{target}克{source}"
-    if delta == 3:
         return f"{source}克{target}"
+    if delta == 3:
+        return f"{target}克{source}"
     if delta == 4:
         return f"{target}生{source}"
     raise AssertionError(delta)
