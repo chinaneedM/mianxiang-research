@@ -36,3 +36,5 @@ python3 research/verify_gongdu_v9_lines.py 194.txt 527.txt 186.txt
 ```
 
 [脚本](verify_gongdu_v9_lines.py)无参查结构，带三份输入查全部锚字、异位及全文摘要。本次两种均跑过，4154、4154、4148位，前两份五个替换，第三份六个缺位。另在副本分别补浅、换壽、改徵、井印改井字、分犀改分尸，五次均被拒绝。页界、词义及字形仍需人工检查。
+
+> 2027-01-01　[701 覆舟口与纹及睡时开合](RESEARCH-NOTE-701-GCA-329-CHUIHUO-FUZHOU-AND-SLEEP.md)、[702 分犀与分尸及井灶例外](RESEARCH-NOTE-702-GCA-330-FENXI-FENSHI-AND-JINGZAO.md)。实看物204、207、210，补[四品与前卷对读](GONGDU-V12-MOUTH-LINE-CONTROLS-R1.csv)。估、犀均保留。
