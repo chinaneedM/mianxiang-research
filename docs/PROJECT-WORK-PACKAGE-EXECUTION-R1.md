@@ -1018,3 +1018,11 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [793](../research/RESEARCH-NOTE-793-GCA-414-VOLUME10-DIRECTED-RELATIONS-INSUFFICIENT-OUTCOME.md)。对照D8、D9、C22发现，同一C—B／C—T有向关系组合仍可能出现不同结果：例如C克B、色受时令生，D8冬青主死，而D9夏黄与C22夏黄分别作无危险／虽病不危；D9黑水春令C生T危险，秋令T生C可救。
 - 结论：有向关系是必要字段但非充分模型；颜色形态修饰、部位语境、条目类型和原文结果词必须独立保存。D8黑色春令结局词列为待复核，不用于规则归纳。
 - 下一动作：继续逐条复核D8黑色春令及颜色修饰原句；若无统一公式明文，冻结逐条条件规则，不拟合单一三节点公式。
+
+
+### GCA-419｜固定第二步“我”为时令T的三书五关系术语对照
+
+- 新增 [796](../research/RESEARCH-NOTE-796-GCA-419-THREE-SYSTEM-SECOND-STEP-TERM-ALIGNMENT.md)、[GONGDU-HUAINANZI-WUXINGDAYI-SECOND-STEP-TERM-CROSSWALK-R1.csv](../research/GONGDU-HUAINANZI-WUXINGDAYI-SECOND-STEP-TERM-CROSSWALK-R1.csv) 与 [verify_gongdu_historical_second_step_terms.py](../research/verify_gongdu_historical_second_step_terms.py)。只对齐卷十三第二步T—C，以时令T为“我”，避免与第一步F—T混用。
+- 25格校验通过：五种有向关系各5格，方向按木火土金水循环复算；淮南子“壮生死囚老”、五行大义“王相死囚休”、公笃第二步分例“相旺废囚死”及卷末类名“相气吐气废气囚气死气”逐项对齐。
+- 结论：同一关系位置下，《淮南子》与《五行大义》词形对应；《公笃》第二步只有“克我／囚”保持同字，其余四类出现术语差异。只能确认关系位置对应，不能据此断定直接传承或完全同义。
+- 下一动作：为第一步F—T另建对应表，明确“我”改为形质F；再与第二步T—C并列，审查卷末五关系类名究竟是双步骤通用术语还是以某一步为主。
