@@ -56,8 +56,8 @@
   },
   "current_focus": {
     "active_work_package": "WP-002P《公笃相法》修订前代规则的逐条证据审计",
-    "summary": "472。GCA-149–155续证，S-194物50–53、114、133整页重核。补51、52共14组，三页21组84句588位连核；仓库参照、额颧和豹指排面、34式反/返与曲数已分。S-146物76未重获。接#590成功。",
-    "next_work_package": "WP-002P继续：卷六目形图说物115起，先核211、目形旧表、全书测量分母及术语旧案，审作者修订的对象、数目和位置，不以眼部推断个人。后续目相条解、四露与声音说。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
+    "summary": "473–474。S-194物56、115–117、286–287实图。卷六四成与卷十二24/70、35/100不同，穷举整项并入8/10解，限十二条同名均无解；八瞳、六项逐名释序比对。卷六初札及台账同步。接#591成功。",
+    "next_work_package": "WP-002P继续：卷六目相条解、目光有四露（117–120，接211/212，先核转题及四露与四方见白是否同类、时态和条件），继声音说与相神条解。卷六四成后表与原刊次序待证。GCA-185/186待早印正文注同页、管子中介文本。卷四467疑读交垢/乙木、注释历史归属及统一量纲待早本；GCA-183近世具体批评对象、GCA-184早本木句/三正月界/计月及端点仍待证。GCA-182源流保留S-701原印/序/刊记、S-703日译与S-707英版目标叶、S-708初版目标原图、S-704 1903原刊及鬼谷氏向欧传承未证；仅遇新入口再补。共同基础索引互引，不重复旧案；不作外貌人格或个人评分。",
     "reading_guide": "research/GONGDU-READING-GUIDE-248-314-R1.md"
   },
   "p0": [
@@ -82,7 +82,7 @@
     "古籍原图、忠实摹绘与现代标准底板必须明确区分",
     "称骨算命以出生年月日时为输入，属于命术而非相术；不得纳入面相部位、观察或教学模型。面相仓库仅保留称骨发现来源与跨项目移交档案。"
   ],
-  "last_completed_work_unit": "472。GCA-149–155续证，S-194物50–53、114、133整页重核。补51、52共14组，三页21组84句588位连核；仓库参照、额颧和豹指排面、34式反/返与曲数已分。S-146物76未重获。接#590成功。",
+  "last_completed_work_unit": "473–474。S-194物56、115–117、286–287实图。卷六四成与卷十二24/70、35/100不同，穷举整项并入8/10解，限十二条同名均无解；八瞳、六项逐名释序比对。卷六初札及台账同步。接#591成功。",
   "unresolved": [
     "当前上传 PDF 的出版版本、影印底本和版次尚未确认",
     "卷一部分 OCR 字词需按高清原页逐项校对",
@@ -983,7 +983,9 @@
     "research/RESEARCH-NOTE-469-GCA-186-XIYI-HISTORICAL-SCOPE-AND-QUOTATIONS.md",
     "research/RESEARCH-NOTE-470-GCA-187-LIUZHUANG-QUESTION-SCOPE-AND-REGIONAL-CLAIMS.md",
     "research/RESEARCH-NOTE-471-BONE-FORM-ANCHORS-BRANCHES-AND-LIMITS.md",
-    "research/RESEARCH-NOTE-472-YINCHIGE-PAGE-51-52-IMAGE-CHECK-AND-BONE-34.md"
+    "research/RESEARCH-NOTE-472-YINCHIGE-PAGE-51-52-IMAGE-CHECK-AND-BONE-34.md",
+    "research/RESEARCH-NOTE-473-GCA-020-EYE-WEIGHTS-HEAD-AND-FACE-DENOMINATORS.md",
+    "research/RESEARCH-NOTE-474-EYE-CLAUSE-REFERENTS-AND-TWO-ORDERS.md"
   ],
   "research_status": {
     "WP-001": "completed",
@@ -1011,7 +1013,7 @@
     "WP-003.3A": "completed_internal_research_workbench_prototypes_not_formal_teaching",
     "WP-003.3B": "completed_internal_visual_reference_prototypes_not_formal_teaching",
     "WP-003.3C": "deferred_until_WP-002P_audit_complete",
-    "WP-002P": "472 银匙歌旧案补图、34式跨卷互校，继卷六。",
+    "WP-002P": "473–474 卷六目形图说、两目分值和释序审计。继目相条解及四露。",
     "WP-004": "planned_observer_reliability_methodology",
     "WP-005": "deferred_future_application_and_cross_disciplinary_studies_after_traditional_physiognomy_foundation",
     "WP-004A": "protocol_created_pending_sample_frame_and_source_review",
