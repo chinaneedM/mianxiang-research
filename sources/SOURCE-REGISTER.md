@@ -6414,3 +6414,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 18个B-C-T实例按双克2、单克部位10、单克时令1、候选相同相生2、未归入相同相生3分类；D9春黑C生T与秋黑T生C方向不同，结论也不同。双克D9冬黄与C22冬黄同类，实例结论仍有“可至死／必死亡”差异。
 - 新增GONGDU-V10-GENERAL-RULE-CASE-CROSSWALK-R1.csv与verify_gongdu_v10_general_rule_case_crosswalk.py；见[802](../research/RESEARCH-NOTE-802-GCA-426-VOLUME10-GENERAL-RULE-CASE-CROSSWALK.md)。
+
+
+### 2027-01-01 续核｜GCA-427跨卷输出层审计
+
+- 44行跨卷矩阵原文输出层复核通过：卷八最忌／次忌、不忌／忌；卷九合度；卷十最凶／次凶／又次凶／皆无害；卷十二得／减；卷十三死／废／囚／旺／吐／相分别保存。推算边不冒充原文输出。
+- 新增verify_gongdu_cross_volume_output_layers.py；详见[804](../research/RESEARCH-NOTE-804-GCA-427-CROSS-VOLUME-OUTPUT-LAYER-AUDIT.md)。
