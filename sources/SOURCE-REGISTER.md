@@ -6396,3 +6396,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 卷九《变通秘法》五组两项合度已拆为五行V9-COMPOSITE并入跨卷矩阵：形色、声神、神色、神形、声形。未列色声第六组，不从其他页“有余／合分”补造合度。Agent/Patient不适用，方向状态为非五行有向边。
 - 跨卷矩阵现44行：卷八20、卷九5、卷十4、卷十二5、卷十三10；见[800](../research/RESEARCH-NOTE-800-GCA-424-VOLUME9-COMPOSITE-RELATIONS-IN-CROSS-VOLUME-MATRIX.md)。
+
+
+### 2027-01-01 续核｜GCA-425卷十总则与具体案例
+
+- 18个具体B—C—T分支按总则三类及剩余未决类分为G1双克2、G2色克部位且不克时令10、G3色克时令且不克部位1、G4剩余5。D8冬青、D9春黑、D9夏黑显示相同有向关系分类不能单独决定具体结论，Q色态与条目语境不可省略。
+- 新增GONGDU-V10-GENERAL-RULE-TO-CASE-AUDIT-R1.csv；详见[802](../research/RESEARCH-NOTE-802-GCA-425-VOLUME10-GENERAL-TO-CASE-AUDIT.md)。
