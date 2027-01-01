@@ -219,3 +219,5 @@
 2026-12-29 续校　[最忌与次忌的主语](RESEARCH-NOTE-172-SEASONAL-ORDER-AND-THE-SUBJECT-OF-KE-IN-THREE-VOLUMES.md)。五形中土形青腻一例连修饰字都相同。卷八最忌春、次忌夏，卷十三分释为春囚相、夏死死。卷十还另比较部位，三章不可拼成一张轻重表。
 
 2026-12-29 续校　[远近所看对象及两个「有色」之间的八字](RESEARCH-NOTE-182-THE-OBJECT-OF-DISTANT-VIEWING-AND-EIGHT-CHARS-IN-TIEGUANDAO.md)。秦本说气，陈氏第三章问此色，两种观察不合并。
+
+> 2027-01-01　[511 四网页逐字校勘](RESEARCH-NOTE-511-V8-FOUR-WEB-WITNESSES-AND-MOU-GAPS.md)、[512 两眉、上勾陈与绛色](RESEARCH-NOTE-512-V8-BROW-PARALLELISM-AND-COLOR-VARIANT.md)。两眉与上勾陈可比主题，绦另列异文。
