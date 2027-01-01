@@ -45,15 +45,15 @@ def verify() -> None:
     l4 = next(r for r in v10 if r["entry"] == "L4")
     assert l4["season_word"] == "秋水（譬喻）" and l4["season_rule"] == "0"
 
-    v10_pairs = check("GONGDU-V10-SEASON-PAIR-R1.csv", 16)
-    assert Counter(r["条号"] for r in v10_pairs) == {"D8": 4, "D9": 8, "C22": 4}
+    v10_pairs = check("GONGDU-V10-SEASON-PAIR-R1.csv", 18)
+    assert Counter(r["条号"] for r in v10_pairs) == {"D8": 6, "D9": 8, "C22": 4}
     assert {r["物理页"] for r in v10_pairs if r["条号"] == "C22"} == {"236–237"}
 
     cross = check("GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv", 39)
     assert {r["卷次"] for r in cross} == {"卷八", "卷十", "卷十二", "卷十三"}
 
     print("PASS: V8=5; V10=27 (D8/D9 seasonal only; L4 simile);")
-    print("      V10 season pairs=16 (D8=4, D9=8, C22=4);")
+    print("      V10 season pairs=18 (D8=6, D9=8, C22=4);")
     print("      V12=50; V13=125; cross-volume semantic matrix=39.")
 
 
