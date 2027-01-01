@@ -34,3 +34,5 @@
 [五条录文表](GONGDU-TIANDAO-PRIORITIES-R1.csv)保留骨质及眉目限制。运行 `python -B research/verify_tiandao_priorities.py` 复算。只检验文内分类与分数，没有给人物计分，也不能由五条相符比例估计预测准确率。
 
 > 2027-01-01　[713 两推与内外两组增减](RESEARCH-NOTE-713-GCA-341-TWO-READINGS-AND-INNER-OUTER-PAIRINGS.md)、[714 三组同和对读图](RESEARCH-NOTE-714-GCA-342-THREE-EQUAL-SUMS-AND-UNEQUAL-PARTS.md)。第三条只加三项两推均不到七十。第四条内外增减可对卷九十四与十七。相邻六条各取共同和，图核九十、七十、五十所保留的条件。
+
+> 2027-01-01　[749 次乱捷径与异录年数](RESEARCH-NOTE-749-GCA-377-JIEJING-AND-FIVE-PERIOD-READINGS.md)、[750 三项与三度的先后](RESEARCH-NOTE-750-GCA-378-THREE-SHIFTS-AND-FIVE-FORMS.md)。次乱快捷方式另见捷径，疑词汇转换。天道五时与生机三段按前后方向均无整组全同，五项格局未定。

@@ -34,3 +34,5 @@
 [核验程序](verify_gongdu_v13_closings.py)可另传 S-194 行7119–7178、S-559 行81–99、S-194 行7225–7232三个去行号文本。逐项核序、起讫、条件和字数，再核[九句与十五问](RESEARCH-NOTE-748-GCA-376-NINE-CLAUSES-AND-FIFTEEN-QUESTIONS.md)。两份同改确贯、事实、达外，另改补遗的间富或鱼尾，五次均拒。
 
 T 十一条次、三类句式、六个反字。H 适余待异刊。L 未见取反选择条件和冲突权重。C 待同段早印与先定条件的例案。E 无。
+
+> 2027-01-01　[749 次乱捷径与异录年数](RESEARCH-NOTE-749-GCA-377-JIEJING-AND-FIVE-PERIOD-READINGS.md)、[750 三项与三度的先后](RESEARCH-NOTE-750-GCA-378-THREE-SHIFTS-AND-FIVE-FORMS.md)。次乱快捷方式另见捷径，疑词汇转换。天道五时与生机三段按前后方向均无整组全同，五项格局未定。

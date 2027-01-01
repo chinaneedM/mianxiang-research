@@ -27,3 +27,5 @@
 > 2027-01-01 附校　[“上篇已详论矣”的三个候选](GONGDU-SHANGPIAN-THREE-REFERENTS-R1.md)。卷七有三名、男女分述和分例，卷十二第六法近处重述。此处先查卷七。
 
 > 2027-01-01　[733 二十三条的两处收句](RESEARCH-NOTE-733-GCA-361-TWO-CLOSINGS-IN-23-CLAUSES.md)、[734 反加重厄与干乾三异](RESEARCH-NOTE-734-GCA-362-REVERSE-WORDING-AND-THREE-VARIANTS.md)。两端之后22正受、1五受，23条末均应受。男五至十一反加后见重厄，女四起改反用。2695字位三异。
+
+> 2027-01-01　[749 次乱捷径与异录年数](RESEARCH-NOTE-749-GCA-377-JIEJING-AND-FIVE-PERIOD-READINGS.md)、[750 三项与三度的先后](RESEARCH-NOTE-750-GCA-378-THREE-SHIFTS-AND-FIVE-FORMS.md)。次乱快捷方式另见捷径，疑词汇转换。天道五时与生机三段按前后方向均无整组全同，五项格局未定。

@@ -48,3 +48,5 @@
 > 2027-01-01　[737 眉段衰世与提前异读](RESEARCH-NOTE-737-GCA-365-BROW-TRANSITION-AND-RECOURSE.md)、[738 八段四十八条条件对照图](RESEARCH-NOTE-738-GCA-366-EIGHT-SECTIONS-AND-48-PHRASES.md)。S-187另作如在、衰世、提前。八段十六行中五行三组同词。两目与归来好评语同序，承浆与归来同词异评。
 
 > 2027-01-01　[741 七段用神的二十八项与三十句](RESEARCH-NOTE-741-GCA-369-SEVEN-ERAS-AND-THIRTY-CLAUSES.md)、[742 乌珠清蚓与蚓盘](RESEARCH-NOTE-742-GCA-370-QING-YIN-AND-EYE-RINGS.md)。总叙七组各四项，分条两周和六朝隋唐各五问。物174两见乌珠玄黄有蚓，物300鸟疑乌，清蚓保留。
+
+> 2027-01-01　[749 次乱捷径与异录年数](RESEARCH-NOTE-749-GCA-377-JIEJING-AND-FIVE-PERIOD-READINGS.md)、[750 三项与三度的先后](RESEARCH-NOTE-750-GCA-378-THREE-SHIFTS-AND-FIVE-FORMS.md)。次乱快捷方式另见捷径，疑词汇转换。天道五时与生机三段按前后方向均无整组全同，五项格局未定。

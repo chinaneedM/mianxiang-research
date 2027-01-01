@@ -1747,3 +1747,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 附校　GCA-374 续核 [题首、句末与例词](GONGDU-V8-V13-EXAMPLE-ROWS-R1.md)。T 五份卷八录文的十条首尾，八同二异。L 释色语只收紧接色名者。C 题首亦、陈待版面。E 无。
 
 > 2027-01-01 [747 十一则的条件与结语](RESEARCH-NOTE-747-GCA-375-ELEVEN-CLOSINGS-AND-SIX-REVERSALS.md)、[748 九条部位与十五问](RESEARCH-NOTE-748-GCA-376-NINE-CLAUSES-AND-FIFTEEN-QUESTIONS.md)。GCA-375 十一则三种句序，确贯拟确实，适余另作过余。GCA-376 九乘十五逐词复核，原词全同一对。物61接驿马行动与外财，物117纹与骨边分辨。E 无。
+
+> 2027-01-01 [749 次乱捷径与异录年数](RESEARCH-NOTE-749-GCA-377-JIEJING-AND-FIVE-PERIOD-READINGS.md)、[750 三项与三度的先后](RESEARCH-NOTE-750-GCA-378-THREE-SHIFTS-AND-FIVE-FORMS.md)。GCA-377 早退另作早迟、进韵另作逸韵，捷径与快捷方式同位。GCA-378 三层时间与四对词分记，和露相兼照录，员疑真、如疑知。三度非三项复述。E 无。
