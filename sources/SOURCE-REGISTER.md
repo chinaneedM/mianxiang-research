@@ -6372,3 +6372,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 新增GONGDU-CROSS-VOLUME-RELATION-DIRECTION-SCHEMA-R1.csv与verify_gongdu_cross_volume_relation_schema.py，覆盖卷八、九、十、十二、十三；变量符号统一为F/B/C/T/E/V/S，区分参照对象I、施事者、受事者、有向边、输出类型和证据边界。
 - 规范保留卷八H1/H2、卷十无害组合、卷十二正／不正条件及卷十三两步I指向差异；见[798](../research/RESEARCH-NOTE-798-GCA-422-CROSS-VOLUME-RELATION-DIRECTION-SCHEMA.md)。
+
+
+### 2027-01-01 续研｜GCA-423跨卷矩阵字段升级
+
+- GONGDU-CROSS-VOLUME-RELATION-SEMANTICS-R1.csv已升级为14字段：新增参照对象I、施事者Agent、受事者Patient、方向状态。卷八前五形条原文输出修正为最忌令／次忌令，推算关系不冒充原句；卷十无害范围未定、卷十二同气无单向施受、卷十三I=F/T保留。
+- 39行结构及分组复核通过；详见[799](../research/RESEARCH-NOTE-799-GCA-423-CROSS-VOLUME-SEMANTIC-MATRIX-SCHEMA-UPDATE.md)。
