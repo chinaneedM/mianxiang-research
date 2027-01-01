@@ -267,3 +267,5 @@
 2026-12-29 据 338 页原件复核 53–58，佛眼释字旧录「荡」改「慈」。第二法末条陈本「耗」与秦校「眊」分录，参[115](RESEARCH-NOTE-115-DAMO-FIVE-METHODS-SEVEN-CLAUSES-AND-MAO.md)。
 
 2026-12-29 续校　[130 亲情、寒与陈氏拟改](RESEARCH-NOTE-130-COLD-TERMS-QINQING-AND-EDITORIAL-CONJECTURES.md)。S-001 338 页原件第 52 页实核亲情、相、推。亲情在古文中有指亲属义，和亲戚未必语义相斥。鸡可据外本及陈本互证，未决动词及讹误层次。
+
+> 2027-01-01　[696 买光与真光](RESEARCH-NOTE-696-GCA-324-GU-MAI-ZHEN-AND-HEEL.md)。物71与274两见买光，物119和123另有真光明训，分处处理。
