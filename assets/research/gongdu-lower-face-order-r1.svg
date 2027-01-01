@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="780" viewBox="0 0 1440 780" role="img" aria-labelledby="title desc">
+<title id="title">命符、浊关与生化关的图签次序</title>
+<desc id="desc">两图均为浊关字心低于命符而高于生化关。只比较书页，不界定人体部位。</desc>
+<rect width="1440" height="780" fill="#faf9f5"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="64" y="57" fill="#05685f" font-size="21" font-weight="700" text-anchor="start">《公笃相法》   /   卷十图签校读</text>
+<text x="1376" y="57" fill="#526374" font-size="19" font-weight="400" text-anchor="end">S-194     ·     物理页 239 / 241</text>
+<text x="64" y="125" fill="#182f42" font-size="42" font-weight="700" text-anchor="start">两腮的“浊关”在图上排得最低吗？</text>
+<text x="64" y="174" fill="#526374" font-size="23" font-weight="400" text-anchor="start">两图的浊关字心均低于口角的命符，高于口下的生化关。下图按原页字心作点，图面左右照录。</text>
+<path d="M64 208 L1376 208" fill="none" stroke="#182f42" stroke-width="2" stroke-dasharray="none"/>
+<path d="M720 230 L720 646" fill="none" stroke="#c3ced0" stroke-width="1" stroke-dasharray="none"/>
+<text x="85" y="263" fill="#182f42" font-size="25" font-weight="700" text-anchor="start">239   /   新修考正部位第二图</text>
+<path d="M88 351 L672 351" fill="none" stroke="#c3ced0" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M88 394.7 L672 394.7" fill="none" stroke="#c3ced0" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M88 492.55 L672 492.55" fill="none" stroke="#c3ced0" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="232.275" cy="351" r="7" stroke="#182f42" stroke-width="3" fill="#182f42"/>
+<text x="232.275" y="330" fill="#182f42" font-size="21" font-weight="700" text-anchor="middle">命符</text>
+<circle cx="527.725" cy="351" r="7" stroke="#182f42" stroke-width="3" fill="#182f42"/>
+<text x="527.725" y="330" fill="#182f42" font-size="21" font-weight="700" text-anchor="middle">命符</text>
+<circle cx="105.925" cy="394.7" r="7" stroke="#9f3e20" stroke-width="3" fill="#9f3e20"/>
+<text x="105.925" y="436.7" fill="#9f3e20" font-size="21" font-weight="700" text-anchor="middle">浊关</text>
+<circle cx="652.175" cy="394.7" r="7" stroke="#9f3e20" stroke-width="3" fill="#9f3e20"/>
+<text x="652.175" y="436.7" fill="#9f3e20" font-size="21" font-weight="700" text-anchor="middle">浊关</text>
+<circle cx="388.075" cy="492.55" r="7" stroke="#05685f" stroke-width="3" fill="#05685f"/>
+<text x="388.075" y="535.55" fill="#05685f" font-size="21" font-weight="700" text-anchor="middle">生化关</text>
+<circle cx="376.675" cy="399.45" r="7" stroke="#526374" stroke-width="3" fill="#526374"/>
+<text x="376.675" y="378.45" fill="#526374" font-size="21" font-weight="700" text-anchor="middle">血海</text>
+<path d="M85 569 L675 569" fill="none" stroke="#c3ced0" stroke-width="1" stroke-dasharray="none"/>
+<text x="85" y="613" fill="#526374" font-size="19" font-weight="400" text-anchor="start">命符至浊关</text>
+<text x="223" y="614" fill="#9f3e20" font-size="25" font-weight="700" text-anchor="start">11.5 pt</text>
+<text x="405" y="613" fill="#526374" font-size="19" font-weight="400" text-anchor="start">浊关至生化关</text>
+<text x="543" y="614" fill="#05685f" font-size="25" font-weight="700" text-anchor="start">25.75 pt</text>
+<text x="765" y="263" fill="#182f42" font-size="25" font-weight="700" text-anchor="start">241   /   新修考正疾厄第三总图</text>
+<path d="M768 351 L1352 351" fill="none" stroke="#c3ced0" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M768 392.8 L1352 392.8" fill="none" stroke="#c3ced0" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M768 480.2 L1352 480.2" fill="none" stroke="#c3ced0" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="925.1" cy="351" r="7" stroke="#182f42" stroke-width="3" fill="#182f42"/>
+<text x="925.1" y="330" fill="#182f42" font-size="21" font-weight="700" text-anchor="middle">命符</text>
+<circle cx="1194.9" cy="351" r="7" stroke="#182f42" stroke-width="3" fill="#182f42"/>
+<text x="1194.9" y="330" fill="#182f42" font-size="21" font-weight="700" text-anchor="middle">命符</text>
+<circle cx="807.3" cy="392.8" r="7" stroke="#9f3e20" stroke-width="3" fill="#faf9f5"/>
+<text x="807.3" y="434.8" fill="#9f3e20" font-size="21" font-weight="700" text-anchor="middle">浊关</text>
+<circle cx="1308.9" cy="392.8" r="7" stroke="#9f3e20" stroke-width="3" fill="#faf9f5"/>
+<text x="1308.9" y="434.8" fill="#9f3e20" font-size="21" font-weight="700" text-anchor="middle">浊关</text>
+<circle cx="1065.7" cy="480.2" r="7" stroke="#05685f" stroke-width="3" fill="#05685f"/>
+<text x="1065.7" y="523.2" fill="#05685f" font-size="21" font-weight="700" text-anchor="middle">生化关</text>
+<circle cx="1054.3" cy="396.6" r="7" stroke="#526374" stroke-width="3" fill="#526374"/>
+<text x="1054.3" y="375.6" fill="#526374" font-size="21" font-weight="700" text-anchor="middle">血海</text>
+<path d="M765 569 L1355 569" fill="none" stroke="#c3ced0" stroke-width="1" stroke-dasharray="none"/>
+<text x="765" y="613" fill="#526374" font-size="19" font-weight="400" text-anchor="start">命符至浊关</text>
+<text x="903" y="614" fill="#9f3e20" font-size="25" font-weight="700" text-anchor="start">11 pt</text>
+<text x="1085" y="613" fill="#526374" font-size="19" font-weight="400" text-anchor="start">浊关至生化关</text>
+<text x="1223" y="614" fill="#05685f" font-size="25" font-weight="700" text-anchor="start">23 pt</text>
+<path d="M64 660 L1376 660" fill="none" stroke="#182f42" stroke-width="2" stroke-dasharray="none"/>
+<text x="64" y="704" fill="#182f42" font-size="20" font-weight="400" text-anchor="start">空心点表示第 241 页末字待核。第 242 页总目作“浊阙”，第 250 页分条作“浊关”。</text>
+<text x="64" y="742" fill="#526374" font-size="19" font-weight="400" text-anchor="start">两幅都以命符横行为基准，横纵同比例。数值为 PDF 字心纵距，不代表人体距离或区域边界。</text>
+</g>
+</svg>

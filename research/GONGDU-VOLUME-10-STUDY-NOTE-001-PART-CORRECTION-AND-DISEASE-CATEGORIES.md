@@ -319,3 +319,5 @@
 > 2027-01-01　[596 四处丹田及二三寸之歧](RESEARCH-NOTE-596-GCA-230-FOUR-DANTIAN-NAMES-AND-SOURCES.md)、[597 《神相全编》夹注被引入阴交条](RESEARCH-NOTE-597-GCA-230-SHENXIANG-VOICE-AND-YINJIAO.md)。四处丹田不能并作一个编号。《神相全编》声音小注被《经穴彙解》用于阴交条，另记指名引用，未得分唇丹经原句。
 
 > 2027-01-01　[598 命符条三季二时之异](RESEARCH-NOTE-598-GCA-231-MINGFU-TWO-OR-THREE-SEASONS.md)、[599 重克的主语与春令黑惨反例](RESEARCH-NOTE-599-GCA-231-COLOR-DIRECTION-AND-SPRING-COUNTEREXAMPLE.md)。245 春夏秋二时保留底字，参237 三时。重克有同卷明证，黑惨春秋仍须分别检验。附 [原词表](GONGDU-V10-MOUTH-CORNER-READINGS-R1.csv) 和 [复算](verify_gongdu_v10_mouth.py)。
+
+> 2027-01-01　[600 承浆古注与生化关](RESEARCH-NOTE-600-GCA-232-CHENGJIANG-AND-SHIMING-GLOSS.md)、[601 浊关条的阑门、魄门之别](RESEARCH-NOTE-601-GCA-233-LANMEN-POMEN-AND-ZHUOGUAN.md)、[602 “最低下”与两图签位复算](RESEARCH-NOTE-602-GCA-233-LOWER-FACE-LABEL-ORDER.md)。口下有据，浊水另查。陈书阑门留原字。两图浊关在双侧签中最低，低于它的中线签是生化关。见[比较图](../assets/research/gongdu-lower-face-order-r1.svg)。
