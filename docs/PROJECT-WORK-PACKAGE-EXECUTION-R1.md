@@ -865,3 +865,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [778](../research/RESEARCH-NOTE-778-GCA-400-VOLUME13-125-CLAUSE-LINE-ANCHORS.md)、[GONGDU-FIVE-ELEMENT-SEASONAL-LINE-ANCHORS-R1.csv](../research/GONGDU-FIVE-ELEMENT-SEASONAL-LINE-ANCHORS-R1.csv) 与 [verify_gongdu_v13_line_anchors.py](../research/verify_gongdu_v13_line_anchors.py)。为卷十三25条各五令的125段建立S-194解析行连续范围：7766–8033，25条无缺口、无重叠。
 - 已按远端表结构复核：25条、125段；每条色题与页范围对应；行锚从7766连续到8033。此为S-194解析文字定位，不是S-001扫描图像校勘。
 - 下一动作：以25条行锚优先复核四处白莹第二步异例、三处配对反序、四处分释句法不整齐项；保持原文原字与分释角色，不以规则推演改写。
+
+
+### GCA-401｜卷十三关键异常逐条行锚
+
+- 新增 [779](../research/RESEARCH-NOTE-779-GCA-401-VOLUME13-EXCEPTION-LINE-ANCHORS.md)、[GONGDU-V13-EXCEPTION-ANCHORS-R1.csv](../research/GONGDU-V13-EXCEPTION-ANCHORS-R1.csv) 与 [verify_gongdu_v13_exception_anchors.py](../research/verify_gongdu_v13_exception_anchors.py)。对3组配对反序、4处白莹第二步异例、4处分释句法不整齐／版本异文共12条登记解析行范围。
+- 远端结构复核：12条异常均落在25条连续行锚范围内；白莹例外准确为第三条春夏、 第七条春夏。异常锚只定位S-194解析文本，不替代S-001影像核字。
+- 下一动作：回查S-001可检索文字层中四处白莹与第十四条夏令异文；若仍不能取得扫描页，保留S-194行锚与S-001文字层分离。随后继续卷十二50段原文锚与卷十D8/D9/C22逐条短句补强。
