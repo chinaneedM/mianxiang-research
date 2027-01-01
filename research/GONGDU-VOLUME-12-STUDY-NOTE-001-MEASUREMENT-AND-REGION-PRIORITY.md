@@ -302,3 +302,5 @@
 > 2027-01-01　[693 八得七减与清品两句](RESEARCH-NOTE-693-GCA-321-FIFTEEN-QUALITY-ENDINGS.md)、[694 不足十句与含合异文](RESEARCH-NOTE-694-GCA-322-BUZU-TEN-LINKS-HAN-HE.md)。[十五品收束](GONGDU-QUALITY-ENDINGS-R1.csv)及[第十五条十句图](../assets/research/gongdu-buzu-links-r1.svg)按物页与句次对齐。
 
 > 2027-01-01　[695 奇品和旧说的次序](RESEARCH-NOTE-695-GCA-323-QI-FOUR-PORTENTS-AND-LUNHENG.md)、[696 古品买光与入踵](RESEARCH-NOTE-696-GCA-324-GU-MAI-ZHEN-AND-HEEL.md)。奇品先比卷一及骨相篇，古品以卷六明训校买光，入踵不立直接引书。
+
+> 2027-01-01　[697 三珠与两名](RESEARCH-NOTE-697-GCA-325-THREE-PEARLS-TWO-NAMES.md)、[698 四品对读与金木相制](RESEARCH-NOTE-698-GCA-326-EVENNESS-CONTROL-AND-PAIR-LOSS.md)。厚正匀严按条题分读，兰台三珠不补廷尉，两眉与两目各有参照物。

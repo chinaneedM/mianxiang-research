@@ -34,3 +34,5 @@
 > 2027-01-01 续校　[693 收束句及旧表订正](RESEARCH-NOTE-693-GCA-321-FIFTEEN-QUALITY-ENDINGS.md)、[694 十句接字](RESEARCH-NOTE-694-GCA-322-BUZU-TEN-LINKS-HAN-HE.md)。秀的耳齿改发齿，五官匀配从匀归正，详记道德判语及寒、浊各十一项。见[十五条收束](GONGDU-QUALITY-ENDINGS-R1.csv)和[不足十句图](../assets/research/gongdu-buzu-links-r1.svg)。
 
 2027-01-01 · [清品四格与十五品复算](GONGDU-V12-QUALITY-SUPPLEMENT-R1.md) · [奇品与蒙书七词同序](GONGDU-V12-QI-YOUXUE-PARALLEL-R1.md)。奇品龙颜至隆准四词可试分两组，保留原句。
+
+> 2027-01-01　[698 厚正匀严与金木相制](RESEARCH-NOTE-698-GCA-326-EVENNESS-CONTROL-AND-PAIR-LOSS.md)。五岳相朝、三停相等和金木成器各有对象，不把匀统算成各半。
