@@ -1120,3 +1120,10 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 - 新增 [803](../research/RESEARCH-NOTE-803-GCA-427-VOLUME8-VOLUME13-FIRST-STEP-RANK-REVERSAL.md)、[GONGDU-V8-V13-SEASONAL-RANK-CROSSWALK-R1.csv](../research/GONGDU-V8-V13-SEASONAL-RANK-CROSSWALK-R1.csv) 与 [verify_gongdu_v8_v13_seasonal_rank_crosswalk.py](../research/verify_gongdu_v8_v13_seasonal_rank_crosswalk.py)。H1形质F为连续话题时，卷八五形最忌均为T克F（克我），次忌均为T生F（生我）；卷十三第一步则T克F为囚气／又次之，T生F为死气／不吉，五形全部反序。
 - 反序事实可确认；成因未定。卷八H1较强但H2形—前色合看仍保留，若H2成立则不是单一F—T边，不能据反序直接判矛盾或年代修订。
 - 下一动作：继续检查卷十三125段分例与总说排序是否有同类偏差，并检查卷十总则等级与具体条目输出的尺度差异；保持H1/H2双模型。
+
+
+### GCA-428｜卷八S-194解析行锚冲突显式化
+
+- 新增 [805](../research/RESEARCH-NOTE-805-GCA-428-VOLUME8-LINE-ANCHOR-CONFLICT.md)。卷八第五章物理页190–191定位一致，但解析行出现两套：早期4485–4508／GCA-394逐条约4487–4500，GCA-413札记记4662–4685。未恢复两组行号各自对应的原始解析版本，故不强行裁定。
+- 跨卷矩阵20条卷八记录及五形两读表已将该冲突写入定位字段；物理页190–191作为主锚，解析行降级为历史辅助定位。矩阵校验器新增冲突标记检查。
+- 下一动作：继续抽查卷十、卷十二、卷十三解析行锚与物理页、条目标题的一致性；如无法重取同一S-194解析版本，则统一以物理页为主锚，不引用未经统一的精确行号。
