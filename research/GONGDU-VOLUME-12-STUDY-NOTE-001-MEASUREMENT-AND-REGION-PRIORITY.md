@@ -35,6 +35,10 @@
 
 四项等权是作者设定的传统模型，不是通过现代样本统计估计的效度系数。它也与后面方法二、方法三、方法五的权重不同，因此不能把整本书压缩成唯一一套固定比例。
 
+### 精神七则与反例（PDF 第272—273页）
+
+[逐则对读](RESEARCH-NOTE-681-GCA-309-SPIRIT-SEVEN-AND-SIX-REVERSALS.md)保留临危处事、理事、用计、记问、处境、取舍及嗜好七则。末段反此以后举六个反例，原文没有七个分别赋分的数值。四柱次序、预算表次序和讲解次序分开。另见[如入与记忆的不同校法](RESEARCH-NOTE-682-GCA-310-ENTERING-AND-REMEMBERING.md)。
+
 ## 三、十五种形质品级（PDF 第273—276页）
 
 作者将形质分为十五类：
@@ -280,3 +284,5 @@
 2026-12-29 续校　[逐形核对五十条结语](RESEARCH-NOTE-165-FIFTY-VOICE-FORM-CLOSINGS-AND-RIVAL-READINGS.md)。形克音一列在前五类为得、后五类为减，原段次也能复现方向。未见由程度词换算分数的定值。
 
 2026-12-29 续校　旧书所说内外跟着声与形走。[《照胆经下》二十五项](RESEARCH-NOTE-175-ZHAODAN-TWENTY-FIVE-VOICE-FORM-PAIRS-AND-GONGDU.md)按主宾逐条对陈氏五十条，生月另记。
+
+> 2027-01-01　[681 精神七则与六个反例](RESEARCH-NOTE-681-GCA-309-SPIRIT-SEVEN-AND-SIX-REVERSALS.md)、[682 如入与记忆的校法](RESEARCH-NOTE-682-GCA-310-ENTERING-AND-REMEMBERING.md)。填补初札从四柱直接跳到形质十五品之间的精神七则。另见177、178相邻两页的记忆与记亿。
