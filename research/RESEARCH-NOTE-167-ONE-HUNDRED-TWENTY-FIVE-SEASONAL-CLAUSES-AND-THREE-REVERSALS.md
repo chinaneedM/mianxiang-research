@@ -49,3 +49,5 @@ PDF 第 326 页从红题《五行生化诀》起。第 337 页作者回顾「上
 ## 五、哪一层适合回答哪一问
 
 要查「写得是否一样」，按配对字段检索。要查「形质或时令如何」，按分释字段检索。要查「能否照总说推出分释」，还要从形、色、时令重新推，不拿分释当作输入。三处反序仅关系前两问。[下一札另验第三问](RESEARCH-NOTE-168-TWO-STEP-READING-AND-FOUR-WHITE-COLOR-EXCEPTIONS.md)。
+
+> 2027-01-01　[757 每令两次转折与秋黯滞](RESEARCH-NOTE-757-GCA-385-TWO-COLOR-CLAUSES-FOR-EACH-SEASON.md)、[758 五令四形与卷末分释](RESEARCH-NOTE-758-GCA-386-FIVE-ORDERS-AND-TWENTY-FORMS.md)。十至十四两次转折分录。秋黯滞无明色。卷末125段反查前两位皆旺相，夏后两项换序、春换项。物332相差与提取相羞分录。

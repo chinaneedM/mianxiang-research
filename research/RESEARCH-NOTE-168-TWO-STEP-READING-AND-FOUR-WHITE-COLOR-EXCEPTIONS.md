@@ -65,3 +65,5 @@
 2026-12-29 续校　[最忌与次忌的主语](RESEARCH-NOTE-172-SEASONAL-ORDER-AND-THE-SUBJECT-OF-KE-IN-THREE-VOLUMES.md)。五形中土形青腻一例连修饰字都相同。卷八最忌春、次忌夏，卷十三分释为春囚相、夏死死。卷十还另比较部位，三章不可拼成一张轻重表。
 
 2026-12-29 续校　分别查[三书春夏秋冬二十格](RESEARCH-NOTE-177-THREE-SEASONAL-VOCABULARIES-AND-THE-SAME-TWENTY-PAIRS.md)。五字对应在陈本第二项分释合 96 / 100，四处白莹色仍保留异读。
+
+> 2027-01-01　[757 每令两次转折与秋黯滞](RESEARCH-NOTE-757-GCA-385-TWO-COLOR-CLAUSES-FOR-EACH-SEASON.md)、[758 五令四形与卷末分释](RESEARCH-NOTE-758-GCA-386-FIVE-ORDERS-AND-TWENTY-FORMS.md)。十至十四两次转折分录。秋黯滞无明色。卷末125段反查前两位皆旺相，夏后两项换序、春换项。物332相差与提取相羞分录。

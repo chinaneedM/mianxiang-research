@@ -58,3 +58,5 @@ S-197 天津本第十册幅 27 印二六，右半水形说完，另起《论滞�
 2026-12-29 续校　[从夏白、夏青复查两套四季色例](RESEARCH-NOTE-179-SUMMER-WHITE-AND-BLUE-IN-PARALLEL-PASSAGES.md)。哈佛本卷十一《断四季论》与天津本卷十《论滞色诀》二十格配法合，列次不同。《长短经》注另与《照胆经上》合。
 
 2026-12-29 续校　[五色发于五脏原幅](RESEARCH-NOTE-183-FIVE-COLORS-FIVE-VISCERA-TWO-ORDERS-IN-ONE-VOLUME.md)。明本卷十幅 28 过版心后一行五句，北大本《太乙》卷三两次列举异序。陈氏「如云」仍不能定作对某本的逐句抄录。
+
+> 2027-01-01　[757 每令两次转折与秋黯滞](RESEARCH-NOTE-757-GCA-385-TWO-COLOR-CLAUSES-FOR-EACH-SEASON.md)、[758 五令四形与卷末分释](RESEARCH-NOTE-758-GCA-386-FIVE-ORDERS-AND-TWENTY-FORMS.md)。十至十四两次转折分录。秋黯滞无明色。卷末125段反查前两位皆旺相，夏后两项换序、春换项。物332相差与提取相羞分录。

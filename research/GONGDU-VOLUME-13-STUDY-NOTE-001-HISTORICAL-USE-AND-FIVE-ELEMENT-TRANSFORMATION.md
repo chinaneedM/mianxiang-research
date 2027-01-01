@@ -334,3 +334,5 @@
 > 2027-01-01　[753 先后与见孝服](RESEARCH-NOTE-753-GCA-381-PARENT-ORDER-AND-LATE-MOURNING.md)、[754 棱泪断句与泪堂异读](RESEARCH-NOTE-754-GCA-382-BROW-END-OR-TEAR-HALL.md)。补遗第四前五条例分核。第三条异录在棱后断、下读泪堂，物41、196、199分证，小露与不露待决。第四自叙无之四，第五另录重六。
 
 > 2027-01-01　[755 财源与四处当业](RESEARCH-NOTE-755-GCA-383-WEALTH-OR-LIVELIHOOD-AND-FOUR-READINGS.md)、[756 三次回指与然而有](RESEARCH-NOTE-756-GCA-384-THREE-REPETITIONS-AND-NINTH-TRANSITION.md)。六七条收入与积蓄分读，七、八、十六、十九当业另录皆富业。八末观另作额，循重文拟颧。第九转折为然而有。
+
+> 2027-01-01　[757 每令两次转折与秋黯滞](RESEARCH-NOTE-757-GCA-385-TWO-COLOR-CLAUSES-FOR-EACH-SEASON.md)、[758 五令四形与卷末分释](RESEARCH-NOTE-758-GCA-386-FIVE-ORDERS-AND-TWENTY-FORMS.md)。十至十四两次转折分录。秋黯滞无明色。卷末125段反查前两位皆旺相，夏后两项换序、春换项。物332相差与提取相羞分录。
