@@ -1429,3 +1429,7 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 ## 一百九十三、案例 GCA-189｜相神条解末评及时代条件
 
 [478](RESEARCH-NOTE-478-SHEN-34-TIMING-OBSERVER-AND-ERA.md)、[479](RESEARCH-NOTE-479-GCA-189-ERA-QUALIFIERS-AND-EYE-WEIGHT.md)并补GCA-020。T S-194物121–124实图和S-518行66–128。H 末评自称补注，具体古本待证。L 盛乱并见8条，另6条仅乱世。C 对照等级、劳与成败，不支持全称反转。E 无。
+
+## 一百九十四、案例 GCA-190、191｜眼光如水与邻位眉、冠形
+
+[480](RESEARCH-NOTE-480-GCA-190-WATER-IMAGES-IN-GLOSSES-AND-SHEN.md)分开旧注与卷二、卷六三处释水。[481](RESEARCH-NOTE-481-GCA-191-BROW-VARIANTS-AND-CHEN-PING-CROWN.md)核眉卓与眉草、眉角和兵死不验，兼补GCA-188。T S-150幅50及S-194物29、119、123、124实图。H 秦校、3184相应页仅文字，未判改字者。L 旧注冠形与陈批上仰各存。C 两卷同一人例不作独立史证。E 无。
