@@ -6432,3 +6432,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 卷八物理页190–191为主锚，解析行4485–4508与4662–4685冲突保留；卷十D8/D9/C22行锚5783–5801、5633–5640与物理页244–245、236–237对应；卷十二十类6574–6673连续；卷十三25条7766–8033连续。
 - 新增verify_gongdu_cross_volume_source_anchors.py；详见[805](RESEARCH-NOTE-805-GCA-428-VOLUME8-LINE-ANCHOR-CONFLICT.md)、[806](RESEARCH-NOTE-806-GCA-429-CROSS-VOLUME-SOURCE-ANCHOR-REVIEW.md)。
+
+
+### 2027-01-01 续核｜GCA-430 S-194关键页行锚对照
+
+- 七处关键章节定位已并列：卷八解析行冲突；卷十总则两范围重叠；D8物理页244–245／解析器页243；D9物理页245／解析器页244；C22物理与解析器页236–237一致；卷十二6574–6673；卷十三7766–8033。
+- D8关系范围索引已修正物理页244–245；详见[807](RESEARCH-NOTE-807-GCA-430-S194-PHYSICAL-PARSER-ANCHOR-RECONCILIATION.md)。
