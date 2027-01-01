@@ -1653,3 +1653,5 @@ T：秦校1925本76原图见亲情与雞；集成473册62图见亲戚与雞。�
 > 2027-01-01 [673 五形两组题与百分数](RESEARCH-NOTE-673-GCA-301-FIVE-FORM-HEADS-AND-SHARES.md)、[674 微金与微土](RESEARCH-NOTE-674-GCA-302-WOOD-METAL-FIRE-EARTH.md)。GCA-301 木杉并校，者试读考，百分数不作兼形分量。初札十五品归卷十二。GCA-302 木金权轻与无权分列，微土不能当充分保证。E 无。
 
 > 2027-01-01 [675 各半与各牛逐处图](RESEARCH-NOTE-675-GCA-303-HALF-OR-OX.md)、[676 十条无主客与金主劳贵](RESEARCH-NOTE-676-GCA-304-NO-HOST-AND-GUEST.md)。GCA-303 火金各牛索引从半，另一录文水组未见水土。GCA-304 无主客与客凌其主分层，金主劳贵保留。E 无。
+
+> 2027-01-01 [677 马周的速接在哪边](RESEARCH-NOTE-677-GCA-305-MA-ZHOU-SPEED-AND-PUNCTUATION.md)、[678 初遇、升迁与孤注](RESEARCH-NOTE-678-GCA-306-FIRE-TWO-LIVES-AND-THREE-OUTCOMES.md)。GCA-305 两史无死，唐新语有死，御览免字待影。GCA-306 中兴与孤注不能直接配成两人实授官职，火形不自动定纯。E 无。

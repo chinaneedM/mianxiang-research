@@ -20,3 +20,5 @@
 3. S-736 [《宋史》卷281](<https://zh.wikisource.org/wiki/宋史_(維基文庫點校本)/卷281>)229行。澶渊后以孤注作比的是王钦若，当时叙事已称寇准在相位。“一相出于孤注”可以联想到这段事，但不能改写成因此首次拜相，亦不能作头形或肩形的旁证。
 
 肩篇的分数少可另查[120](RESEARCH-NOTE-120-GONGDU-WEIGHTS-AND-PARTIAL-SUMS-IN-THE-338-PAGE-COPY.md)第四法身体分表两肩一分。该分表总三十，放回全身为百分之一，不能写成头面百分之一。本文不把史传事件作为对传统相术的验证。寇准头尖的独立早证、两人何时开始并举及“蕉”字读法仍待同位旧本。
+
+> 2027-01-01　[677 马周句读](RESEARCH-NOTE-677-GCA-305-MA-ZHOU-SPEED-AND-PUNCTUATION.md)、[678 初遇与升迁](RESEARCH-NOTE-678-GCA-306-FIRE-TWO-LIVES-AND-THREE-OUTCOMES.md)。两史所载岑文本语与《唐新语》速后有无死字不同，须分早遇、迁官、卒年。

@@ -237,3 +237,5 @@
 > 2027-01-01　[673 五形两组题与百分数](RESEARCH-NOTE-673-GCA-301-FIVE-FORM-HEADS-AND-SHARES.md)、[674 微金与微土](RESEARCH-NOTE-674-GCA-302-WOOD-METAL-FIRE-EARTH.md)。更正初札第七节，十五品属卷十二。正不正、兼与不兼、各形人数分开。
 
 > 2027-01-01　[675 各半与各牛逐处图](RESEARCH-NOTE-675-GCA-303-HALF-OR-OX.md)、[676 十条无主客与金主劳贵](RESEARCH-NOTE-676-GCA-304-NO-HOST-AND-GUEST.md)。卷十一二十处明列配对有一处写各牛，另录同序写半。倒序归并仅用于查条，见[对读图](../assets/research/gongdu-equal-pairs-r1.svg)。
+
+> 2027-01-01　[677 马周的速接在哪边](RESEARCH-NOTE-677-GCA-305-MA-ZHOU-SPEED-AND-PUNCTUATION.md)、[678 初遇、升迁与孤注](RESEARCH-NOTE-678-GCA-306-FIRE-TWO-LIVES-AND-THREE-OUTCOMES.md)。马周鸢肩旧说有不同句读。起点、官职与火形的纯兼分别存疑。
