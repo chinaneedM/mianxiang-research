@@ -6227,3 +6227,9 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - C22两口角黄气浮枯原文在S-194解析行5633–5640，跨物理页236–237；索引和脚本已校正。
 - 跨卷数据总量检查：卷八5、卷十27、卷十季节关系16、卷十二50、卷十三125、跨卷语义矩阵39；见[777](../research/RESEARCH-NOTE-777-GCA-399-CROSS-VOLUME-INVENTORY-CHECK.md)及verify_gongdu_cross_volume_inventory.py。计数只核对文本表结构，不是现实样本或效验结果。
+
+
+### 2027-01-01 续核｜GCA-400卷十三125段行锚
+
+- S-194卷十三五行生化诀25条，逐条覆盖五个时令段，建立解析行范围7766–8033；25条连续无缺口、无重叠，逐条色题和段页对回125段原表。
+- 新增GONGDU-FIVE-ELEMENT-SEASONAL-LINE-ANCHORS-R1.csv与verify_gongdu_v13_line_anchors.py；详见[778](../research/RESEARCH-NOTE-778-GCA-400-VOLUME13-125-CLAUSE-LINE-ANCHORS.md)。只定位S-194解析文本，不代替S-001影像校勘。
