@@ -1444,3 +1444,9 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 ### 2027-01-02 WP-003数字对象指纹补核｜GCA-482
 
 新增[863](../research/RESEARCH-NOTE-863-GCA-482-S160-HARVARD-V2-FILE-FINGERPRINT.md)：依据Commons文件页结构化元数据，补录Harvard DRS 53262204 v.2 PDF的65页、2,287×3,750像素、58,708,440 bytes、SHA-1 dd42952839d3f1a347c7248608b6241b05a22b56及PDF 1.3。与SOURCE-REGISTER既有64位本地哈希分层保留，不直接比较或推断文件不一致。本轮未新增第33页原刻文字证据；高清页图核验仍是当前主阻碍。
+
+
+
+### 2027-01-02 WP-003 OCR平台审计｜GCA-483
+
+新增[864](../research/RESEARCH-NOTE-864-GCA-483-SOURCE-LIBRARY-TAIQING-OCR-WITNESS-AUDIT.md)：核查Source Library《太清神鉴》卷四至卷六96页数字扫描与OCR入口。平台明确声明OCR转录尚未与扫描逐页校核，故仅作检索定位，不计独立古籍见证或原页转录；平台“1660–1710”推定成书年代与王朴题署及四库本来源存在冲突风险，不纳入确定性书目结论。下一步建立平台页面ID与CADAL06066052页序映射，再以原始扫描复核关键词。
