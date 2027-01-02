@@ -1472,3 +1472,9 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 ### 2027-01-02 WP-003扫描来源链定位｜GCA-486
 
 新增[867](../research/RESEARCH-NOTE-867-GCA-486-SOURCE-LIBRARY-IA-CADAL-06056492-PROVENANCE.md)：点击Source Library“Scans from Internet Archive”后，定位到IA identifier 06056492.cn；其96页、浙江大学图书馆Contributor／Scanningcenter、2009-10-12加入，与Commons CADAL06056492编号及96页吻合。Source Library扫描来源对象可定位为IA 06056492.cn／CADAL06056492，而非CADAL06066052。逐页图像是否原样相同仍待像素配准。GCA-483及S-900来源台账已同步修订。
+
+
+
+### 2027-01-02 WP-003 OCR能力诊断｜GCA-487
+
+新增[868](../research/RESEARCH-NOTE-868-GCA-487-IA-06056492-OCR-FILE-INVENTORY-AND-SEARCH-DIAGNOSTIC.md)：盘点IA 06056492.cn的DJVU文本、XML、hOCR、页索引、页码JSON、scandata及原始中文扫描包／TIFF包。DJVU纯文本23.1KB覆盖96页；Tesseract 5.3.0，zh/Han脚本置信0.7866，page_number_confidence=0。精确检索“先迟而后急”“声未止”“三主”“初声”“神定”“言有”“初全终散”均未命中，且OCR乱码严重，明确不得把OCR未命中当作原页阴性证据。下一步优先取得cnbook.zip／tif.zip中第21、26、27幅原始图像，进行图像配准与手工校勘。
