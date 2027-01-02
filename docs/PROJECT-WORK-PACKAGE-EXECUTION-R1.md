@@ -1478,3 +1478,9 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 ### 2027-01-02 WP-003 OCR能力诊断｜GCA-487
 
 新增[868](../research/RESEARCH-NOTE-868-GCA-487-IA-06056492-OCR-FILE-INVENTORY-AND-SEARCH-DIAGNOSTIC.md)：盘点IA 06056492.cn的DJVU文本、XML、hOCR、页索引、页码JSON、scandata及原始中文扫描包／TIFF包。DJVU纯文本23.1KB覆盖96页；Tesseract 5.3.0，zh/Han脚本置信0.7866，page_number_confidence=0。精确检索“先迟而后急”“声未止”“三主”“初声”“神定”“言有”“初全终散”均未命中，且OCR乱码严重，明确不得把OCR未命中当作原页阴性证据。下一步优先取得cnbook.zip／tif.zip中第21、26、27幅原始图像，进行图像配准与手工校勘。
+
+
+
+### 2027-01-02 WP-003出处夹注锚定假说｜GCA-488
+
+新增[869](../research/RESEARCH-NOTE-869-GCA-488-S157-VOICE-SOURCE-ANNOTATION-SCOPE-HYPOTHESES.md)：将S-157第26页“玉管照神局并月波洞中记”小字竖注的锚定范围拆为A三主段直接来源、B形声条件＋三主＋结果断语规则簇、C后续声论段、D编者参照／汇源说明四个竞争假说，逐一列出可观察特征与反证条件。现有证据暂以B/D较稳健但未定；邻近位置不等于直接摘引。下一步取得S-157第26页高清图和CADAL06066052对应页，记录注记坐标、字号、墨色、笔迹及行列关系。
