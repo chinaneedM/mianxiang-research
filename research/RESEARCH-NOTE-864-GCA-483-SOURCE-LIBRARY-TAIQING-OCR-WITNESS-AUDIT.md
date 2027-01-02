@@ -12,7 +12,7 @@ Source Library条目：
 - 页面显示“99% OCR”，但没有给出该百分比的计算口径；不得解释为99%字词准确率。
 - 页面明确声明：该转录尚未与扫描图像逐页校核（“This transcription has not yet been checked against the scans”）。
 
-Commons上CADAL06066052同样为卷四至卷六、96页、957×1359像素，来源字段为浙江大学。Source Library条目又另列“Scans from Internet Archive”，并称此本由浙江大学图书馆数字化、来源CADAL。现阶段只能确认其馆藏来源声明与CADAL有关，不能据此认定Source Library所展示的扫描文件与CADAL06066052完全相同；中间可能存在Internet Archive分发／托管层。具体映射必须以页面ID、扫描ID、图像指纹和页序配准确认。
+Commons上CADAL06066052同样为卷四至卷六、96页、957×1359像素，来源字段为浙江大学。Source Library条目另列“Scans from Internet Archive”。点击后定位到IA条目06056492.cn；该条目96页、浙江大学图书馆为Contributor及Scanningcenter，2009-10-12加入。Commons CADAL06056492也为浙江大学来源、96页，数字对象编号一致。因此Source Library所链接扫描源可定位到IA 06056492.cn／CADAL06056492，而不是06066052。逐页图像是否原样相同仍待像素级配准。详见GCA-486。
 
 ## 二、对WP-003的可用价值
 
@@ -50,4 +50,4 @@ Commons上CADAL06066052同样为卷四至卷六、96页、957×1359像素，来�
 - Wikimedia Commons CADAL06066052文件页：https://commons.wikimedia.org/wiki/File:CADAL06066052_太清神鑑·卷四~卷六.djvu
 - Wikimedia Commons CADAL06056492文件页：https://commons.wikimedia.org/wiki/File:CADAL06056492_太清神鑑·卷四~卷六.djvu
 
-**结论（经GCA-484修订）**：Source Library是浙江大学／CADAL来源材料的OCR与翻译再呈现入口，但页面另标“Scans from Internet Archive”，与Commons CADAL扫描是否为同一图像对象尚未完成配准。OCR尚未与扫描逐页校核；“99% OCR”不是已知准确率。平台“1660–1710”作者成年期／成书年代字段与王朴十世纪生平及四库馆臣辨伪意见冲突，不采纳为确定性书目结论。
+**结论（经GCA-484、GCA-486修订）**：Source Library的扫描来源链接定位到IA 06056492.cn／CADAL06056492；元数据与Commons CADAL06056492在编号、96页及浙江大学来源上吻合。与该扫描的逐页像素同一性仍待核。OCR尚未与扫描逐页校核；“99% OCR”不是已知准确率。平台“1660–1710”作者成年期／成书年代字段与王朴十世纪生平及四库馆臣辨伪意见冲突，不采纳为确定性书目结论。
