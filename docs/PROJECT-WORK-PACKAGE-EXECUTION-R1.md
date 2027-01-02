@@ -1462,3 +1462,13 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 ### 2027-01-02 来源台账登记｜S-900
 
 新增S-900，登记Source Library《太清神鉴》卷四至卷六96页OCR／翻译再呈现入口。其平台同时声明浙江大学/CADAL来源及“Scans from Internet Archive”，故与Commons CADAL06056492/06066052的文件同一性待图像配准；“99% OCR”口径不明，不视为准确率；平台1660–1710作者年代字段因王朴959年卒及四库馆臣辨伪意见而不采信。只作检索辅助，不计独立实体见证。
+
+
+
+### 2027-01-02 WP-003年代分层与来源链追溯｜GCA-485
+
+新增[866](../research/RESEARCH-NOTE-866-GCA-485-TAIQING-TEXT-DATING-AND-ATTRIBUTION-LAYERS.md)：将旧本王朴题署、真实作者／编者、文本主体形成时代、四库辑佚编纂时间及现存扫描副本年代分开。四库“疑亦出自宋人”只记作馆臣推测，不当作硬性年代界限；王朴959年卒与四库乾隆四十六年辑成六卷分别记录。
+
+### 2027-01-02 WP-003扫描来源链定位｜GCA-486
+
+新增[867](../research/RESEARCH-NOTE-867-GCA-486-SOURCE-LIBRARY-IA-CADAL-06056492-PROVENANCE.md)：点击Source Library“Scans from Internet Archive”后，定位到IA identifier 06056492.cn；其96页、浙江大学图书馆Contributor／Scanningcenter、2009-10-12加入，与Commons CADAL06056492编号及96页吻合。Source Library扫描来源对象可定位为IA 06056492.cn／CADAL06056492，而非CADAL06066052。逐页图像是否原样相同仍待像素配准。GCA-483及S-900来源台账已同步修订。
