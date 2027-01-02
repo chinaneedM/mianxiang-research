@@ -1438,3 +1438,9 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 ### 2027-01-02 WP-003页序回溯校正｜GCA-481
 
 新增[862](../research/RESEARCH-NOTE-862-GCA-481-S160-PDF-PAGE-32-33-LOCATOR-CORRECTION.md)：回查SOURCE-REGISTER既有GCA-159、GCA-164、GCA-170链接，确认S-160哈佛v.2《卷之二、卷之三》PDF第32页为卷二《论五音》，第33页为卷二《论声》及《听声篇》；32/33是PDF页序，原书印页／叶码另待辨认。已修订GCA-479中“页码类型未明”的过度保留，并将确认结果写回SOURCE-REGISTER与当前状态。既有图像实见不等于三主段专项逐行审计完成。
+
+
+
+### 2027-01-02 WP-003数字对象指纹补核｜GCA-482
+
+新增[863](../research/RESEARCH-NOTE-863-GCA-482-S160-HARVARD-V2-FILE-FINGERPRINT.md)：依据Commons文件页结构化元数据，补录Harvard DRS 53262204 v.2 PDF的65页、2,287×3,750像素、58,708,440 bytes、SHA-1 dd42952839d3f1a347c7248608b6241b05a22b56及PDF 1.3。与SOURCE-REGISTER既有64位本地哈希分层保留，不直接比较或推断文件不一致。本轮未新增第33页原刻文字证据；高清页图核验仍是当前主阻碍。
