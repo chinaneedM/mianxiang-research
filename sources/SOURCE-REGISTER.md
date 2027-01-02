@@ -6562,6 +6562,15 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 卷上《论声》数字文本作“又声者分三主，可决成败。声出高者，初主强，中声薄者，中主强，后声微细者，晚年卑”，与S-158《太清神鉴》六卷本三主段共享骨架；异文有“初声高／声出高”“后声微／后声微细”，且五音分类与后续结果语句有多处不同。S-899作为《太清神鉴录》二卷独立文本见证登记，不与S-158、S-319六卷本合并。详见[827](../research/RESEARCH-NOTE-827-GCA-446-TAIQING-SHENJIANLU-THREE-MASTERS-WITNESS.md)。
 
 
+## S-900｜Source Library《太清神鉴·卷四至卷六》OCR／翻译再呈现入口
+
+- 条目：https://sourcelibrary.org/book/vol-2-1782365954658
+- 页面显示96页扫描、99% OCR、93/96页已翻译；平台明确说明转录尚未逐页与扫描校核。“99% OCR”口径未说明，不视为字词准确率。
+- Provenance字段并列显示：浙江大学图书馆馆藏、CADAL数字化来源，以及“Scans from Internet Archive”。在页面ID、扫描ID、图像指纹及页序配准前，不得断定其与Commons CADAL06056492或CADAL06066052是同一数字文件；不计独立实体古籍见证。
+- 平台作者字段列王朴，另将“1660–1710”标作作者成年期／Composition。该年代与《新五代史》卷三十一所记王朴959年卒及四库提要辨伪判断冲突，明确标为不采信平台推定字段。
+- 四库馆臣认为旧本题后周王朴撰为依托，推测文本疑出宋人；此为四库馆臣的历史判断，不能简化成已证实宋人作者。详见[865](../research/RESEARCH-NOTE-865-GCA-484-TAIQING-WANGPU-ATTRIBUTION-AND-DATING-AUDIT.md)。
+- 使用边界：只作OCR全文检索、候选页定位和翻译辅助；关键字必须回到扫描原页核验。Source Library转录不得进入实体原页异文矩阵的见证列。
+
 ## S-898｜《太清神鉴录（太清神鉴）》清抄本目录线索
 
 国学大师／古籍书目记录[482914k](https://www.guoxuedashi.com/shumu/482914k.html)及[190371i](https://www.guoxuedashi.com/shumu/190371i.html)著录“□□辑”，清抄本，题《太清神鉴录（太清神鉴）》二卷，括注“大清神鉴，六卷”。当前只有二手目录线索，未取得馆藏单位、索书号或正文影像。与S-897明吴缉刻本分开登记；不得把S-538视为S-899的清抄本或把目录括注直接解释为卷数对应关系。见[828](../research/RESEARCH-NOTE-828-GCA-447-TAIQING-SHENJIANLU-SAME-TITLE-RECORDS.md)。
