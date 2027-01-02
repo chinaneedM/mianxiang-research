@@ -1980,6 +1980,8 @@
 
 ## S-160｜哈佛 53262204《神相全編》
 
+2027-01-02 续核（GCA-477）：识典《神相全编·论声》数字全文作“或先迟而后急，或先急而后迟；或声未止而气先绝；或心未举而色先变”，与《太清神鉴》SK1613数字全文同组前两句连续同文，第三句作“声未举而色先变”。“心／声未举”登记为关键数字文本异文，尚未由哈佛S-160幅33原图逐字确认；本轮不把识典数字录文当作S-160明刊原刻读法，也不据数字文本未见三主段断言原刻无三主。见[858](../research/RESEARCH-NOTE-858-GCA-477-SHENXIANG-TAIQING-VOICE-PARALLEL-AND-HEART-VOICE-VARIANT.md)。
+
 - [著录](https://commons.wikimedia.org/wiki/File:Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf)，明，十二卷首一卷，九行二十字。所列 1465–1620 是范围，未断确年。
 - [第二册](https://upload.wikimedia.org/wikipedia/commons/1/1e/Harvard_drs_53262204_神相全編_v.2卷之二、卷之三.pdf#page=47) 65 页，47 左卷三。另查[第五册](https://upload.wikimedia.org/wikipedia/commons/4/4e/Harvard_drs_53262204_神相全編_v.5卷之六、卷之七.pdf#page=2) 69 页开头，从齿注接入，不能以此定山林注有无。与 53261098 分开。
 
