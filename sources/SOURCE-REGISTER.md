@@ -3754,6 +3754,8 @@ S-210 北大第一册幅 [2](<https://thumb.wikimedia.org/wikipedia/commons/thum
 
 S-210 北大第一册幅 [91](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page91-960px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 题神异赋，[106](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page106-500px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 末接 [107](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page107-960px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 麻衣、陈希夷、柳庄、水镜和此赋，[108](<https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CADAL02119798_太乙照神經（一）.djvu/page108-500px-CADAL02119798_太乙照神經（一）.djvu.jpg>) 新题秘传口诀。对 S-399 卷一录文。未据书中叙述判定麻衣、陈希夷传授事实或水镜版本。见 171。
 
+2027-01-02 续核（GCA-468）：Ctext《月波洞中记》页面明确自述为OCR自动匹配《钦定四库全书》本，故其《相声》数字文字是四库底本的检索／转录层，不得与S-425原页重复计为独立版本见证。Libo、墨书院、古文岛等现代网页在未查明独立底本前归同一现代数字文本传播簇。CADAL06056489与06066049均74幅、957×1359像素，但文件大小及SHA-1不同；只能确认不同数字文件，实体底本关系未定。详见[849](../research/RESEARCH-NOTE-849-GCA-468-YUEBO-VOICE-WITNESS-AND-TIME-STRUCTURE-AUDIT.md)。
+
 ## S-425｜四库本《月波洞中记》上下卷，卷前提要、原序、九篇和校记
 
 2027-01-02 续核（GCA-466）：S-425所用CADAL06056489属于第一组四库数字资源序列；第二组平行资源CADAL06066049在Commons《月波洞中记》分类页列为同题、上下卷、74幅的另一数字文件，尚未逐页比对。与S-321玉管资源共同构成“玉管照神局并月波洞中记”出处注所指两书的双序列交叉研究。见[847](../research/RESEARCH-NOTE-847-GCA-466-THREE-BOOK-CADAL-CROSS-INDEX.md)。
