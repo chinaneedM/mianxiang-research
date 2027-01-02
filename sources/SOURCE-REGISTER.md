@@ -1957,6 +1957,9 @@
 
 ## S-158｜秦慎安校勘《太清神鑒》
 
+2027-01-02 续核（GCA-495）：校正GCA-492首句误读，S-158 PDF第81页（印二三）应作“聲相稱者善”，不作“義”。同一PDF可检索文本层L1040显示“聲相稱者善”；此为同一数字对象内部的文本层交叉校验，不增加独立见证数量。高分辨率字形仍可再核。见[876](../research/RESEARCH-NOTE-876-GCA-495-S158-PAGE23-FIRST-CLAUSE-READING-CORRECTION.md)。
+
+
 2027-01-02 续核（GCA-494）：S-158印二三“或先進而後急，或先急而後進”中“進／急”按不同声态属性登记，不将“進”径译为“慢”，不直接等同音量、音高或语速；候选义项与同书语料检验路径见[875](../research/RESEARCH-NOTE-875-GCA-494-JIN-JI-VOICE-SEMANTIC-DISAMBIGUATION.md)。
 
 2027-01-02 续核（GCA-493）：S-158动态三句固定为原页确认读法“先進而後急／先急而後進”“聲未止而氣絕”“聲未舉而色先變”；与三主段异文分开管理。见[874](../research/RESEARCH-NOTE-874-GCA-493-THREE-MASTERS-AND-DYNAMIC-VOICE-WITNESS-MATRIX.md)。
