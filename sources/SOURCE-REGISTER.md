@@ -6570,6 +6570,7 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 - 平台作者字段列王朴，另将“1660–1710”标作作者成年期／Composition。该年代与《新五代史》卷三十一所记王朴959年卒及四库提要辨伪判断冲突，明确标为不采信平台推定字段。
 - 四库馆臣认为旧本题后周王朴撰为依托，推测文本疑出宋人；此为四库馆臣的历史判断，不能简化成已证实宋人作者。详见[865](../research/RESEARCH-NOTE-865-GCA-484-TAIQING-WANGPU-ATTRIBUTION-AND-DATING-AUDIT.md)。
 - 使用边界：只作OCR全文检索、候选页定位和翻译辅助；关键字必须回到扫描原页核验。Source Library转录不得进入实体原页异文矩阵的见证列。
+- 2027-01-02 续核（GCA-487）：IA目录进一步确认该对象有djvu.txt（23.1KB）、djvu.xml（566.3KB）、hOCR（1.3MB）、hOCR pageindex（977B）、hOCR searchtext（10.9KB）、page_numbers.json（16KB）、scandata.xml（30.2KB）、原始中文扫描包cnbook.zip（10MB，2009-10-09）及单页TIFF包tif.zip（6.6MB，2009-10-27）。条目元数据OCR引擎Tesseract 5.3.0，识别语言zh、脚本Han、脚本置信0.7866，page_number_confidence=0。纯文本OCR实测“先迟而后急”“声未止”“三主”“初声”“神定”“言有”“初全终散”等精确字符串均无命中，且文本乱码严重；不得将OCR未命中当作原页阴性证据。下一步取原始中文扫描包／TIFF第21、26、27幅做图像配准。见[868](../research/RESEARCH-NOTE-868-GCA-487-IA-06056492-OCR-FILE-INVENTORY-AND-SEARCH-DIAGNOSTIC.md)。
 
 ## S-898｜《太清神鉴录（太清神鉴）》清抄本目录线索
 
