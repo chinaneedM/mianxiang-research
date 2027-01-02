@@ -1670,3 +1670,8 @@ S-901来源记录另见[来源台账补充 R1](../research/SOURCE-REGISTER-ADDEN
 ### 2027-01-02 WP-003 S-903 OCR与DJVU物理页序分离｜GCA-523
 
 新增[904](../research/RESEARCH-NOTE-904-GCA-523-S903-DJVU-PAGINATION-AND-CTEXT-OCR-MAPPING.md)：通过Commons逐页阅读器直接查看S-903 CADAL08000354，确认DJVU page=1为“守山阁丛书”题签，page=7为《太清神鉴》卷一开篇题名页。Ctext OCR输出中的内部页标／分段号“7”不能直接映射为DJVU page=7；其对应《论声》的文本分段与物理扫描页号尚未建立逐页配准。来源台账已追加页序勘误。S-903目标《论声》原页、三主强弱及动态四句仍未核；不得以Ctext OCR“中主弹”或DaoMind整理“中主弱”替代原页。
+
+
+### 2027-01-02 WP-003 S-903 CADAL卷四定向OCR与三主段读法修订｜GCA-524
+
+新增[905](../research/RESEARCH-NOTE-905-GCA-524-S903-CADAL-OCR-ZHONGZHU-STRONG-DYNAMIC-VOICE.md)：识典古籍中明确关联CADAL08000354扫描来源的卷四章节（1lab58lt4ao0f）现已定位《论声》完整文本。其OCR三主段作“中主强”，动态四句作“先进而后急／先急而后进／声未止而气绝／声未举而色先变”。这与Ctext通用守山阁OCR“中主弹”及DaoMind整理本“中主弱”不同。GCA-518已追加勘误，来源台账新增该定向OCR入口。该证据是与S-903扫描来源明确关联的OCR，不是原页图像；不将三种转录计作独立实体版本，强／弱原页统计仍待DJVU页图核验。
