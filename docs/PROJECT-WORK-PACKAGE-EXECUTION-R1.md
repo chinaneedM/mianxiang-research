@@ -1456,3 +1456,9 @@ WP-002P 复查准头两条之后，陈氏怎样解释相反事实。
 ### 2027-01-02 WP-003书目辨伪与扫描传播链复核｜GCA-484
 
 新增[865](../research/RESEARCH-NOTE-865-GCA-484-TAIQING-WANGPU-ATTRIBUTION-AND-DATING-AUDIT.md)：对读四库本《太清神鉴》提要、《新五代史》卷三十一及Source Library条目。四库馆臣明确认为旧本题后周王朴撰为依托，并推测文本疑出宋人；《新五代史》记王朴卒于959年，故Source Library“1660–1710作者成年期／成书”字段不可采。修订GCA-483：Source Library同时声明浙江大学/CADAL来源与“Scans from Internet Archive”，在页面ID、扫描ID、图像指纹及页序配准前，不得认定其与Commons CADAL06066052为同一数字文件。
+
+
+
+### 2027-01-02 来源台账登记｜S-900
+
+新增S-900，登记Source Library《太清神鉴》卷四至卷六96页OCR／翻译再呈现入口。其平台同时声明浙江大学/CADAL来源及“Scans from Internet Archive”，故与Commons CADAL06056492/06066052的文件同一性待图像配准；“99% OCR”口径不明，不视为准确率；平台1660–1710作者年代字段因王朴959年卒及四库馆臣辨伪意见而不采信。只作检索辅助，不计独立实体见证。
