@@ -1957,6 +1957,8 @@
 
 ## S-158｜秦慎安校勘《太清神鑒》
 
+2027-01-02 续核（GCA-494）：S-158印二三“或先進而後急，或先急而後進”中“進／急”按不同声态属性登记，不将“進”径译为“慢”，不直接等同音量、音高或语速；候选义项与同书语料检验路径见[875](../research/RESEARCH-NOTE-875-GCA-494-JIN-JI-VOICE-SEMANTIC-DISAMBIGUATION.md)。
+
 2027-01-02 续核（GCA-493）：S-158动态三句固定为原页确认读法“先進而後急／先急而後進”“聲未止而氣絕”“聲未舉而色先變”；与三主段异文分开管理。见[874](../research/RESEARCH-NOTE-874-GCA-493-THREE-MASTERS-AND-DYNAMIC-VOICE-WITNESS-MATRIX.md)。
 
 2027-01-02 续核（GCA-492）：重新打开Commons原始PDF第81页（印二三）并逐列核读，确认三句为“或先進而後急，或先急而後進”“或聲未止而氣絕”“或聲未舉而色先變”。因此S-158本页不作“先迟”“气先绝”“心未举”。PDF第80页（印二二）另在“声焦急而轻嘶”之后可见“玉管照神局注”。上述读法仅更新S-158见证，其他版本逐一待核。见[873](../research/RESEARCH-NOTE-873-GCA-492-S158-PRINTED-PAGE-23-DYNAMIC-VOICE-READINGS.md)。
