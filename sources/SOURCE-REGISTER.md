@@ -6566,7 +6566,7 @@ SHA-256 按下载文件字节计算，供页码和坐标复验。同号的书目
 
 - 条目：https://sourcelibrary.org/book/vol-2-1782365954658
 - 页面显示96页扫描、99% OCR、93/96页已翻译；平台明确说明转录尚未逐页与扫描校核。“99% OCR”口径未说明，不视为字词准确率。
-- Provenance字段并列显示：浙江大学图书馆馆藏、CADAL数字化来源，以及“Scans from Internet Archive”。在页面ID、扫描ID、图像指纹及页序配准前，不得断定其与Commons CADAL06056492或CADAL06066052是同一数字文件；不计独立实体古籍见证。
+- Provenance字段并列显示：浙江大学图书馆馆藏、CADAL数字化来源，以及“Scans from Internet Archive”。该链接已直接解析到Internet Archive条目 https://archive.org/details/06056492.cn（identifier 06056492.cn，Contributor／Scanningcenter均为浙江大学图书馆，96页，2009-10-12加入）；与Commons CADAL06056492的数字对象编号、96页和浙江大学来源相互吻合。当前可确认Source Library扫描来源对象指向IA 06056492.cn／CADAL06056492，而非CADAL06066052。尚未完成逐页像素配准，故不能断言Source Library每张页面图像与IA／Commons文件字节完全相同；可能存在裁切、缩放或重新编码。详见[867](../research/RESEARCH-NOTE-867-GCA-486-SOURCE-LIBRARY-IA-CADAL-06056492-PROVENANCE.md)。不计独立实体古籍见证。
 - 平台作者字段列王朴，另将“1660–1710”标作作者成年期／Composition。该年代与《新五代史》卷三十一所记王朴959年卒及四库提要辨伪判断冲突，明确标为不采信平台推定字段。
 - 四库馆臣认为旧本题后周王朴撰为依托，推测文本疑出宋人；此为四库馆臣的历史判断，不能简化成已证实宋人作者。详见[865](../research/RESEARCH-NOTE-865-GCA-484-TAIQING-WANGPU-ATTRIBUTION-AND-DATING-AUDIT.md)。
 - 使用边界：只作OCR全文检索、候选页定位和翻译辅助；关键字必须回到扫描原页核验。Source Library转录不得进入实体原页异文矩阵的见证列。
